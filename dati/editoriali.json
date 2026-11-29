@@ -1,0 +1,739 @@
+[
+ {
+  "id": "2026-11-29",
+  "area": "globale",
+  "carta": {
+   "didascalia": "In colore pieno l'Argentina, ricorrente davanti al Tribunale di Amburgo; in tinta chiara l'arcipelago conteso, amministrato dal Regno Unito, al largo del quale si trova il giacimento Sea Lion (il Regno Unito resta fuori inquadratura).",
+   "etichette": {
+    "238": "Falkland/Malvinas",
+    "032": "Argentina"
+   },
+   "paesi": [
+    "032"
+   ],
+   "riquadro": [
+    -76,
+    -56,
+    -52,
+    -36
+   ],
+   "secondari": [
+    "238"
+   ]
+  },
+  "data": "2026-11-29",
+  "fonti": [
+   {
+    "n": 1,
+    "nome": "ITLOS, testo primario",
+    "titolo": "Order of 28 November 2026, Case No. 37 (Argentina v. United Kingdom), Request for provisional measures",
+    "url": "https://www.itlos.org/fileadmin/itlos/documents/cases/37/Order_281126/C37_Order_28.11.2026_orig.pdf"
+   },
+   {
+    "n": 2,
+    "nome": "UN News (servizio informativo ONU)",
+    "titolo": "Tribunal rejects Argentina's bid to halt oil drilling off Falkland Islands (Malvinas)",
+    "url": "https://news.un.org/en/story/2026/11/1168895"
+   },
+   {
+    "n": 3,
+    "nome": "La Nación (Buenos Aires)",
+    "titolo": "El Tribunal del Mar rechazó el reclamo argentino para frenar provisoriamente la explotación petrolera en Malvinas",
+    "url": "https://www.lanacion.com.ar/politica/el-tribunal-del-mar-rechazo-el-reclamo-argentino-para-frenar-la-explotacion-petrolera-en-malvinas-nid28112026/"
+   },
+   {
+    "n": 4,
+    "nome": "Infobae (Buenos Aires)",
+    "titolo": "\"De un modo u otro, los vamos a frenar\": la estrategia del Gobierno para detener Sea Lion pese al fallo del Tribunal del Mar",
+    "url": "https://www.infobae.com/politica/2026/11/28/de-un-modo-u-otro-los-vamos-a-frenar-la-estrategia-del-gobierno-para-detener-sea-lion-pese-al-fallo-del-tribunal-del-mar/"
+   },
+   {
+    "n": 5,
+    "nome": "Perfil (Buenos Aires)",
+    "titolo": "Malvinas: el peronismo cuestionó la estrategia de LLA tras el fallo del Tribunal del Mar",
+    "url": "https://www.perfil.com/politica/malvinas-el-peronismo-cuestiono-la-estrategia-de-quirno-tras-el-fallo-del-tribunal-del-mar-y-pidio-explicaciones-en-el-congreso-aDd6r8S93XHF"
+   },
+   {
+    "n": 6,
+    "nome": "King & Spalding (studio legale, nota per clienti)",
+    "titolo": "Malvinas/Falklands Update: ITLOS Considers Argentina's Request to Halt Sea Lion as Sanctions Bill...",
+    "url": "https://www.kslaw.com/Insights/Articles/Malvinas-Falklands-Update-ITLOS-Considers-Argentina’s-Request-to-Halt-Sea-Lion-as-Sanctions-Bill"
+   },
+   {
+    "n": 7,
+    "nome": "Opinio Juris (Lesther Antonio Ortega Lemus, LexOceana)",
+    "titolo": "Sea Lion Goes to Hamburg? Provisional Measures Pending the Constitution of an Annex VII Tribunal",
+    "url": "https://opiniojuris.org/2026/10/12/sea-lion-goes-to-hamburg-provisional-measures-pending-the-constitution-of-an-annex-vii-tribunal/"
+   },
+   {
+    "n": 8,
+    "nome": "EJIL: Talk! (A. Shrivastava, NUS; C. Yiallourides, Macquarie)",
+    "titolo": "Can Argentina Bring UNCLOS Proceedings Against the UK Concerning the Exploitation of Hydrocarbon Resources in the North Malvinas Basin?",
+    "url": "https://www.ejiltalk.org/can-argentina-bring-unclos-proceedings-against-the-uk-concerning-the-exploitation-of-hydrocarbon-resources-in-the-north-malvinas-basin/"
+   },
+   {
+    "n": 9,
+    "nome": "Library of Congress, Global Legal Monitor",
+    "titolo": "International Tribunal for the Law of the Sea Confirms Sovereignty of Mauritius over Chagos Archipelago",
+    "url": "https://www.loc.gov/item/global-legal-monitor/2021-02-23/international-international-tribunal-for-the-law-of-the-sea-confirms-sovereignty-of-mauritius-over-chagos-archipelago/"
+   },
+   {
+    "n": 10,
+    "nome": "ITLOS, testo primario",
+    "titolo": "The M/V \"Louisa\" Case (Saint Vincent and the Grenadines v. Kingdom of Spain), Order of 23 December 2010 (provisional measures)",
+    "url": "https://www.itlos.org/fileadmin/itlos/documents/cases/case_no_18_prov_meas/18_order_231210_en.pdf"
+   }
+  ],
+  "sommario": "Respingendo le misure provvisorie argentine su Sea Lion, il Tribunale del diritto del mare conferma che l'UNCLOS non è una via d'accesso alle dispute di sovranità e che le risoluzioni sulla decolonizzazione, senza un parere della Corte dell'Aja come per le Chagos, non bastano ad aprirla.",
+  "testo": "Con l'ordinanza del 28 novembre il Tribunale internazionale del diritto del mare ha fatto qualcosa di più che respingere, per 18 voti contro 3, le misure provvisorie chieste dall'Argentina contro il giacimento Sea Lion [1]. Ha tracciato il perimetro della propria giurisdizione: la Convenzione di Montego Bay non può servire da porta laterale per le dispute di sovranità territoriale, e le risoluzioni sulla decolonizzazione, da sole, non bastano ad aprirla. Per Buenos Aires è una sconfitta procedurale con un costo politico; per l'ordine giuridico degli oceani, la conferma di una linea che da un decennio separa ciò che i tribunali UNCLOS possono decidere da ciò che resta alla diplomazia.\n\nIl dispositivo è netto. Delle quattro pretese argentine nessuna fonda, prima facie, la competenza del futuro collegio arbitrale dell'Allegato VII [1]. I diritti sovrani sulla piattaforma e sulla zona economica presuppongono di sapere chi sia lo Stato costiero delle isole; l'obbligo di moderazione degli articoli 74(3) e 83(3) riguarda la condotta degli Stati in attesa di una delimitazione, situazione che qui non ricorre; la tutela dell'ambiente marino implicherebbe a sua volta una decisione sulla sovranità; il divieto di aggravare la controversia (articoli 279 e 300) non costituisce una base autonoma [1]. Il Tribunale ha preso atto degli impegni britannici, niente perforazioni prima del 21 marzo 2027, nessuna estrazione prima del marzo 2028, nessuna nuova licenza [1], e ha ricordato che la Convenzione resta applicabile nelle acque contese [1][2]. Hanno votato contro i giudici Horinouchi e Patel e il giudice ad hoc scelto dall'Argentina, Vinuesa; quello scelto dal Regno Unito, Lowe, ha votato con la maggioranza [1].\n\nL'esito era stato anticipato con precisione. A ottobre Abhijeet Shrivastava (NUS, Singapore) e Constantinos Yiallourides (Macquarie, Sydney) scrivevano che una domanda bisognosa di risolvere la questione delle isole sarebbe caduta fuori dall'articolo 288 e che il richiamo agli articoli 74(3) e 83(3) non avrebbe retto, perché quelle norme presuppongono titoli sovrapposti da delimitare; indicavano l'ambiente come unica via plausibile [8]. Il giurista guatemalteco Lesther Ortega Lemus, su Opinio Juris, difendeva un esame pretesa per pretesa: la presenza della sovranità sullo sfondo non dovrebbe bastare a negare la tutela di diritti autonomi [7]. Il Tribunale ha accolto il metodo e respinto l'esito: ha esaminato le pretese una per una, ma ha concluso che anche quella ambientale, la più promettente, rimanda inevitabilmente alla domanda su chi sia sovrano [1][2].\n\nIl confronto decisivo è con le Chagos, il precedente che l'Argentina aveva buone ragioni di invocare. Nel 2015 il collegio arbitrale sull'area marina protetta aveva rifiutato di pronunciarsi sulla sovranità [7][8]. Nel 2021, però, una Camera speciale dello stesso Tribunale, nella delimitazione tra Maurizio e Maldive, aveva trattato Maurizio come Stato costiero dell'arcipelago, appoggiandosi al parere consultivo della Corte internazionale di giustizia del 2019 e alla risoluzione 73/295 dell'Assemblea generale [9]. Buenos Aires ha provato a percorrere la stessa strada sostenendo che le risoluzioni ONU sulla decolonizzazione allargano la competenza del Tribunale; l'argomento è stato respinto [3], e l'ordinanza precisa che il richiamo alle risoluzioni non può di per sé fondare la competenza [1]. Se ne ricava che a Maurizio non erano servite le risoluzioni in quanto tali, ma una pronuncia giudiziaria che aveva già qualificato la situazione. Sulle Malvinas la risoluzione del 1965 invita soltanto le parti a negoziare [2]: non c'è un parere della Corte che faccia da ponte. Chi pensasse di replicare il modello mauriziano dovrebbe passare prima dall'Assemblea generale e dall'Aja, non da Amburgo.\n\nLa stessa logica governa il caso dei diritti dello Stato costiero promosso dall'Ucraina contro la Russia, in cui il collegio arbitrale escluse nel 2020 le domande che presupponevano un giudizio sulla Crimea, annessa illegalmente da Mosca nel 2014, e proseguì sulle altre [7][8]. Messe in fila, queste decisioni descrivono una giurisprudenza coerente e prudente: i tribunali UNCLOS difendono la propria credibilità rifiutando di diventare corti della sovranità, anche a costo di lasciare senza tutela cautelare risorse che una delle parti considera proprie. Il paragrafo 132, che ribadisce l'applicabilità della Convenzione nelle aree contese, è il contrappeso: non decide nulla, ma impedisce a Londra di leggere l'ordinanza come una zona franca [1].\n\nLe letture argentine divergono soprattutto sul costo politico. Leopoldo Godio (Università Cattolica Argentina) insiste che si tratta di una decisione procedurale, giudica la maggioranza un poco «excesivamente cautelosa» e vede nel dissenso di Patel sugli obblighi ambientali l'appiglio per l'arbitrato [4]. Guillermo Carmona, già segretario per le Malvinas del governo Fernández, avverte invece che Londra userà l'ordinanza nella disputa di sovranità [4]. Il Partito giustizialista ricorda che per cinque decenni i governi argentini hanno evitato pronunce internazionali che potessero indebolire la loro posizione, e accusa il governo Milei di aver rotto quella politica di Stato senza certezze sull'ammissibilità; il Frente Renovador chiede che il ministro degli Esteri Pablo Quirno riferisca al Congresso [5]. Infobae presenta la decisione come la prima in cui il Tribunale non adotta alcuna misura [4]: non è esatto, perché già nel caso M/V «Louisa» del 2010 si era astenuto [10], ma allora per l'assenza di un rischio reale e imminente, dopo aver riconosciuto la propria competenza prima facie. La novità vera è il fondamento.\n\nIl governo non arretra. La Cancillería promette di fermare il progetto «de un modo u otro», annuncia una nuova richiesta cautelare al collegio arbitrale e procedimenti amministrativi contro 65 società, fondi e fornitori [4]. Lo strumento più incisivo resta il disegno di legge sulla difesa della sovranità, con pene da due a sette anni per chi fornisce beni o servizi essenziali, finora fermo alla Camera per mancanza del numero legale [6]. L'amministratore di Navitas ha ammesso che il progetto non sopravvivrebbe a una sospensione [6]: è plausibile che la partita si sposti dal diritto del mare alla pressione su finanziatori e fornitori, dove Buenos Aires ha più leve e meno vincoli giurisdizionali. Prima del 21 marzo il collegio arbitrale dovrebbe essere costituito; ma il messaggio di Amburgo, e lo dicono anche voci argentine [5], suggerisce che il merito difficilmente andrà diversamente dalla fase cautelare.\n\nLe voci raccolte sono argentine, latinoamericane e di centri di ricerca dell'Asia-Pacifico; manca una lettura britannica o delle isole, e nessuna fonte disponibile riassume il contenuto delle opinioni dissenzienti di Horinouchi e Vinuesa.",
+  "titolo": "Amburgo chiude la porta laterale: la sovranità non passa dal diritto del mare"
+ },
+ {
+  "id": "2026-11-28",
+  "area": "africa",
+  "carta": {
+   "didascalia": "In colore pieno i due Stati contrapposti nel confronto del Nilo Azzurro, Sudan ed Etiopia, che si accusano a vicenda di sostenere RSF e TPLF; in tinta chiara i terzi coinvolti: Eritrea ed Egitto, allineati con Port Sudan, e il Sud Sudan, retrovia della SPLM-N.",
+   "etichette": {
+    "231": "Etiopia",
+    "232": "Eritrea",
+    "728": "Sud Sudan",
+    "729": "Sudan",
+    "818": "Egitto"
+   },
+   "paesi": [
+    "729",
+    "231"
+   ],
+   "riquadro": [
+    21,
+    3,
+    44,
+    24
+   ],
+   "secondari": [
+    "232",
+    "818",
+    "728"
+   ]
+  },
+  "data": "2026-11-28",
+  "fonti": [
+   {
+    "n": 1,
+    "nome": "Radio Dabanga",
+    "titolo": "Tasees forces announce control of Maqanza area in Sudan's Blue Nile state",
+    "url": "https://www.dabangasudan.org/en/all-news/article/tasees-forces-announce-control-of-maqanza-area-in-sudans-blue-nile-state"
+   },
+   {
+    "n": 2,
+    "nome": "Radio Dabanga",
+    "titolo": "UN condemns drone strikes that killed 17 civilians in Blue Nile",
+    "url": "https://www.dabangasudan.org/en/all-news/article/un-condemns-drone-strikes-that-killed-17-civilians-in-blue-nile"
+   },
+   {
+    "n": 3,
+    "nome": "Al Jazeera (finanziata dallo Stato del Qatar)",
+    "titolo": "Sudan files complaints against Ethiopia with UN over deadly drone spree",
+    "url": "https://aljazeera.com/news/2026/11/2/sudan-files-complaints-against-ethiopia-with-un-over-deadly-drone-spree"
+   },
+   {
+    "n": 4,
+    "nome": "Al Jazeera (finanziata dallo Stato del Qatar)",
+    "titolo": "Deadly RSF drone attacks reveal deep divisions between Sudan and Ethiopia",
+    "url": "https://www.aljazeera.com/news/2026/11/3/deadly-rsf-drone-strikes-reveal-deep-divisions-between-sudan-and-ethiopia"
+   },
+   {
+    "n": 5,
+    "nome": "Africanews / AP",
+    "titolo": "Sudan and Ethiopia trade accusations over armed groups",
+    "url": "https://www.africanews.com/2026/11/16/sudan-and-ethiopia-trade-accusations-over-armed-groups/"
+   },
+   {
+    "n": 6,
+    "nome": "Al Jazeera (finanziata dallo Stato del Qatar)",
+    "titolo": "Sudan, Ethiopia shut each other's consulates in tit-for-tat move: Reports",
+    "url": "https://aljazeera.com/news/2026/11/4/sudan-ethiopia-order-tit-for-tat-diplomatic-expulsions"
+   },
+   {
+    "n": 7,
+    "nome": "The EastAfrican (Nairobi)",
+    "titolo": "Ethiopia, Sudan Junta bicker again over RSF support claims",
+    "url": "https://theeastafrican.co.ke/tea/news/eastern-africa/ethiopia-sudan-junta-bicker-again-over-rsf-support-claims--5587730"
+   },
+   {
+    "n": 8,
+    "nome": "ACLED (Jalale Getachew Birru)",
+    "titolo": "Blue Nile: From peripheral front to central battleground in the Sudan conflict",
+    "url": "https://acleddata.com/report/blue-nile-peripheral-front-central-battleground-sudan-conflict"
+   },
+   {
+    "n": 9,
+    "nome": "Addis Standard (Addis Abeba), via AllAfrica",
+    "titolo": "Sudan: RSF Says It Captures Key Sudan Town Near Ethiopian Border As Army Withdraws",
+    "url": "https://allafrica.com/stories/202608140047.html"
+   },
+   {
+    "n": 10,
+    "nome": "African Arguments (Matthew De Waal), via AllAfrica",
+    "titolo": "Africa: The Horn of Africa's Age of Permanent Conflict",
+    "url": "https://allafrica.com/stories/202609170013.html"
+   },
+   {
+    "n": 11,
+    "nome": "Ayin Network (Sudan), via AllAfrica",
+    "titolo": "Sudan's War Caught in the Ethiopia-Eritrea Crossfire",
+    "url": "https://allafrica.com/stories/202609020036.html"
+   },
+   {
+    "n": 12,
+    "nome": "Nazioni Unite, Ufficio del portavoce del Segretario generale (testo primario)",
+    "titolo": "Joint statement of the Quintet on de-escalation in Sudan",
+    "url": "https://www.un.org/sg/en/node/402101"
+   },
+   {
+    "n": 13,
+    "nome": "Radio Dabanga",
+    "titolo": "Sudan loses OPCW council seat amid chemical weapons allegations",
+    "url": "https://www.dabangasudan.org/en/all-news/article/sudan-loses-opcw-council-seat-amid-chemical-weapons-allegations"
+   }
+  ],
+  "sommario": "Sul fronte sudorientale la guerra sudanese diventa un confronto tra Port Sudan e Addis Abeba condotto per interposta insurrezione, RSF da una parte e TPLF dall'altra. È una forma che alza il rischio di incidenti attorno a Damazin e alla diga di Roseires, ma che per ora funziona da sostituto della guerra aperta, non da preludio.",
+  "testo": "Il dato di questa settimana non è la caduta di Maqanza, rivendicata il 25 novembre dall'alleanza Tasees guidata dalle RSF e non ancora confermata né smentita dall'esercito [1], ma la sua coincidenza con oltre quaranta droni suicidi su Ed Damazin, El Roseires ed El Saliha, con 17 morti e 20 feriti secondo la Blue Nile Civil Society Initiative, che li attribuisce a RSF e SPLM-N [2]. Il Nilo Azzurro è il punto in cui la guerra sudanese smette di essere una guerra civile con patroni esterni e diventa un confronto tra due Stati condotto per interposta insurrezione. Ed è proprio questa forma, la guerra per procura reciproca tra Port Sudan e Addis Abeba, a rendere il fronte sudorientale insieme più pericoloso e meno adatto a diventare il teatro di una guerra aperta.\n\nIl 1° novembre il ministero degli Esteri sudanese ha presentato denunce al Consiglio di sicurezza ONU e al Consiglio di pace e sicurezza dell'Unione africana, accusando le RSF di usare il territorio etiopico per colpire siti civili e centrali elettriche [3]. Il dossier allegato, prodotto dal Consiglio sovrano di transizione, conta 70 attacchi con 187 droni a senso unico tra il 15 febbraio e il 27 ottobre e indica come basi di lancio l'aeroporto di Asosa, l'area di confine Kurmuk-Gizen e la base aerea di Bahir Dar [3]. Già i numeri mostrano il problema delle fonti: lo stesso emittente, a un giorno di distanza, riporta 484 civili «uccisi o feriti» [3] e poi 484 civili uccisi [4]. Il testo integrale delle denunce non risulta pubblicato. Tre giorni dopo l'Etiopia ha chiuso il consolato sudanese di Asosa espellendone sei funzionari, e Khartoum ha risposto chiudendo quello etiopico di Gedaref [6]. Addis Abeba respinge le accuse come infondate e rovescia l'imputazione: settori dell'esercito sudanese tollererebbero e aiuterebbero il TPLF [7], mentre il capo di stato maggiore Birhanu Jula ha indicato a fine settembre Sudan, Eritrea ed Egitto come sostenitori dei ribelli tigrini, accusa che tutti e tre negano [5].\n\nL'unico elemento indipendente, finora, è indiretto: a fine agosto lo Yale Humanitarian Research Lab ha documentato via satellite un accumulo di veicoli ed equipaggiamenti nella base etiopica di Asosa, collegandolo alle RSF; l'AP precisa di non poter verificare le accuse né dell'una né dell'altra parte [5]. Le fonti, in altre parole, non provano il lancio di droni dall'Etiopia; provano una presenza logistica a ridosso del confine. È una differenza che a New York e ad Addis Abeba, sede dell'UA e quindi del Consiglio cui il Sudan si è rivolto, peserà.\n\nSul significato militare del fronte le letture convergono più di quanto divergano. Jalale Getachew Birru, analista di ACLED per l'Africa orientale, scriveva già a gennaio che l'offensiva RSF e SPLM-N (fazione al-Hilu) da Bau rispondeva all'avanzata dell'esercito nel Kordofan e apriva una via verso Sennar e il centro del paese, pur giudicandola difficile per la mobilitazione di massa dell'esercito [8]. Da allora Kurmuk, snodo sulla strada per l'Etiopia a meno di 140 km da Damazin e a circa 160 dalla diga di Roseires, è passata alle RSF ad agosto, secondo Addis Standard [9]. A novembre, però, l'obiettivo sembra aver cambiato scala: non più aprire un corridoio verso Sennar ma rendere insostenibile la tenuta di Damazin e della diga, che con la rete elettrica già in gran parte fuori servizio è uno degli ultimi pilastri infrastrutturali del governo di Port Sudan [4]. L'arrivo a Ed Damazin delle Sudan Shield Forces di Abu Agla Keikil dice quanto l'esercito consideri esposta la piazza [2].\n\nPiù interessante è il disaccordo sulla soglia della guerra interstatale. Abdul Kareem al-Amin Ahmed, specialista sudanese di questioni di confine citato da Al Jazeera (emittente finanziata dallo Stato del Qatar), riferisce che nell'esercito e tra le forze alleate c'è chi chiede di dichiarare guerra all'Etiopia, e avverte che significherebbe combattere su due fronti contro le RSF e un esercito etiopico efficiente [4]. Badr Hassan al-Shafei, in uno studio per l'Al Jazeera Centre for Studies, sostiene invece che il timore dell'escalation stia già funzionando da freno: Khartoum vuole stabilità a est e teme che un sostegno militare al Tigray produca sfollamenti che gli Stati di confine non reggerebbero [4]. Matthew De Waal, analista con base a Nairobi, su African Arguments, inquadra il tutto come un sistema di conflitto regionale che si autoriproduce, alimentato dalla rivalità saudita-emiratina e dal sostegno attribuito ad Addis Abeba alle RSF [10]; Jonas Horner (ECFR) aveva avvertito che un conflitto Etiopia-Eritrea regionalizzerebbe all'istante la guerra sudanese [11]. Quella condizione si è in parte realizzata: il 1° ottobre l'Etiopia ha espulso dieci diplomatici eritrei e chiuso l'ambasciata ad Asmara [6], e a settembre sono ripresi i combattimenti in Tigray [5].\n\nMesse in fila, queste mosse descrivono una guerra per procura che per entrambi i governi fa le veci della guerra aperta, più che prepararla. Ciascuno detiene un ostaggio dell'altro, le RSF da un lato e il TPLF dall'altro, e ciascuno può alzare il costo per l'avversario senza esporre il proprio esercito. Il rischio sta nei margini: un drone che colpisca la diga di Roseires, a valle della GERD su cui i due paesi sono già in disputa [5], o un incidente a Kurmuk-Gizen potrebbero far saltare un equilibrio che si regge sulla negabilità. Va detto anche ciò che indebolisce la posizione di Port Sudan sul piano multilaterale: il 24 novembre il Sudan ha perso il seggio nel Consiglio esecutivo dell'OPAC per le accuse sull'uso di armi chimiche da parte dell'esercito [13], un costo reputazionale che pesa proprio mentre Khartoum chiede al Consiglio di sicurezza di credere al suo dossier sui droni.\n\nQuanto alla risposta internazionale, il portavoce di Guterres ha condannato l'escalation nel Nilo Azzurro senza attribuire responsabilità [2], esattamente come la nota del Quintetto (UA, IGAD, Lega araba, UE, ONU) che già prima del Ramadan segnalava il Nilo Azzurro tra le aree colpite da droni e chiedeva di fermare il flusso di armi e combattenti [12]. Nessuna delle fonti consultate riferisce di un esame delle denunce sudanesi da parte del Consiglio di pace e sicurezza: è il silenzio su cui vale la pena tenere gli occhi. Una nota sulle voci: le analisi raccolte sono in maggioranza del Corno e dell'Africa orientale, ma nessuna viene da un'istituzione etiopica di ricerca; la posizione di Addis Abeba arriva qui solo come smentita ufficiale.",
+  "titolo": "Nilo Azzurro, la guerra per procura reciproca"
+ },
+ {
+  "id": "2026-11-27",
+  "area": "latam",
+  "carta": {
+   "didascalia": "In colore pieno la Costa Rica, dove si svolge lo scontro tra esecutivo e organi di controllo; in tinta chiara El Salvador, il modello di riferimento evocato da governo e critici.",
+   "etichette": {
+    "188": "Costa Rica",
+    "222": "El Salvador"
+   },
+   "paesi": [
+    "188"
+   ],
+   "riquadro": [
+    -92.5,
+    7,
+    -77,
+    15.5
+   ],
+   "secondari": [
+    "222"
+   ]
+  },
+  "data": "2026-11-27",
+  "fonti": [
+   {
+    "n": 1,
+    "nome": "Infobae",
+    "titolo": "Gobierno de Costa Rica suspende al procurador general y anuncia denuncia penal por presuntas irregularidades",
+    "url": "https://www.infobae.com/costa-rica/2026/11/27/gobierno-de-costa-rica-suspende-al-procurador-general-y-anuncia-denuncia-penal-por-presuntas-irregularidades/"
+   },
+   {
+    "n": 2,
+    "nome": "Ley Orgánica de la Procuraduría General de la República n. 6815 (testo primario, copia del TSE)",
+    "titolo": "Ley Orgánica de la Procuraduría General de la República, art. 10",
+    "url": "https://www.tse.go.cr/pdf/normativa/leyorganicaprocuraduria.pdf"
+   },
+   {
+    "n": 3,
+    "nome": "Infobae",
+    "titolo": "Poder Judicial y diputados responden a Laura Fernández tras acusar a magistrados de la Sala IV de un “golpe de Estado”",
+    "url": "https://www.infobae.com/costa-rica/2026/08/01/poder-judicial-y-diputados-responden-a-laura-fernandez-tras-acusar-a-magistrados-de-la-sala-iv-de-un-golpe-de-estado/"
+   },
+   {
+    "n": 4,
+    "nome": "Delfino.cr (opinione, Paola Vega Rodríguez)",
+    "titolo": "No, presidenta, eso no es un golpe de Estado",
+    "url": "https://delfino.cr/2026/08/no-presidenta-eso-no-es-un-golpe-de-estado"
+   },
+   {
+    "n": 5,
+    "nome": "La República (Costa Rica)",
+    "titolo": "U públicas, Contraloría y Corte se rebelan ante recorte presupuestario que plantea Laura Fernández para 2027",
+    "url": "https://www.larepublica.net/noticia/u-publicas-contraloria-y-corte-se-rebelan-ante-recorte-presupuestario-que-plantea-laura-fernandez-para-2027"
+   },
+   {
+    "n": 6,
+    "nome": "El Observador (Costa Rica)",
+    "titolo": "Laura Fernández reduce a ¢11.000 millones el recorte al Poder Judicial y condiciona entrega de recursos",
+    "url": "https://observador.cr/laura-fernandez-reduce-a-11-000-millones-el-recorte-al-poder-judicial-y-condiciona-entrega-de-recursos/"
+   },
+   {
+    "n": 7,
+    "nome": "Delfino.cr",
+    "titolo": "Gobierno acusa a Sala IV de paralizar la CCSS por disputa sobre nombramiento de Rocío Alfaro",
+    "url": "https://delfino.cr/2026/09/gobierno-acusa-a-sala-iv-de-paralizar-la-ccss-por-disputa-sobre-nombramiento-de-rocio-alfaro"
+   },
+   {
+    "n": 8,
+    "nome": "Infobae",
+    "titolo": "Laura Fernández presenta su gabinete y refuerza la continuidad: Rodrigo Chaves será ministro de la Presidencia, de Hacienda y eje del poder económico",
+    "url": "https://www.infobae.com/costa-rica/2026/05/05/laura-fernandez-presenta-su-gabinete-y-refuerza-la-continuidad-rodrigo-chaves-sera-ministro-de-la-presidencia-de-hacienda-y-eje-del-poder-economico/"
+   },
+   {
+    "n": 9,
+    "nome": "Divergentes (testata centroamericana indipendente), intervista ad Alberto Cortés, UCR",
+    "titolo": "“El mandato del 48.5% obtenido por Laura Fernández representa continuidad, no una transformación institucional”",
+    "url": "https://www.divergentes.com/entrevista-con-alberto-cortes-sobre-limites-del-mandato-de-laura-fernandez/"
+   },
+   {
+    "n": 10,
+    "nome": "Grupo Animal (Messico, opinione, Johana Peña)",
+    "titolo": "¿Qué le espera a Costa Rica con el “modelo Bukele”?",
+    "url": "https://grupoanimal.mx/opinion/costa-rica-modelo-bukele"
+   },
+   {
+    "n": 11,
+    "nome": "Infobae",
+    "titolo": "Costa Rica impide ingreso de relatora de la ONU por seguridad nacional y desata reclamo de la Universidad de Costa Rica",
+    "url": "https://www.infobae.com/costa-rica/2026/11/27/costa-rica-impide-ingreso-de-relatora-de-la-onu-por-seguridad-nacional-y-desata-reclamo-de-la-universidad-de-costa-rica/"
+   },
+   {
+    "n": 12,
+    "nome": "El Observador (Costa Rica)",
+    "titolo": "UCR dará su máximo premio a relatora de ONU que pidió frenar TLC de Israel y Costa Rica y está sancionada por EE.UU.",
+    "url": "https://observador.cr/ucr-dara-su-maximo-premio-a-relatora-de-onu-que-pidio-frenar-tlc-de-israel-y-costa-rica-y-esta-sancionada-por-ee-uu/"
+   },
+   {
+    "n": 13,
+    "nome": "Delfino.cr",
+    "titolo": "Sala IV condena arbitraria detención de estudiantes con bandera de Palestina en traspaso de poderes",
+    "url": "https://delfino.cr/2026/09/sala-iv-condena-arbitraria-detencion-de-estudiantes-con-bandera-de-palestina-en-traspaso-de-poderes"
+   },
+   {
+    "n": 14,
+    "nome": "Teletica",
+    "titolo": "Gobierno suspende y denuncia penalmente a cinco miembros de la junta directiva de la CCSS",
+    "url": "https://www.teletica.com/politica/gobierno-suspende-y-denuncia-penalmente-a-cinco-miembros-de-la-junta-directiva-de-la-ccss_325154"
+   },
+   {
+    "n": 15,
+    "nome": "Delfino.cr (opinione, Carlos A. Castel)",
+    "titolo": "Continuismo o continuidad: Laura Fernández y el chavismo sin Chaves",
+    "url": "https://delfino.cr/2026/04/continuismo-o-continuidad-laura-fernandez-y-el-chavismo-sin-chaves"
+   }
+  ],
+  "sommario": "Senza i voti per riformare la Costituzione, il governo Fernández-Chaves preme sugli organi di garanzia con gli strumenti che una maggioranza semplice consente: fondi condizionati, sentenze non eseguite e ora la sospensione del procuratore generale. Non è ancora il modello Bukele, ma un logoramento metodico.",
+  "testo": "La sospensione del procuratore generale Iván Vincenti Rojas, decisa dal Consejo de Gobierno il 25 novembre, si può leggere come un fatto di cronaca amministrativa: un'inchiesta televisiva su un Rolex ricevuto in dono, un ricorso per cassazione presentato fuori termine in una causa da oltre 2.000 milioni di colones persa dallo Stato contro Banca Improsa, l'apertura di un procedimento disciplinare e l'annuncio di una denuncia penale [1]. Messa accanto agli altri atti dei primi sei mesi della presidenza di Laura Fernández, però, la vicenda dice altro. La mia tesi è che a San José lo scontro tra esecutivo e organi di controllo sia passato dalla retorica agli strumenti, e che il governo stia spostando la partita sui terreni dove la sua maggioranza semplice basta.\n\nPartiamo dai vincoli, che sono accertati. Il blocco di governo ha 31 deputati: abbastanza per la maggioranza assoluta, non per i circa 38 voti che servono a una riforma costituzionale [9]. La stessa soglia qualificata protegge il bilancio del Poder Judicial, che Pueblo Soberano non può tagliare da solo in aula [5]. La «Tercera República» annunciata da Fernández la sera della vittoria resta quindi, nelle parole di Alberto Cortés (Cátedra Centroamérica dell'Università di Costa Rica), soprattutto un'operazione discorsiva, perché manca la maggioranza per riscrivere il patto del 1949 [9].\n\nCiò che non si può cambiare con i voti si può però premere con altri mezzi. Sul bilancio 2027 Hacienda, retta dallo stesso Rodrigo Chaves, che è anche ministro della Presidenza e coordinatore del gabinetto economico [8], aveva proposto un taglio di 26.549 milioni di colones alla giustizia e una riduzione di 1.055 milioni alla Contraloría, dove la contralora Marta Acosta ha avvertito che un taglio del 5% porterebbe a un «cierre técnico» [5]. Fernández ha poi ridotto la sforbiciata a 11.000 milioni, ma ha legato l'erogazione dei fondi a tre condizioni, l'ultima delle quali è un'autorizzazione dell'Assemblea legislativa, in commissione e poi in aula [6]: la soglia qualificata viene così aggirata trasformando il finanziamento della giustizia in una concessione a rate. Sulla CCSS il governo ha respinto la nomina di Rocío Alfaro, eletta dai sindacati; la Sala IV ha annullato il rifiuto all'unanimità, ma l'esecutivo non l'ha fatta giurare e Chaves ha accusato i giudici di motivazioni politiche [7]. In estate Fernández aveva definito «golpe de Estado» la proroga dei magistrati supplenti decisa dalla Sala per 4 voti a 3, e la presidente dell'Assemblea, Yara Jiménez, aveva annunciato una querela per prevaricazione contro i quattro giudici della maggioranza [3].\n\nIl caso Vincenti si inserisce qui, con una differenza che le letture più allarmate tendono a trascurare: il procuratore non è un avversario ereditato, ma un uomo scelto da Chaves e ratificato nel 2023 con 37 voti [1]. Le fonti disponibili non dicono se la Procuraduría abbia di recente espresso pareri sgraditi all'esecutivo, né Infobae riporta repliche dell'interessato o dell'opposizione [1]; su questo punto non è possibile andare oltre. Due elementi sono invece verificabili. Il primo è giuridico: la legge organica consente la rimozione anticipata solo per giusta causa, accertata in un fascicolo segreto del Consejo de Gobierno, e la subordina alla ratifica dell'Assemblea quando questa aveva ratificato la nomina [2]. La legge non chiede una maggioranza qualificata; la mia inferenza è che basti quella semplice, cioè che sia una delle poche decisioni sugli organi di garanzia che il blocco di governo può prendere da solo. Il secondo è il metodo: sospendere e denunciare in un solo atto è la formula che Chaves usò già nel dicembre 2022 contro cinque membri della giunta della CCSS [14]. Che l'accusa di oggi sia fondata o meno, il tribunale mediatico arriva prima di quello penale.\n\nIl rifiuto d'ingresso opposto il 26 novembre alla relatrice speciale ONU Francesca Albanese, attesa all'UCR per un dottorato honoris causa, appartiene a un altro dossier, quello del trattato di libero commercio con Israele di cui lei aveva chiesto di sospendere la ratifica [12]. Ma il modo è lo stesso: la direzione delle migrazioni ha invocato la «sicurezza nazionale» senza indicarne i fondamenti, l'università ha presentato un habeas corpus e la decisione finale tornerà alla Sala costituzionale [11], la stessa che a settembre ha giudicato arbitrario l'arresto di due giovani con una bandiera palestinese durante il passaggio dei poteri [13]. È la Sala IV, ancora una volta, il punto in cui convergono tutti i conflitti.\n\nSul significato di questa sequenza le interpretazioni divergono. Cortés, scrivendo a febbraio, escludeva l'autoritarismo competitivo e parlava di deterioramento della qualità democratica, indicando come rischi proprio le pressioni di bilancio sugli organi di controllo e la delegittimazione delle università [9]. La politologa Paola Vega Rodríguez, in un intervento d'opinione su Delfino.cr, legge invece le querele contro i giudici e i tagli come un caso da manuale di rafforzamento dell'esecutivo nel senso di Bermeo e di legalismo autocratico nel senso di Scheppele [4]. Johana Peña, sulla messicana Grupo Animal, inquadra tutto nell'importazione del modello Bukele e ricorda che a San Salvador la sequenza cominciò con la destituzione dei giudici costituzionali e del procuratore generale [10]. Carlos Castel, su Delfino.cr, aveva posto ad aprile la domanda di fondo: continuità istituzionale o un «chavismo senza Chaves» che conserva le forme svuotandole [15].\n\nDue avvertenze. Le voci raccolte sono tutte latinoamericane, ma sono anche tutte critiche del governo: non ho trovato analisi favorevoli all'esecutivo di livello paragonabile, e la posizione governativa è ricostruibile solo dalle dichiarazioni di Fernández e Chaves [3][7]. Inoltre il paragone salvadoregno ha un limite evidente: a Bukele la supermaggioranza parlamentare conquistata nel 2021 ha dato ciò che a Fernández manca. La mia lettura è che Costa Rica non stia seguendo la traiettoria di El Salvador, ma un percorso più lento e meno lineare, in cui l'esecutivo mette alla prova uno per uno gli organi che può raggiungere a maggioranza semplice. Il voto dell'Assemblea sull'eventuale rimozione di Vincenti sarà il primo test misurabile: se arriverà, si capirà se i 31 seggi bastano a cambiare chi guida l'avvocatura dello Stato fino al 2029.",
+  "titolo": "Costa Rica, la maggioranza semplice e gli organi di controllo"
+ },
+ {
+  "id": "2026-11-26",
+  "area": "nordamerica",
+  "carta": {
+   "didascalia": "In pieno gli Stati Uniti, dove si decide il finanziamento della guerra; in tinta chiara l'Iran, avversario, e il Qatar, principale canale di mediazione.",
+   "etichette": {
+    "364": "Iran",
+    "634": "Qatar",
+    "840": "Stati Uniti"
+   },
+   "paesi": [
+    "840"
+   ],
+   "riquadro": [
+    -128,
+    8,
+    62,
+    55
+   ],
+   "secondari": [
+    "364",
+    "634"
+   ]
+  },
+  "data": "2026-11-26",
+  "fonti": [
+   {
+    "n": 1,
+    "nome": "Associated Press (via Anchorage Daily News)",
+    "titolo": "Senate rejects resolution to block Trump from striking Iran",
+    "url": "https://www.adn.com/nation-world/2026/11/19/senate-rejects-resolution-to-block-trump-from-striking-iran/"
+   },
+   {
+    "n": 2,
+    "nome": "Stars and Stripes",
+    "titolo": "Senate war powers resolution",
+    "url": "https://www.stripes.com/theaters/us/2026-11-19/senate-war-powers-resolution-23519149.html"
+   },
+   {
+    "n": 3,
+    "nome": "Al Jazeera (emittente finanziata dal Qatar)",
+    "titolo": "US Senate approves Iran war powers resolution: What that means for Trump",
+    "url": "https://www.aljazeera.com/amp/news/2026/6/24/us-senate-approves-iran-war-powers-resolution-what-that-means-for-trump"
+   },
+   {
+    "n": 4,
+    "nome": "Casa Bianca, OMB (testo primario)",
+    "titolo": "Statement of Administration Policy: H.Con.Res.86 (Senato, 23 giugno 2026)",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/SAP-Senate-HCR86.pdf"
+   },
+   {
+    "n": 5,
+    "nome": "GovInfo, Congresso USA (testo primario)",
+    "titolo": "H.Con.Res.86, testo approvato dalla Camera",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hconres86eh/html/BILLS-119hconres86eh.htm"
+   },
+   {
+    "n": 6,
+    "nome": "The Fiscal Times",
+    "titolo": "Iran War Funding in Dispute as Congress Races to Avoid Shutdown",
+    "url": "https://www.thefiscaltimes.com/newsletter/20261123-Iran-War-Funding-Dispute-Congress-Races-Avoid-Shutdown"
+   },
+   {
+    "n": 7,
+    "nome": "Newsmax (conservatrice, via Yahoo News)",
+    "titolo": "GOP Weighs Deal That Comes With Iran War Limits",
+    "url": "https://www.yahoo.com/news/politics/articles/gop-weighs-deal-comes-iran-222427066.html"
+   },
+   {
+    "n": 8,
+    "nome": "National Security Journal (B. Weichert, opinione)",
+    "titolo": "Trump Just Got Handed a Shutdown Fight Over His Iran War",
+    "url": "https://nationalsecurityjournal.org/trump-just-got-handed-a-shutdown-fight-over-his-iran-war-senators-want-to-restock-the-pentagon-without-giving-him-a-blank-check/"
+   },
+   {
+    "n": 9,
+    "nome": "Responsible Statecraft (Quincy Institute, restraint)",
+    "titolo": "Democrats and funding for the Iran war",
+    "url": "https://responsiblestatecraft.org/democrats-funding-iran-war/"
+   },
+   {
+    "n": 10,
+    "nome": "The American Prospect (R. Kuttner, progressista)",
+    "titolo": "Will Congress End the Iran War?",
+    "url": "https://prospect.org/2026/11/23/will-congress-end-the-iran-war/"
+   },
+   {
+    "n": 11,
+    "nome": "Gulf News (Dubai, vicino alla linea emiratina)",
+    "titolo": "Trump says Iran war funded through January",
+    "url": "https://gulfnews.com/world/mena/middle-east-conflict-trump-says-iran-war-funded-through-january-amid-saudi-yemen-escalation-1.500759977"
+   },
+   {
+    "n": 12,
+    "nome": "Brookings Institution",
+    "titolo": "The Iran War and the War Powers Resolution",
+    "url": "https://www.brookings.edu/articles/the-iran-war-and-the-war-powers-resolution/"
+   },
+   {
+    "n": 13,
+    "nome": "Lawfare (B. Kogan, Center for American Progress)",
+    "titolo": "How Trump Violated the Law to Pay the Military",
+    "url": "https://www.lawfaremedia.org/article/how-trump-violated-the-law-to-pay-the-military"
+   }
+  ],
+  "sommario": "Esaurita la via dei poteri di guerra, il Senato tratta un compromesso che finanzia le munizioni e taglia le operazioni offensive contro l'Iran. Il suo valore sta meno nei fondi che nelle definizioni: senza una clausola che copra i fondi esistenti e definisca la 'difesa', l'amministrazione ha già pronta la sua lettura.",
+  "testo": "Il 19 novembre il Senato ha respinto 51-48 l'ennesima risoluzione sui poteri di guerra contro l'Iran: con i democratici hanno votato solo Collins, Murkowski e Paul, mentre Fetterman si è schierato con la maggioranza [1][2]. È la conferma che la via della War Powers Resolution è esaurita. Anche quando ha funzionato, a giugno, con il voto della Camera (215-208) e del Senato (50-48) su H.Con.Res.86 [3], il risultato è stato una risoluzione concorrente che la Casa Bianca considera priva di forza di legge e, dopo la sentenza Chadha, un veto legislativo incostituzionale [4]. Il testo approvato ordinava al presidente di ritirare le forze dalle ostilità contro l'Iran, con eccezioni per la difesa da un attacco imminente e per un'autorizzazione esplicita del Congresso [5]. Il centro della partita si è quindi spostato sulla scadenza di bilancio dell'11 dicembre. La mia tesi è che il potere della borsa sia una leva reale, ma che il compromesso in discussione valga meno per i soldi che sposta che per le definizioni che fissa per legge, e che proprio sulle definizioni l'amministrazione abbia già preparato la sua difesa.\n\nPartiamo da ciò che è accertato. Susan Collins, presidente della commissione Stanziamenti fino al 3 gennaio, valuta un pacchetto che finanzi la ricostituzione delle munizioni consumate e neghi altri fondi per operazioni offensive contro l'Iran senza un'autorizzazione formale; Thune si dice aperto a qualunque soluzione che eviti la chiusura dell'amministrazione [6]. Il testo lo sta scrivendo Tim Kaine: niente fondi per operazioni offensive senza autorizzazione, ma fondi salvi per proteggere il personale americano ed evacuare i civili [7][8]. Secondo un lancio Newsmax, testata conservatrice, Roger Wicker, presidente della commissione Forze armate, vi vede un modo per far valere la posizione democratica senza vincolare il comandante in capo [7]. Sul tavolo c'è anche la richiesta di Trump di circa 350 miliardi di spesa militare aggiuntiva [7][8]. Il calendario conta: i repubblicani perdono la maggioranza il 3 gennaio, e i democratici, con almeno sette seggi in più al Senato e 42 alla Camera, possono puntare su una proroga breve per negoziare dalla posizione di forza [9].\n\nLe letture divergono più di quanto l'apparente convergenza bipartisan lasci intendere. Robert Kuttner, sull'American Prospect (progressista), sostiene che Trump non potrebbe porre il veto a un accordo che riarma le scorte e taglia la guerra, e che il Congresso potrebbe chiudere il conflitto in poche settimane [10]. Brandon Weichert, sul National Security Journal (testata di orientamento conservatore-nazionalista), considera invece probabile una crisi costituzionale [8]. Responsible Statecraft, rivista del Quincy Institute (scuola del restraint, favorevole al taglio), registra la prudenza dei leader democratici e riporta il dubbio di una fonte del Senato che una chiusura basti a fermare la guerra [9]. Sul fronte opposto, Trump ha detto al New York Post che la guerra è finanziata fino alla fine di gennaio e che fermarla presto trasformerebbe una vittoria in sconfitta [11].\n\nÈ qui che, nella mia lettura, il compromesso Collins-Kaine mostra il suo limite. Primo: se vincola solo i nuovi stanziamenti, non tocca i fondi già disponibili, che per ammissione del presidente coprono le operazioni fino a gennaio [11]. Il precedente evocato a maggio dagli esperti riuniti dalla Brookings, cioè le restrizioni finanziarie del 1973 sui bombardamenti in Cambogia [12], funzionò perché vietava l'uso dei fondi in senso generale e non soltanto di quelli nuovi; le fonti consultate non dicono se la bozza Kaine riprenda questa formulazione, e questo è il dettaglio da guardare. Secondo: la distinzione tra operazioni offensive e difensive è esattamente il terreno su cui l'amministrazione ha già costruito la propria dottrina. Nella dichiarazione di giugno l'OMB sostiene che le ostilità iniziate il 28 febbraio siano finite con il cessate il fuoco del 7 aprile e con il memorandum del 17 giugno [4]; nel seminario Brookings Tess Bridgeman ha giudicato poco plausibile questa tesi, sostenendo che il termine dei 60 giorni non si sia mai fermato, e Brian Finucane ha trovato poco convincenti le giustificazioni del blocco e degli attacchi detti difensivi [12]. Una clausola che autorizza la difesa senza definirla rischia di legalizzare proprio quella zona grigia.\n\nTerzo, e più importante: l'effettività. Bobby Kogan, ex consigliere dell'OMB sotto Biden e oggi al Center for American Progress (progressista), ha documentato su Lawfare come nell'autunno 2025 l'amministrazione abbia pagato i militari durante la chiusura usando fondi residui di ricerca e sviluppo, in violazione, a suo giudizio, dell'Antideficiency Act e della purpose statute; nessuno è mai stato perseguito per quella legge e la legittimazione ad agire in giudizio resta incerta [13]. Se il Congresso non ha sanzioni proprie, un divieto di spesa vale quanto la disponibilità dell'esecutivo a rispettarlo. È il motivo per cui la richiesta repubblicana di trasferire risorse tramite riconciliazione, con maggioranza semplice, conta: aggirerebbe il filibuster su cui poggia oggi la leva democratica, anche se almeno quattro senatori repubblicani sarebbero esitanti [9].\n\nCiò che le fonti non dicono è altrettanto rilevante: nessuna quantifica con precisione i fondi già impegnati per l'Iran, e il dato circolato sulle richieste del Pentagono è contraddittorio. Va segnalato anche che tutte le voci di analisi raccolte sono statunitensi e quasi tutte interne al dibattito di Washington; la prospettiva iraniana e quella del mediatore qatariota restano fuori da questa discussione, che è prima di tutto costituzionale. La mia conclusione è che l'11 dicembre non deciderà se la guerra finisce, ma se il Congresso riesce a scrivere in una legge firmata dal presidente una definizione di ostilità diversa da quella dell'OMB. Sarebbe un risultato modesto nell'immediato e importante per il Congresso democratico che si insedia a gennaio, che erediterebbe un testo da far rispettare invece di una risoluzione da far votare.",
+  "titolo": "La borsa del Congresso e la definizione di guerra"
+ },
+ {
+  "id": "2026-11-25",
+  "area": "indopacifico",
+  "carta": {
+   "didascalia": "In pieno il Myanmar, condannato dalla CIG, e il Bangladesh, che ospita i profughi rohingya; in tinta chiara gli Stati che decidono il costo politico della sentenza: la Cina, che l'ha criticata, Thailandia e Malaysia, favorevoli al reinserimento di Naypyidaw, e le Filippine, presidenza ASEAN 2026.",
+   "etichette": {
+    "104": "Myanmar",
+    "156": "Cina",
+    "458": "Malaysia",
+    "608": "Filippine",
+    "764": "Thailandia",
+    "050": "Bangladesh"
+   },
+   "paesi": [
+    "104",
+    "050"
+   ],
+   "riquadro": [
+    84,
+    0,
+    128,
+    30
+   ],
+   "secondari": [
+    "156",
+    "764",
+    "458",
+    "608"
+   ]
+  },
+  "data": "2026-11-25",
+  "fonti": [
+   {
+    "n": 1,
+    "nome": "Corte internazionale di giustizia (comunicato ufficiale, testo primario)",
+    "titolo": "Application of the Genocide Convention (The Gambia v. Myanmar) – Judgment, press release 2026/178",
+    "url": "https://www.refworld.org/sites/default/files/2026-11/178-20261119-pre-01-00-en.pdf"
+   },
+   {
+    "n": 2,
+    "nome": "Al Jazeera (Qatar, emittente finanziata dallo Stato)",
+    "titolo": "Myanmar, China object to landmark ICJ ruling on Rohingya genocide",
+    "url": "https://www.aljazeera.com/news/2026/11/20/myanmar-china-object-to-unfair-icj-genocide-ruling"
+   },
+   {
+    "n": 3,
+    "nome": "Ministero degli Esteri della RPC (fonte governativa, testo primario)",
+    "titolo": "China-Russia-U.S. Heads of State Declaration toward Peace",
+    "url": "https://www.mfa.gov.cn/mfa_eng./xw/zyxw/202611/t20261119_12063224.html"
+   },
+   {
+    "n": 4,
+    "nome": "Arab News Pakistan",
+    "titolo": "UK says expelling Myanmar defense attaché after ICJ genocide ruling",
+    "url": "https://www.arabnews.pk/world/uk-says-expelling-myanmar-defense-attache-after-icj-genocide-ruling-fm-3007515"
+   },
+   {
+    "n": 5,
+    "nome": "The Star (Malaysia)",
+    "titolo": "Asean keeps Myanmar restrictions but opens the path to political return",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/15/asean-keeps-myanmar-restrictions-but-opens-the-path-to-political-return"
+   },
+   {
+    "n": 6,
+    "nome": "Malay Mail (Malaysia, dispaccio AFP)",
+    "titolo": "Will a UN genocide verdict stop Asean from welcoming Myanmar back?",
+    "url": "https://www.malaymail.com/news/world/2026/11/15/will-a-un-genocide-verdict-stop-asean-from-welcoming-myanmar-back/243251"
+   },
+   {
+    "n": 7,
+    "nome": "bdnews24 (Bangladesh)",
+    "titolo": "Servizio sulle reazioni di Dacca alla sentenza CIG (20 novembre 2026)",
+    "url": "https://bdnews24.com/bangladesh/h2wx849t9e"
+   },
+   {
+    "n": 8,
+    "nome": "JusticeInfo.net (Fondation Hirondelle, Svizzera)",
+    "titolo": "'Fuelling hatred': Myanmar genocide ruling spotlights general turned president",
+    "url": "https://www.justiceinfo.net/en/?p=168689"
+   },
+   {
+    "n": 9,
+    "nome": "The Irrawaddy (Myanmar, in esilio)",
+    "titolo": "ICJ Rules Myanmar Committed Genocide Against Rohingya",
+    "url": "https://www.irrawaddy.com/?p=156594"
+   },
+   {
+    "n": 10,
+    "nome": "HNGN (fonte minore, non confermata altrove)",
+    "titolo": "Myanmar Rejects ICJ Genocide Ruling as UN Council Prepares Closed-Door Talks",
+    "url": "https://www.hngn.com/articles/273905/20261120/myanmar-rejects-icj-genocide-ruling-un-council-prepares-closed-door-talks.htm"
+   },
+   {
+    "n": 11,
+    "nome": "Al Jazeera (Qatar, emittente finanziata dallo Stato)",
+    "titolo": "What the ICJ genocide ruling means for the Rohingya people",
+    "url": "https://www.aljazeera.com/news/2026/11/19/what-the-icj-ruling-means-for-the-rohingya"
+   }
+  ],
+  "sommario": "La prima sentenza della CIG che dichiara uno Stato responsabile di genocidio non sarà eseguita da Naypyidaw né imposta dal Consiglio di sicurezza: il suo peso reale ricade sugli attori intermedi, l'ASEAN in via di normalizzazione con Min Aung Hlaing e il Bangladesh, in un Rakhine che l'esercito condannato non controlla più.",
+  "testo": "Il 19 novembre la Corte internazionale di giustizia ha fatto ciò che in ottant'anni non aveva mai fatto: ha dichiarato uno Stato responsabile di genocidio. Nel caso Gambia c. Myanmar la maggioranza ha ritenuto che le operazioni del 2017 nel Rakhine settentrionale costituissero genocidio e che Naypyidaw abbia violato l'obbligo di prevenirlo, con un voto di 9 a 6; più larghe le maggioranze sull'obbligo di punire (11-4), sulla mancata legislazione attuativa (14-1) e sull'ordine di indagare e perseguire i responsabili (13-2). La Corte ha invece escluso, 14 a 1, che lo Stato abbia incitato direttamente e pubblicamente al genocidio, e ha imposto restituzione, rientro sicuro e volontario dei profughi, risarcimenti da quantificare in una fase successiva e un rapporto entro due anni [1]. La tesi di queste righe è che la sentenza conti meno per ciò che ordina al Myanmar, che non eseguirà, che per ciò che costringe a dire a chi con il Myanmar tratta: e la prima settimana dice che il prezzo politico della condanna lo pagheranno soprattutto gli attori intermedi, non le grandi potenze.\n\nCominciamo da ciò che è accertato sulle reazioni. Il 20 novembre la portavoce del governo birmano ha definito la decisione ingiusta, insistendo proprio sul fatto che non è stata unanime; lo stesso giorno il portavoce del ministero degli Esteri cinese Guo Jiakun ha detto che pronunce di questo tipo non aiutano a risolvere le controversie [2]. Il giorno prima, a Shenzhen, Xi, Putin e Trump avevano firmato una dichiarazione congiunta in cui si legge che la Corte penale internazionale e gli organi simili non devono abusare della loro giurisdizione, con un richiamo al principio del consenso statale e alle immunità dei funzionari [3]. Qui le fonti divergono, ed è un punto da non lasciar passare: Al Jazeera presenta quella dichiarazione come un appello rivolto anche alla CIG [2], ma il testo pubblicato dal ministero degli Esteri cinese, che è fonte governativa, nomina solo la CPI e non menziona né la Corte dell'Aia né il Myanmar [3]. La mia lettura è che Pechino abbia usato la cornice di Shenzhen per dare alla propria critica un'aria di consenso tra i tre membri permanenti che il testo, letto alla lettera, non autorizza; resta che nessuno dei tre ha interesse a dare seguito alla sentenza attraverso il Consiglio di sicurezza, l'unica sede che la Carta prevede per l'esecuzione.\n\nIl dato giudiziario, peraltro, smentisce la lettura geopolitica che Naypyidaw cerca di accreditare. Tra i sei giudici in dissenso sul capo principale non c'è solo la cinese Xue, ma anche la vicepresidente ugandese Sebutinde, Tomka, Abraham, Nolte e il giudice ad hoc Kress, cioè, accanto a Sebutinde, la componente europea più legata a uno standard probatorio restrittivo sull'intento genocidario; la maggioranza è guidata dal presidente giapponese Iwasawa [1]. È una spaccatura dottrinale, non un voto di blocchi. La mia inferenza è che proprio questa divisione, sfruttata dal governo birmano [2], peserà sulla ricezione della sentenza nel Sud-est asiatico più di qualunque dichiarazione di Pechino.\n\nSul piano regionale la sequenza è eloquente. Il 15 novembre, quattro giorni prima della sentenza, i leader ASEAN riuniti a Manila hanno mantenuto l'esclusione del Myanmar dalla rappresentanza politica ai vertici, ma hanno aperto a un ripristino graduale subordinato a progressi sul consenso in cinque punti e hanno di fatto avallato i contatti bilaterali dei singoli Stati [5]. Min Aung Hlaing, che comandava l'esercito nel 2017 e da aprile è presidente dopo elezioni giudicate non credibili dagli osservatori, era stato ricevuto in ottobre in Malaysia, e Anwar Ibrahim ha promesso di accompagnarne la normalizzazione; il ministro degli Esteri thailandese Sihasak Phuangketkeow ha detto di non attendersi che la sentenza interrompa il reinserimento calibrato [6][8]. Tra gli analisti, Richard Horsey di Crisis Group dubita che la condanna fermi la deriva verso la normalizzazione e si chiede se i governi che trattano con il regime ne pagheranno un costo [6][9]; Wai Yan Phyo Naing, studioso birmano ospite dell'Academia Sinica di Taipei, sostiene invece che una condanna per genocidio indebolisca la ricerca di legittimità del presidente e crei rischi reputazionali per chi lo accoglie [6]. La sentenza cita del resto i discorsi in cui l'allora comandante parlava del \"problema bengalese\", ritenendoli capaci di alimentare l'odio, pur senza pronunciarsi su responsabilità individuali [8].\n\nL'unica reazione occidentale concreta finora è britannica: il 19 novembre il ministro degli Esteri Ed Miliband ha espulso l'addetto militare birmano, convocato l'incaricato d'affari e chiesto una riunione urgente del Consiglio di sicurezza [4]. Secondo una sola fonte minore le consultazioni a porte chiuse sarebbero previste per oggi, 25 novembre [10]: il dato va preso con cautela. Il Bangladesh, che ospita circa 1,2 milioni di rohingya, ha accolto la sentenza e ha chiesto pressione internazionale non solo sul governo birmano ma anche sull'Arakan Army [7]. È questo il punto che le cronache occidentali trattano di sfuggita: il Rakhine settentrionale, dove i profughi dovrebbero tornare, non è più controllato dall'esercito condannato. L'analista bangladese Altaf Parvez osserva che un rientro richiederebbe una zona sicura, garanzie credibili e probabilmente una tutela internazionale, con un ruolo centrale di Dacca [7]; il giurista Michael Becker, già funzionario della CIG, ritiene improbabile un sollievo a breve [11].\n\nNe deriva un paradosso che le fonti consultate non affrontano apertamente. La Corte impone obblighi di restituzione a uno Stato che non controlla il territorio della restituzione, mentre l'attore che lo controlla non è parte della Convenzione e non è vincolato dalla sentenza. Da qui la mia valutazione: nel breve periodo la sentenza funzionerà soprattutto come parametro reputazionale per l'ASEAN, che dal 2027 passerà la presidenza a Singapore, considerata dagli analisti contraria alla normalizzazione [6], e come leva negoziale per Dacca. Il primo test sarà il rapporto dovuto entro due anni [1], che cadrà proprio quando la questione del ritorno pieno del Myanmar ai vertici sarà sul tavolo.\n\nUna nota di metodo. Le voci dalla regione qui raccolte vengono da governi (Thailandia, Malaysia, Bangladesh) e da singoli studiosi; non ho trovato analisi istituzionali del Sud-est asiatico pubblicate dopo la sentenza, né posizioni ufficiali di India e Giappone, e la reazione del governo di unità nazionale birmano non risulta dalle fonti lette. Il quadro degli analisti citati resta in larga parte anglosassone.",
+  "titolo": "Myanmar, una condanna senza garanti"
+ },
+ {
+  "id": "2026-11-24",
+  "area": "mena",
+  "carta": {
+   "didascalia": "In pieno colore lo Yemen, teatro dell'avanzata houthi verso Aden e Bab el-Mandeb; in tinta chiara gli attori esterni: Arabia Saudita ed Emirati (sponsor rivali del campo anti-houthi), Iran (alleato degli Houthi) e Oman (sede del canale USA-Houthi).",
+   "etichette": {
+    "364": "Iran",
+    "512": "Oman",
+    "682": "Arabia Saudita",
+    "784": "Emirati",
+    "887": "Yemen"
+   },
+   "paesi": [
+    "887"
+   ],
+   "riquadro": [
+    32,
+    10,
+    63,
+    33
+   ],
+   "secondari": [
+    "682",
+    "784",
+    "364",
+    "512"
+   ]
+  },
+  "data": "2026-11-24",
+  "fonti": [
+   {
+    "n": 1,
+    "nome": "Al Jazeera (Qatar)",
+    "titolo": "Houthis edge closer to Aden as Yemeni forces pull out of Bab al-Mandeb",
+    "url": "https://www.aljazeera.com/news/2026/11/16/houthis-edge-closer-to-aden-as-yemeni-forces-pull-out-of-bab-al-mandeb"
+   },
+   {
+    "n": 2,
+    "nome": "Al-Monitor",
+    "titolo": "Yemen's Saudi-backed forces retreat to defend Aden as Houthis advance: What to know",
+    "url": "https://www.al-monitor.com/originals/2026/11/yemens-saudi-backed-forces-retreat-defend-aden-houthis-advance-what-know"
+   },
+   {
+    "n": 3,
+    "nome": "FDD's Long War Journal (Washington, orientamento falco sull'Iran)",
+    "titolo": "Houthis retake Bab al Mandeb and move toward Aden",
+    "url": "https://www.longwarjournal.org/?p=128292"
+   },
+   {
+    "n": 4,
+    "nome": "Al Jazeera (Qatar)",
+    "titolo": "Saudi coalition hits 60 Houthi military sites; Taiz sees 'fierce battles'",
+    "url": "https://www.aljazeera.com/news/2026/11/18/houthis-advance-on-aden-as-saudi-coalition-targets-military-sites"
+   },
+   {
+    "n": 5,
+    "nome": "Al Jazeera (Qatar)",
+    "titolo": "Houthi advance on Aden may spur resurgence of Yemen's southern separatists",
+    "url": "https://www.aljazeera.com/news/2026/11/17/houthi-advance-on-aden-sparks-resurgence-of-yemens-southern-separatists"
+   },
+   {
+    "n": 6,
+    "nome": "Al Jazeera (Qatar)",
+    "titolo": "Yemeni parliament approves law designating Houthis as 'terrorists'",
+    "url": "https://www.aljazeera.com/news/2026/11/17/yemeni-parliament-approves-law-designating-houthis-as-terrorists"
+   },
+   {
+    "n": 7,
+    "nome": "Ufficio dell'Inviato speciale ONU per lo Yemen (testo primario)",
+    "titolo": "Briefing by the UN Special Envoy for Yemen, Hans Grundberg, to the Security Council",
+    "url": "https://osesgy.unmissions.org/en/node/136683"
+   },
+   {
+    "n": 8,
+    "nome": "Al Jazeera Centre for Studies (Doha)",
+    "titolo": "Expansion and Exposure: The Paradox of Houthi Control of Bab al-Mandeb",
+    "url": "https://studies.aljazeera.net/index.php/en/policy-briefs/expansion-and-exposure-paradox-houthi-control-bab-al-mandeb"
+   },
+   {
+    "n": 9,
+    "nome": "Al Majalla (proprietà saudita) – Alex Vatanka, Middle East Institute",
+    "titolo": "The Houthis: Iran's bargaining chip with Washington",
+    "url": "https://en.majalla.com/node/333216/politics/houthis-iran%E2%80%99s-bargaining-chip-washington"
+   },
+   {
+    "n": 10,
+    "nome": "ECFR – Cinzia Bianco",
+    "titolo": "The Saudi dilemma: How Yemen could shape the next phase of the Iran war",
+    "url": "https://ecfr.eu/article/the-saudi-dilemma-how-yemen-could-shape-the-next-phase-of-the-iran-war/"
+   },
+   {
+    "n": 11,
+    "nome": "RUSI – Ozcelik, Shiban, Zoubi",
+    "titolo": "Southern Yemen's Power Shift: the Houthis and the UAE-Saudi Rivalry",
+    "url": "https://www.rusi.org/explore-our-research/publications/commentary/southern-yemens-power-shift-houthis-and-uae-saudi-rivalry?lang=en"
+   },
+   {
+    "n": 12,
+    "nome": "Euronews",
+    "titolo": "Tanker incident \"involving military forces\" reported in Strait of Hormuz",
+    "url": "https://www.euronews.com/2026/11/22/tanker-incident-involving-military-forces-reported-in-strait-of-hormuz"
+   },
+   {
+    "n": 13,
+    "nome": "Chatham House",
+    "titolo": "The Houthis' capture of Mocha has transformed the war in Yemen – and the geopolitics of the Red Sea",
+    "url": "https://www.chathamhouse.org/2026/09/houthis-capture-mocha-has-transformed-war-yemen-and-geopolitics-red-sea"
+   }
+  ],
+  "sommario": "L'avanzata houthi verso Aden non è solo il riflesso della guerra USA-Iran: nasce dalla tregua separata tra Washington e gli Houthi e dallo smantellamento saudita del fronte meridionale. Se Trump riprende la guerra dopo Capodanno, Teheran può contare su due strettoie invece di una.",
+  "testo": "Il 15 novembre le Forze armate meridionali, inquadrate nel comando governativo sostenuto da Riad, hanno lasciato l'aeroporto di Dhubab e l'area di Bab el-Mandeb, dove le forze governative erano tornate tra settembre e il 5 ottobre [1][3]. Il portavoce del governo ha parlato di «manovra tattica», l'analista militare yemenita Ali al-Dahab di una ritirata che ha lasciato un vuoto subito occupato [1]. Nei giorni successivi gli Houthi sono avanzati lungo la costa del Golfo di Aden: a circa 100 km dalla città secondo Reuters, a 60 secondo AFP [2]; il generale libanese in congedo Hassan Jouni li colloca a Tor al-Baha, circa 80 km, e indica nel triangolo montuoso Aden-Taiz-Bab el-Mandeb il baricentro dell'intera guerra [1]. Taiz è accerchiata da inizio ottobre; secondo l'OCHA oltre 340.000 persone sono sfollate da agosto, due terzi dal governatorato di Taiz [3]. Il 17 novembre la coalizione ha colpito 60 obiettivi houthi tra Sanaa, Hodeidah, Amran e Saada, mentre missili da crociera puntavano su Riad [4]; re Salman ha intanto sostituito il comandante delle Forze congiunte con il capo di stato maggiore Fayyad al-Ruwaili [2].\n\nLa lettura corrente, ripresa anche nelle notizie di oggi, vede in Aden il riflesso yemenita della guerra tra Stati Uniti e Iran. È vera ma incompleta. La mia tesi è che il fronte meridionale sia il prodotto di una doppia compartimentazione: Washington ha separato la propria tregua con gli Houthi dalla guerra saudita-houthi, e Riad ha smontato a gennaio la forza anti-houthi più efficace del sud. Gli Houthi stanno lavorando nello spazio tra le due scelte.\n\nIl primo elemento è accertato nelle sue linee generali. Secondo quanto ricostruisce Alex Vatanka (Middle East Institute) su Al Majalla, testata di proprietà saudita, funzionari statunitensi hanno incontrato rappresentanti houthi a Mascate, il vicepresidente Vance ha confermato contatti diretti, e gli Houthi avrebbero assicurato di non colpire navi americane mentre proseguiva lo scontro con l'Arabia Saudita; Washington evita il coinvolgimento diretto in Yemen ma fornisce a Riad intelligence e supporto al targeting [9]. Il brief del Centro studi di Al Jazeera (Qatar) riferisce che Mohammed bin Salman avrebbe chiesto a Trump di colpire gli Houthi e che Trump avrebbe rifiutato perché non attaccavano navi statunitensi [8]. È un'informazione di seconda mano, ma coerente con il resto. Cinzia Bianco (ECFR) aveva previsto a luglio il bivio saudita: un'intesa di esclusione con Houthi e Iran, pagata con limiti al supporto logistico agli Stati Uniti, oppure un'escalation che avrebbe trascinato Riad dentro la guerra [10]. Riad ha scelto la seconda via senza avere Washington al fianco, ed è questo, a mio giudizio, il punto che spiega la sproporzione tra i 60 obiettivi colpiti e l'avanzata a terra.\n\nIl secondo elemento riguarda il campo anti-houthi. A inizio 2026, dopo la campagna governativa sostenuta da Riad, il Consiglio di transizione meridionale (STC) ha annunciato il proprio scioglimento, contestato da una parte dei dirigenti; Aidarous al-Zubaidi, ritenuto residente negli Emirati, ha ora lanciato una mobilitazione per difendere Aden, Lahij e al-Dhalea [5]. Amr al-Bidh, rappresentante dello stesso STC e quindi voce di parte, imputa alle decisioni saudite di gennaio lo smantellamento della forza più efficace contro gli Houthi; al-Dahab replica che l'STC è diviso, dipende dai fondi sauditi e non può reggere da solo, e legge il nuovo comando come una centralizzazione delle decisioni nelle mani del capo di stato maggiore saudita [5]. Nel dicembre 2025 il RUSI (Ozcelik, Shiban, Zoubi) aveva avvertito che la divergenza tra Emirati e Arabia Saudita avrebbe prodotto un centro houthi più solido e una coalizione avversaria più debole [11]. Chatham House notava a settembre che gli sforzi sauditi per un comando unificato non avevano sanato la frammentazione [13]. Fin qui le fonti convergono; divergono sul rimedio, cioè se ricostruire un polo meridionale autonomo o accentrare tutto a Riad.\n\nChe cosa vogliono gli Houthi? Le valutazioni non coincidono. Al-Dahab ritiene che il vero bersaglio sia Riad, non le autorità di Aden [1]. Chatham House parla di «escalation controllata», cioè conversione dei guadagni militari in leva economica senza provocare una reazione capace di annullarli [13]. Il Centro studi di Al Jazeera già a settembre definiva la costa una trappola strategica: linee di rifornimento di circa 300 km su terreno piatto ed esposto, nessuna marina, un dilemma tra difendere la costa e difendere Sanaa [8]. L'avanzata di novembre sembra smentire la previsione, ma può anche confermarla: più gli Houthi si allungano verso est, più si espongono, e un assedio di Aden sul modello di Taiz è più sostenibile di un assalto.\n\nSul versante istituzionale, il 16 novembre il parlamento yemenita ha approvato all'unanimità, in videocollegamento, la legge di 55 articoli che qualifica gli Houthi come organizzazione terroristica, con pene fino alla morte e misure di confisca dei beni [6]. Ismail al-Suhaili (Mokha Center for Strategic Studies) vi legge uno spostamento del negoziato dalla condivisione del potere e un rischio di ritirata di donatori e banche dalle aree houthi [6]. Si allinea a un quadro che l'inviato ONU Hans Grundberg aveva già descritto al Consiglio di sicurezza dopo la presa di Mokha, quando la questione, disse, non era più se la guerra sarebbe ripresa [7]. La mia inferenza è che la legge renda più costosa per Riad l'opzione dell'intesa di esclusione proprio quando il campo militare la renderebbe più conveniente.\n\nResta la variabile americana. Il 22 novembre Trump ha detto a Fox News di essere incline a riprendere le operazioni contro l'Iran dopo Capodanno in assenza di accordo [12]. Se ciò accade, l'intesa di Mascate perde la sua ragione per gli Houthi, e Teheran disporrebbe di due strettoie anziché di una: è lo scenario che il Centro studi di Al Jazeera considerava la leva maggiore per l'Iran [8]. Vatanka segnala però che a Teheran il dibattito è aperto, con chi teme l'eccesso di espansione e richiama la perdita della penisola di Faw nel 1986 [9]. Le fonti non dicono quanto gli Houthi coordinino davvero le mosse con l'Iran, né quali siano i termini scritti dell'intesa con Washington. Da osservare nelle prossime settimane: se Aden viene investita o solo isolata, se l'STC torna operativo con un mandato riconosciuto da Riad, e se la promessa americana di riprendere la guerra arriva prima di un qualsiasi canale saudita-houthi.",
+  "titolo": "Aden e la guerra compartimentata"
+ },
+ {
+  "id": "2026-11-23",
+  "area": "europa",
+  "carta": {
+   "didascalia": "In pieno colore i firmatari della dichiarazione di Berlino e la Polonia, che ospita l'esercitazione Koalicja 26.2; in tinta chiara la Russia.",
+   "etichette": {
+    "250": "Francia",
+    "276": "Germania",
+    "616": "Polonia",
+    "643": "Russia",
+    "804": "Ucraina",
+    "826": "Regno Unito"
+   },
+   "paesi": [
+    "276",
+    "250",
+    "826",
+    "804",
+    "616"
+   ],
+   "riquadro": [
+    -11,
+    42,
+    46,
+    61
+   ],
+   "secondari": [
+    "643"
+   ]
+  },
+  "data": "2026-11-23",
+  "fonti": [
+   {
+    "n": 1,
+    "nome": "Bundesregierung (testo primario)",
+    "titolo": "Joint Statement by the leaders of Germany, France, the United Kingdom and Ukraine, 19 novembre 2026",
+    "url": "https://www.bundesregierung.de/resource/blob/992814/2461956/d8ca129d517686c27bc6f3fb06ca0bca/2026-11-19-cow-data.pdf?download=1"
+   },
+   {
+    "n": 2,
+    "nome": "Kyiv Independent",
+    "titolo": "Coalition of the Willing calls on Russia to accept winter energy truce",
+    "url": "https://kyivindependent.com/coalition-of-the-willing-calls-on-russia-to-accept-winter-energy-truce/"
+   },
+   {
+    "n": 3,
+    "nome": "Meduza (russa indipendente)",
+    "titolo": "Zelensky questions whether Kyiv and Washington mean the same thing by NATO-style guarantees",
+    "url": "https://meduza.io/en/news/2026/11/20/zelensky-questions-whether-kyiv-and-washington-mean-the-same-thing-by-nato-style-guarantees-and-reiterates-that-postwar-ukraine-would-need-foreign-troops-on-its-soil"
+   },
+   {
+    "n": 4,
+    "nome": "The Moscow Times (russa indipendente)",
+    "titolo": "Russia Pushes Back Against U.S. Idea of NATO-Style Security Guarantees for Ukraine",
+    "url": "https://www.themoscowtimes.com/2026/11/20/russia-pushes-back-against-u-s-idea-of-nato-style-security-guarantees-for-ukraine-a94326"
+   },
+   {
+    "n": 5,
+    "nome": "Al Jazeera",
+    "titolo": "Kushner says Russia OK with NATO-like security pact for Ukraine: Is it?",
+    "url": "https://www.aljazeera.com/news/2026/11/20/kushner-says-russia-ok-with-nato-like-security-pact-for-ukraine-is-it"
+   },
+   {
+    "n": 6,
+    "nome": "Reuters (via Internazionale)",
+    "titolo": "Putin rules out Black Sea, energy truce after Crimea bridge strike",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/19/putin-rules-out-black-sea-energy-truce-after-crimea-bridge-strike"
+   },
+   {
+    "n": 7,
+    "nome": "OSW – Centro di studi orientali (Varsavia)",
+    "titolo": "Exercise Koalicja 26.2: a test of readiness to deploy the multinational force",
+    "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-11-17/exercise-koalicja-262-a-test-readiness-to-deploy-multinational-force"
+   },
+   {
+    "n": 8,
+    "nome": "Carnegie Endowment",
+    "titolo": "Europe Struggles to Sustain Support for Ukraine",
+    "url": "https://carnegieendowment.org/research/2026/11/europe-struggles-to-sustain-support-for-ukraine"
+   },
+   {
+    "n": 9,
+    "nome": "ISW/Critical Threats (lettura occidentale, orientamento interventista)",
+    "titolo": "Russian Offensive Campaign Assessment, November 21, 2026",
+    "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-21-2026"
+   }
+  ],
+  "sommario": "La Coalizione dei volenterosi ha messo per iscritto garanzie e forza multinazionale e ottenuto un posto al tavolo, ma la garanzia 'tipo articolo 5' poggia su un consenso russo che Mosca smentisce e su una forza europea pensata per non combattere. Il nodo territoriale resta intatto, e la leva europea più credibile è finanziaria, non militare.",
+  "testo": "Il 19 novembre, mentre Trump, Xi e Putin si incontravano a Shenzhen, i leader della Coalizione dei volenterosi si sono riuniti alla Cancelleria di Berlino con Zelensky e con gli inviati statunitensi Witkoff e Kushner. La dichiarazione firmata da Germania, Francia, Regno Unito e Ucraina è il testo più preciso che l'Europa abbia prodotto sul dopoguerra: garanzie difensive e giuridicamente vincolanti che scattano solo dopo un cessate il fuoco, una forza multinazionale a guida europea sostenuta dagli Stati Uniti, un meccanismo di monitoraggio della tregua guidato da Washington, e un impegno ad agire in caso di nuovo attacco russo subordinato però alle procedure nazionali di ciascun firmatario [1]. Come primo passo si chiede a Mosca una tregua energetica invernale e una nel Mar Nero; e per la prima volta il prossimo round multilaterale dovrebbe includere rappresentanti europei accanto a Kyiv, Mosca e Washington [2].\n\nKushner ha detto in conferenza stampa che gli Stati Uniti hanno reso i russi «a loro agio» con garanzie modellate sull'articolo 5 del Trattato atlantico [3]. La smentita è arrivata in meno di ventiquattr'ore: il 20 novembre il viceministro degli Esteri Ryabkov ha definito inaccettabile qualsiasi «quasi-adesione» dell'Ucraina e ha posto come premessa di ogni discussione la rinuncia di Kyiv alla NATO [4]; Putin, già a Shenzhen, aveva respinto sia garanzie dell'Alleanza sia truppe straniere sul suolo ucraino [3]. Zelensky ha reso pubblico il dubbio di fondo: per lui l'articolo 5 ha senso solo con forze partner presenti sul territorio, ed è proprio ciò che Mosca esclude [3]. Il dato accertato è che le parti ne danno definizioni incompatibili e il mediatore non ha chiarito la propria. Kushner non ha fornito dettagli operativi, e pochi giorni prima, secondo quanto riferito, gli inviati americani avevano prospettato a Kyiv un posto nella NATO in cambio della cessione del Donbas [5].\n\nSul valore di queste garanzie le valutazioni divergono, anche se le voci raccolte appartengono tutte all'area euro-atlantica. Eric Ciaramella (Carnegie, in un'analisi per il RUSI) ritiene poco credibile una garanzia di tipo articolo 5 e propone piuttosto impegni vincolanti di almeno un decennio su armamenti, addestramento e intelligence; Harry Nedelcu (Rasmussen Global, ex funzionario NATO) legge nella strategia americana una pressione su Kyiv più che su Mosca; Ian Lesser (German Marshall Fund) ricorda che l'articolo 5 è una decisione politica e non un automatismo, e che l'impegno statunitense è oggi in movimento [5]. Meduza ricorda che la formula circola dal vertice di Alaska dell'agosto 2025 [3]. La mia lettura è che, nell'uso americano, «articolo 5» funzioni come un'etichetta negoziale destinata a rendere digeribile a Kyiv una concessione territoriale, non come la descrizione di un impegno: finché il nodo del Donbas non è sciolto, la garanzia resta il prezzo promesso di uno scambio che nessuno ha ancora accettato.\n\nResta da capire che cosa l'Europa possa mettere sul piatto. L'esercitazione Koalicja 26.2, in corso fino al 22 novembre in Polonia, è la prova generale della Multinational Force–Ukraine: secondo l'analisi di Piotr Szymański per l'OSW coinvolge circa 2.800 militari, con la partecipazione di 11 dei 37 membri della coalizione, e un mandato che esclude combattimento, peacekeeping e monitoraggio della tregua, concentrandosi su ricostruzione delle forze ucraine, sminamento nel Mar Nero e un ruolo aereo ancora indefinito [7]. Il giudizio dell'OSW è che il valore dell'esercizio sia anzitutto politico [7]. Non a caso Berlino affida il monitoraggio agli Stati Uniti [1]. Ne deriva che la forza europea rassicura ma non dissuade: la deterrenza continua a dipendere da Washington, cioè dalla variabile più instabile dell'equazione.\n\nMosca, intanto, ha indurito la linea. Il 19 novembre Putin ha escluso qualsiasi moratoria energetica o marittima dopo i ripetuti attacchi ucraini al ponte di Kerch, annunciando una risposta «molto più dolorosa» [6], svuotando la prima richiesta di Berlino. Il 21 novembre Lavrov, in un documentario della televisione di Stato, ha definito il sud-est e gran parte del centro dell'Ucraina, Kyiv compresa, terre tradizionalmente russe; l'ISW, la cui lettura è dichiaratamente occidentale, giudica queste posizioni incompatibili con le proposte americane [9]. Lo stesso giorno Zelensky ha proposto pause umanitarie localizzate per evacuare civili da 15 località occupate lungo il Dnipro, senza risposta dal Cremlino [9]. Sul formato, Putin ha invitato inviati europei a Mosca per chiarire le proprie posizioni prima di decidere come proseguire, Zakharova ha escluso l'Alta rappresentante Kallas, mentre gli europei avevano già indicato come rappresentanti Regno Unito, Francia, Germania, Italia, Polonia e istituzioni dell'UE [4]. La mia inferenza è che il Cremlino stia cercando di scegliersi gli interlocutori europei e di riportare la trattativa su binari bilaterali, dove le divergenze tra capitali pesano più della posizione comune.\n\nLa leva europea più concreta resta finanziaria. La dichiarazione richiama i 70 miliardi di euro di aiuti militari promessi dagli alleati NATO per il 2026 e il prestito UE da 90 miliardi fino a fine 2027, e ribadisce che gli asset russi resteranno congelati fino a quando Mosca non avrà risarcito l'Ucraina [1]. Ma secondo l'analisi di Phyllis Berry per il Carnegie, del prestito sono stati erogati circa 15 miliardi, il fabbisogno scoperto per il 2027 può arrivare a 70 miliardi, il «prestito di riparazione» basato sui circa 210 miliardi immobilizzati è stato accantonato per l'opposizione di Belgio, Francia, Ungheria, Italia e Slovacchia, con scadenze elettorali che ne accrescono la fragilità [8]. È qui, più che nella forza multinazionale, che si misura la credibilità europea: gli asset congelati sono l'unico strumento che Mosca non può ignorare, ed è lo strumento che l'Europa ha finora scelto di non usare.\n\nInfine ciò che le fonti non dicono. La dichiarazione di Berlino non definisce alcuna linea di contatto né alcun assetto territoriale, limitandosi a ribadire che i confini non si cambiano con la forza [1]; il testo delle proposte americane non è pubblico. L'Europa ha conquistato un posto al tavolo, ma su un tavolo dove la voce principale, il territorio, viene trattata altrove. I prossimi test sono verificabili: se e con quale mandato gli inviati europei andranno a Mosca, e se l'UE riaprirà il dossier degli asset nelle decisioni sul 2027.",
+  "titolo": "Berlino e l'articolo 5 che nessuno ha firmato"
+ }
+]

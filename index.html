@@ -50,7 +50,7 @@ header.mast h1{font:900 clamp(38px,7.2vw,86px)/1 "Playfair Display",Georgia,seri
 /* menu */
 nav.menu{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
 nav.menu .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;padding:4px max(5vw,16px)}
-nav.menu a{text-decoration:none;padding:10px 11px;font-weight:600;font-size:14px;color:var(--mute);min-height:44px;display:inline-flex;align-items:center}
+nav.menu a{text-decoration:none;padding:10px 9px;font-weight:600;font-size:13.5px;color:var(--mute);min-height:44px;display:inline-flex;align-items:center}
 nav.menu a.on{color:var(--acc);box-shadow:inset 0 -2px 0 var(--acc)}
 nav.menu a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,.row:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 
@@ -98,6 +98,7 @@ button:disabled{opacity:.5;cursor:default}
 
 /* crisi */
 .evd{border-left:3px solid var(--acc);padding:2px 0 2px 14px;margin-bottom:20px}
+.let{border-left:1px solid var(--rule);margin-left:-1px;padding:0 18px 22px}.let h3{font:700 19px/1.25 "Playfair Display",Georgia,serif;margin:6px 0 4px}.let .lm{font:13px/1.4 "Libre Franklin",sans-serif;color:var(--mute);margin:0 0 8px;text-align:left}.let p{font-size:16px;margin:0 0 8px}.let .vf a{font-family:"Libre Franklin",sans-serif;font-size:13px}.aside-let .let{border-left:0;padding:10px 0;border-top:1px solid var(--rule);margin:0}
 .evd h3{margin:0 0 4px;font:700 19px/1.25 "Playfair Display",Georgia,serif}
 .evd .ult{font-size:16px;margin:4px 0 0}
 .tl{list-style:none;padding:0;margin:10px 0 0}
@@ -148,7 +149,7 @@ header.mast h1{display:flex;align-items:center;justify-content:center;gap:.22em}
 <nav class="menu" aria-label="Sezioni"><div class="wrap scroll" id="menu"></div></nav>
 <main id="view" class="band"><div class="wrap"><p class="note">Caricamento dell'archivio…</p></div></main>
 <footer class="band"><div class="wrap">
-<p>Conservazione: editoriali permanenti; notizie complete per 90 giorni, poi condensate in un sommario settimanale per area; le crisi "in evidenza" mantengono la cronologia intera. Le fonti statali sono marcate come "voce ufficiale" e non valgono come cronaca. <strong>Avvertenza.</strong> Notizie ed editoriali sono selezionati e redatti da un sistema di intelligenza artificiale (Claude, di Anthropic) e pubblicati senza revisione umana preventiva. Ogni affermazione rimanda alla sua fonte: in caso di dubbio fa fede la fonte.</p>
+<p>Conservazione: editoriali e letture permanenti; notizie complete per 90 giorni, poi condensate in un sommario settimanale per area; le crisi "in evidenza" mantengono la cronologia intera. Le fonti statali sono marcate come "voce ufficiale" e non valgono come cronaca. <strong>Avvertenza.</strong> Notizie ed editoriali sono selezionati e redatti da un sistema di intelligenza artificiale (Claude, di Anthropic) e pubblicati senza revisione umana preventiva. Ogni affermazione rimanda alla sua fonte: in caso di dubbio fa fede la fonte.</p>
 </div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
@@ -200,7 +201,7 @@ async function disegnaCarte(){const figs=[...document.querySelectorAll('figure.c
   for(const ft of hi.concat(hi2)){const name=lab[String(ft.id)]||lab[ft.properties.name];if(!name)continue;const p=proj(d3.geoCentroid(parteMaggiore(ft)));if(!p||!isFinite(p[0])||p[0]<20||p[0]>W-20||p[1]<12||p[1]>H-8)continue;s+=`<text x="${p[0].toFixed(1)}" y="${p[1].toFixed(1)}" class="lb">${esc(name)}</text>`}
   box.innerHTML=s+'</svg>'}}
 let rzT;addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(disegnaCarte,250)});
-const S={ed:[],nw:[],ev:[],so:[],meta:null,got:{},lost:false,open:null,fa:'',q:'',arch:null};
+const S={ed:[],nw:[],ev:[],so:[],le:[],meta:null,got:{},lost:false,open:null,fa:'',q:'',arch:null};
 let db=null,dl=null;
 
 const fonte=f=>{const u=safeUrl(f&&f.url);const t=esc(f&&f.nome||'')+(f&&f.titolo?' — '+esc(f.titolo):'');return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${t||esc(u)}</a>`:t};
@@ -214,6 +215,8 @@ ${full&&e.carta?figCarta(e):''}${full?`<div class="body">${testo(e.testo,id)}</d
 const voce=v=>`<li class="v"><p class="vt"><span class="nat n-${esc(NAT[v.natura]?v.natura:'fatto')}">${esc(NAT[v.natura]||'Fatto')}</span>${esc(v.titolo)}</p>${v.sintesi?`<p class="vs">${esc(v.sintesi)}</p>`:''}${(v.fonti||[]).length?`<p class="vf">${v.fonti.map(fonte).join(' · ')}</p>`:''}</li>`;
 const blocco=(d,conData)=>{const a=A[d.area]||A.globale;return `<section class="blk" style="--ac:${a.c}"><h3><span class="dot"></span>${conData?esc(fmtB(d.data)):esc(a.breve)}</h3><ul>${(d.voci||[]).map(voce).join('')}</ul></section>`};
 const vuoto=t=>`<div class="empty">${t}</div>`;
+const lettura=(l,conArea)=>{const a=A[l.area]||A.globale,f=l.fonte||{},u=safeUrl(f.url);const m=[f.nome,f.prospettiva,f.lingua,[f.autore,f.qualifica].filter(Boolean).join(', '),f.data?fmtB(f.data):''].filter(Boolean).map(esc).join(' · ');
+ return `<article class="let" style="--ac:${a.c}"><p class="kick"><span class="dot"></span>${conArea?esc(a.breve)+' · ':''}${esc(fmtB(l.data))}</p><h3>${esc(l.titolo)}</h3><p class="lm">${m}</p><p>${esc(l.testo)}</p>${u?`<p class="vf"><a href="${esc(u)}" target="_blank" rel="noopener">Leggi l'analisi originale</a></p>`:''}</article>`};
 const caricando=k=>!S.got[k]?(S.lost?vuoto('Dati non raggiungibili per ora. Riprova più tardi.'):'<p class="note">Caricamento…</p>'):null;
 
 function striscia(){const t=oggi(),dom=addDays(t,-dow(t)),hm=/^#area-([a-z]+)$/.exec(location.hash),sel=hm&&A[hm[1]]?hm[1]:null;{const k=dow(t),P=i=>{const a=(-90+i*360/7)*Math.PI/180;return (20+18*Math.cos(a)).toFixed(2)+' '+(20+18*Math.sin(a)).toFixed(2)};$('#embW').setAttribute('d',`M20 20 L${P(k)} A18 18 0 0 1 ${P(k+1)} Z`)}$('#oggiData').textContent=fmt(t);
@@ -223,7 +226,7 @@ function striscia(){const t=oggi(),dom=addDays(t,-dow(t)),hm=/^#area-([a-z]+)$/.
   return `<a class="cella ${cls}" href="#area-${a.id}" style="--ac:${a.c}"><span class="gg">${GG[i]} ${Number(d.slice(8))}</span><span class="an">${esc(a.breve)}</span><span class="st">${st}</span></a>`}).join('')}</div>`;
  const m=S.meta;$('#meta').textContent=m&&m.ultimoAggiornamento?`Aggiornato ${fmtB(m.ultimoAggiornamento.slice(0,10))}, ore ${m.ultimoAggiornamento.slice(11,16)}`:(db?'In attesa del primo aggiornamento':'')}
 
-function menu(v){const items=[['oggi','Oggi'],...AREE.map(a=>['area-'+a.id,a.breve]),['editoriali','Editoriali'],['evidenza','In evidenza'],['archivio','Archivio']];
+function menu(v){const items=[['oggi','Oggi'],...AREE.map(a=>['area-'+a.id,a.breve]),['editoriali','Editoriali'],['letture','Letture'],['evidenza','In evidenza'],['archivio','Archivio']];
  $('#menu').innerHTML=items.map(([h,t])=>`<a href="#${h}" class="${v===h?'on':''}">${esc(t)}</a>`).join('')}
 
 function evdBox(c,full){const a=A[c.area]||A.globale,tl=[...(c.cronologia||[])].sort((x,y)=>y.data<x.data?-1:1);
@@ -235,12 +238,13 @@ function vOggi(){const w=caricando('ed')||'';const ult=S.ed[0];const lastDay=S.n
  const att=S.ev.filter(c=>c.attiva!==false);
  return `<div class="wrap"><div class="duo"><div><h2 class="sez">Editoriale del giorno</h2>${w||(ult?editoriale(ult,true):vuoto('Nessun editoriale ancora. La rotazione parte lunedì con l\'Europa.'))}</div>
  <aside><h2 class="sez">In evidenza</h2>${caricando('ev')||(att.length?att.map(c=>evdBox(c,false)).join('')+'<p><a href="#evidenza">Cronologie complete</a></p>':vuoto('Nessuna crisi seguita in questo momento.'))}</aside></div>
- <h2 class="sez" style="margin-top:48px">Notizie ${lastDay?`<small>${esc(fmt(lastDay))}</small>`:''}</h2>${caricando('nw')||(giorno.length?`<div class="grid">${giorno.map(d=>blocco(d,false)).join('')}</div>`:vuoto('Nessuna notizia ancora.'))}</div>`}
+ <h2 class="sez" style="margin-top:48px">Notizie ${lastDay?`<small>${esc(fmt(lastDay))}</small>`:''}</h2>${caricando('nw')||(giorno.length?`<div class="grid">${giorno.map(d=>blocco(d,false)).join('')}</div>`:vuoto('Nessuna notizia ancora.'))}
+ ${(()=>{const d=S.le[0]?.data;const l=d?S.le.filter(x=>x.data===d).sort((x,y)=>AREE.findIndex(a=>a.id===x.area)-AREE.findIndex(a=>a.id===y.area)):[];return l.length?`<h2 class="sez" style="margin-top:48px">Letture dal quadrante <small>${esc(fmt(d))}</small></h2><p class="note">Un'analisi al giorno per ogni quadrante, scelta tra centri studi, riviste e testate, con il punto di vista di chi scrive.</p><div class="grid">${l.map(x=>lettura(x,true)).join('')}</div>`:''})()}</div>`}
 
 function vArea(id){const a=A[id];if(!a)return vOggi();const eds=S.ed.filter(e=>e.area===id),nw=S.nw.filter(d=>d.area===id).slice(0,21),so=S.so.filter(s=>s.area===id).slice(0,12),ev=S.ev.filter(c=>c.area===id&&c.attiva!==false);
  return `<div class="wrap" style="--ac:${a.c}"><div class="areahead" style="padding-top:16px"><p class="kick"><span class="dot"></span>Editoriale ogni ${['domenica','lunedì','martedì','mercoledì','giovedì','venerdì','sabato'][a.g]}</p><h2 class="sez" style="font-size:30px">${esc(a.nome)}</h2></div>
  <div class="duo"><div>${caricando('ed')||(eds[0]?editoriale(eds[0],true)+(eds.length>1?`<h2 class="sez" style="margin-top:36px">Editoriali precedenti</h2>`+eds.slice(1).map(e=>S.open===e.data?editoriale(e,true):`<div class="row" data-open="${esc(e.data)}"><h3>${esc(e.titolo)}</h3><time>${esc(fmtB(e.data))}</time></div>`).join(''):''):vuoto('Ancora nessun editoriale per quest\'area.'))}</div>
- <aside>${ev.length?'<h2 class="sez">In evidenza</h2>'+ev.map(c=>evdBox(c,false)).join(''):''}<h2 class="sez">Notizie recenti</h2>${caricando('nw')||(nw.length?nw.map(d=>blocco(d,true)).join('<div style="height:14px"></div>'):vuoto('Nessuna notizia recente.'))}
+ <aside>${ev.length?'<h2 class="sez">In evidenza</h2>'+ev.map(c=>evdBox(c,false)).join(''):''}${(()=>{const l=S.le.filter(x=>x.area===id).slice(0,4);return l.length?`<h2 class="sez">Letture dal quadrante</h2><div class="aside-let">${l.map(x=>lettura(x,false)).join('')}</div><p><a href="#letture">Tutte le letture</a></p>`:''})()}<h2 class="sez">Notizie recenti</h2>${caricando('nw')||(nw.length?nw.map(d=>blocco(d,true)).join('<div style="height:14px"></div>'):vuoto('Nessuna notizia recente.'))}
  ${so.length?`<h2 class="sez" style="margin-top:32px">Sommari settimanali</h2>${so.map(s=>`<div class="som"><p class="kick">${esc(fmtB(s.dal))} – ${esc(fmtB(s.al))}</p><p>${esc(s.testo)}</p>${(s.fonti||[]).length?`<p class="vf">${s.fonti.map(fonte).join(' · ')}</p>`:''}</div>`).join('')}`:''}</aside></div></div>`}
 
 function listaEd(){const q=S.q.trim().toLowerCase();const r=S.ed.filter(e=>(!S.fa||e.area===S.fa)&&(!q||(e.titolo+' '+(e.sommario||'')+' '+(e.testo||'')).toLowerCase().includes(q)));
@@ -250,8 +254,13 @@ function vEditoriali(){return `<div class="wrap"><h2 class="sez">Archivio editor
  <div class="ctl"><label>Cerca nel testo<input id="q" type="search" value="${esc(S.q)}" placeholder="es. Taiwan, dazi, Sahel"></label></div>
  <div id="elist">${caricando('ed')||listaEd()}</div></div>`}
 
+function vLetture(){const r=S.le.filter(x=>!S.fa||x.area===S.fa).slice(0,140);
+ return `<div class="wrap"><h2 class="sez">Letture dal quadrante <small>${S.le.length} in totale</small></h2><p class="note">Ogni giorno, per ciascun quadrante, un'analisi altrui riassunta in poche righe, con autore, prospettiva e lingua originale. Il riassunto non sostituisce il testo: per le argomentazioni complete vale l'originale.</p>
+ <div class="chips" id="lchips">${[['','Tutte'],...AREE.map(a=>[a.id,a.breve])].map(([i,t])=>`<button data-fl="${i}" class="${S.fa===i?'on':''}">${esc(t)}</button>`).join('')}</div>
+ ${caricando('le')||(r.length?`<div class="grid">${r.map(x=>lettura(x,true)).join('')}</div>`:vuoto('Nessuna lettura ancora.'))}</div>`}
+
 function vEvidenza(){const att=S.ev.filter(c=>c.attiva!==false),chi=S.ev.filter(c=>c.attiva===false);
- return `<div class="wrap" style="max-width:860px"><h2 class="sez">Crisi seguite giorno per giorno</h2><p class="note">Quando uno sviluppo grave arriva in un'area che ha già avuto il suo editoriale della settimana, lo si segue qui fino a quando serve, senza rompere la rotazione.</p>
+ return `<div class="wrap" style="max-width:860px"><h2 class="sez">Crisi seguite giorno per giorno</h2><p class="note">Le crisi in corso più gravi, per vittime e sfollati, numero di Stati coinvolti o effetti sull'ordine internazionale, seguite giorno per giorno finché ciò che le rende gravi non si è esaurito.</p>
  ${caricando('ev')||((att.length?att.map(c=>evdBox(c,true)).join(''):vuoto('Nessuna crisi aperta.'))+(chi.length?'<h2 class="sez" style="margin-top:36px">Chiuse</h2>'+chi.map(c=>evdBox(c,true)).join(''):''))}</div>`}
 
 function vArchivio(){const t=oggi().slice(0,7);const r=S.arch;
@@ -260,33 +269,35 @@ function vArchivio(){const t=oggi().slice(0,7);const r=S.arch;
  <label>Area<select id="aa"><option value="">Tutte</option>${AREE.map(a=>`<option value="${a.id}" ${r?.area===a.id?'selected':''}>${esc(a.breve)}</option>`).join('')}</select></label>
  <button class="btn pri" id="ago">Mostra</button></div><div id="ares">${r?archivioRes(r):'<p class="note">Scegli un mese: le notizie oltre i 90 giorni compaiono come sommari settimanali.</p>'}</div>
  <h2 class="sez" style="margin-top:48px">Copia di sicurezza</h2>
- <p class="note">Scarica l'intero archivio (editoriali, notizie, sommari, crisi) o una sola area. Il JSON conserva tutto ed è ricaricabile; il Markdown si legge in qualunque editor.</p>
+ <p class="note">Scarica l'intero archivio (editoriali, letture, notizie, sommari, crisi) o una sola area. Il JSON conserva tutto ed è ricaricabile; il Markdown si legge in qualunque editor.</p>
  <div class="ctl"><label>Area<select id="xa"><option value="">Tutto l'archivio</option>${AREE.map(a=>`<option value="${a.id}">${esc(a.breve)}</option>`).join('')}</select></label>
  <button class="btn" data-x="json">Scarica JSON</button><button class="btn" data-x="md">Scarica Markdown</button></div><p class="note" id="xs"></p></div>`}
 function archivioRes(r){if(r.loading)return '<p class="note">Caricamento…</p>';if(r.err)return vuoto(esc(r.err));
  const ed=S.ed.filter(e=>e.data.startsWith(r.mese)&&(!r.area||e.area===r.area));
  return `${ed.length?`<h3>Editoriali</h3>${ed.map(e=>`<div class="row" data-open="${esc(e.data)}" data-go="editoriali"><h3>${esc(e.titolo)}</h3><time>${esc(fmtB(e.data))}</time></div>`).join('')}`:''}
+ ${(r.le||[]).length?`<h3 style="margin-top:28px">Letture dal quadrante</h3><div class="grid">${r.le.map(x=>lettura(x,true)).join('')}</div>`:''}
  ${r.nw.length?`<h3 style="margin-top:28px">Notizie</h3><div class="grid">${r.nw.map(d=>blocco(d,true).replace('<h3>',`<h3 title="${esc((A[d.area]||A.globale).breve)}">`)).join('')}</div>`:''}
  ${r.so.length?`<h3 style="margin-top:28px">Sommari settimanali</h3>${r.so.map(s=>`<div class="som"><p class="kick" style="--ac:${(A[s.area]||A.globale).c}"><span class="dot"></span>${esc((A[s.area]||A.globale).breve)} · ${esc(fmtB(s.dal))} – ${esc(fmtB(s.al))}</p><p>${esc(s.testo)}</p></div>`).join('')}`:''}
  ${!ed.length&&!r.nw.length&&!r.so.length?vuoto('Niente in archivio per questo mese.'):''}`}
 
-function render(){const h=(location.hash||'#oggi').slice(1);const v=/^(oggi|editoriali|evidenza|archivio|area-[a-z]+)$/.test(h)?h:'oggi';
+function render(){const h=(location.hash||'#oggi').slice(1);const v=/^(oggi|editoriali|letture|evidenza|archivio|area-[a-z]+)$/.test(h)?h:'oggi';
  menu(v);striscia();
- $('#view').innerHTML=v==='oggi'?vOggi():v==='editoriali'?vEditoriali():v==='evidenza'?vEvidenza():v==='archivio'?vArchivio():vArea(v.slice(5));disegnaCarte()}
+ $('#view').innerHTML=v==='oggi'?vOggi():v==='editoriali'?vEditoriali():v==='letture'?vLetture():v==='evidenza'?vEvidenza():v==='archivio'?vArchivio():vArea(v.slice(5));disegnaCarte()}
 
 function cercaMese(){const mese=$('#am').value,area=$('#aa').value;if(!mese)return;
  const [y,m]=mese.split('-').map(Number),fine=new Date(Date.UTC(y,m,1)).toISOString().slice(0,10),ini=mese+'-01';
  const ok=x=>!area||x.area===area;
- S.arch={mese,area,nw:S.nw.filter(d=>d.data>=ini&&d.data<fine&&ok(d)).sort((x,y)=>x.data<y.data?1:-1),so:S.so.filter(s=>s.dal>=addDays(ini,-6)&&s.dal<fine&&ok(s)).sort((x,y)=>x.dal<y.dal?1:-1)};
+ S.arch={mese,area,le:S.le.filter(d=>d.data>=ini&&d.data<fine&&ok(d)),nw:S.nw.filter(d=>d.data>=ini&&d.data<fine&&ok(d)).sort((x,y)=>x.data<y.data?1:-1),so:S.so.filter(s=>s.dal>=addDays(ini,-6)&&s.dal<fine&&ok(s)).sort((x,y)=>x.dal<y.dal?1:-1)};
  if($('#ares'))$('#ares').innerHTML=archivioRes(S.arch)}
 
 function esporta(kind){const area=$('#xa').value,xs=$('#xs');xs.textContent='Preparo il file…';
  try{const all=k=>S[k].filter(x=>!area||x.area===area);
-  const ed=all('ed'),nw=all('nw'),so=all('so'),ev=all('ev');
+  const ed=all('ed'),nw=all('nw'),so=all('so'),ev=all('ev'),le=all('le');
   let data;
-  if(kind==='json')data=JSON.stringify({esportato:oggi(),area:area||'tutte',editoriali:ed,notizie:nw,sommari:so,evidenza:ev},null,1);
+  if(kind==='json')data=JSON.stringify({esportato:oggi(),area:area||'tutte',editoriali:ed,letture:le,notizie:nw,sommari:so,evidenza:ev},null,1);
   else{const L=[`# Sette quadranti — ${area?A[area].nome:'archivio completo'}`,`Esportato il ${oggi()}`,''];const F=f=>`${f.nome||''}${f.titolo?' — '+f.titolo:''}${f.url?' <'+f.url+'>':''}`;
    L.push('## Editoriali','');[...ed].sort((x,y)=>x.data<y.data?1:-1).forEach(e=>{L.push(`### ${e.data} · ${(A[e.area]||A.globale).breve} · ${e.titolo}`,'');if(e.sommario)L.push('*'+e.sommario+'*','');L.push(e.testo||'','');(e.fonti||[]).forEach((f,i)=>L.push(`${f.n||i+1}. ${F(f)}`));L.push('')});
+   L.push('## Letture dal quadrante','');[...le].sort((x,y)=>x.data<y.data?1:-1).forEach(l=>{const f=l.fonte||{};L.push(`### ${l.data} · ${(A[l.area]||A.globale).breve} · ${l.titolo}`,'',`${[f.nome,f.prospettiva,f.lingua,f.autore,f.data].filter(Boolean).join(' · ')}${f.url?' <'+f.url+'>':''}`,'',l.testo||'','')});
    L.push('## Crisi in evidenza','');ev.forEach(c=>{L.push(`### ${c.titolo}`,'');(c.cronologia||[]).forEach(x=>L.push(`- ${x.data}: ${x.testo}`));L.push('')});
    L.push('## Notizie','');[...nw].sort((x,y)=>x.data<y.data?1:-1).forEach(d=>{L.push(`### ${d.data} · ${(A[d.area]||A.globale).breve}`,'');(d.voci||[]).forEach(v=>L.push(`- [${NAT[v.natura]||'Fatto'}] ${v.titolo}. ${v.sintesi||''} (${(v.fonti||[]).map(F).join('; ')})`));L.push('')});
    L.push('## Sommari settimanali','');[...so].sort((x,y)=>x.dal<y.dal?1:-1).forEach(s=>{L.push(`### ${s.dal} – ${s.al} · ${(A[s.area]||A.globale).breve}`,'',s.testo||'','')});
@@ -300,6 +311,7 @@ document.addEventListener('click',e=>{const t=e.target;
  const r=t.closest('[data-f]');if(r){const el=document.getElementById(r.dataset.f);if(el){el.scrollIntoView({block:'center',behavior:'smooth'});el.classList.add('hl');setTimeout(()=>el.classList.remove('hl'),1800)}return}
  const o=t.closest('[data-open]');if(o){S.open=o.dataset.open||null;if(o.dataset.go&&location.hash!=='#'+o.dataset.go){location.hash=o.dataset.go;return}render();if(S.open){const el=document.getElementById('e'+S.open);el&&el.scrollIntoView({block:'start'})}return}
  const c=t.closest('[data-fa]');if(c){S.fa=c.dataset.fa;document.querySelectorAll('#chips button').forEach(b=>b.classList.toggle('on',b.dataset.fa===S.fa));$('#elist').innerHTML=listaEd();disegnaCarte();return}
+ const cl=t.closest('[data-fl]');if(cl){S.fa=cl.dataset.fl;render();return}
  if(t.id==='ago'){cercaMese();return}
  const x=t.closest('[data-x]');if(x){esporta(x.dataset.x)}});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.rif'))e.target.click()});
@@ -311,7 +323,7 @@ render();
  const byData=(x,y)=>x.data<y.data?1:x.data>y.data?-1:0;
  const timer=setTimeout(()=>{S.lost=true;render()},15000);
  const carica=async(k,f,sort)=>{try{S[k]=(await get(f)).filter(Boolean);if(sort)S[k].sort(sort)}catch(e){S[k]=[];S.lost=true}S.got[k]=1};
- await Promise.all([carica('ed','editoriali',byData),carica('nw','notizie',byData),carica('so','sommari',(x,y)=>x.dal<y.dal?1:-1),carica('ev','evidenza'),
+ await Promise.all([carica('ed','editoriali',byData),carica('nw','notizie',byData),carica('so','sommari',(x,y)=>x.dal<y.dal?1:-1),carica('ev','evidenza'),carica('le','letture',byData),
   get('stato').then(m=>{S.meta=m}).catch(()=>{S.meta=null})]);
  clearTimeout(timer);db=true;render();
 })();

@@ -2,7 +2,7 @@
 """Salva, aggiorna o cancella documenti nei file di dati di Sette quadranti.
 
 I dati stanno in dati/<collezione>.json: un array di documenti, ognuno con un campo "id".
-Collezioni: editoriali, notizie, sommari, evidenza. Lo stato sta in dati/stato.json (oggetto).
+Collezioni: editoriali, notizie, sommari, evidenza, letture. Lo stato sta in dati/stato.json (oggetto).
 
 Uso:
   python3 tools/salva.py notizie 2026-11-30_europa doc.json        # scrive (sostituisce) il documento
@@ -15,7 +15,7 @@ Il file del documento può essere "-" per leggere da stdin.
 import json, re, sys, os
 
 BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'dati')
-COLL = ('editoriali', 'notizie', 'sommari', 'evidenza')
+COLL = ('editoriali', 'notizie', 'sommari', 'evidenza', 'letture')
 AREE = {'europa', 'mena', 'indopacifico', 'nordamerica', 'latam', 'africa', 'globale'}
 NATURE = {'fatto', 'valutazione', 'voce-ufficiale'}
 DATA = re.compile(r'^\d{4}-\d{2}-\d{2}$')
@@ -84,6 +84,19 @@ def controlla_doc(c, d):
                 for p in car.get(k, []):
                     if not (re.match(r'^\d{3}$', str(p)) or str(p) in ('Kosovo', 'Somaliland', 'N. Cyprus')):
                         err.append(f'{i}: codice paese non valido {p}')
+    elif c == 'letture':
+        if not DATA.match(str(d.get('data', ''))): err.append(f'{i}: data mancante o errata')
+        if d.get('area') not in AREE: err.append(f'{i}: area non valida')
+        if i != f"{d.get('data')}_{d.get('area')}": err.append(f'{i}: id deve essere data_area')
+        if not d.get('titolo'): err.append(f'{i}: titolo mancante')
+        t = d.get('testo') or ''
+        n = len(t.split())
+        if n < 60 or n > 160: err.append(f'{i}: testo di {n} parole (servono 60-160)')
+        f = d.get('fonte') or {}
+        for k in ('nome', 'prospettiva', 'lingua', 'url'):
+            if not f.get(k): err.append(f'{i}: fonte.{k} mancante')
+        if f.get('url') and not str(f['url']).startswith(('http://', 'https://')): err.append(f'{i}: url non valido')
+        if f.get('data') and not DATA.match(str(f['data'])): err.append(f'{i}: fonte.data deve essere AAAA-MM-GG')
     elif c == 'sommari':
         if d.get('area') not in AREE: err.append(f'{i}: area non valida')
         for k in ('dal', 'al'):

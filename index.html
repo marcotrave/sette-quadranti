@@ -42,7 +42,7 @@ header.mast h1{font:900 clamp(38px,7.2vw,86px)/1 "Playfair Display",Georgia,seri
 .cella .gg{font-size:13px;color:var(--mute)}
 .cella .an{font:700 16px/1.2 "Playfair Display",Georgia,serif;color:var(--ink);border-top:3px solid var(--ac);padding-top:5px;margin-top:2px}
 .cella .st{font-size:13px;color:var(--mute);margin-top:auto}
-.cella.oggi{background:var(--ink)}.cella.oggi .an,.cella.oggi .gg,.cella.oggi .st{color:var(--bg)}
+.cella.sel{background:var(--ink);opacity:1}.cella.sel .an,.cella.sel .gg,.cella.sel .st{color:var(--bg)}
 .cella.fatto .st::before{content:"● ";color:var(--acc)}
 .cella.pass{opacity:.7}
 @media(max-width:760px){.strip{grid-template-columns:repeat(4,minmax(0,1fr))}.cella:nth-child(5){border-left:0}.cella{border-top:1px solid var(--rule)}}
@@ -121,7 +121,7 @@ button:disabled{opacity:.5;cursor:default}
 footer{color:var(--mute);font-size:14px;border-top:3px double var(--ink);margin:0 max(5vw,16px)}
 footer.band{padding-left:0;padding-right:0}
 @media(max-width:600px){.tl li{grid-template-columns:minmax(0,1fr);gap:2px}.ed .body p{font-size:17px}body{font-size:16.5px}}
-@media(prefers-reduced-motion:no-preference){.cella.oggi{animation:acc .5s ease-out}@keyframes acc{from{opacity:.4}}}
+@media(prefers-reduced-motion:no-preference){.cella.sel{animation:acc .5s ease-out}@keyframes acc{from{opacity:.4}}}
 @media(max-width:760px){nav.menu .wrap{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none}nav.menu a{flex:none}.cella .an{font-size:14px}.cella{padding:8px 6px 10px}}
 header.mast h1{display:flex;align-items:center;justify-content:center;gap:.22em}
 #emb{width:.78em;height:.78em;flex:none;color:var(--ink)}
@@ -216,9 +216,9 @@ const blocco=(d,conData)=>{const a=A[d.area]||A.globale;return `<section class="
 const vuoto=t=>`<div class="empty">${t}</div>`;
 const caricando=k=>!S.got[k]?(S.lost?vuoto('Dati non raggiungibili per ora. Riprova più tardi.'):'<p class="note">Caricamento…</p>'):null;
 
-function striscia(){const t=oggi(),dom=addDays(t,-dow(t));{const k=dow(t),P=i=>{const a=(-90+i*360/7)*Math.PI/180;return (20+18*Math.cos(a)).toFixed(2)+' '+(20+18*Math.sin(a)).toFixed(2)};$('#embW').setAttribute('d',`M20 20 L${P(k)} A18 18 0 0 1 ${P(k+1)} Z`)}$('#oggiData').textContent=fmt(t);
+function striscia(){const t=oggi(),dom=addDays(t,-dow(t)),hm=/^#area-([a-z]+)$/.exec(location.hash),sel=hm&&A[hm[1]]?hm[1]:null;{const k=dow(t),P=i=>{const a=(-90+i*360/7)*Math.PI/180;return (20+18*Math.cos(a)).toFixed(2)+' '+(20+18*Math.sin(a)).toFixed(2)};$('#embW').setAttribute('d',`M20 20 L${P(k)} A18 18 0 0 1 ${P(k+1)} Z`)}$('#oggiData').textContent=fmt(t);
  $('#strip').innerHTML=`<div class="strip">${[0,1,2,3,4,5,6].map(i=>{const d=addDays(dom,i),a=AREE.find(x=>x.g===i),e=S.ed.find(x=>x.data===d);
-  const cls=[d===t?'oggi':'',d<t?'pass':'',e?'fatto':''].join(' ');
+  const cls=[d===t?'oggi':'',(sel?a.id===sel:d===t)?'sel':'',d<t?'pass':'',e?'fatto':''].join(' ');
   const st=e?'editoriale uscito':(d===t?'oggi':(d<t?'nessun editoriale':''));
   return `<a class="cella ${cls}" href="#area-${a.id}" style="--ac:${a.c}"><span class="gg">${GG[i]} ${Number(d.slice(8))}</span><span class="an">${esc(a.breve)}</span><span class="st">${st}</span></a>`}).join('')}</div>`;
  const m=S.meta;$('#meta').textContent=m&&m.ultimoAggiornamento?`Aggiornato ${fmtB(m.ultimoAggiornamento.slice(0,10))}, ore ${m.ultimoAggiornamento.slice(11,16)}`:(db?'In attesa del primo aggiornamento':'')}

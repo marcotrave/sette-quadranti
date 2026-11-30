@@ -1,5 +1,95 @@
 [
  {
+  "data": "2026-11-30",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Spagna, elezioni generali: PP e Vox a 186 seggi, Sánchez riconosce la sconfitta e Feijóo prepara un governo con l'estrema destra",
+    "sintesi": "Al voto del 29 novembre, a scrutinio quasi completo (dati provvisori del Ministerio del Interior ripresi dalla stampa), il PP ottiene 134 seggi compresi i 2 di UPN in Navarra, il PSOE 116 e Vox 52 (+19): insieme PP e Vox superano di dieci seggi la maggioranza assoluta di 176, con un'affluenza vicina all'80%. Sánchez ha riconosciuto la sconfitta e Feijóo dà per scontata un'intesa con Vox, che chiede di entrare nel governo: sarebbe la prima volta per l'estrema destra nella Spagna democratica. Le Cortes si insediano il 23 dicembre; al Senato il PP conserva la maggioranza assoluta.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "elDiario.es (progressista)",
+      "titolo": "Así te hemos contado la última hora de las elecciones generales 2026",
+      "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html"
+     },
+     {
+      "nome": "El Español (centrodestra; scrutinio provvisorio del Ministerio del Interior)",
+      "titolo": "Elecciones generales en España 29-N 2026: resultados, escaños y diputados",
+      "url": "https://www.elespanol.com/elecciones/generales/"
+     },
+     {
+      "nome": "Euronews",
+      "titolo": "Spain votes: Europe's most senior socialist, Pedro Sánchez, falls on his sword",
+      "url": "https://www.euronews.com/2026/11/30/spain-votes-europes-most-senior-socialist-pedro-sanchez-falls-on-his-sword"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina: Zelensky offre il cessate il fuoco sulla linea del fronte, Trump parla di «progresso», il Cremlino attende un nuovo round a tre entro fine anno",
+    "sintesi": "In un'intervista ad Al Jazeera uscita il 29 novembre Zelensky si è detto pronto a un cessate il fuoco sulle posizioni attuali come avvio del negoziato, definendolo un grande compromesso; lo stesso giorno Trump lo ha giudicato un progresso (fonte unica per la frase di Trump: RFE/RL). Il 30 novembre Peskov si è detto fiducioso in un nuovo round trilaterale Russia-USA-Ucraina entro fine anno, senza date, ma Mosca non ha risposto nel merito alla proposta.",
+    "natura": "voce-ufficiale",
+    "fonti": [
+     {
+      "nome": "RFE/RL (finanziata dal governo USA)",
+      "titolo": "Trump Calls Zelenskyy's Cease-Fire Proposal 'Progress' As Ukraine Talks Set To Intensify",
+      "url": "https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html"
+     },
+     {
+      "nome": "Kyiv Post",
+      "titolo": "Ukraine Ready for Ceasefire Along Line of Contact, Zelensky Says",
+      "url": "https://kyivpost.com/post/91521"
+     },
+     {
+      "nome": "Vedomosti (quotidiano economico russo, da RIA Novosti, statale)",
+      "titolo": "Песков: новый раунд переговоров России, США и Украины может пройти до конца года",
+      "url": "https://www.vedomosti.ru/politics/news/2026/11/30/1416408-peskov-novii-raund-peregovorov"
+     }
+    ]
+   },
+   {
+    "titolo": "Estonia: chiusi da stasera i valichi stradali con la Russia per almeno sei mesi dopo il sabotaggio attribuito al GRU",
+    "sintesi": "Alle 19 del 30 novembre (ora estone) chiudono i valichi stradali e pedonali con la Russia, a partire da Narva; dal 1° dicembre resta solo un collegamento ferroviario merci, per almeno sei mesi. Tallinn motiva la decisione con il tentato incendio del 14 novembre all'azienda di droni Threod Systems, attribuito all'intelligence militare russa; Mosca nega e il suo ministero degli Esteri parla di rischio crescente di guerra aperta. Con la frontiera finlandese chiusa dal 2023, si restringono ancora i collegamenti terrestri tra UE e Russia.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Euronews",
+      "titolo": "Last people cross from Estonia into Russia ahead of border closure after alleged sabotage attempt",
+      "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-"
+     },
+     {
+      "nome": "Meduza (russa indipendente; annuncio della decisione, 16 novembre)",
+      "titolo": "Estonia is closing its border with Russia after an alleged sabotage attempt",
+      "url": "https://meduza.io/en/feature/2026/11/16/estonia-is-closing-its-border-with-russia-after-an-alleged-sabotage-attempt-and-preparing-to-move-government-services-to-the-cloud-in-case-of-invasion"
+     }
+    ]
+   },
+   {
+    "titolo": "Moldova, Gagauzia: Stoianoglo vince il ballottaggio per il başkan, sconfitto il candidato filorusso dei socialisti",
+    "sintesi": "Nel ballottaggio del 29 novembre l'ex procuratore generale Alexandr Stoianoglo, indipendente, ha ottenuto il 58,71% contro il 41,29% di Fiodor Gagauz del Partito dei socialisti (filorusso), con un'affluenza del 33,65%. Il voto seguiva la condanna a sette anni dell'ex başkan Evghenia Guțul (blocco Shor) per finanziamento illecito; Stoianoglo, sfidante di Sandu nel 2024, si dice ora favorevole all'adesione all'UE entro il 2030. Il başkan siede di diritto nel governo di Chișinău.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Moscow Times, servizio russo (russa indipendente)",
+      "titolo": "Пророссийский кандидат проиграл на выборах в автономном молдавском регионе Гагаузия",
+      "url": "https://ru.themoscowtimes.com/2026/11/30/prorossiyskiy-kandidat-proigral-na-vyborah-v-avtonomnom-moldavskom-regione-a813219"
+     },
+     {
+      "nome": "HotNews.ro (Romania)",
+      "titolo": "Alexandr Stoianoglo, învinsul Maiei Sandu la prezidențiale, este victorios în alegerile din Găgăuzia",
+      "url": "https://hotnews.ro/alexandr-stoianoglo-este-bascan-in-gagauzia-2417737"
+     },
+     {
+      "nome": "TVR Moldova (emittente pubblica romena, su dati CEC)",
+      "titolo": "Stoianoglo și Gagauz, primele mesaje după turul doi al alegerilor pentru funcția de bașcan",
+      "url": "https://tvrmoldova.md/article/3d2e6588c20708cc/stoianoglo-si-gagauz-primele-mesaje-dupa-turul-doi-al-alegerilor-pentru-functia-de-bascan.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-11-30_europa"
+ },
+ {
   "id": "2026-11-29_mena",
   "area": "mena",
   "data": "2026-11-29",

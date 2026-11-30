@@ -1,6 +1,35 @@
 [
  {
   "data": "2026-11-30",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Hormuz: il CENTCOM distrugge un drone navale dei Pasdaran che stava per posare mine",
+    "sintesi": "Nella notte del 29 novembre il Comando centrale USA ha annunciato che un aereo statunitense ha distrutto con munizioni di precisione un'unità navale senza equipaggio lanciata dai Guardiani della rivoluzione per posare mine nello Stretto, prima che ne posasse alcuna; secondo il CENTCOM le rotte principali restano sgombre e oltre 4.000 mercantili sono transitati sotto scorta USA. È la prima azione operativa americana dopo la Pacific Archer disabilitata il 26 novembre; i media di Stato iraniani parlano invece di un peschereccio colpito vicino a Sirik. Le cifre sono del CENTCOM, non verificate in modo indipendente.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Jerusalem Post (Israele, centrodestra)",
+      "titolo": "US destroys Iranian unmanned vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
+      "url": "https://jpost.com/middle-east/iran-news/article-916548"
+     },
+     {
+      "nome": "Arab News (saudita, allineato)",
+      "titolo": "US says it destroyed Iranian sea drone attempting to lay mines in Strait of Hormuz",
+      "url": "https://arabnews.com/middle-east/us-says-it-destroyed-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-3014544"
+     },
+     {
+      "nome": "CBS News (live blog)",
+      "titolo": "Iran War Updates",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-11-30_nordamerica"
+ },
+ {
+  "data": "2026-11-30",
   "area": "mena",
   "voci": [
    {

@@ -69,6 +69,74 @@
  },
  {
   "data": "2026-11-30",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Kim Jong-un in visita di Stato in Cina dal 1° al 3 dicembre su invito di Xi",
+    "sintesi": "Il 30 novembre Xinhua e KCNA hanno annunciato una visita di Stato di Kim Jong-un in Cina su invito di Xi Jinping, con cerimonia di benvenuto e colloqui. Secondo quanto il servizio d'intelligence sudcoreano NIS ha riferito al Parlamento di Seul (non verificabile in modo indipendente), Kim parte in treno il 30, passa da Dandong all'alba del 1° dicembre e rientra il 3, con l'obiettivo di coordinare con Pechino i messaggi a Washington in vista del vertice USA-Cina al G20. La visita segue il mancato incontro Trump-Kim e la dichiarazione del 25 novembre sullo status nucleare «irreversibile» del Paese.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Kyunghyang Shinmun (Corea del Sud, centrosinistra)",
+      "titolo": "[속보] 국정원 “김정은 오늘 오후 열차로 평양 출발, 새벽 단둥 경유”",
+      "url": "https://www.khan.co.kr/article/202611301319001/"
+     },
+     {
+      "nome": "Financial News (Corea del Sud, su dispaccio Yonhap)",
+      "titolo": "국정원 \"김정은 오늘 중국행…단둥 경유해 정상외교후 내달3일 복귀\"",
+      "url": "https://www.fnnews.com/news/202611301223580611"
+     },
+     {
+      "nome": "NPR (via WLRN)",
+      "titolo": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+      "url": "https://www.wlrn.org/npr-breaking-news/2026-11-30/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit"
+     }
+    ]
+   },
+   {
+    "titolo": "India: il governo Modi ripresenta la riforma dei seggi, Lok Sabha a 850 e proporzioni tra Stati congelate fino al 2051",
+    "sintesi": "Il 30 novembre il ministro della Giustizia Arjun Ram Meghwal ha presentato alla Lok Sabha, tra le proteste dell'opposizione, il 132° emendamento costituzionale e il Delimitation (Second) Bill: il tetto della Camera sale da 550 a 850 seggi con un aumento uniforme del 50% per Stato, il congelamento della ripartizione basata sul censimento 2011 è prorogato al 2051 e vi è legata la riserva di un terzo dei seggi alle donne. Serve la maggioranza dei due terzi, mancata ad aprile per 54 voti; secondo The Wire defezioni nell'opposizione e l'uscita del DMK dal blocco INDIA hanno cambiato i numeri. La sessione speciale si chiude il 3 dicembre.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Wire (India, indipendente)",
+      "titolo": "New Delimitation-Linked Lok Sabha Expansion Bill Proposes 50% Increase in Seats, Freeze on Proportions till 2051",
+      "url": "https://m.thewire.in/article/politics/new-delimitation-linked-lok-sabha-expansion-bill-50-pc-increase-freeze-proportions"
+     },
+     {
+      "nome": "Asianet Newsable (India)",
+      "titolo": "Govt Introduces 132nd Constitution Amendment Bill in Lok Sabha Amid Row",
+      "url": "https://newsable.asianetnews.com/india/govt-introduces-132nd-constitution-amendment-bill-in-lok-sabha-amid-row-articleshow-70sx4um"
+     },
+     {
+      "nome": "PRS Legislative Research (scheda della versione di aprile)",
+      "titolo": "The Delimitation Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-delimitation-bill-2026"
+     }
+    ]
+   },
+   {
+    "titolo": "Bangladesh: scontri mortali tra Awami League e BNP dopo l'annuncio del ritorno di Hasina",
+    "sintesi": "Il 29 novembre il ministro dell'Interno Salahuddin Ahmed ha riferito di due morti negli scontri tra sostenitori della Awami League, messa al bando, e militanti del BNP al governo a Gopalganj e Shariatpur, durante un «lockdown» di due giorni proclamato dalla Awami League (fonte unica per il bilancio: Al Jazeera). Hasina, condannata a morte in contumacia, ha annunciato il rientro a dicembre e Dacca dice che la arresterà; il 25 novembre il ministero degli Esteri indiano ha definito il suo eventuale ritorno volontario una questione separata dalla richiesta di estradizione.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+      "url": "https://aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan"
+     },
+     {
+      "nome": "The Daily Star (Bangladesh)",
+      "titolo": "Hasina’s return plan, extradition separate issues",
+      "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/hasinas-return-plan-extradition-separate-issues-4333521"
+     }
+    ]
+   }
+  ],
+  "id": "2026-11-30_indopacifico"
+ },
+ {
+  "data": "2026-11-30",
   "area": "europa",
   "voci": [
    {

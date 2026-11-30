@@ -1,6 +1,167 @@
 [
  {
-  "id": "negoziato-ucraina",
+  "titolo": "Guerra Yemen-Arabia Saudita (Houthi)",
+  "area": "mena",
+  "attiva": true,
+  "aperta": "2026-11-30",
+  "cronologia": [
+   {
+    "data": "2026-11-30",
+    "testo": "Dal luglio 2026 la guerra in Yemen è ripresa e si è estesa al territorio saudita: gli Houthi hanno preso la costa del Mar Rosso e Bab el-Mandeb, sono a circa 60 km da Aden e colpiscono Riad, raffinerie e porti sauditi, mentre la coalizione a guida saudita bombarda Sanaa, Hodeida e Saada; l'OMS conta oltre 2.300 morti sul fronte yemenita da agosto e l'OCHA almeno 213.000 sfollati dopo l'offensiva di settembre. È una crisi distinta dalla guerra USA-Iran, pur collegata: coinvolge più Stati (Arabia Saudita, patto della Mecca con Pakistan e Turchia, sostegno iraniano agli Houthi, mediazione dell'Oman) e minaccia il Mar Rosso mentre Hormuz è bloccato.",
+    "fonti": [
+     {
+      "nome": "Sana'a Center (think tank yemenita), «Back to War»",
+      "url": "https://sanaacenter.org/the-yemen-review/jul-sept-2026/28584"
+     },
+     {
+      "nome": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/11/amid-setbacks-saudi-arabia-braces-yemen-war-stretch-2027-report"
+     },
+     {
+      "nome": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-11-29/saudi-coalition-says-war-could-end-tomorrow/107440420"
+     }
+    ]
+   }
+  ],
+  "id": "yemen-arabia-saudita"
+ },
+ {
+  "titolo": "Guerra nell'est della RD Congo",
+  "area": "africa",
+  "attiva": true,
+  "aperta": "2026-11-30",
+  "cronologia": [
+   {
+    "data": "2026-11-30",
+    "testo": "Il 12 ottobre 2026 l'AFC/M23, sostenuto dal Ruanda secondo gli esperti ONU, è confluito nel Fronte per la rifondazione della nazione (FRN) dell'ex presidente Joseph Kabila, che controlla gran parte di Nord e Sud Kivu e dal 6 novembre combatte nel Kalehe, a Walikale, Masisi e negli altipiani di Minembwe; i processi di Washington e Doha sono in stallo e a novembre l'ONU e il Regno Unito hanno esteso le sanzioni al FRN. In evidenza per i milioni di sfollati nell'est del Paese e per il coinvolgimento diretto di più Stati: Ruanda, Uganda (presente in Nord Kivu e Ituri e in attrito con Kinshasa), Stati Uniti e Qatar come mediatori.",
+    "fonti": [
+     {
+      "nome": "Critical Threats, Congo War Security Review (AEI, valutazione)",
+      "url": "https://www.criticalthreats.org/briefs/congo-war-security-review/november-11-2026"
+     },
+     {
+      "nome": "Actualite.cd (Kinshasa, indipendente)",
+      "url": "https://actualite.cd/index.php/2026/11/14/rdc-apres-lonu-le-royaume-uni-integre-son-tour-le-frn-de-joseph-kabila-dans-les"
+     },
+     {
+      "nome": "Nile Post (Kampala)",
+      "url": "https://nilepost.co.ug/news/391040/updf-to-withdraw-from-dr-congos-lubero-town"
+     }
+    ]
+   }
+  ],
+  "id": "rdc-est"
+ },
+ {
+  "titolo": "Haiti: bande armate e Gang Suppression Force",
+  "area": "latam",
+  "attiva": true,
+  "aperta": "2026-11-30",
+  "cronologia": [
+   {
+    "data": "2026-11-30",
+    "testo": "Secondo l'OIM (settembre 2026) gli sfollati interni ad Haiti sono circa 1,5 milioni, con la violenza estesa all'Artibonite e al Centro; il BINUH ha contato almeno 1.408 uccisi tra aprile e giugno e 1.167 tra luglio e settembre, più della metà dei quali nel terzo trimestre durante operazioni delle forze di sicurezza. La Gang Suppression Force multinazionale autorizzata dal Consiglio di sicurezza, con truppe salvadoregne, guatemalteche, giamaicane e di altri Paesi, resta sotto organico, e le elezioni sono state rinviate al 18 luglio 2027. In evidenza per vittime e sfollati e per il coinvolgimento diretto di più Stati in un modello di intervento nuovo rispetto al peacekeeping classico.",
+    "fonti": [
+     {
+      "nome": "RTP (servizio pubblico portoghese, da Lusa), dati OIM",
+      "url": "https://www.rtp.pt/noticias/mundo/violencia-no-haiti-ja-deslocou-cerca-de-15-milhoes-de-pessoas_n1767791"
+     },
+     {
+      "nome": "BINUH (Ufficio integrato ONU ad Haiti), rapporto 2° trimestre 2026",
+      "url": "https://binuh.unmissions.org/en/node/136551"
+     },
+     {
+      "nome": "Caribbean National Weekly (rapporto BINUH 3° trimestre)",
+      "url": "https://www.caribbeannationalweekly.com/posts/more-than-1100-killed-in-haiti-in-three-months-un-reports"
+     },
+     {
+      "nome": "EFE (via Diario El Mundo, El Salvador)",
+      "url": "https://diario.elmundo.sv/el-mundo/haiti-aplaza-de-nuevo-las-elecciones-presidenciales-y-legislativas-al-18-de-julio-de-2027"
+     }
+    ]
+   }
+  ],
+  "id": "haiti"
+ },
+ {
+  "titolo": "Guerra in Sudan",
+  "area": "africa",
+  "attiva": true,
+  "aperta": "2026-11-30",
+  "cronologia": [
+   {
+    "data": "2026-11-30",
+    "testo": "Dall'aprile 2023 l'esercito (SAF) e le Forze di supporto rapido (RSF) si combattono su più fronti: a novembre l'esercito avanza nel Kordofan verso il Darfur, controllato dalle RSF dopo la caduta di El Fasher nell'ottobre 2025, mentre RSF e alleanza Tasees hanno aperto un fronte nel Nilo Azzurro verso Ed Damazin. I morti sono almeno 60.000 secondo una stima prudente dell'AP, gli sfollati interni circa 8,6 milioni secondo l'OIM e oltre 4,6 milioni le persone fuggite all'estero, con rischio di carestia. In evidenza per la scala delle vittime e dello sfollamento e per il coinvolgimento di Stati esterni: Emirati accusati da esperti ONU di armare le RSF (lo negano), Egitto e Arabia Saudita a sostegno dell'esercito.",
+    "fonti": [
+     {
+      "nome": "AP (via ABC News)",
+      "url": "https://abcnews.com/International/wireStory/tide-shifts-sudans-war-commanders-defect-notorious-militia-138525555"
+     },
+     {
+      "nome": "Reuters (ripubblicato da bdnews24), dati ONU e OIM",
+      "url": "https://bdnews24.com/world/7wj0vn9vic"
+     },
+     {
+      "nome": "Radio Dabanga (Sudan, indipendente)",
+      "url": "https://www.dabangasudan.org/en/all-news/article/intl-partners-warn-of-rising-famine-risk-in-sudan"
+     },
+     {
+      "nome": "Critical Threats/Africa File (AEI, valutazione)",
+      "url": "https://www.criticalthreats.org/analysis/fgs-sfc-al-shabaab-somalia-sudan-saf-rsf"
+     }
+    ]
+   }
+  ],
+  "id": "guerra-sudan"
+ },
+ {
+  "titolo": "Guerra civile in Myanmar",
+  "area": "indopacifico",
+  "attiva": true,
+  "aperta": "2026-11-30",
+  "cronologia": [
+   {
+    "data": "2026-11-30",
+    "testo": "Al 19 ottobre 2026 l'UNHCR conta in Myanmar 4.058.100 sfollati interni, 3,82 milioni dei quali dopo il colpo di Stato del febbraio 2021, con Sagaing, Magway e il Rakhine centrale come aree più colpite; il piano di risposta umanitaria ONU 2026 stima 16,2 milioni di persone bisognose di aiuto. Il 25 novembre la Corte internazionale di giustizia ha condannato il Myanmar per genocidio dei rohingya e il regime di Min Aung Hlaing ha detto che non rispetterà le misure ordinate. In evidenza per la scala dello sfollamento e per gli effetti sull'ordine internazionale: tenuta dell'autorità della CIG, rifugiati in Bangladesh e Thailandia, ruolo della Cina e dell'ASEAN.",
+    "fonti": [
+     {
+      "nome": "UNHCR, Myanmar displacement overview (19 ottobre 2026)",
+      "url": "https://www.ecoi.net/en/file/local/2146470/261019%20Myanmar%20displacement%20overview%20one%20page.pdf"
+     },
+     {
+      "nome": "OCHA, Myanmar Humanitarian Needs and Response Plan 2026 (ReliefWeb)",
+      "url": "https://reliefweb.int/report/myanmar/myanmar-humanitarian-needs-and-response-plan-2026-enmy"
+     }
+    ]
+   }
+  ],
+  "id": "guerra-myanmar"
+ },
+ {
+  "titolo": "Gaza: tregua, occupazione e crisi umanitaria",
+  "area": "mena",
+  "attiva": true,
+  "aperta": "2026-11-30",
+  "cronologia": [
+   {
+    "data": "2026-11-30",
+    "testo": "Dalla tregua dell'ottobre 2025 a Gaza sono stati uccisi 1.679 palestinesi e feriti oltre 6.100 secondo il ministero della Salute ripreso dall'OCHA; circa 1,36 milioni di persone vivono in tende e ripari di fortuna e gli aiuti coprono circa metà del fabbisogno calorico minimo. Israele controlla oltre il 60% della Striscia e lega ritiro e ricostruzione al disarmo di Hamas, affidato alla Forza internazionale di stabilizzazione a guida USA, autorizzata in forma pilota dal gabinetto israeliano il 29 novembre. In evidenza per la scala della crisi umanitaria e perché è il banco di prova del piano Trump e del Board of Peace, un'amministrazione internazionale fuori dal quadro ONU tradizionale; la tregua resta precaria.",
+    "fonti": [
+     {
+      "nome": "OCHA oPt, Humanitarian Situation Report 26 November 2026",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026"
+     },
+     {
+      "nome": "Arab News (saudita, allineato)",
+      "url": "https://www.arabnews.com/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3014525"
+     }
+    ]
+   }
+  ],
+  "id": "gaza"
+ },
+ {
   "aperta": "2026-11-10",
   "area": "europa",
   "attiva": true,
@@ -170,12 +331,30 @@
      }
     ],
     "testo": "Nella notte tra il 27 e il 28 novembre, tre giorni dopo il monito di Trump all'Ucraina a non allargare la guerra, Kyiv lancia secondo Mosca 460 droni sulla regione della capitale e 1.246 su 14 regioni russe e sulla Crimea occupata; il 28 Zelensky annuncia il rientro di nove bambini dai territori occupati e dalla Russia con la mediazione di Melania Trump, unico canale negoziale che produce risultati concreti. A Budapest il governo Magyar revoca il divieto d'ingresso per il comandante dei droni ucraini Brovdi (fonte unica: Magyar Hang)."
+   },
+   {
+    "data": "2026-11-30",
+    "testo": "Il 29 novembre Zelensky, in un'intervista ad Al Jazeera, si dice pronto a un cessate il fuoco sull'attuale linea del fronte come avvio del negoziato; Trump lo definisce un «progresso». Il 30 Peskov si dice fiducioso in un nuovo round trilaterale Russia-USA-Ucraina entro fine anno, senza date e senza risposta nel merito sulla tregua. Lo stesso giorno l'Estonia chiude i valichi stradali con la Russia per almeno sei mesi.",
+    "fonti": [
+     {
+      "nome": "RFE/RL (finanziata dal governo USA)",
+      "url": "https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html"
+     },
+     {
+      "nome": "Vedomosti (da RIA Novosti, statale)",
+      "url": "https://www.vedomosti.ru/politics/news/2026/11/30/1416408-peskov-novii-raund-peregovorov"
+     },
+     {
+      "nome": "Euronews",
+      "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-"
+     }
+    ]
    }
   ],
-  "titolo": "Negoziato sulla guerra in Ucraina"
+  "titolo": "Negoziato sulla guerra in Ucraina",
+  "id": "negoziato-ucraina"
  },
  {
-  "id": "iran-hormuz",
   "aperta": "2026-11-04",
   "area": "mena",
   "attiva": true,
@@ -339,8 +518,31 @@
      }
     ],
     "testo": "28 novembre: Mohammad Mokhber, consigliere della Guida suprema, avverte l'Iraq di non farsi «strumento di Trump» dopo notizie (non verificate) sulla chiusura di valichi iracheni nel quadro degli sforzi USA per estendere il blocco alle frontiere terrestri iraniane; sul fronte yemenita la coalizione saudita colpisce Sanaa, Hodeida e Saada (27 novembre) e Riad dichiara di aver intercettato un missile da crociera houthi diretto sulla capitale."
+   },
+   {
+    "data": "2026-11-30",
+    "testo": "29 novembre: il CENTCOM distrugge un drone navale dei Pasdaran che stava per posare mine nello Stretto e afferma che le rotte principali restano sgombre; i Pasdaran rivendicano altre due petroliere sulle mine e il capo dell'esercito Hatami dice che le restrizioni resteranno finché Washington non accetterà le condizioni di Teheran. Lo stesso giorno la ministeriale OPEC+ rinvia le quote 2027; Novak stima in circa 4 milioni di barili al giorno il greggio del Golfo ancora bloccato.",
+    "fonti": [
+     {
+      "nome": "The Jerusalem Post",
+      "url": "https://jpost.com/middle-east/iran-news/article-916548"
+     },
+     {
+      "nome": "Arab News (saudita, allineato)",
+      "url": "https://arabnews.com/middle-east/us-says-it-destroyed-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-3014544"
+     },
+     {
+      "nome": "Iran International (opposizione, finanziamenti contestati)",
+      "url": "https://www.iranintl.com/en/202611297176"
+     },
+     {
+      "nome": "TASS (agenzia di Stato russa)",
+      "url": "https://tass.com/economy/2226669"
+     }
+    ]
    }
   ],
-  "titolo": "Guerra USA-Iran e Stretto di Hormuz"
+  "titolo": "Guerra USA-Iran e Stretto di Hormuz",
+  "id": "iran-hormuz"
  }
 ]

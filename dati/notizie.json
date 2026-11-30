@@ -1,6 +1,74 @@
 [
  {
   "data": "2026-11-30",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Gaza: il gabinetto di sicurezza israeliano autorizza un primo dispiegamento «pilota» della Forza internazionale di stabilizzazione",
+    "sintesi": "La sera del 29 novembre il gabinetto di sicurezza israeliano ha approvato l'ingresso a Gaza di un primo contingente pilota della ISF, guidata dal generale statunitense Jasper Jeffers; per il governo il suo compito è il disarmo di Hamas, e la ricostruzione non partirà prima della smilitarizzazione della Striscia. Data d'inizio e Paesi contributori non sono stati resi noti (cinque secondo Arab News); Hamas dice di restare vincolato alla tregua e alla tabella concordata con il Board of Peace, mentre l'esercito israeliano controlla ancora oltre il 60% del territorio.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Arab News (saudita, allineato)",
+      "titolo": "Israel approves pilot deployment of Gaza stabilization force",
+      "url": "https://www.arabnews.com/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3014525"
+     },
+     {
+      "nome": "The Hill",
+      "titolo": "Israeli cabinet backs international force's initial Gaza deployment",
+      "url": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/amp/"
+     }
+    ]
+   },
+   {
+    "titolo": "Israele: Eisenkot respinge la rotazione con Netanyahu dopo due ore di colloquio e resta nel blocco d'opposizione",
+    "sintesi": "Il 29 novembre a Tel Aviv Gadi Eisenkot e Benjamin Netanyahu hanno discusso per circa due ore; la nota congiunta parla di colloquio concreto ma di differenze sostanziali, e secondo Channel 12, con conferma del portavoce di Eisenkot, il leader di Yashar ha detto che il Likud potrà aggiungersi solo a governo formato. Subito dopo Eisenkot ha visto Bennett, con cui l'accordo di coalizione non è ancora firmato; il mandato scade il 6 dicembre, prorogabile di 14 giorni. Fonte unica: Reuters, ripresa da ABC Australia e Daily Maverick.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "ABC News Australia (da Reuters)",
+      "titolo": "Israeli 'unity government' doubtful after Benjamin Netanyahu and Gadi Eisenkot meet",
+      "url": "https://www.abc.net.au/news/2026-11-30/netanyahu-eisenkot-meeting-israel/107440948"
+     },
+     {
+      "nome": "Daily Maverick (dispaccio Reuters)",
+      "titolo": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
+      "url": "https://www.dailymaverick.co.za/article/2026-11-30-israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu/"
+     }
+    ]
+   },
+   {
+    "titolo": "Yemen-Arabia Saudita: gli Houthi rivendicano un attacco al porto di Gedda e rendono pubblica la proposta di tregua passata dall'Oman",
+    "sintesi": "La sera del 29 novembre gli Houthi hanno rivendicato attacchi al porto di Gedda e a due impianti del gas nella Provincia orientale, senza conferma saudita, dopo che nella notte la difesa di Riad aveva intercettato missili balistici diretti verso la capitale e verso Al-Ahsa. Lo stesso giorno Mahdi al-Mashat ha reso noti i cinque punti di un'iniziativa trasmessa dall'Oman (cessate il fuoco totale, riapertura di porti e aeroporti, export di petrolio per gli stipendi, scambio di prigionieri); il portavoce della coalizione al-Maliki ha risposto che la guerra può finire se gli Houthi accettano la roadmap ONU e ha ribadito la «linea rossa» su Aden, distante circa 60 km dal fronte.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Middle East Eye",
+      "titolo": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port"
+     },
+     {
+      "nome": "Arab News (saudita, allineato)",
+      "titolo": "Saudi Arabia intercepts missiles as Houthis target Riyadh, energy sites",
+      "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-intercepts-missiles-as-houthis-target-riyadh-energy-sites-3014443"
+     },
+     {
+      "nome": "ABC News Australia",
+      "titolo": "Saudi Arabia says the Yemen war could end tomorrow if Houthis accept plan",
+      "url": "https://www.abc.net.au/news/2026-11-29/saudi-coalition-says-war-could-end-tomorrow/107440420"
+     },
+     {
+      "nome": "Al-Khabar al-Yemeni (in arabo, vicino alle autorità houthi di Sanaa)",
+      "titolo": "المشاط يكشف بنود مبادرة السلام المقدمة عبر سلطنة عمان وموقف السعودية منها",
+      "url": "https://alkhabaralyemeni.net/2026/11/29/365739/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-11-30_mena"
+ },
+ {
+  "data": "2026-11-30",
   "area": "europa",
   "voci": [
    {

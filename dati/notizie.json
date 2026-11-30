@@ -98,6 +98,74 @@
  },
  {
   "data": "2026-11-30",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Ecuador, amministrative: il correismo tiene Quito e Cuenca, ADN di Noboa prende la prefettura del Guayas e si gioca Guayaquil voto per voto",
+    "sintesi": "Al voto locale del 29 novembre (23 prefetture e 222 sindaci), i dati parziali del CNE danno la rielezione a Quito del correista Pabel Muñoz, con circa 18 punti sull'ex ministro di Noboa Harold Burbano, e la vittoria del correista Juan Cristóbal Lloret a Cuenca, mentre ADN, il partito del presidente, conquista la prefettura del Guayas e, secondo EFE, almeno Loja e Tungurahua. A Guayaquil la governativa Cynthia Viteri, già proclamatasi vincitrice, era avanti di circa mezzo punto su Fiorella Ycaza con l'80% delle schede scrutinate. Si è votato con Revolución Ciudadana sospesa, i cui candidati correvano in altre liste.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "EFE (ripreso da Diario Libre, Santo Domingo)",
+      "titolo": "Daniel Noboa y resultados de elecciones locales en Ecuador",
+      "url": "https://www.diariolibre.com/mundo/america-latina/2026/11/30/daniel-noboa-y-resultados-de-elecciones-locales-en-ecuador/3735422"
+     },
+     {
+      "nome": "El Universo (Guayaquil)",
+      "titolo": "Resultados del CNE para las elecciones de alcaldes: Así avanza el escrutinio en varios cantones del Ecuador",
+      "url": "https://www.eluniverso.com/politica/elecciones/resultados-del-cne-para-las-elecciones-de-alcalde-de-guayaquil-quito-cuenca-samborondon-riobamba-esmeraldas-milagro-salinas-y-manta-nota/"
+     },
+     {
+      "nome": "Vistazo (Guayaquil)",
+      "titolo": "EN VIVO: resultados elecciones seccionales Ecuador",
+      "url": "https://www.vistazo.com/politica/2026-11-29-en-vivo-resultados-elecciones-seccionales-ecuador-alcades-prefectos-cpccs-oficiales-conteo-votos-cne-IH11343128"
+     }
+    ]
+   },
+   {
+    "titolo": "Argentina: YPF, Eni e l'emiratina XRG alla firma della decisione d'investimento da 50,75 miliardi per esportare GNL da Vaca Muerta",
+    "sintesi": "Per il 30 novembre a Buenos Aires, alla presenza di Milei, è fissata la firma della decisione finale d'investimento di Argentina LNG tra YPF (36%), Eni (32%) e XRG (32%, braccio d'investimento di Adnoc): 50,75 miliardi di dollari fino al 2050, ammessi al regime di incentivi RIGI il 20 novembre, già approvati all'unanimità dal consiglio di YPF. Il progetto prevede due unità galleggianti di liquefazione nel golfo San Matías costruite dalla cinese Wison e un gasdotto di 524 km, con export dal 2030-31; il finanziamento non è chiuso. Al momento della pubblicazione la firma non risultava ancora confermata dalle fonti consultate.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "La Nación (Buenos Aires, liberal-conservatore)",
+      "titolo": "Argentina LNG: este lunes firma la mayor inversión privada de la historia argentina",
+      "url": "https://www.lanacion.com.ar/economia/argentina-lng-manana-firma-la-mayor-inversion-privada-de-la-historia-argentina-nid29112026/"
+     },
+     {
+      "nome": "El Día (La Plata)",
+      "titolo": "Firman una millonaria inversión para el proyecto Argentina LNG",
+      "url": "https://www.eldia.com/politica-y-economia/firman-una-millonaria-inversion-para-el-proyecto-argentina-lng-politica-y-economia_1796014134"
+     },
+     {
+      "nome": "Shale24 (portale argentino specializzato in energia)",
+      "titolo": "El directorio de YPF aprobó por unanimidad el FID de Argentina LNG y completó el traspaso de acciones a Eni y XRG",
+      "url": "https://www.shale24.com/oil-gas/el-directorio-ypf-aprobo-unanimidad-fid-argentina-lng-completo-traspaso-acciones-eni-xrg-n2069"
+     }
+    ]
+   },
+   {
+    "titolo": "Bolivia: sciopero nazionale a oltranza dei trasportatori contro il diesel a prezzo di mercato, il governo Paz non arretra",
+    "sintesi": "Dalla mezzanotte del 30 novembre le federazioni del trasporto urbano, interprovinciale e internazionale sono in sciopero a tempo indeterminato, con blocchi e marce, per chiedere l'abrogazione del decreto 5716 che aggancia il prezzo del diesel alla parità d'importazione. Il governo di Rodrigo Paz mantiene la misura e il ministro delle Opere pubbliche Mauricio Zamora ha convocato un tavolo per il pomeriggio, ma i dirigenti chiedono di essere chiamati dal presidente: è il primo grande banco di prova sociale della revisione dei prezzi dei carburanti.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Red Uno (Bolivia)",
+      "titolo": "Transporte ratifica paro indefinido desde las 00:00 del lunes",
+      "url": "https://www.reduno.com.bo/nacional/transporte-ratifica-paro-indefinido-desde-las-00-00-del-lunes-2026112913014"
+     },
+     {
+      "nome": "El País (Tarija)",
+      "titolo": "Chóferes esperan invitación formal de Paz al diálogo",
+      "url": "https://elpais.bo/nacional/20261128_choferes-esperan-invitacion-formal-de-paz-al-dialogo.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-11-30_latam"
+ },
+ {
+  "data": "2026-11-30",
   "area": "indopacifico",
   "voci": [
    {

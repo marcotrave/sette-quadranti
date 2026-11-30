@@ -352,6 +352,47 @@
   "id": "2026-11-30_europa"
  },
  {
+  "data": "2026-11-30",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Burundi, presidenziali 2027: la commissione elettorale esclude Agathon Rwasa, principale avversario di Ndayishimiye",
+    "sintesi": "Il 27 novembre la CENI ha ammesso 7 candidature su 10 per il voto del 3 maggio 2027, tra cui quella del presidente Évariste Ndayishimiye (CNDD-FDD), e ha respinto quella dell'ex capo ribelle Agathon Rwasa, secondo nel 2020, ritenendo falsa la sua dichiarazione da indipendente perché ancora membro del CNL in base a una sentenza della Corte suprema del 7 agosto. Il campo di Rwasa annuncia ricorso alla Corte costituzionale; la lista definitiva è attesa il 6 dicembre.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "SOS Médias Burundi (indipendente, in esilio, critica del governo)",
+      "titolo": "Burundi : la CENI barre la route de la présidentielle à Agathon Rwasa",
+      "url": "https://www.sosmediasburundi.org/2026/11/27/burundi-la-ceni-barre-la-route-de-la-presidentielle-a-agathon-rwasa/"
+     },
+     {
+      "nome": "Iwacu (Bujumbura, indipendente)",
+      "titolo": "Agathon Rwasa hors course : la CENI explique son rejet",
+      "url": "https://www.iwacu-burundi.org/agathon-rwasa-hors-course-la-ceni-explique-son-rejet/"
+     }
+    ]
+   },
+   {
+    "titolo": "RD Congo-Uganda: dopo la lite sui post di Muhoozi, l'esercito ugandese annuncia il ritiro da Lubero",
+    "sintesi": "Il 27 novembre il portavoce delle forze armate ugandesi, col. Chris Magezi, ha annunciato che entro due settimane le truppe lasceranno Lubero (Nord Kivu), dove operano dal gennaio 2025 contro l'ADF, passando la sicurezza della città all'esercito congolese; Kampala precisa che continuerà a inseguire l'ADF. L'annuncio segue la convocazione del diplomatico ugandese a Kinshasa per i post del capo di stato maggiore Muhoozi Kainerugaba su Walikale e Isiro; un titolo della stampa keniana attribuisce però a Muhoozi una smentita del ritiro, non verificata.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Nile Post (Kampala)",
+      "titolo": "UPDF to Withdraw From DR Congo's Lubero Town",
+      "url": "https://nilepost.co.ug/news/391040/updf-to-withdraw-from-dr-congos-lubero-town"
+     },
+     {
+      "nome": "Black Star News (New York, testata della diaspora africana, critica verso Museveni)",
+      "titolo": "Uganda Announces DRC Troop Withdrawal Amidst Diplomatic Dustup",
+      "url": "https://blackstarnews.com/uganda-announces-drc-troop-withdrawal-amidst-diplomatic-dustup/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-11-30_africa"
+ },
+ {
   "id": "2026-11-29_mena",
   "area": "mena",
   "data": "2026-11-29",

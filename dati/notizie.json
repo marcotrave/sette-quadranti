@@ -166,6 +166,35 @@
  },
  {
   "data": "2026-11-30",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "OPEC+, niente quote per il 2027: l'Iraq contesta la stima della sua capacità e la decisione slitta a giugno",
+    "sintesi": "Il 29 novembre la ministeriale online dell'OPEC+ si è chiusa senza fissare le quote per Paese del 2027: restano gli obiettivi attuali, almeno per il primo trimestre, e il primo audit indipendente sulla capacità massima sostenibile è stato preso solo come riferimento. L'Iraq contesta la stima di 4,9 milioni di barili al giorno e minaccia l'uscita, il Kazakistan giudica bassa la propria; le consultazioni con i periti vanno avanti fino a marzo e la decisione passa alla ministeriale del 6 giugno 2027. Dopo l'uscita degli Emirati a maggio è una seconda frattura nel cartello, mentre il vicepremier russo Novak stima in circa 4 milioni di barili al giorno il greggio del Golfo bloccato dalla crisi di Hormuz.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Reuters (ripubblicato da Business Recorder, Pakistan)",
+      "titolo": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
+      "url": "https://www.brecorder.com/news/40451258/opec-fails-to-make-progress-on-key-2027-decisions-as-rifts-emerge"
+     },
+     {
+      "nome": "The Nation (Thailandia)",
+      "titolo": "OPEC+ defers 2027 quotas as Iraq disputes 4.9m bpd estimate",
+      "url": "https://www.nationthailand.com/news/world/40074080"
+     },
+     {
+      "nome": "TASS (agenzia di Stato russa)",
+      "titolo": "OPEC+ Maximum Sustainable Production Capacity assessment to be over by April 2027",
+      "url": "https://tass.com/economy/2226669"
+     }
+    ]
+   }
+  ],
+  "id": "2026-11-30_globale"
+ },
+ {
+  "data": "2026-11-30",
   "area": "europa",
   "voci": [
    {

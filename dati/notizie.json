@@ -86,6 +86,62 @@
  },
  {
   "data": "2026-12-01",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Duterte si dichiara non colpevole all'apertura del processo alla CPI per crimini contro l'umanità",
+    "sintesi": "Il 30 novembre all'Aia si è aperto il processo all'ex presidente filippino Rodrigo Duterte, 81 anni, primo ex capo di Stato asiatico giudicato dalla Corte penale internazionale: si è dichiarato non colpevole di tre capi di crimini contro l'umanità (omicidio e tentato omicidio) per 76 uccisioni e due tentati omicidi tra il 2013 e il 2018, campione di una 'guerra alla droga' che secondo l'accusa avrebbe fatto fino a 30.000 morti (6.252 quelli riconosciuti dalla polizia). Nell'arringa d'apertura il procuratore Julian Nicholls ha descritto un sistema di squadroni della morte creati, finanziati e armati da Duterte a partire da Davao; la difesa nega una politica di Stato e contesta la soglia del crimine contro l'umanità. Il 1° dicembre la difesa ha un'ora per esporre la sua linea prima del primo testimone dell'accusa; oltre 500 vittime sono rappresentate e la sentenza non è attesa prima del 2028. Il 4 dicembre la figlia, vicepresidente Sara Duterte, deporrà nel suo processo di impeachment a Manila.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Philippine Star",
+      "titolo": "Day 1: Duterte smiles as prosecutors play his drug war remarks at ICC",
+      "url": "https://www.philstar.com/headlines/2026/12/01/2573866/smiling-duterte-hears-davao-killings-remark-replayed-start-icc-trial"
+     },
+     {
+      "nome": "Interaksyon (gruppo Philstar)",
+      "titolo": "Duterte led 'slaughter of civilians', prosecutors say at ICC trial opening",
+      "url": "https://interaksyon.philstar.com/politics-issues/2026/12/01/322764/duterte-led-slaughter-of-civilians-prosecutors-say-at-icc-trial-opening/"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+      "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
+     },
+     {
+      "nome": "Corte penale internazionale (fonte primaria)",
+      "titolo": "Duterte trial opens at International Criminal Court",
+      "url": "https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court"
+     }
+    ]
+   },
+   {
+    "titolo": "Kim Jong-un in treno verso Pechino: la KCNA conferma la partenza, con lui Choe Son-hui e Jo Yong-won",
+    "sintesi": "Sviluppo della visita di Stato annunciata il 30 novembre: la sera stessa Kim Jong-un è partito da Pyongyang con il suo treno privato, secondo la KCNA, accompagnato dalla moglie Ri Sol-ju, dal membro del Presidium del Politburo Jo Yong-won e dalla ministra degli Esteri Choe Son-hui; secondo la rete giapponese FNN, ripresa da Yonhap, il convoglio ha attraversato il ponte Sinuiju-Dandong verso la mezzanotte locale del 1° dicembre e un vertice con Xi è atteso in serata (circa 14 ore di viaggio fino a Pechino). Pechino ha annunciato cerimonia e banchetto di benvenuto e parla di una 'nuova fase storica' delle relazioni; l'annuncio anticipato da entrambe le parti è inusuale. All'ora di redazione l'arrivo a Pechino non era ancora confermato.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Korea Times (su dispaccio Yonhap)",
+      "titolo": "N. Korean leader leaves for China by private train: KCNA",
+      "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/n-korean-leader-leaves-for-china-by-private-train-kcna"
+     },
+     {
+      "nome": "The Korea Herald (su dispaccio Yonhap)",
+      "titolo": "N. Korean leader apparently crosses border into China for state visit: report",
+      "url": "https://www.koreaherald.com/article/10954937"
+     },
+     {
+      "nome": "Xinhua (agenzia statale cinese)",
+      "titolo": "DPRK top leader to pay state visit to China",
+      "url": "https://english.news.cn/20261130/614b0c6317144cc4a2b9b56deca14311/c.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-01_indopacifico"
+ },
+ {
+  "data": "2026-12-01",
   "area": "europa",
   "voci": [
    {

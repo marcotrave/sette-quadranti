@@ -149,6 +149,79 @@
  },
  {
   "data": "2026-12-01",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Argentina: firmata la decisione finale d'investimento di Argentina LNG, 51 miliardi di dollari tra YPF, Eni e XRG",
+    "sintesi": "Sviluppo della voce del 30 novembre: la firma è avvenuta il 30 novembre al Palacio Libertad di Buenos Aires, alla presenza di Milei, con Horacio Marín (YPF), Claudio Descalzi (Eni) e Mohamed Al Aryani (XRG, Adnoc); quote 36-32-32. Il progetto (circa 51 miliardi fino al 2050, 29 entro il 2031) prevede 1.416 pozzi a Vaca Muerta, gasdotto di 524 km e due unità galleggianti di liquefazione da 6 milioni di tonnellate annue ciascuna nel golfo San Matías, con avvio dei lavori a febbraio 2027 e prima unità operativa nel 2030. Circa il 70% della prima fase sarà finanziato con credito internazionale, di cui 6 miliardi già confermati da EXIM Bank: per Milei è la prova che il RIGI ha riportato la fiducia degli investitori.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "El Cronista (Buenos Aires)",
+      "titolo": "“Salimos a la cancha”: la firma del proyecto con el que Argentina quiere conquistar el mercado de GNL",
+      "url": "https://www.cronista.com/economia-politica/salimos-a-la-cancha-la-firma-del-proyecto-con-el-que-argentina-quiere-conquistar-el-mercado-de-gnl/"
+     },
+     {
+      "nome": "El Diario (Paraná, Entre Ríos)",
+      "titolo": "Luz verde final: la inversión energética más grande de la historia",
+      "url": "https://www.eldiario.com.ar/2026/11/30/luz-verde-final-la-inversion-energetica-mas-grande-de-la-historia/"
+     }
+    ]
+   },
+   {
+    "titolo": "Bolivia: primo giorno di sciopero dei trasportatori, esercito sulle strade e il governo Paz esclude il ritorno al sussidio sul diesel",
+    "sintesi": "Sviluppo della voce del 30 novembre: nel primo giorno di sciopero a oltranza La Paz è rimasta senza trasporto pubblico, l'ABC ha contato nove blocchi tra Oruro, Potosí e Santa Cruz e il governo ha schierato militari e polizia sull'autostrada La Paz-El Alto, nonostante lo stato di eccezione in vigore da giugno vieti i blocchi (EFE). Il ministro della Presidenza Fernando Aramayo ha escluso qualsiasi «retroceso» sul decreto 5716, mentre la Confederazione dei choferes ha deciso in un ampliado d'emergenza di proseguire lo sciopero il 1° dicembre, chiedendo il prezzo congelato a 17,95 bolivianos (il diesel è passato da 17,95 a 20,57 il 24 novembre, poi a 18,86 il 30). Per l'analista Miguel Ángel Amonzabel (Correo del Sur, settembre) il silenzio iniziale non era accettazione: la questione è chi assorbe il costo dell'aggiustamento.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "EFE (via SWI swissinfo.ch)",
+      "titolo": "Transportistas desafían el estado de excepción con huelga y bloqueos de vías en Bolivia",
+      "url": "https://www.swissinfo.ch/spa/transportistas-desaf%C3%ADan-el-estado-de-excepci%C3%B3n-con-huelga-y-bloqueos-de-v%C3%ADas-en-bolivia/92463443"
+     },
+     {
+      "nome": "Éxito Noticias (Bolivia)",
+      "titolo": "Choferes deciden mantener el paro indefinido y exigen participar con sus bases en el diálogo con el Gobierno",
+      "url": "https://exitonoticias.com.bo/choferes-deciden-mantener-el-paro-indefinido-y-exigen-participar-con-sus-bases-en-el-dialogo-con-el-gobierno/410941/"
+     },
+     {
+      "nome": "teleSUR (Caracas, emittente statale venezuelana)",
+      "titolo": "Gobierno de Bolivia descarta restablecer subsidio al diésel y defiende fluctuación de precios",
+      "url": "https://www.telesurtv.net/bolivia-descarta-restablecer-subsidio-diesel/"
+     }
+    ]
+   },
+   {
+    "titolo": "Haiti: forze congiunte prendono il bastione Maranata della gang di Ti Lapli; Bukele avvicenda 96 militari del contingente",
+    "sintesi": "Il 30 novembre il premier Alix Didier Fils-Aimé ha annunciato che polizia, forze armate haitiane, Gang Suppression Force e contingente salvadoregno hanno preso il complesso Maranata a sud di Port-au-Prince, usato dalla banda di Ti Lapli (Renel Destina, coalizione G-Pep, circa 300 membri) come luogo di detenzione dei sequestrati, dove la polizia non entrava dal 2017; nessun bilancio ufficiale, Ti Lapli non localizzato. Lo stesso giorno Bukele ha reso noto il rientro di 96 dei circa 2.500 militari salvadoregni che hanno scelto di lasciare la missione «volontaria», subito sostituiti da altri volontari: l'organico resta invariato, i quattro militari scomparsi il 18 ottobre non sono stati ritrovati e la missione è autorizzata dal Parlamento salvadoregno per 12 mesi dal 2 ottobre.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Diario Libre (Santo Domingo)",
+      "titolo": "Haití anuncia la toma de un bastión de la banda de Ti Lapli en una ofensiva conjunta",
+      "url": "https://www.diariolibre.com/mundo/haiti/2026/11/30/haiti-anuncia-la-toma-de-un-bastion-de-la-banda-de-ti-lapli/3735765"
+     },
+     {
+      "nome": "Infobae",
+      "titolo": "Las fuerzas de seguridad haitianas toman la manzana de Maranata en una ofensiva contra la banda de Ti Lapli",
+      "url": "https://www.infobae.com/el-salvador/2026/11/30/las-fuerzas-de-seguridad-haitianas-toman-la-manzana-de-maranata-en-una-ofensiva-contra-la-banda-de-ti-lapli/"
+     },
+     {
+      "nome": "AP (via Local10 en español)",
+      "titolo": "El Salvador releva a 96 militares de misión para rescatar a cuatro técnicos desaparecidos en Haití",
+      "url": "https://www.local10.com/espanol/2026/11/30/el-salvador-releva-a-96-militares-de-mision-para-rescatar-a-cuatro-tecnicos-desaparecidos-en-haiti/"
+     },
+     {
+      "nome": "Diario Libre (Santo Domingo)",
+      "titolo": "Bukele informa sobre regreso de militares salvadoreños en Haití",
+      "url": "https://www.diariolibre.com/mundo/haiti/2026/11/30/bukele-informa-sobre-regreso-de-militares-salvadorenos-en-haiti/3736143"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-01_latam"
+ },
+ {
+  "data": "2026-12-01",
   "area": "indopacifico",
   "voci": [
    {

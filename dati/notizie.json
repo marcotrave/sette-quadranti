@@ -1,5 +1,90 @@
 [
  {
+  "data": "2026-12-01",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Trump frena Netanyahu: nessun attacco israeliano all'Iran prima che si formi il nuovo governo",
+    "sintesi": "Il 30 novembre Trump ha detto ad Axios che Israele deve attendere un governo stabile, con un mandato chiaro, prima di colpire di nuovo l'Iran, ha negato di aver dato il via libera a Netanyahu e ha espresso dubbi sull'imminenza della minaccia chimica evocata dal premier uscente. Secondo fonti israeliane citate da Israel Hayom, nel colloquio del 29 Netanyahu avrebbe condizionato la cessione della premiership a un attacco all'Iran («finire il lavoro»); il suo ufficio smentisce. La sera un funzionario USA, citato da Channel 12, ha avvertito che un attacco unilaterale «chiuderebbe» il rapporto Netanyahu-Trump. Yashar di Eisenkot ha appoggiato la linea di Trump. Washington toglie così al governo uscente la carta della guerra nella partita sulla formazione del governo.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Axios",
+      "titolo": "Trump to Axios: Israel shouldn't attack Iran before new government is formed",
+      "url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government"
+     },
+     {
+      "nome": "Israel Hayom (vicino a Netanyahu)",
+      "titolo": "Iran strike must wait until it is clear 'who the government is,' Trump says",
+      "url": "https://www.israelhayom.com/2026/11/30/trump-israel-hold-off-iran-strike-netanyahu-eisenkot-government/"
+     },
+     {
+      "nome": "Middle East Eye",
+      "titolo": "Trump: Israel shouldn't attack Iran before new government is formed",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-israel-shouldnt-attack-iran-new-government-formed"
+     },
+     {
+      "nome": "Times of Israel (live blog)",
+      "titolo": "Liveblog, November 30, 2026 (voci: Trump says he doesn't back an Israeli strike on Iran until a new government is in place; Netanyahu reportedly tried to convince Eisenkot to agree to an immediate Iran strike, PMO issues denial)",
+      "url": "https://timesofisrael.com/liveblog-november-30-2026"
+     }
+    ]
+   },
+   {
+    "titolo": "Knesset: passa in prima lettura l'abrogazione della riforma della Commissione per la selezione dei giudici",
+    "sintesi": "Il 30 novembre la nuova maggioranza della Knesset, guidata dal blocco di Eisenkot, ha approvato in prima lettura (60 voti contro 43) la legge che ripristina la composizione della Commissione per la selezione dei giudici in vigore prima della riforma del marzo 2025, che aveva aumentato il peso dei politici sulle nomine. In mattinata la commissione speciale aveva licenziato il testo per 9 voti a 8. Lo stesso giorno la commissione ha approvato per 8 a 0, con boicottaggio dei deputati della coalizione uscente, anche l'abrogazione della legge che riduce i poteri del procuratore generale (in vigore dal gennaio 2027); nella notte il testo è avanzato in aula. Servono ancora seconda e terza lettura; il governo Eisenkot non è ancora insediato. Le letture preliminari risalivano al 18 novembre. Fonte unica per i voti del 30: Times of Israel.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Times of Israel (live blog)",
+      "titolo": "Knesset approves in 1st reading repeal of politicization of Judicial Selection Committee",
+      "url": "https://timesofisrael.com/liveblog-november-30-2026"
+     },
+     {
+      "nome": "Ynet",
+      "titolo": "Eisenkot bloc begins push to reverse Netanyahu's laws with judicial overhaul repeal (18 novembre, contesto)",
+      "url": "https://www.ynetnews.com/article/hjmw6xirgx"
+     },
+     {
+      "nome": "Al-Monitor",
+      "titolo": "New speaker of Israel's parliament moves to unravel Netanyahu legacy (18 novembre, contesto)",
+      "url": "https://www.al-monitor.com/originals/2026/11/new-speaker-israel-parliament-moves-unravel-netanyahu-legacy"
+     }
+    ]
+   },
+   {
+    "titolo": "Yemen-Arabia Saudita: la coalizione colpisce il quartier generale houthi a Saada, drone houthi su un impianto del gas a Khamis Mushait",
+    "sintesi": "Il 29 novembre la coalizione a guida saudita ha colpito 16 obiettivi a Sanaa, Saada e Amran, tra cui il quartier generale della leadership houthi nel governatorato di Saada e, per la quarta volta da ottobre, il porto petrolifero di Ras Isa. Il 30 il portavoce Turki al-Maliki ha riferito di un attacco con drone a un impianto del gas a Khamis Mushait, nel sud-ovest del regno, con un incendio limitato senza vittime né effetti sulla capacità operativa. Lo stesso giorno il PAM ha segnalato oltre 370.000 sfollati in Yemen dall'inizio dell'escalation, concentrati nelle province di Taiz, Lahij e Aden. Colpire il quartier generale politico houthi segna un salto di livello dopo la proposta di tregua passata dall'Oman e resa pubblica dagli Houthi il 29.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Gulf News (Dubai, filogovernativo)",
+      "titolo": "Houthi drone targets Saudi gas plant as coalition strikes Yemen",
+      "url": "https://gulfnews.com/world/gulf/saudi/houthi-drone-targets-saudi-gas-plant-as-coalition-strikes-yemen-1.500766857"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
+     }
+    ]
+   },
+   {
+    "titolo": "Iran: il rial supera i 3 milioni per dollaro, Hemmati assicura riserve per beni essenziali",
+    "sintesi": "Il 29 novembre il rial ha toccato sul mercato libero di Teheran il minimo storico di circa 3,05 milioni per dollaro (tasso ufficiale per i trasferimenti intorno a 1,97 milioni), mentre il segretario al Tesoro USA Bessent ribadiva che blocco navale e sanzioni servono a isolare l'Iran dall'economia globale. Il governatore della Banca centrale Abdolnaser Hemmati ha replicato che le riserve valutarie bastano a coprire beni essenziali e medicinali nei prossimi mesi e ha attribuito il crollo a fattori psicologici. L'inflazione annua resta all'88,7% (ottobre, Centro statistico iraniano), quella alimentare al 113%; il salario minimo vale circa 55 dollari al mese. È l'effetto strutturale del blocco, che pesa sul margine negoziale di Teheran. Fonte unica letta: Jerusalem Post, che riprende Reuters, Iran International e dati ufficiali iraniani.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Jerusalem Post",
+      "titolo": "Iranians struggle for necessities as rial plummets to historic low of three million to US dollar",
+      "url": "https://jpost.com/middle-east/iran-news/article-916465"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-01_mena"
+ },
+ {
   "data": "2026-11-30",
   "area": "nordamerica",
   "voci": [

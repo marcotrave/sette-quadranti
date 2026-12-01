@@ -1,6 +1,69 @@
 [
  {
   "data": "2026-12-01",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Un giudice federale sospende l'esecuzione di Nidal Hasan: si ferma la prima fucilazione militare dal 1961",
+    "sintesi": "Il 30 novembre il giudice distrettuale federale Anthony Mattivi (Kansas) ha sospeso l'esecuzione per fucilazione del maggiore Nidal Hasan, autore della strage di Fort Hood del 2009 (13 morti), fissata per il 3 dicembre dopo l'approvazione di Trump: Hasan ha tempo fino al 1° giugno 2027 per presentare un ricorso di habeas corpus e la sospensione resta in vigore fino alla sentenza definitiva. Per il giudice, senza sospensione l'Esercito lo avrebbe giustiziato prima che un tribunale potesse esaminarne le istanze; il Dipartimento di Giustizia si era opposto. Il ricorso sostiene anche che Trump e Hegseth abbiano interferito nella giustizia militare; sarebbe la prima esecuzione militare USA dal 1961, e la tenuta del controllo giudiziario civile sulla giustizia militare diventa il nodo.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Military.com",
+      "titolo": "Army's First Execution Since 1961 on Hold: Judge Stays Fort Hood Shooter Nidal Hasan's Firing Squad Until June 2027",
+      "url": "https://www.military.com/judge-halts-firing-squad-execution-of-fort-hood-shooter-nidal-hasan-3-days-before-it-was-set-to-happen"
+     },
+     {
+      "nome": "NBC News",
+      "titolo": "Federal judge puts firing squad execution on hold for Fort Hood mass shooter",
+      "url": "https://www.nbcnews.com/news/us-news/fort-hood-gunman-goes-court-last-minute-bid-stop-us-militarys-first-ex-rcna611953"
+     },
+     {
+      "nome": "ABC News (USA)",
+      "titolo": "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
+      "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586"
+     }
+    ]
+   },
+   {
+    "titolo": "Stanziamenti: la Casa Bianca chiede una proroga fino al 31 marzo con fondi per difesa e Golden Dome, democratici divisi sull'Iran",
+    "sintesi": "Al rientro del Congresso (30 novembre), a undici giorni dalla scadenza dell'11 dicembre, la Casa Bianca ha inviato l'elenco delle eccezioni ('anomalies') da inserire in una legge ponte che potrebbe durare fino al 31 marzo: più fondi per la difesa, lo scudo missilistico Golden Dome, il programma Artemis e gli incendi boschivi. Sul fronte democratico, Van Hollen, Duckworth, Bennet e Sanders vogliono vincolare i fondi vietandone l'uso per la guerra all'Iran, mentre Rosa DeLauro, che la leadership della Camera segue, preferisce una proroga breve fino a febbraio e non vuole usare la chiusura del governo come leva; Schumer non si è schierato. Il 1° dicembre i senatori democratici votano sulla leadership: Schumer, favorito, è sfidato da Van Hollen, e l'esito peserà sulla linea verso la guerra.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "CBS News",
+      "titolo": "Congress returns with short timeline to avoid government shutdown",
+      "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/"
+     },
+     {
+      "nome": "Newsweek",
+      "titolo": "December Deadline To Avoid US Government Shutdown Looms",
+      "url": "https://newsweek.com/us-government-shutdown-december-deadline-12778991"
+     }
+    ]
+   },
+   {
+    "titolo": "Sezione 301: l'USTR propone nuovi dazi su 14 economie, fino al 20% per la Cina e al 35% per il Vietnam",
+    "sintesi": "Sviluppo della voce del 25 novembre: lo stesso 25 novembre l'USTR ha concluso con esito positivo le indagini della Sezione 301 sulla sovraccapacità strutturale e ha proposto dazi su 14 economie: Cina fino al 20% (fino al 40% se i negoziati falliscono), Vietnam fino al 35%, India fino al 25%, UE al 15% comprensivo dei dazi esistenti (fino al 20% se i negoziati falliscono), Giappone, Svizzera, Corea e Taiwan fino al 15%. Nessuna determinazione per Messico e Norvegia. Commenti entro il 5 gennaio 2027, udienze dal 25 gennaio; nessuna data di entrata in vigore prima dell'avviso definitivo. Il 1° dicembre Seul ha riunito governo e industria per preparare le osservazioni.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Troutman Pepper Locke (studio legale)",
+      "titolo": "Section 301 Overcapacity Tariffs: USTR Puts Numbers on Proposed Duties for 14 Economies",
+      "url": "https://www.troutman.com/insights/section-301-overcapacity-tariffs-ustr-puts-numbers-on-proposed-duties-for-14-economies/"
+     },
+     {
+      "nome": "The Korea Times",
+      "titolo": "Gov't, industry to discuss US tariffs targeting excess capacity",
+      "url": "https://www.koreatimes.co.kr/foreignaffairs/20261201/govt-industry-to-discuss-us-tariffs-targeting-excess-capacity"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-01_nordamerica"
+ },
+ {
+  "data": "2026-12-01",
   "area": "mena",
   "voci": [
    {

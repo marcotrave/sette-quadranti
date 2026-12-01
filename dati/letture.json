@@ -1,5 +1,21 @@
 [
  {
+  "titolo": "IA militare: il rischio che l'industria scriva le regole agli Stati",
+  "fonte": {
+   "nome": "SIPRI – Commentary/Essay",
+   "prospettiva": "Stoccolma, istituto di ricerca indipendente su armamenti e disarmo, a finanziamento pubblico svedese",
+   "lingua": "inglese",
+   "autore": "Alexander Blanchard e Laura Bruun",
+   "qualifica": "ricercatori (Blanchard già senior researcher) del programma Governance of Artificial Intelligence del SIPRI",
+   "data": "2026-11-26",
+   "url": "https://www.sipri.org/commentary/essay/2026/industry-engagement-military-ai-policy-and-risk-regulatory-capture"
+  },
+  "testo": "La governance dell'intelligenza artificiale militare procede su binari paralleli e ancora privi di esiti, dai dialoghi ONU di Ginevra al processo REAIM. Poiché lo sviluppo è in mano a imprese private, queste vengono invitate ai tavoli. Blanchard e Bruun sostengono che il loro apporto tecnico espone alla cattura regolatoria: l'autorità formale degli Stati non coincide con quella reale. Porte girevoli, lobbying, manifesti, capacità sviluppate senza domanda pubblica e termini d'uso aziendali possono fissare l'impostazione del problema prima del consenso intergovernativo, come nel 2020 con le regole MTCR sui droni. Pesano un ruolo industriale mal definito, principi solo generali e amministrazioni sottodimensionate. Gli autori chiedono criteri di partecipazione e capacità statali proprie; banchi di prova saranno il vertice REAIM di Nairobi ad aprile e le regole d'accesso ai dialoghi ginevrini.",
+  "data": "2026-12-01",
+  "area": "globale",
+  "id": "2026-12-01_globale"
+ },
+ {
   "titolo": "Garanzie a Kiev: l'offerta di Kushner smentita dalla condotta di Washington",
   "fonte": {
    "nome": "Just Security",

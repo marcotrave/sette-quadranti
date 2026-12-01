@@ -85,6 +85,89 @@
   "id": "2026-12-01_mena"
  },
  {
+  "data": "2026-12-01",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Lavrov chiude alla tregua: nessun cessate il fuoco durante i negoziati «in nessun formato», un giorno dopo l'offerta di Zelensky",
+    "sintesi": "In un articolo per Vedomosti pubblicato il 30 novembre e rilanciato dal ministero degli Esteri russo, Sergej Lavrov ha escluso una sospensione dei combattimenti durante i negoziati in qualunque formato: una tregua senza aver risolto le altre questioni darebbe a Kyiv il tempo di ricostituire gli arsenali; le condizioni restano quelle del discorso di Putin del giugno 2024. Lavrov si dice pronto a ricevere a Mosca rappresentanti europei, ma solo dopo che l'Europa avrà chiarito i propri obiettivi. È la prima risposta di merito, negativa, all'offerta di Zelensky di fermarsi sulla linea del fronte, mentre il Cremlino (Peskov, 30 novembre) continua ad attendere un nuovo round trilaterale entro fine anno senza date.",
+    "natura": "voce-ufficiale",
+    "fonti": [
+     {
+      "nome": "Ministero degli Esteri della Federazione Russa (testo primario)",
+      "titolo": "Article by Foreign Minister of the Russian Federation Sergey Lavrov for the newspaper «Vedomosti», November 30, 2026",
+      "url": "https://mid.ru/en/foreign_policy/international_safety/2169389/"
+     },
+     {
+      "nome": "Censor.NET (ucraino)",
+      "titolo": "Lavrov has ruled out a ceasefire whilst negotiations with Ukraine are ongoing",
+      "url": "https://censor.net/en/news/4036198/russia-will-not-cease-hostilities-during-negotiations-on-ukraine-lavrov"
+     },
+     {
+      "nome": "Gordon (ucraino)",
+      "titolo": "Лавров ответил на предложение Зеленского о перемирии на время переговоров",
+      "url": "https://gordonua.com/section-war/news-lavrov-otvetyl-na-predlozhenye-zelenskoho-o-peremyryy-na-vremya-perehovorov-30-11-2026.html"
+     },
+     {
+      "nome": "Euromaidan Press (ucraino)",
+      "titolo": "Trump calls Kyiv's front-line ceasefire offer positive but says \"We'll see\" on a G20 invite for Zelenskyy",
+      "url": "https://euromaidanpress.com/2026/11/30/trump-calls-kyivs-front-line-ceasefire-offer-positive-but-says-well-see-on-a-g20-invite-for-zelenskyy/"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina: revocato lo status «critico» (e le esenzioni dalla leva) a Ukrainska Pravda, NV e altri 16 soggetti di media e cultura",
+    "sintesi": "Con due ordini datati 28 novembre e resi noti il 30, il ministero della Cultura ucraino ha tolto lo status di impresa critica, che consente di esentare dalla mobilitazione il personale, a Ukrainska Pravda, NV, Gwara Media, alle sedi ucraine di Sky News, Belsat e Newsmax e a società legate a gruppi musicali (Okean Elzy, Boombox); il ministero lo attribuisce alla revisione dei criteri ordinata dal governo e dice che sette soggetti, ripresentata la domanda, hanno già riottenuto lo status (tra cui la società di Okean Elzy). La decisione arriva pochi giorni dopo che la direttrice di Ukrainska Pravda, Sevgil Musaieva, aveva denunciato pressioni e sorveglianza sulla redazione per le inchieste sul capogruppo di Servitore del popolo David Arakhamia; nessuna fonte stabilisce un nesso tra i due fatti. Sviluppo del filone sulla libertà di stampa aperto dal decreto del 28 novembre sulle infrastrutture; il numero di soggetti varia tra 18 (LB.ua) e 19 (Meduza, NV).",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Meduza (russa indipendente)",
+      "titolo": "Ukraine strips investigative news outlet of draft protections days after its editor alleges political intimidation",
+      "url": "https://meduza.io/en/news/2026/11/30/ukraine-strips-investigative-news-outlet-of-draft-protections-days-after-its-editor-alleges-political-intimidation"
+     },
+     {
+      "nome": "LB.ua",
+      "titolo": "Culture Ministry Explains Revocation of Critical Status for Ukrainska Pravda NV and Music-Linked Firms",
+      "url": "https://en.lb.ua/news/2026/11/30/52186_culture_ministry_explains.html"
+     },
+     {
+      "nome": "NV / The New Voice of Ukraine (parte interessata)",
+      "titolo": "Culture Ministry revokes critical status for 19 firms, including NV",
+      "url": "https://english.nv.ua/nation/culture-ministry-revokes-critical-status-for-19-firms-including-nv-50663814.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Svizzera, referendum del 29 novembre: sì al 54,3% all'allentamento delle regole sull'export di armi verso 36 Paesi partner",
+    "sintesi": "Il 29 novembre gli elettori svizzeri hanno approvato con il 54,3% (Meduza, da Bloomberg; «poco meno del 55%» per Al Jazeera) la modifica della legge sul materiale bellico: gli acquirenti dei 36 Paesi partner elencati dalla SECO (UE in larga parte, Regno Unito, Stati Uniti, Norvegia, Giappone, Australia e altri) non avranno più bisogno automaticamente dell'autorizzazione di Berna per riesportare armi svizzere, mentre le esportazioni restano soggette ad approvazione del governo. La riforma non è retroattiva e non tocca l'Ucraina, che non è nella lista: le forniture dirette restano vietate dalla neutralità, quelle indirette limitate, e resta il divieto totale verso la Russia. Un precedente nella lettura svizzera della neutralità, nato dai casi delle munizioni Gepard bloccate a Germania e Spagna.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Swiss voters approve proposals to ease weapons export curbs",
+      "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality"
+     },
+     {
+      "nome": "Meduza (russa indipendente)",
+      "titolo": "Swiss voters approve easing restrictions on arms exports to 36 Western countries; the change won't affect Ukraine",
+      "url": "https://meduza.io/en/news/2026/11/30/swiss-voters-approve-easing-restrictions-on-arms-exports-to-36-western-countries-the-change-won-t-affect-ukraine"
+     },
+     {
+      "nome": "SWI swissinfo.ch (servizio pubblico svizzero)",
+      "titolo": "November 29 votes: results from across Switzerland",
+      "url": "https://www.swissinfo.ch/eng/votes/november-29-2026-votes-the-results-from-across-switzerland/92368582"
+     },
+     {
+      "nome": "SECO, Segreteria di Stato dell'economia (testo primario)",
+      "titolo": "Abstimmung über die Änderung des Kriegsmaterialgesetzes",
+      "url": "https://www.seco.admin.ch/de/abstimmung-kmg"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-01_europa"
+ },
+ {
   "data": "2026-11-30",
   "area": "nordamerica",
   "voci": [

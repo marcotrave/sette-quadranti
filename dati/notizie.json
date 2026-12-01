@@ -205,6 +205,35 @@
  },
  {
   "data": "2026-12-01",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "Successione a Guterres, decimo sondaggio informale: Grynspan resta in testa, Nusseibeh riduce i veti, il Consiglio ancora bloccato",
+    "sintesi": "Il 30 novembre il Consiglio di sicurezza ha tenuto il decimo sondaggio informale (straw poll) per il prossimo Segretario generale, con schede colorate che distinguono i voti dei membri permanenti; i risultati, non ufficiali, sono trapelati tramite PassBlue. Rebeca Grynspan (Costa Rica) sale a 11 'encourage' contro 4 'discourage', ma due membri permanenti restano contrari; l'emiratina Lana Nusseibeh ottiene 8 a 5 e vede scendere da tre a uno i 'discourage' dei permanenti, mentre Rafael Grossi (Argentina) arretra a 7 a 8, con tre permanenti contrari. Ogni candidato ha ancora almeno un membro permanente contrario: dieci sondaggi eguagliano il record del 1996, l'ambasciatore USA Mike Waltz punta a chiudere entro dicembre e accenna a «piani di riserva», mentre il mandato di Guterres scade il 31 dicembre.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Security Council Report (centro di analisi indipendente sul Consiglio di sicurezza)",
+      "titolo": "Tenth Security Council Straw Poll on UN Secretary-General Candidates",
+      "url": "https://www.securitycouncilreport.org/whatsinblue/2026/11/tenth-security-council-straw-poll-on-un-secretary-general-candidates.php"
+     },
+     {
+      "nome": "Al-Monitor (Washington)",
+      "titolo": "Grynspan leads latest straw poll for UN chief as UAE's Nusseibeh makes gains",
+      "url": "https://www.al-monitor.com/originals/2026/11/grynspan-leads-latest-straw-poll-un-chief-uaes-nusseibeh-makes-gains"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo; gli Emirati esprimono una candidata)",
+      "titolo": "UAE's Nusseibeh makes gains in race to become next UN leader",
+      "url": "https://www.thenationalnews.com/news/2026/11/30/un-secretary-general-race-grynspan-stays-ahead-in-10th-straw-poll-and-nusseibeh-gains-veto-power-backing/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-01_globale"
+ },
+ {
+  "data": "2026-12-01",
   "area": "europa",
   "voci": [
    {

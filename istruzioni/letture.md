@@ -38,12 +38,15 @@ letture, id "AAAA-MM-GG_area" = {data (oggi), area, titolo, fonte:{nome, prospet
 
 ## Passi
 1. Avvio; poi python3 tools/contesto.py (ultime letture per area, editoriale e notizie di oggi).
-2. Un quadrante alla volta, senza sottoagenti, nell'ordine: africa, latam, mena, indopacifico, europa, globale,
+2. Per ogni quadrante guarda prima python3 tools/raccolta.py <area>: la raccolta notturna comprende anche i feed di
+   diversi istituti di analisi (OSW, ECFR, Arab Reform Initiative, Lowy, ISEAS Fulcrum, Nueva Sociedad, Amani Africa,
+   African Arguments, The Conversation…), ma solo delle ultime 36 ore: per le analisi fino a 10 giorni serve la ricerca.
+3. Un quadrante alla volta, senza sottoagenti, nell'ordine: africa, latam, mena, indopacifico, europa, globale,
    nordamerica. Cerca (entro il budget, almeno una ricerca nella lingua della regione), apri il testo scelto con
    WebFetch e leggilo davvero, verifica autore, data e accesso libero, scrivi, salva, bash tools/pubblica.sh
    "Lettura AAAA-MM-GG: area"; passa al successivo solo dopo PUBBLICATO.
-3. Se per un quadrante non trovi un'analisi che soddisfi i requisiti, non forzare: saltalo e annotalo.
-4. Nota di stato (SEMPRE): notaLetture = una riga con le letture per quadrante e la fonte, i quadranti saltati e
+4. Se per un quadrante non trovi un'analisi che soddisfi i requisiti, non forzare: saltalo e annotalo.
+5. Nota di stato (SEMPRE): notaLetture = una riga con le letture per quadrante e la fonte, i quadranti saltati e
    perché, le fonti nuove, gli errori di apertura persistenti; ultimoAggiornamento. Pubblica.
 
 Meglio cinque letture solide che sette deboli. La nota di stato non si salta mai.

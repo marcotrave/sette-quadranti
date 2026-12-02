@@ -9,8 +9,17 @@ Calcola la data di oggi (Europe/Rome) e l'area dell'editoriale di oggi (rotazion
 - PARTE B: le aree rimaste tra indopacifico, europa, globale, nordamerica (nell'ordine, senza l'area dell'editoriale se
   l'ha già fatta la parte A), poi crisi in evidenza, conservazione, verifica finale.
 Le aree più fragili (africa, latam, mena) vengono per prime, quando il budget è intatto.
-Budget: al massimo 35 ricerche web per area; la parte B tiene 30 ricerche per le crisi.
+Budget: al massimo 30 ricerche web per area (con la raccolta ne servono di solito molte meno); la parte B tiene 30 ricerche per le crisi.
 Se trovi già nel repository il documento di oggi di un'area che non è tua, non toccarlo.
+
+## Raccolta notturna dei feed (punto di partenza obbligatorio)
+Ogni notte, alle 3:20 e alle 3:50, GitHub raccoglie i titoli delle ultime 36 ore dai feed di circa 85 testate
+dell'elenco (raccolta/ultime36h.json). Per ogni area, PRIMA di qualsiasi ricerca:
+    python3 tools/raccolta.py <area>          (e una volta python3 tools/raccolta.py --trasversali)
+Scegli i candidati da lì e apri con WebFetch i loro link. Se un'apertura viene rifiutata, cerca il titolo con WebSearch
+e apri il link dei risultati. Le ricerche servono per le conferme, per le testate senza feed (python3 tools/raccolta.py
+--stato le elenca come ERRORE) e per ciò che la raccolta non copre. Se la raccolta ha più di 12 ore o manca, annotalo
+e procedi con la sola ricerca. Nella nota scrivi quanti link della raccolta hai aperto e quanti sono stati rifiutati.
 
 ## Quantità (decisione di Marco)
 Per ogni area 2-3 voci; al massimo 4 solo nei giorni davvero movimentati (lo script rifiuta la quinta). Se nulla soddisfa
@@ -62,8 +71,9 @@ Notizie con data < oggi-90 giorni: raggruppale per settimana ISO e area, scrivi 
 chiave, fino a 6 fonti), poi cancella quei documenti con --cancella. Editoriali, letture e crisi non si cancellano mai.
 
 ## Passi
-1. Avvio come da istruzioni della sessione; poi python3 tools/contesto.py e python3 tools/conta_fonti.py.
-2. Le tue aree, UNA ALLA VOLTA, senza sottoagenti: ricerca (entro il budget), scelta delle voci, salvataggio
+1. Avvio come da istruzioni della sessione; poi python3 tools/contesto.py, python3 tools/conta_fonti.py e
+   python3 tools/raccolta.py --stato (solo la prima riga e gli ERRORE).
+2. Le tue aree, UNA ALLA VOLTA, senza sottoagenti: raccolta dell'area, poi ricerca (entro il budget), scelta delle voci, salvataggio
    (notizie, id oggi_area), bash tools/pubblica.sh "Notizie AAAA-MM-GG: area"; passa alla successiva solo dopo PUBBLICATO.
 3. Solo parte B: crisi in evidenza, poi conservazione; pubblica dopo ciascuna.
 4. Nota di stato (SEMPRE):

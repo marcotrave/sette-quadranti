@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-02",
+  "area": "mena",
+  "titolo": "L'alleanza di Mecca si arma e stringe Beirut sul nodo Hezbollah",
+  "fonte": {
+   "nome": "Al-Modon (المدن)",
+   "prospettiva": "Beirut, quotidiano digitale libanese indipendente, critico verso Hezbollah e l'asse iraniano",
+   "lingua": "arabo",
+   "autore": "Munir al-Rabie (منير الربيع)",
+   "qualifica": "direttore di Al-Modon",
+   "data": "2026-11-28",
+   "url": "https://www.almodon.com/politics/2026/11/28/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%B3%D8%AA%D8%B1%D8%B3%D9%84-%D9%82%D9%88%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A8%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%A3%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA"
+  },
+  "testo": "La nuova riunione politico-militare dell'alleanza di Mecca tra Arabia Saudita, Pakistan e Turchia, dopo i colpi houthi contro infrastrutture petrolifere saudite, è per al-Rabie il segno che gli Stati della regione si preparano a una presenza militare statunitense ridotta costruendo un proprio quadro di sicurezza. Secondo fonti non nominate che l'autore riferisce, Ankara e Islamabad aumenteranno munizioni, tecnologia e droni per Riad e truppe turche potrebbero schierarsi nel regno; la Siria di al-Sharaa, ispiratrice del progetto, vi si avvicina senza aderire. Il dossier Hezbollah va letto dentro questo riallineamento, non come semplice contesa interna: gli inviati chiedono a Beirut di trattare il partito come gli Houthi, con cui «non c'è spazio per il dialogo». Il Libano cerca tempo fino alle feste. Da osservare: il governo Eisenkot, l'escalation saudi-houthi, la risoluzione francese su UNIFIL, i casi giudiziari di Dahr al-Baidar e Batrun.",
+  "id": "2026-12-02_mena"
+ },
+ {
+  "data": "2026-12-02",
   "area": "globale",
   "titolo": "Dopo New START, la dichiarazione di Shenzhen rinvia il disarmo a un dialogo sterile",
   "fonte": {

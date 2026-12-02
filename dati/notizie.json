@@ -161,6 +161,25 @@
  },
  {
   "data": "2026-12-02",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "Liberia alla presidenza del Consiglio di sicurezza: sicurezza marittima, narcotraffico e «Making Peace Last» nel mese dei rinnovi di MONUSCO, UNDOF e AUSSOM",
+    "sintesi": "Il 1° dicembre la Liberia, membro non permanente per il biennio 2026-2027, ha assunto la presidenza di turno del Consiglio di sicurezza. Il programma di lavoro provvisorio (aggiornato al 30 novembre) prevede il 3 dicembre un dibattito aperto di alto livello sulla sicurezza marittima e sulla protezione dei marittimi nei conflitti armati, tema che pesa dopo Hormuz e il Mar Rosso (Monrovia gestisce il primo registro navale al mondo per tonnellaggio), l'8 un briefing sul narcotraffico in Africa occidentale e il 16 un dibattito aperto su come consolidare la pace dopo il ritiro delle missioni; in calendario anche il briefing semestrale sulla non proliferazione e sul Comitato 1737 (Iran), i rinnovi di MONUSCO, UNDOF e AUSSOM e, il 31 dicembre, la scadenza del mandato UNIFIL, mentre la selezione del successore di Guterres resta bloccata. Fonte: il testo primario della missione liberiana; la copertura della stampa liberiana è stata trovata solo tramite aggregatore e non è citata.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Missione permanente della Liberia all'ONU (testo primario: programma di lavoro provvisorio di dicembre, al 30 novembre)",
+      "titolo": "December 2026 POW as of 30 November",
+      "url": "https://pmun.gov.lr/images/pmun/December_2026_POW_as_of_30_November.pdf"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-02_globale"
+ },
+ {
+  "data": "2026-12-02",
   "area": "europa",
   "voci": [
    {

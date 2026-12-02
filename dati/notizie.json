@@ -1,6 +1,74 @@
 [
  {
   "data": "2026-12-02",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Libano: il governo deferisce al Consiglio giudiziario il caso degli esplosivi di Hezbollah, proteste a Beirut",
+    "sintesi": "Il 1° dicembre il Consiglio dei ministri ha trasferito dal tribunale militare al Consiglio giudiziario, la corte speciale per i reati contro la sicurezza dello Stato, il caso di Dahr al-Baidar: 13 uomini legati a Hezbollah accusati del contrabbando di circa 780 kg di esplosivi verso Beirut, che il partito ha rivendicato come destinati alla lotta contro Israele. È la prima misura giudiziaria di questo tipo contro il gruppo; per l'inviata di Al Jazeera il Consiglio giudiziario potrebbe perseguire Hezbollah come organizzazione. I due ministri vicini a Hezbollah hanno lasciato la riunione e i sostenitori del partito hanno bloccato strade a Beirut, nella Dahiye e sulla via dell'aeroporto. L'esercito è stato schierato nelle strade. I deputati di Hezbollah minacciano la tenuta del governo Salam.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Lebanese soldier killed during pro-Hezbollah rally in Beirut",
+      "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council"
+     },
+     {
+      "nome": "Ynet News",
+      "titolo": "Beirut in turmoil: Hezbollah supporters riot as Lebanon escalates explosives smuggling case",
+      "url": "https://www.ynetnews.com/article/rj5yqy3jxl"
+     }
+    ]
+   },
+   {
+    "titolo": "Israele: Eisenkot chiude gli accordi con tutto il blocco del cambiamento, il governo dipende dai rabbini di UTJ",
+    "sintesi": "Il 1° dicembre Yashar di Gadi Eisenkot ha concluso gli accordi di coalizione con tutti i partiti del blocco del cambiamento (48 seggi). All'alleanza di Bennett vanno le Finanze e i Trasporti, a Yesh Atid di Lapid gli Esteri e un pacchetto diplomatico. La sera stessa, a Herzliya, i leader del blocco hanno deciso di non comunicare ancora a Herzog la formazione del governo: aspettano che i rabbini Lando e Hirsch dicano se United Torah Judaism voterà la fiducia. UTJ non vuole astenersi senza una legge preventiva sull'esenzione dalla leva, mentre Yashar ne teme la bocciatura da parte della Corte suprema. In alternativa Eisenkot può puntare su un governo di minoranza con l'appoggio esterno di Ra'am (scenari di Ynet: da 56 a 63 voti). Il 30 novembre Trump ha telefonato a Eisenkot (Iran, disarmo di Hamas, accordi di Abramo), un segnale di apertura al dopo-Netanyahu.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Ynet News",
+      "titolo": "Eisenkot secures coalition deals: 'We'll bring a government to Knesset for approval as soon as possible'",
+      "url": "https://www.ynetnews.com/article/by6tqshkxg"
+     },
+     {
+      "nome": "Ynet News",
+      "titolo": "Eisenkot's government plans on hold as Change Bloc awaits ultra-Orthodox rabbis' decision",
+      "url": "https://www.ynetnews.com/article/sjmjts2k7g"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Israel's Eisenkot closer to unseating Netanyahu after new coalition deal",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/israel-coalition-talks-live-eisenkot-bennett-unite-to-oust-netanyahu"
+     },
+     {
+      "nome": "Ynet News",
+      "titolo": "Eisenkot holds first talks with Trump: 'Looking forward to working with you'",
+      "url": "https://www.ynetnews.com/article/hyhxhj2jqe"
+     }
+    ]
+   },
+   {
+    "titolo": "Arabia Saudita e Qatar firmano un patto di difesa",
+    "sintesi": "Secondo Al Jazeera, in un annuncio del 2 dicembre Riad e Doha hanno firmato un patto di difesa; il ministro della Difesa qatariota Saoud bin Abdulrahman Al Thani dice che rafforzerà la «partnership di difesa e il coordinamento congiunto». Arriva mentre gli Houthi colpiscono il territorio saudita e mentre il Qatar dichiara (1° dicembre) di lavorare per far ripartire i colloqui USA-Iran. Non sono noti testo, sede e firmatari. Fonte unica: Al Jazeera, emittente qatariota con il Qatar parte in causa; manca la conferma di SPA o QNA.",
+    "natura": "voce-ufficiale",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar, parte in causa)",
+      "titolo": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination"
+     },
+     {
+      "nome": "Al Jazeera (Qatar, mediatore)",
+      "titolo": "Qatar says it's trying to revive US-Iran talks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-02_mena"
+ },
+ {
+  "data": "2026-12-02",
   "area": "indopacifico",
   "voci": [
    {

@@ -14,9 +14,8 @@ BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'dati')
 AREE = ['europa', 'mena', 'indopacifico', 'nordamerica', 'latam', 'africa', 'globale']
 
 
-def carica(c):
-    p = os.path.join(BASE, c + '.json')
-    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else []
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from salva import carica  # unico punto che conosce la struttura dei file (anche quelli mensili)
 
 
 def main(aree):

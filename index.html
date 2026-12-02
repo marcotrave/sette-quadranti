@@ -203,6 +203,20 @@ async function disegnaCarte(){const figs=[...document.querySelectorAll('figure.c
 let rzT;addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(disegnaCarte,250)});
 const S={ed:[],nw:[],ev:[],so:[],le:[],meta:null,got:{},lost:false,open:null,fa:'',q:'',arch:null};
 let db=null,dl=null;
+// Editoriali, notizie e letture stanno in un file per mese (dati/<collezione>/AAAA-MM.json) elencati in dati/indice.json.
+// All'apertura si caricano gli ultimi due mesi; il resto quando serve (archivio, ricerca, esportazione).
+const CO={ed:'editoriali',nw:'notizie',le:'letture'},VERS=Date.now();
+const byData=(x,y)=>x.data<y.data?1:x.data>y.data?-1:0;
+const getJ=async f=>{const r=await fetch('dati/'+f+'.json?v='+VERS,{cache:'no-store'});if(!r.ok)throw new Error(f);return r.json()};
+S.mesi={ed:new Set(),nw:new Set(),le:new Set()};S.ind=null;S.inCorso={};
+const mesiDi=k=>S.ind?Object.keys(S.ind[CO[k]]||{}).sort().reverse():[];
+async function caricaMesi(k,mesi){const nuovi=(mesi||[]).filter(m=>!S.mesi[k].has(m)&&mesiDi(k).includes(m));if(!nuovi.length)return false;
+ const parti=await Promise.all(nuovi.map(m=>getJ(CO[k]+'/'+m).catch(()=>{S.lost=true;return[]})));
+ nuovi.forEach(m=>S.mesi[k].add(m));const ids=new Set(S[k].map(d=>d.id));
+ S[k]=S[k].concat(parti.flat().filter(d=>d&&!ids.has(d.id))).sort(byData);return true}
+const completo=k=>!S.ind||mesiDi(k).every(m=>S.mesi[k].has(m));
+const tutto=k=>completo(k)?Promise.resolve(false):(S.inCorso[k]||(S.inCorso[k]=caricaMesi(k,mesiDi(k)).finally(()=>{S.inCorso[k]=null})));
+const totale=k=>S.ind?Object.values(S.ind[CO[k]]||{}).reduce((a,b)=>a+b,0):S[k].length;
 
 const fonte=f=>{const u=safeUrl(f&&f.url);const t=esc(f&&f.nome||'')+(f&&f.titolo?' — '+esc(f.titolo):'');return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${t||esc(u)}</a>`:t};
 const testo=(t,id)=>String(t||'').split(/\n\s*\n/).filter(p=>p.trim()).map(p=>'<p>'+esc(p.trim()).replace(/\[(\d{1,2})\]/g,(m,n)=>`<span class="rif" role="button" tabindex="0" data-f="${id}-f${n}">[${n}]</span>`)+'</p>').join('');
@@ -249,13 +263,13 @@ function vArea(id){const a=A[id];if(!a)return vOggi();const eds=S.ed.filter(e=>e
 
 function listaEd(){const q=S.q.trim().toLowerCase();const r=S.ed.filter(e=>(!S.fa||e.area===S.fa)&&(!q||(e.titolo+' '+(e.sommario||'')+' '+(e.testo||'')).toLowerCase().includes(q)));
  return r.length?r.map(e=>S.open===e.data?`<div style="padding:18px 0;border-top:1px solid var(--line)">${editoriale(e,true)}<button class="more" data-open="">Chiudi</button></div>`:`<div class="row" data-open="${esc(e.data)}"><div><p class="kick" style="--ac:${(A[e.area]||A.globale).c}"><span class="dot"></span>${esc((A[e.area]||A.globale).breve)}</p><h3>${esc(e.titolo)}</h3></div><time>${esc(fmtB(e.data))}</time></div>`).join(''):vuoto(S.ed.length?'Nessun editoriale corrisponde ai filtri.':'Nessun editoriale ancora.')}
-function vEditoriali(){return `<div class="wrap"><h2 class="sez">Archivio editoriali <small>${S.ed.length} in totale</small></h2>
+function vEditoriali(){return `<div class="wrap"><h2 class="sez">Archivio editoriali <small>${totale('ed')} in totale</small></h2>
  <div class="chips" id="chips">${[['','Tutte'],...AREE.map(a=>[a.id,a.breve])].map(([i,t])=>`<button data-fa="${i}" class="${S.fa===i?'on':''}">${esc(t)}</button>`).join('')}</div>
  <div class="ctl"><label>Cerca nel testo<input id="q" type="search" value="${esc(S.q)}" placeholder="es. Taiwan, dazi, Sahel"></label></div>
  <div id="elist">${caricando('ed')||listaEd()}</div></div>`}
 
 function vLetture(){const r=S.le.filter(x=>!S.fa||x.area===S.fa).slice(0,140);
- return `<div class="wrap"><h2 class="sez">Letture dal quadrante <small>${S.le.length} in totale</small></h2><p class="note">Ogni giorno, per ciascun quadrante, un'analisi altrui riassunta in poche righe, con autore, prospettiva e lingua originale. Il riassunto non sostituisce il testo: per le argomentazioni complete vale l'originale.</p>
+ return `<div class="wrap"><h2 class="sez">Letture dal quadrante <small>${totale('le')} in totale</small></h2><p class="note">Ogni giorno, per ciascun quadrante, un'analisi altrui riassunta in poche righe, con autore, prospettiva e lingua originale. Il riassunto non sostituisce il testo: per le argomentazioni complete vale l'originale.</p>
  <div class="chips" id="lchips">${[['','Tutte'],...AREE.map(a=>[a.id,a.breve])].map(([i,t])=>`<button data-fl="${i}" class="${S.fa===i?'on':''}">${esc(t)}</button>`).join('')}</div>
  ${caricando('le')||(r.length?`<div class="grid">${r.map(x=>lettura(x,true)).join('')}</div>`:vuoto('Nessuna lettura ancora.'))}</div>`}
 
@@ -282,16 +296,20 @@ function archivioRes(r){if(r.loading)return '<p class="note">Caricamento…</p>'
 
 function render(){const h=(location.hash||'#oggi').slice(1);const v=/^(oggi|editoriali|letture|evidenza|archivio|area-[a-z]+)$/.test(h)?h:'oggi';
  menu(v);striscia();
- $('#view').innerHTML=v==='oggi'?vOggi():v==='editoriali'?vEditoriali():v==='letture'?vLetture():v==='evidenza'?vEvidenza():v==='archivio'?vArchivio():vArea(v.slice(5));disegnaCarte()}
+ $('#view').innerHTML=v==='oggi'?vOggi():v==='editoriali'?vEditoriali():v==='letture'?vLetture():v==='evidenza'?vEvidenza():v==='archivio'?vArchivio():vArea(v.slice(5));disegnaCarte();
+ // l'archivio completo degli editoriali serve alla lista, alla ricerca e alle pagine d'area: si carica solo lì
+ if(db&&(v==='editoriali'||v.startsWith('area-'))&&!completo('ed'))tutto('ed').then(c=>{if(c)render()})}
 
-function cercaMese(){const mese=$('#am').value,area=$('#aa').value;if(!mese)return;
+async function cercaMese(){const mese=$('#am').value,area=$('#aa').value;if(!mese)return;
+ S.arch={mese,area,loading:true};if($('#ares'))$('#ares').innerHTML=archivioRes(S.arch);
+ await Promise.all(['ed','nw','le'].map(k=>caricaMesi(k,[mese])));
  const [y,m]=mese.split('-').map(Number),fine=new Date(Date.UTC(y,m,1)).toISOString().slice(0,10),ini=mese+'-01';
  const ok=x=>!area||x.area===area;
  S.arch={mese,area,le:S.le.filter(d=>d.data>=ini&&d.data<fine&&ok(d)),nw:S.nw.filter(d=>d.data>=ini&&d.data<fine&&ok(d)).sort((x,y)=>x.data<y.data?1:-1),so:S.so.filter(s=>s.dal>=addDays(ini,-6)&&s.dal<fine&&ok(s)).sort((x,y)=>x.dal<y.dal?1:-1)};
  if($('#ares'))$('#ares').innerHTML=archivioRes(S.arch)}
 
-function esporta(kind){const area=$('#xa').value,xs=$('#xs');xs.textContent='Preparo il file…';
- try{const all=k=>S[k].filter(x=>!area||x.area===area);
+async function esporta(kind){const area=$('#xa').value,xs=$('#xs');xs.textContent='Preparo il file…';
+ try{await Promise.all(['ed','nw','le'].map(tutto));const all=k=>S[k].filter(x=>!area||x.area===area);
   const ed=all('ed'),nw=all('nw'),so=all('so'),ev=all('ev'),le=all('le');
   let data;
   if(kind==='json')data=JSON.stringify({esportato:oggi(),area:area||'tutte',editoriali:ed,letture:le,notizie:nw,sommari:so,evidenza:ev},null,1);
@@ -319,11 +337,13 @@ document.addEventListener('input',e=>{if(e.target.id==='q'){S.q=e.target.value;$
 addEventListener('hashchange',()=>{render();scrollTo(0,0)});
 render();
 
-(async()=>{const v=Date.now(),get=async f=>{const r=await fetch('dati/'+f+'.json?v='+v,{cache:'no-store'});if(!r.ok)throw new Error(f);return r.json()};
- const byData=(x,y)=>x.data<y.data?1:x.data>y.data?-1:0;
+(async()=>{const get=getJ;
  const timer=setTimeout(()=>{S.lost=true;render()},15000);
  const carica=async(k,f,sort)=>{try{S[k]=(await get(f)).filter(Boolean);if(sort)S[k].sort(sort)}catch(e){S[k]=[];S.lost=true}S.got[k]=1};
- await Promise.all([carica('ed','editoriali',byData),carica('nw','notizie',byData),carica('so','sommari',(x,y)=>x.dal<y.dal?1:-1),carica('ev','evidenza'),carica('le','letture',byData),
+ // ultimi due mesi dai file mensili; se l'indice manca, il vecchio file unico
+ const recenti=async k=>{try{if(S.ind)await caricaMesi(k,mesiDi(k).slice(0,2));else{S[k]=(await get(CO[k])).filter(Boolean).sort(byData)}}catch(e){S[k]=[];S.lost=true}S.got[k]=1};
+ try{S.ind=await get('indice')}catch(e){S.ind=null}
+ await Promise.all([recenti('ed'),recenti('nw'),carica('so','sommari',(x,y)=>x.dal<y.dal?1:-1),carica('ev','evidenza'),recenti('le'),
   get('stato').then(m=>{S.meta=m}).catch(()=>{S.meta=null})]);
  clearTimeout(timer);db=true;render();
 })();

@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Salva, aggiorna o cancella documenti nei file di dati di Sette quadranti.
 
-I dati stanno in dati/<collezione>.json: un array di documenti, ognuno con un campo "id".
-Collezioni: editoriali, notizie, sommari, evidenza, letture. Lo stato sta in dati/stato.json (oggetto).
+Collezioni: editoriali, notizie, letture (un file per mese: dati/<collezione>/AAAA-MM.json, più l'indice
+dati/indice.json), sommari ed evidenza (un file unico dati/<collezione>.json). Lo stato sta in dati/stato.json.
+Ogni file è un array di documenti con un campo "id". Per LEGGERE i dati da Python, usa sempre lo script:
+  import sys; sys.path.insert(0, 'tools'); from salva import carica; notizie = carica('notizie')
 
 Uso:
   python3 tools/salva.py notizie 2026-11-30_europa doc.json        # scrive (sostituisce) il documento
@@ -19,6 +21,7 @@ import json, re, sys, os
 
 BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'dati')
 COLL = ('editoriali', 'notizie', 'sommari', 'evidenza', 'letture')
+MENSILI = ('editoriali', 'notizie', 'letture')
 AREE = {'europa', 'mena', 'indopacifico', 'nordamerica', 'latam', 'africa', 'globale'}
 NATURE = {'fatto', 'valutazione', 'voce-ufficiale'}
 DATA = re.compile(r'^\d{4}-\d{2}-\d{2}$')
@@ -103,23 +106,72 @@ def percorso(c):
     return os.path.join(BASE, c + '.json')
 
 
-def carica(c):
-    p = percorso(c)
-    if not os.path.exists(p):
-        return {} if c == 'stato' else []
+def _leggi(p):
     with open(p, encoding='utf-8') as f:
         return json.load(f)
 
 
-def scrivi(c, dati):
-    if c != 'stato':
-        chiave = 'dal' if c == 'sommari' else ('aperta' if c == 'evidenza' else 'data')
-        dati.sort(key=lambda d: (str(d.get(chiave, '')), d['id']), reverse=True)
-    tmp = percorso(c) + '.tmp'
+def _scrivi_file(p, dati):
+    tmp = p + '.tmp'
     with open(tmp, 'w', encoding='utf-8') as f:
         json.dump(dati, f, ensure_ascii=False, indent=1)
         f.write('\n')
-    os.replace(tmp, percorso(c))
+    os.replace(tmp, p)
+
+
+def carica(c):
+    """Tutti i documenti di una collezione (per le mensili, tutti i mesi uniti), o lo stato."""
+    if c in MENSILI:
+        dati = []
+        cart = os.path.join(BASE, c)
+        if os.path.isdir(cart):
+            for nome in sorted(os.listdir(cart)):
+                if re.match(r'^\d{4}-\d{2}\.json$', nome):
+                    dati += _leggi(os.path.join(cart, nome))
+        vecchio = percorso(c)  # formato precedente a file unico, letto solo per la migrazione
+        if os.path.exists(vecchio):
+            ids = {d.get('id') for d in dati}
+            dati += [d for d in _leggi(vecchio) if d.get('id') not in ids]
+        return dati
+    p = percorso(c)
+    if not os.path.exists(p):
+        return {} if c == 'stato' else []
+    return _leggi(p)
+
+
+def aggiorna_indice():
+    ind = {}
+    for c in MENSILI:
+        cart = os.path.join(BASE, c)
+        mesi = {}
+        if os.path.isdir(cart):
+            for nome in sorted(os.listdir(cart), reverse=True):
+                if re.match(r'^\d{4}-\d{2}\.json$', nome):
+                    mesi[nome[:7]] = len(_leggi(os.path.join(cart, nome)))
+        ind[c] = mesi
+    _scrivi_file(os.path.join(BASE, 'indice.json'), ind)
+
+
+def scrivi(c, dati):
+    if c == 'stato':
+        _scrivi_file(percorso(c), dati); return
+    chiave = 'dal' if c == 'sommari' else ('aperta' if c == 'evidenza' else 'data')
+    dati.sort(key=lambda d: (str(d.get(chiave, '')), d['id']), reverse=True)
+    if c not in MENSILI:
+        _scrivi_file(percorso(c), dati); return
+    cart = os.path.join(BASE, c)
+    os.makedirs(cart, exist_ok=True)
+    per_mese = {}
+    for d in dati:
+        per_mese.setdefault(str(d.get('data', ''))[:7], []).append(d)
+    for mese, docs in per_mese.items():
+        _scrivi_file(os.path.join(cart, mese + '.json'), docs)
+    for nome in os.listdir(cart):
+        if nome.endswith('.json') and nome[:7] not in per_mese:
+            os.remove(os.path.join(cart, nome))
+    if os.path.exists(percorso(c)):
+        os.remove(percorso(c))
+    aggiorna_indice()
 
 
 def fonti_ok(fonti, dove, err):
@@ -187,6 +239,14 @@ def controlla_doc(c, d):
 
 def controlla_tutto():
     err, avvisi = [], []
+    for c in MENSILI:
+        if os.path.exists(percorso(c)): err.append(f'{c}: esiste ancora il file unico dati/{c}.json (formato vecchio)')
+        cart = os.path.join(BASE, c)
+        for nome in (os.listdir(cart) if os.path.isdir(cart) else []):
+            if nome.endswith('.json'):
+                for d in _leggi(os.path.join(cart, nome)):
+                    if not str(d.get('data', '')).startswith(nome[:7]):
+                        err.append(f'{c}/{d.get("id")}: si trova nel file del mese sbagliato ({nome})')
     for c in COLL:
         ids = set()
         for d in carica(c):
@@ -196,10 +256,22 @@ def controlla_tutto():
             avvisi += [f'{c}/{e}' for e in regole_doc(c, d)]
     st = carica('stato')
     if not isinstance(st, dict): err.append('stato: deve essere un oggetto')
+    pi = os.path.join(BASE, 'indice.json')
+    if os.path.exists(pi):
+        ind = _leggi(pi)
+        for c in MENSILI:
+            cart = os.path.join(BASE, c)
+            reale = {n[:7]: len(_leggi(os.path.join(cart, n))) for n in (os.listdir(cart) if os.path.isdir(cart) else []) if n.endswith('.json')}
+            if ind.get(c) != reale:
+                avvisi.append(f'indice: i mesi di {c} non corrispondono ai file (si corregge con la prossima pubblicazione)')
     return err, avvisi
 
 
 def main(a):
+    if a[:1] == ['--migra']:
+        for c in MENSILI:
+            scrivi(c, carica(c))
+        print('Migrazione ai file mensili completata.'); return
     if a[:1] == ['--controlla']:
         e, av = controlla_tutto()
         if av:

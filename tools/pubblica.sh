@@ -2,14 +2,14 @@
 # Pubblica sul sito le modifiche in corso: commit, allineamento con GitHub, push.
 # Uso:  bash tools/pubblica.sh "Notizie 2026-12-01: europa"
 # Va lanciato dalla cartella del repository. Esce con 0 solo se il commit è davvero su GitHub.
-# Se l'allineamento va in conflitto su dati/stato.json, rifà la propria modifica allo stato
-# sopra la versione remota (gli altri campi dello stato restano quelli scritti dalle altre sessioni).
+# Se l'allineamento va in conflitto sui file di dati (lo stato, l'indice, i file mensili scritti anche da altre
+# sessioni), tools/risolvi.py unisce documento per documento le modifiche delle due parti.
 set -u
 msg="${1:?serve un messaggio di commit}"
 cd "$(git rev-parse --show-toplevel)" || exit 2
 G=(git -c user.name="Sette quadranti (Claude)" -c user.email="noreply@anthropic.com")
 
-python3 tools/salva.py --controlla >/dev/null || { echo "ERRORE: i file non passano il controllo, non pubblico"; python3 tools/salva.py --controlla; exit 3; }
+python3 tools/salva.py --controlla >/dev/null || { echo "ERRORE: i file non passano il controllo, non pubblico"; python3 tools/salva.py --controlla | sed -n '/^ERRORI/,$p'; exit 3; }
 
 git add -A
 if git diff --cached --quiet; then
@@ -20,38 +20,29 @@ fi
 
 for tentativo in 1 2 3; do
   git fetch -q origin main || { sleep 5; continue; }
-  if git rebase -q origin/main 2>/dev/null; then
-    :
-  else
-    # conflitto: si risolve solo se riguarda stato.json
-    conflitti=$(git diff --name-only --diff-filter=U)
-    if [ "$conflitti" = "dati/stato.json" ]; then
-      mio=$(git show REBASE_HEAD:dati/stato.json)
-      git show origin/main:dati/stato.json > dati/stato.json
-      # riapplica i campi che questo commit aveva cambiato rispetto al suo genitore
-      python3 - "$mio" <<'PY'
-import json, subprocess, sys
-mio = json.loads(sys.argv[1])
-try:
-    prima = json.loads(subprocess.run(['git','show','REBASE_HEAD~1:dati/stato.json'],capture_output=True,text=True).stdout or '{}')
-except Exception:
-    prima = {}
-cur = json.load(open('dati/stato.json'))
-for k, v in mio.items():
-    if prima.get(k) != v:
-        cur[k] = v
-json.dump(cur, open('dati/stato.json','w'), ensure_ascii=False, indent=1)
-PY
-      git add dati/stato.json
-      GIT_EDITOR=true git rebase --continue >/dev/null || { git rebase --abort; echo "ERRORE: conflitto non risolto"; exit 5; }
-    else
-      git rebase --abort
-      echo "ERRORE: conflitto su file diversi da stato.json: $conflitti"; exit 5
+  if ! "${G[@]}" rebase -q FETCH_HEAD >/dev/null 2>&1; then
+    # un passo del rebase alla volta: risolve i conflitti sui dati e continua
+    while [ -n "$(git diff --name-only --diff-filter=U)" ]; do
+      if ! python3 tools/risolvi.py; then
+        git rebase --abort; echo "ERRORE: conflitto non risolvibile, rebase annullato"; exit 5
+      fi
+      GIT_EDITOR=true "${G[@]}" rebase --continue >/dev/null 2>&1 || true
+    done
+    if [ -d "$(git rev-parse --git-path rebase-merge)" ] || [ -d "$(git rev-parse --git-path rebase-apply)" ]; then
+      git rebase --abort; echo "ERRORE: rebase non concluso"; exit 5
     fi
+  fi
+  # l'indice dei mesi si rigenera sempre dopo l'allineamento: un'unione automatica di git può lasciarlo sbagliato
+  python3 -c "import sys; sys.path.insert(0,'tools'); from salva import aggiorna_indice; aggiorna_indice()"
+  if ! git diff --quiet -- dati/indice.json; then
+    git add dati/indice.json && "${G[@]}" commit -q -m "Indice dei mesi aggiornato"
+  fi
+  if ! python3 tools/salva.py --controlla >/dev/null; then
+    echo "ERRORE: dopo l'allineamento i file non passano il controllo"; python3 tools/salva.py --controlla | sed -n '/^ERRORI/,$p'; exit 3
   fi
   if git -c push.negotiate=true push -q origin HEAD:main 2>/dev/null; then
     git fetch -q origin main
-    if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then
+    if [ "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)" ]; then
       echo "PUBBLICATO: $(git log -1 --format='%h %s')"
       exit 0
     fi

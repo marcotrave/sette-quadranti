@@ -33,7 +33,9 @@ def testata(nome):
 
 def main(aree):
     limite = (date.today() - timedelta(days=7)).isoformat()
-    notizie = json.load(open(os.path.join(BASE, 'notizie.json'), encoding='utf-8'))
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from salva import carica
+    notizie = carica('notizie')
     for a in aree:
         c = Counter()
         for d in notizie:

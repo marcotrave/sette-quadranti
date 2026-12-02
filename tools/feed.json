@@ -1,0 +1,668 @@
+[
+ {
+  "area": "trasversale",
+  "testata": "BBC World",
+  "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "home": "https://www.bbc.com/news/world"
+ },
+ {
+  "area": "trasversale",
+  "testata": "DW",
+  "feed": "https://rss.dw.com/rdf/rss-en-world",
+  "home": "https://www.dw.com/en/"
+ },
+ {
+  "area": "trasversale",
+  "testata": "France 24",
+  "feed": "https://www.france24.com/en/rss",
+  "home": "https://www.france24.com/en/"
+ },
+ {
+  "area": "trasversale",
+  "testata": "RFI (en)",
+  "feed": "https://www.rfi.fr/en/rss",
+  "home": "https://www.rfi.fr/en/"
+ },
+ {
+  "area": "trasversale",
+  "testata": "The Guardian World",
+  "feed": "https://www.theguardian.com/world/rss",
+  "home": "https://www.theguardian.com/world"
+ },
+ {
+  "area": "trasversale",
+  "testata": "Il Post Esteri",
+  "feed": "https://www.ilpost.it/esteri/feed/",
+  "home": "https://www.ilpost.it/esteri/"
+ },
+ {
+  "area": "trasversale",
+  "testata": "ISPI",
+  "feed": "https://www.ispionline.it/it/feed",
+  "home": "https://www.ispionline.it/it"
+ },
+ {
+  "area": "europa",
+  "testata": "Kyiv Independent",
+  "feed": "https://kyivindependent.com/feed/",
+  "home": "https://kyivindependent.com/"
+ },
+ {
+  "area": "europa",
+  "testata": "Ukrainska Pravda",
+  "feed": "https://www.pravda.com.ua/eng/rss/",
+  "home": "https://www.pravda.com.ua/eng/"
+ },
+ {
+  "area": "europa",
+  "testata": "Meduza",
+  "feed": "https://meduza.io/rss/en/all",
+  "home": "https://meduza.io/en"
+ },
+ {
+  "area": "europa",
+  "testata": "The Moscow Times",
+  "feed": "https://www.themoscowtimes.com/rss/news",
+  "home": "https://www.themoscowtimes.com/"
+ },
+ {
+  "area": "europa",
+  "testata": "Novaya Gazeta Europe",
+  "feed": "https://novayagazeta.eu/feed/rss",
+  "home": "https://novayagazeta.eu/"
+ },
+ {
+  "area": "europa",
+  "testata": "RFE/RL",
+  "feed": "https://www.rferl.org/api/zrqiteuuir",
+  "home": "https://www.rferl.org/"
+ },
+ {
+  "area": "europa",
+  "testata": "Eurasianet",
+  "feed": "https://eurasianet.org/rss.xml",
+  "home": "https://eurasianet.org/"
+ },
+ {
+  "area": "europa",
+  "testata": "OC Media",
+  "feed": "https://oc-media.org/feed/",
+  "home": "https://oc-media.org/"
+ },
+ {
+  "area": "europa",
+  "testata": "JAMnews",
+  "feed": "https://jam-news.net/feed/",
+  "home": "https://jam-news.net/"
+ },
+ {
+  "area": "europa",
+  "testata": "The Times of Central Asia",
+  "feed": "https://timesca.com/feed/",
+  "home": "https://timesca.com/"
+ },
+ {
+  "area": "europa",
+  "testata": "Notes from Poland",
+  "feed": "https://notesfrompoland.com/feed/",
+  "home": "https://notesfrompoland.com/"
+ },
+ {
+  "area": "europa",
+  "testata": "Euractiv",
+  "feed": "https://www.euractiv.com/feed/",
+  "home": "https://www.euractiv.com/"
+ },
+ {
+  "area": "europa",
+  "testata": "Le Grand Continent",
+  "feed": "https://legrandcontinent.eu/fr/feed/",
+  "home": "https://legrandcontinent.eu/fr/"
+ },
+ {
+  "area": "europa",
+  "testata": "OSW",
+  "feed": "https://www.osw.waw.pl/en/rss.xml",
+  "home": "https://www.osw.waw.pl/en"
+ },
+ {
+  "area": "europa",
+  "testata": "ECFR",
+  "feed": "https://ecfr.eu/feed/",
+  "home": "https://ecfr.eu/"
+ },
+ {
+  "area": "europa",
+  "testata": "Carnegie Politika",
+  "feed": "https://carnegieendowment.org/russia-eurasia/politika/rss",
+  "home": "https://carnegieendowment.org/russia-eurasia/politika"
+ },
+ {
+  "area": "mena",
+  "testata": "Al Jazeera",
+  "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+  "home": "https://www.aljazeera.com/"
+ },
+ {
+  "area": "mena",
+  "testata": "Middle East Eye",
+  "feed": "https://www.middleeasteye.net/rss",
+  "home": "https://www.middleeasteye.net/"
+ },
+ {
+  "area": "mena",
+  "testata": "The New Arab",
+  "feed": "https://www.newarab.com/rss",
+  "home": "https://www.newarab.com/"
+ },
+ {
+  "area": "mena",
+  "testata": "Mada Masr",
+  "feed": "https://www.madamasr.com/en/feed/",
+  "home": "https://www.madamasr.com/en/"
+ },
+ {
+  "area": "mena",
+  "testata": "Nawaat",
+  "feed": "https://nawaat.org/feed/",
+  "home": "https://nawaat.org/"
+ },
+ {
+  "area": "mena",
+  "testata": "Enab Baladi",
+  "feed": "https://english.enabbaladi.net/feed/",
+  "home": "https://english.enabbaladi.net/"
+ },
+ {
+  "area": "mena",
+  "testata": "Amwaj.media",
+  "feed": "https://amwaj.media/rss",
+  "home": "https://amwaj.media/"
+ },
+ {
+  "area": "mena",
+  "testata": "Times of Israel",
+  "feed": "https://www.timesofisrael.com/feed/",
+  "home": "https://www.timesofisrael.com/"
+ },
+ {
+  "area": "mena",
+  "testata": "Ynet",
+  "feed": "https://www.ynetnews.com/Integration/StoryRss3089.xml",
+  "home": "https://www.ynetnews.com/"
+ },
+ {
+  "area": "mena",
+  "testata": "+972 Magazine",
+  "feed": "https://www.972mag.com/feed/",
+  "home": "https://www.972mag.com/"
+ },
+ {
+  "area": "mena",
+  "testata": "Al-Monitor",
+  "feed": "https://www.al-monitor.com/rss",
+  "home": "https://www.al-monitor.com/"
+ },
+ {
+  "area": "mena",
+  "testata": "The National (Abu Dhabi, filogovernativo)",
+  "feed": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
+  "home": "https://www.thenationalnews.com/"
+ },
+ {
+  "area": "mena",
+  "testata": "Asharq Al-Awsat (saudita, allineato)",
+  "feed": "https://english.aawsat.com/feed",
+  "home": "https://english.aawsat.com/"
+ },
+ {
+  "area": "mena",
+  "testata": "Arab Reform Initiative",
+  "feed": "https://www.arab-reform.net/feed/",
+  "home": "https://www.arab-reform.net/"
+ },
+ {
+  "area": "mena",
+  "testata": "Sana'a Center",
+  "feed": "https://sanaacenter.org/feed",
+  "home": "https://sanaacenter.org/"
+ },
+ {
+  "area": "mena",
+  "testata": "Carnegie Middle East Center",
+  "feed": "https://carnegieendowment.org/middle-east/rss",
+  "home": "https://carnegieendowment.org/middle-east"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "Dawn",
+  "feed": "https://www.dawn.com/feeds/home",
+  "home": "https://www.dawn.com/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "The Wire",
+  "feed": "https://thewire.in/rss",
+  "home": "https://thewire.in/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "Scroll",
+  "feed": "https://scroll.in/feed",
+  "home": "https://scroll.in/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "The Daily Star",
+  "feed": "https://www.thedailystar.net/frontpage/rss.xml",
+  "home": "https://www.thedailystar.net/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "CNA Singapore",
+  "feed": "https://www.channelnewsasia.com/rssfeeds/8395986",
+  "home": "https://www.channelnewsasia.com/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "Rappler",
+  "feed": "https://www.rappler.com/feed/",
+  "home": "https://www.rappler.com/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "The Irrawaddy",
+  "feed": "https://www.irrawaddy.com/feed",
+  "home": "https://www.irrawaddy.com/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "Kyodo",
+  "feed": "https://english.kyodonews.net/rss/all.xml",
+  "home": "https://english.kyodonews.net/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "Yonhap",
+  "feed": "https://en.yna.co.kr/RSS/news.xml",
+  "home": "https://en.yna.co.kr/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "Focus Taiwan (agenzia statale)",
+  "feed": "https://focustaiwan.tw/rss",
+  "home": "https://focustaiwan.tw/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "South China Morning Post",
+  "feed": "https://www.scmp.com/rss/91/feed",
+  "home": "https://www.scmp.com/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "The Diplomat",
+  "feed": "https://thediplomat.com/feed/",
+  "home": "https://thediplomat.com/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "Lowy Interpreter",
+  "feed": "https://www.lowyinstitute.org/the-interpreter/rss.xml",
+  "home": "https://www.lowyinstitute.org/the-interpreter"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "East Asia Forum",
+  "feed": "https://eastasiaforum.org/feed/",
+  "home": "https://eastasiaforum.org/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "Asia Pacific Report",
+  "feed": "https://asiapacificreport.nz/feed/",
+  "home": "https://asiapacificreport.nz/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "Islands Business",
+  "feed": "https://islandsbusiness.com/feed/",
+  "home": "https://islandsbusiness.com/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "ISEAS Fulcrum",
+  "feed": "https://fulcrum.sg/feed/",
+  "home": "https://fulcrum.sg/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "Observer Research Foundation",
+  "feed": "https://www.orfonline.org/rss",
+  "home": "https://www.orfonline.org/"
+ },
+ {
+  "area": "nordamerica",
+  "testata": "The Hill",
+  "feed": "https://thehill.com/feed/",
+  "home": "https://thehill.com/"
+ },
+ {
+  "area": "nordamerica",
+  "testata": "Politico",
+  "feed": "https://rss.politico.com/politics-news.xml",
+  "home": "https://www.politico.com/"
+ },
+ {
+  "area": "nordamerica",
+  "testata": "Lawfare",
+  "feed": "https://www.lawfaremedia.org/feeds/articles",
+  "home": "https://www.lawfaremedia.org/"
+ },
+ {
+  "area": "nordamerica",
+  "testata": "Defense One",
+  "feed": "https://www.defenseone.com/rss/all/",
+  "home": "https://www.defenseone.com/"
+ },
+ {
+  "area": "nordamerica",
+  "testata": "Breaking Defense",
+  "feed": "https://breakingdefense.com/feed/",
+  "home": "https://breakingdefense.com/"
+ },
+ {
+  "area": "nordamerica",
+  "testata": "CBC World",
+  "feed": "https://www.cbc.ca/webfeed/rss/rss-world",
+  "home": "https://www.cbc.ca/news/world"
+ },
+ {
+  "area": "nordamerica",
+  "testata": "CBC Politics",
+  "feed": "https://www.cbc.ca/webfeed/rss/rss-politics",
+  "home": "https://www.cbc.ca/news/politics"
+ },
+ {
+  "area": "nordamerica",
+  "testata": "War on the Rocks",
+  "feed": "https://warontherocks.com/feed/",
+  "home": "https://warontherocks.com/"
+ },
+ {
+  "area": "nordamerica",
+  "testata": "Responsible Statecraft (Quincy)",
+  "feed": "https://responsiblestatecraft.org/feed/",
+  "home": "https://responsiblestatecraft.org/"
+ },
+ {
+  "area": "latam",
+  "testata": "El País América",
+  "feed": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
+  "home": "https://elpais.com/america/"
+ },
+ {
+  "area": "latam",
+  "testata": "Infobae América",
+  "feed": "https://www.infobae.com/arc/outboundfeeds/rss/category/america/?outputType=xml",
+  "home": "https://www.infobae.com/america/"
+ },
+ {
+  "area": "latam",
+  "testata": "Animal Político",
+  "feed": "https://animalpolitico.com/feed",
+  "home": "https://animalpolitico.com/"
+ },
+ {
+  "area": "latam",
+  "testata": "La Silla Vacía",
+  "feed": "https://www.lasillavacia.com/feed/",
+  "home": "https://www.lasillavacia.com/"
+ },
+ {
+  "area": "latam",
+  "testata": "Efecto Cocuyo",
+  "feed": "https://efectococuyo.com/feed/",
+  "home": "https://efectococuyo.com/"
+ },
+ {
+  "area": "latam",
+  "testata": "El Faro",
+  "feed": "https://elfaro.net/rss",
+  "home": "https://elfaro.net/"
+ },
+ {
+  "area": "latam",
+  "testata": "Confidencial",
+  "feed": "https://confidencial.digital/feed/",
+  "home": "https://confidencial.digital/"
+ },
+ {
+  "area": "latam",
+  "testata": "CIPER",
+  "feed": "https://www.ciperchile.cl/feed/",
+  "home": "https://www.ciperchile.cl/"
+ },
+ {
+  "area": "latam",
+  "testata": "Ojo Público",
+  "feed": "https://ojo-publico.com/rss.xml",
+  "home": "https://ojo-publico.com/"
+ },
+ {
+  "area": "latam",
+  "testata": "Agência Pública",
+  "feed": "https://apublica.org/feed/",
+  "home": "https://apublica.org/"
+ },
+ {
+  "area": "latam",
+  "testata": "Agência Brasil",
+  "feed": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+  "home": "https://agenciabrasil.ebc.com.br/"
+ },
+ {
+  "area": "latam",
+  "testata": "MercoPress",
+  "feed": "https://en.mercopress.com/rss",
+  "home": "https://en.mercopress.com/"
+ },
+ {
+  "area": "latam",
+  "testata": "InSight Crime",
+  "feed": "https://insightcrime.org/feed/",
+  "home": "https://insightcrime.org/"
+ },
+ {
+  "area": "latam",
+  "testata": "Americas Quarterly",
+  "feed": "https://www.americasquarterly.org/feed/",
+  "home": "https://www.americasquarterly.org/"
+ },
+ {
+  "area": "latam",
+  "testata": "Nueva Sociedad",
+  "feed": "https://nuso.org/feed/",
+  "home": "https://nuso.org/"
+ },
+ {
+  "area": "latam",
+  "testata": "Latinoamérica21",
+  "feed": "https://latinoamerica21.com/feed/",
+  "home": "https://latinoamerica21.com/"
+ },
+ {
+  "area": "latam",
+  "testata": "Razón Pública",
+  "feed": "https://razonpublica.com/feed/",
+  "home": "https://razonpublica.com/"
+ },
+ {
+  "area": "africa",
+  "testata": "Radio Okapi (emittente della missione ONU)",
+  "feed": "https://www.radiookapi.net/rss.xml",
+  "home": "https://www.radiookapi.net/"
+ },
+ {
+  "area": "africa",
+  "testata": "Actualite.cd",
+  "feed": "https://actualite.cd/feed",
+  "home": "https://actualite.cd/"
+ },
+ {
+  "area": "africa",
+  "testata": "Radio Dabanga",
+  "feed": "https://www.dabangasudan.org/en/feed",
+  "home": "https://www.dabangasudan.org/en"
+ },
+ {
+  "area": "africa",
+  "testata": "Radio Tamazuj",
+  "feed": "https://www.radiotamazuj.org/en/rss",
+  "home": "https://www.radiotamazuj.org/en"
+ },
+ {
+  "area": "africa",
+  "testata": "Sudan Tribune",
+  "feed": "https://sudantribune.com/feed/",
+  "home": "https://sudantribune.com/"
+ },
+ {
+  "area": "africa",
+  "testata": "Premium Times",
+  "feed": "https://www.premiumtimesng.com/feed",
+  "home": "https://www.premiumtimesng.com/"
+ },
+ {
+  "area": "africa",
+  "testata": "HumAngle",
+  "feed": "https://humanglemedia.com/feed/",
+  "home": "https://humanglemedia.com/"
+ },
+ {
+  "area": "africa",
+  "testata": "Daily Maverick",
+  "feed": "https://www.dailymaverick.co.za/dmrss/",
+  "home": "https://www.dailymaverick.co.za/"
+ },
+ {
+  "area": "africa",
+  "testata": "Mail & Guardian",
+  "feed": "https://mg.co.za/feed/",
+  "home": "https://mg.co.za/"
+ },
+ {
+  "area": "africa",
+  "testata": "Addis Standard",
+  "feed": "https://addisstandard.com/feed/",
+  "home": "https://addisstandard.com/"
+ },
+ {
+  "area": "africa",
+  "testata": "The East African",
+  "feed": "https://www.theeastafrican.co.ke/rss",
+  "home": "https://www.theeastafrican.co.ke/"
+ },
+ {
+  "area": "africa",
+  "testata": "Daily Nation",
+  "feed": "https://nation.africa/kenya/rss",
+  "home": "https://nation.africa/kenya"
+ },
+ {
+  "area": "africa",
+  "testata": "The Africa Report",
+  "feed": "https://www.theafricareport.com/feed/",
+  "home": "https://www.theafricareport.com/"
+ },
+ {
+  "area": "africa",
+  "testata": "Africa Is a Country",
+  "feed": "https://africasacountry.com/feed",
+  "home": "https://africasacountry.com/"
+ },
+ {
+  "area": "africa",
+  "testata": "RFI Afrique",
+  "feed": "https://www.rfi.fr/fr/afrique/rss",
+  "home": "https://www.rfi.fr/fr/afrique/"
+ },
+ {
+  "area": "africa",
+  "testata": "Sahelien",
+  "feed": "https://sahelien.com/feed/",
+  "home": "https://sahelien.com/"
+ },
+ {
+  "area": "africa",
+  "testata": "ISS Africa",
+  "feed": "https://issafrica.org/rss",
+  "home": "https://issafrica.org/iss-today"
+ },
+ {
+  "area": "africa",
+  "testata": "Amani Africa",
+  "feed": "https://amaniafrica-et.org/feed/",
+  "home": "https://amaniafrica-et.org/"
+ },
+ {
+  "area": "africa",
+  "testata": "African Arguments",
+  "feed": "https://africanarguments.org/feed/",
+  "home": "https://africanarguments.org/"
+ },
+ {
+  "area": "africa",
+  "testata": "The Conversation Africa",
+  "feed": "https://theconversation.com/africa/articles.atom",
+  "home": "https://theconversation.com/africa"
+ },
+ {
+  "area": "globale",
+  "testata": "UN News",
+  "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+  "home": "https://news.un.org/en/"
+ },
+ {
+  "area": "globale",
+  "testata": "Security Council Report",
+  "feed": "https://www.securitycouncilreport.org/feed",
+  "home": "https://www.securitycouncilreport.org/"
+ },
+ {
+  "area": "globale",
+  "testata": "Carbon Brief",
+  "feed": "https://www.carbonbrief.org/feed/",
+  "home": "https://www.carbonbrief.org/"
+ },
+ {
+  "area": "globale",
+  "testata": "Arms Control Association",
+  "feed": "https://www.armscontrol.org/rss.xml",
+  "home": "https://www.armscontrol.org/"
+ },
+ {
+  "area": "globale",
+  "testata": "SIPRI",
+  "feed": "https://www.sipri.org/rss/combined.xml",
+  "home": "https://www.sipri.org/"
+ },
+ {
+  "area": "globale",
+  "testata": "Bruegel",
+  "feed": "https://www.bruegel.org/rss.xml",
+  "home": "https://www.bruegel.org/"
+ },
+ {
+  "area": "globale",
+  "testata": "IRIS",
+  "feed": "https://www.iris-france.org/feed/",
+  "home": "https://www.iris-france.org/"
+ },
+ {
+  "area": "globale",
+  "testata": "Crisis Group",
+  "feed": "https://www.crisisgroup.org/rss.xml",
+  "home": "https://www.crisisgroup.org/"
+ }
+]

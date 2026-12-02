@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""Mostra la raccolta notturna dei feed (raccolta/ultime36h.json) per le aree richieste.
+
+Uso:
+  python3 tools/raccolta.py africa latam      # voci delle ultime 36 ore per area, più recenti prima
+  python3 tools/raccolta.py --trasversali     # agenzie e testate internazionali (BBC, DW, France 24, ...)
+  python3 tools/raccolta.py --stato           # quando è stata generata e quali feed non funzionano
+I link della raccolta sono indirizzi scritti nel repository: aprili con WebFetch come punto di partenza.
+Se un'apertura viene rifiutata, cerca il titolo con WebSearch e apri il link dei risultati.
+Le voci senza data vanno verificate: controlla la data nella pagina dell'articolo.
+"""
+import json, os, sys
+from datetime import datetime, timezone
+
+RADICE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'raccolta')
+
+
+def main(a):
+    p = os.path.join(RADICE, 'ultime36h.json')
+    if not os.path.exists(p):
+        print('Raccolta assente: procedi solo con la ricerca e annotalo nella nota.'); return
+    r = json.load(open(p, encoding='utf-8'))
+    gen = datetime.fromisoformat(r['generato'])
+    ore = (datetime.now(timezone.utc) - gen).total_seconds() / 3600
+    print(f"Raccolta generata {r['generato']} ({ore:.1f} ore fa){' — VECCHIA: integra con la ricerca' if ore > 12 else ''}")
+    if '--stato' in a:
+        print(open(os.path.join(RADICE, 'rapporto.md'), encoding='utf-8').read()); return
+    aree = ['trasversale'] if '--trasversali' in a else [x for x in a if not x.startswith('--')]
+    for area in aree:
+        voci = sorted((v for v in r['voci'] if v['area'] == area), key=lambda v: v['data'] or '', reverse=True)
+        print(f'\n=== {area.upper()} === {len(voci)} voci')
+        for v in voci:
+            d = (v['data'] or 'senza data')[:16].replace('T', ' ')
+            print(f"- [{d}] {v['testata']}: {v['titolo']}\n    {v['link']}")
+
+
+if __name__ == '__main__':
+    main(sys.argv[1:])

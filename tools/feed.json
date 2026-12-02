@@ -32,7 +32,7 @@
  {
   "area": "trasversale",
   "testata": "Il Post Esteri",
-  "feed": "https://www.ilpost.it/esteri/feed/",
+  "feed": "https://www.ilpost.it/feed/",
   "home": "https://www.ilpost.it/esteri/"
  },
  {
@@ -80,7 +80,7 @@
  {
   "area": "europa",
   "testata": "Eurasianet",
-  "feed": "https://eurasianet.org/rss.xml",
+  "feed": "https://eurasianet.org/feed",
   "home": "https://eurasianet.org/"
  },
  {
@@ -242,7 +242,7 @@
  {
   "area": "indopacifico",
   "testata": "The Wire",
-  "feed": "https://thewire.in/rss",
+  "feed": "https://thewire.in/feed",
   "home": "https://thewire.in/"
  },
  {
@@ -278,7 +278,7 @@
  {
   "area": "indopacifico",
   "testata": "Kyodo",
-  "feed": "https://english.kyodonews.net/rss/all.xml",
+  "feed": "https://english.kyodonews.net/rss/news.xml",
   "home": "https://english.kyodonews.net/"
  },
  {
@@ -290,7 +290,7 @@
  {
   "area": "indopacifico",
   "testata": "Focus Taiwan (agenzia statale)",
-  "feed": "https://focustaiwan.tw/rss",
+  "feed": "https://focustaiwan.tw/rss/aall.xml",
   "home": "https://focustaiwan.tw/"
  },
  {
@@ -338,7 +338,7 @@
  {
   "area": "indopacifico",
   "testata": "Observer Research Foundation",
-  "feed": "https://www.orfonline.org/rss",
+  "feed": "https://www.orfonline.org/feed",
   "home": "https://www.orfonline.org/"
  },
  {
@@ -428,7 +428,7 @@
  {
   "area": "latam",
   "testata": "El Faro",
-  "feed": "https://elfaro.net/rss",
+  "feed": "https://elfaro.net/es/rss",
   "home": "https://elfaro.net/"
  },
  {
@@ -446,7 +446,7 @@
  {
   "area": "latam",
   "testata": "Ojo Público",
-  "feed": "https://ojo-publico.com/rss.xml",
+  "feed": "https://ojo-publico.com/feed",
   "home": "https://ojo-publico.com/"
  },
  {
@@ -626,7 +626,7 @@
  {
   "area": "globale",
   "testata": "Security Council Report",
-  "feed": "https://www.securitycouncilreport.org/feed",
+  "feed": "https://www.securitycouncilreport.org/whatsinblue/feed",
   "home": "https://www.securitycouncilreport.org/"
  },
  {

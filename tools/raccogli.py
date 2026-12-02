@@ -22,9 +22,16 @@ UA = 'Mozilla/5.0 (compatible; SetteQuadranti-raccolta/1.0; +https://marcotrave.
 
 
 def scarica(url, timeout=25):
-    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/rss+xml, application/atom+xml, application/xml, text/xml, text/html;q=0.8, */*;q=0.5'})
+    # Ci si presenta sempre per quello che si è: un raccoglitore di feed. Se un sito rifiuta (403, 429),
+    # si rispetta il rifiuto e la testata resta da cercare nelle sessioni.
+    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Encoding': 'gzip',
+                                               'Accept': 'application/rss+xml, application/atom+xml, application/xml, text/xml, text/html;q=0.8, */*;q=0.5'})
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read(3_000_000), r.headers.get('Content-Type', '')
+        corpo = r.read(5_000_000)
+        if corpo[:2] == b'\x1f\x8b':
+            import gzip
+            corpo = gzip.decompress(corpo)
+        return corpo.lstrip(b'\xef\xbb\xbf \r\n\t'), r.headers.get('Content-Type', '')
 
 
 def testo(el):
@@ -58,8 +65,32 @@ def data_di(s):
     return d.astimezone(timezone.utc)
 
 
+def analizza_grezzo(xml):
+    """Per i feed con XML malformato: estrae item/entry con espressioni regolari."""
+    t = xml.decode('utf-8', 'replace')
+    voci = []
+    for blocco in re.findall(r'<(?:item|entry)[\s>].*?</(?:item|entry)>', t, re.S | re.I):
+        def campo(*nomi):
+            for n in nomi:
+                m = re.search(rf'<{n}[^>]*>(.*?)</{n}>', blocco, re.S | re.I)
+                if m:
+                    return html.unescape(re.sub(r'<!\[CDATA\[|\]\]>|<[^>]+>', ' ', m.group(1))).strip()
+            return ''
+        titolo = campo('title')
+        m = re.search(r'<link[^>]+href=["\']([^"\']+)', blocco)
+        link = campo('link') or (m.group(1) if m else '')
+        d = data_di(campo('pubDate', 'published', 'updated', 'dc:date'))
+        if titolo and link:
+            voci.append({'titolo': re.sub(r'\s+', ' ', titolo), 'link': link.strip(), 'data': d,
+                         'estratto': re.sub(r'\s+', ' ', campo('description', 'summary'))[:200]})
+    return voci
+
+
 def analizza(xml):
-    root = ET.fromstring(xml)
+    try:
+        root = ET.fromstring(xml)
+    except ET.ParseError:
+        return analizza_grezzo(xml)
     voci = []
     for el in root.iter():
         t = locale(el.tag)

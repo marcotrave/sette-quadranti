@@ -1,6 +1,25 @@
 [
  {
   "data": "2026-12-02",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Fondi per la guerra all'Iran: i democratici del Senato depositano il testo del vincolo da inserire nella legge ponte",
+    "sintesi": "Sviluppo delle voci del 27 novembre e del 1° dicembre: il 1° dicembre i senatori Duckworth, Kaine e Merkley hanno presentato un emendamento alla legge ponte (CR) che vieta di usare i fondi «per l'uso della forza in o contro l'Iran» finché il Congresso non lo autorizzi, con eccezione per la risposta ad attacchi iraniani contro personale e strutture USA, e impone al Pentagono rapporti ogni 45 giorni per un anno sui costi della guerra per la prontezza (mezzi distrutti, munizioni consumate, manutenzione, personale). Lo scambio ipotizzato è il voto democratico (servono 60 voti) in cambio di più fondi difensivi non offensivi, come il ripristino delle scorte di munizioni; il leader della maggioranza Thune ha detto che i repubblicani lo stanno valutando, il presidente della commissione Difesa Wicker che il testo «needs more work», mentre i leader valutano di agganciare alla CR anche la legge di autorizzazione della difesa (NDAA) per l'anno fiscale 2027. Fonte unica: Breaking Defense; la posizione della Casa Bianca sull'emendamento non risulta.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Breaking Defense",
+      "titolo": "Senate Democrats propose adding Iran War funding restrictions to CR",
+      "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-02_nordamerica"
+ },
+ {
+  "data": "2026-12-02",
   "area": "mena",
   "voci": [
    {

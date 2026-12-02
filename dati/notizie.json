@@ -1,5 +1,78 @@
 [
  {
+  "data": "2026-12-02",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Kim Jong-un e Xi Jinping a Pechino: impegno a «difendere insieme sovranità e sicurezza», nessuna menzione della denuclearizzazione",
+    "sintesi": "Il 1° dicembre, nella Grande Sala del Popolo, Xi Jinping ha ricevuto Kim Jong-un per i colloqui della sua prima visita di Stato in Cina (circa due ore secondo ABC). Il resoconto Xinhua ricorda il 65° anniversario del trattato di amicizia e mutua assistenza del 1961, propone cooperazione su infrastrutture transfrontaliere, circolazione di persone e merci e scambi tra partiti; Kim ribadisce il sostegno alla politica di «una sola Cina» e alle quattro iniziative globali di Xi. Il resoconto KCNA, diffuso il 2 dicembre, parla di accordo per difendere congiuntamente «sovranità, sicurezza e interessi di sviluppo» tramite comunicazione strategica ad alto livello; nessuno dei due testi cita la denuclearizzazione né documenti firmati. Il programma del 2-3 dicembre (possibili visite a siti industriali) non è confermato dai due governi.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Xinhua (agenzia statale cinese) – testo ufficiale",
+      "titolo": "Xi holds talks with Kim",
+      "url": "https://english.news.cn/20261202/c3949c511e7940f38e42dca05a14f879/c.html"
+     },
+     {
+      "nome": "The Korea Times (Seul, su dispaccio Yonhap)",
+      "titolo": "Kim, Xi agree on jointly defending sovereignty, security in Beijing talks: KCNA",
+      "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/n-koreas-kim-xi-agree-on-jointly-defending-sovereignty-security-in-beijing-talks-kcna"
+     },
+     {
+      "nome": "Herald Business / 헤럴드경제 (Seul), resoconto KCNA in coreano",
+      "titolo": "[속보] 北, 북중정상회담에 “조중, 특수하고 공고한 전략적 관계”",
+      "url": "https://biz.heraldcorp.com/article/10955990"
+     },
+     {
+      "nome": "ABC News (Australia, emittente pubblica)",
+      "titolo": "Xi Jinping and Kim Jong Un meet for talks during first China state visit",
+      "url": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288"
+     }
+    ]
+   },
+   {
+    "titolo": "Pechino-Pyongyang, il segnale dei «rispettivi interessi strategici»: a Seul si legge una tolleranza cinese verso l'arsenale nucleare",
+    "sintesi": "Secondo il quotidiano sudcoreano Hankyung (2 dicembre), il passaggio in cui Xi invita a difendere con fermezza «각자의 전략적 이익» (i rispettivi interessi strategici), riportato identico da KCNA e media cinesi, è una novità rispetto alla formula degli «interessi comuni» dei vertici precedenti e indica che Pechino si avvicina alla linea russa sulla denuclearizzazione come questione chiusa. Hong Min, ricercatore del Korea Institute for National Unification (istituto pubblico sudcoreano), parla di «tolleranza reciproca»: la Cina non contesta né l'atomica nordcoreana né la cooperazione con Mosca, Pyongyang non ostacola il rapporto sino-americano; il richiamo alla «pace regionale» sarebbe però un avvertimento a non destabilizzare. Il governo di Seul non ha ancora diffuso una reazione ufficiale nuova.",
+    "natura": "valutazione",
+    "fonti": [
+     {
+      "nome": "Hankyung / 한국경제 (Seul, quotidiano economico)",
+      "titolo": "시진핑 각자 전략적 이익 수호…중국, 북핵 사실상 용인하나",
+      "url": "https://www.hankyung.com/article/2026120241817"
+     },
+     {
+      "nome": "Global Times (Pechino, testata del Quotidiano del Popolo, linea del PCC)",
+      "titolo": "Xi holds talks with DPRK top leader",
+      "url": "https://www.globaltimes.cn/page/202612/1375454.shtml"
+     }
+    ]
+   },
+   {
+    "titolo": "Bangladesh: Dacca chiude al rientro volontario di Hasina il 16 dicembre e chiede l'estradizione; 11.772 arresti nella Awami League a novembre",
+    "sintesi": "Il 1° dicembre Zahed Ur Rahman, consigliere del primo ministro Tarique Rahman per l'informazione, ha detto che il governo non riporterà Sheikh Hasina con un «documento di viaggio» e pretende che l'India la estradi come condannata (a morte in contumacia nel novembre 2025); Hasina, in risposte scritte a Reuters, ribadisce il rientro il 16 dicembre e non esclude di passare il confine via terra. Lo stesso giorno i dati della polizia hanno indicato 11.772 dirigenti e attivisti della Awami League arrestati tra il 1° e il 30 novembre. Zahed ha anche detto che Dacca non accetta nella forma attuale il trattato del 1996 sulle acque del Gange, in scadenza il 12 dicembre e privo di rinnovo automatico (fonte unica per le dichiarazioni del 1° dicembre: The Daily Star).",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Daily Star (Dacca)",
+      "titolo": "Hasina must return through extradition, not on travel document: Zahed",
+      "url": "https://www.thedailystar.net/news/politics/news/hasina-must-return-through-extradition-not-travel-document-zahed-4337821"
+     },
+     {
+      "nome": "The Daily Star (Dacca)",
+      "titolo": "11,772 Awami League leaders, activists arrested nationwide in November: Police",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/11772-awami-league-leaders-activists-arrested-nationwide-november-police-4337876"
+     },
+     {
+      "nome": "Dawn (Karachi), contesto sul trattato del Gange (29 ottobre)",
+      "titolo": "Bangladesh presses India before Ganges water treaty expires",
+      "url": "https://dawn.com/news/2040667"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-02_indopacifico"
+ },
+ {
   "data": "2026-12-01",
   "area": "nordamerica",
   "voci": [

@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-02T14:08:45.330660+00:00",
+ "generato": "2026-12-02T14:14:47.301987+00:00",
  "ore": 36,
  "voci": [
   {
@@ -772,14 +772,6 @@
   },
   {
    "area": "africa",
-   "testata": "Premium Times",
-   "titolo": "IPI Nigeria removes ex-IGP Egbetokun from Book of Infamy",
-   "link": "https://www.premiumtimesng.com/news/top-news/929474-ipi-nigeria-removes-ex-igp-egbetokun-from-book-of-infamy.html",
-   "data": "2026-12-02T09:40:24+00:00",
-   "estratto": "PREMIUM TIMES reports that the IPI placed Mr Egbetokun and two state governors on the infamy list last year. The post IPI Nigeria removes ex-IGP Egbetokun from Book of Infamy appeared first on Premium"
-  },
-  {
-   "area": "africa",
    "testata": "Actualite.cd",
    "titolo": "RDC : l’Institut national des arts reçoit un lot d’instruments de musique pour renforcer la formation de ses étudiants",
    "link": "https://actualite.cd/2026/12/02/rdc-linstitut-national-des-arts-recoit-un-lot-dinstruments-de-musique-pour-renforcer-la",
@@ -1172,11 +1164,27 @@
   },
   {
    "area": "africa",
+   "testata": "Mail & Guardian",
+   "titolo": "Why Strong Public Institutions Matter More Than Ever in Africa’s Age of Polycrisis",
+   "link": "https://mg.co.za/thought-leader/2026-12-02-why-strong-public-institutions-matter-more-than-ever-in-africa-s-age-of-polycrisis/",
+   "data": "2026-12-02T13:53:47+00:00",
+   "estratto": "As compounding climate, economic, and security crises hit Africa, building resilient and capable public institutions is essential for long-term preparedness and recovery."
+  },
+  {
+   "area": "africa",
    "testata": "Premium Times",
    "titolo": "FMDQ CEO says loan trading could open new investment opportunities for pension funds",
    "link": "https://www.premiumtimesng.com/promoted/929542-fmdq-ceo-says-loan-trading-could-open-new-investment-opportunities-for-pension-funds.html",
    "data": "2026-12-02T13:56:38+00:00",
    "estratto": "The Group Chief Executive Officer of FMDQ Group, Mr Zeal Akaraiwe, made this known while delivering a presentation titled Loan Doc to Tradeable Asset – the Need for Standardisation at the West African"
+  },
+  {
+   "area": "africa",
+   "testata": "Mail & Guardian",
+   "titolo": "Beyond the struggle: A new definition of news for South African media",
+   "link": "https://mg.co.za/thought-leader/2026-12-02-beyond-the-struggle-a-new-definition-of-news-for-south-african-media/",
+   "data": "2026-12-02T13:58:35+00:00",
+   "estratto": "For three decades, South African media has fixated on the ANC at the expense of ordinary lives. A call to redefine journalism shifts the focus from political power struggles to the resilience, creativ"
   },
   {
    "area": "africa",
@@ -1193,6 +1201,14 @@
    "link": "https://www.premiumtimesng.com/news/top-news/929546-financially-distressed-media-vulnerable-to-political-influence-minister.html",
    "data": "2026-12-02T14:05:31+00:00",
    "estratto": "The minister said financial pressures facing media organisations could undermine editorial independence, calling for measures to ensure the industry's economic sustainability. The post Financially dis"
+  },
+  {
+   "area": "africa",
+   "testata": "Premium Times",
+   "titolo": "Akaraiwe envisions Nigeria’s financial markets among Africa’s most advanced within five years",
+   "link": "https://www.premiumtimesng.com/promoted/929548-akaraiwe-envisions-nigerias-financial-markets-among-africas-most-advanced-within-five-years.html",
+   "data": "2026-12-02T14:11:51+00:00",
+   "estratto": "Akaraiwe shared this outlook during a fireside chat with Boason Omofaye at the inaugural FMDQ Q-Connect stakeholder session, where he discussed opportunities to deepen Nigeria’s financial markets The "
   },
   {
    "area": "africa",
@@ -3148,6 +3164,46 @@
   },
   {
    "area": "globale",
+   "testata": "Arms Control Association",
+   "titolo": "China, Russia, U.S. to Discuss Nuclear Risk Reduction",
+   "link": "https://www.armscontrol.org/act/2026-12/news/china-russia-us-discuss-nuclear-risk-reduction",
+   "data": "2026-12-01T06:09:00+00:00",
+   "estratto": "<span>China, Russia, U.S. to Discuss Nuclear Risk Reduction</span> <span><span>Xiaodon Liang</span></span> <span>Tue, 12/01/2026 - 01:09</span>"
+  },
+  {
+   "area": "globale",
+   "testata": "Arms Control Association",
+   "titolo": "Why the Last Three NPT Review Conferences Failed",
+   "link": "https://www.armscontrol.org/act/2026-12/why-last-three-npt-review-conferences-failed",
+   "data": "2026-12-01T07:01:00+00:00",
+   "estratto": "<span>Why the Last Three NPT Review Conferences Failed</span> <span><span>Anonymous (not verified)</span></span> <span>Tue, 12/01/2026 - 02:01</span>"
+  },
+  {
+   "area": "globale",
+   "testata": "Arms Control Association",
+   "titolo": "December 2026 Books of Note",
+   "link": "https://www.armscontrol.org/act/2026-12/arms-control-today/december-2026-books-note",
+   "data": "2026-12-01T07:02:00+00:00",
+   "estratto": "<span>December 2026 Books of Note</span> <span><span>Anonymous (not verified)</span></span> <span>Tue, 12/01/2026 - 02:02</span>"
+  },
+  {
+   "area": "globale",
+   "testata": "Arms Control Association",
+   "titolo": "Beyond Access: Rethinking the Resilience of Nuclear Safeguards",
+   "link": "https://www.armscontrol.org/act/2026-12/features/beyond-access-rethinking-resilience-nuclear-safeguards",
+   "data": "2026-12-01T08:01:00+00:00",
+   "estratto": "<span>Beyond Access: Rethinking the Resilience of Nuclear Safeguards</span> <span><span>Anonymous (not verified)</span></span> <span>Tue, 12/01/2026 - 03:01</span>"
+  },
+  {
+   "area": "globale",
+   "testata": "Arms Control Association",
+   "titolo": "The Vanishing Infrastructure of Arms Control",
+   "link": "https://www.armscontrol.org/act/2026-12/features/vanishing-infrastructure-arms-control",
+   "data": "2026-12-01T08:02:00+00:00",
+   "estratto": "<span>The Vanishing Infrastructure of Arms Control</span> <span><span>Anonymous (not verified)</span></span> <span>Tue, 12/01/2026 - 03:02</span>"
+  },
+  {
+   "area": "globale",
    "testata": "IRIS",
    "titolo": "Readiness 2030: Are We Heading in the Right Direction?",
    "link": "https://www.iris-france.org/readiness-2030-are-we-heading-in-the-right-direction-2/",
@@ -3241,6 +3297,54 @@
    "link": "https://www.iris-france.org/cop31-un-revers-pour-le-climat-une-victoire-pour-les-energies-fossiles/",
    "data": "2026-12-01T18:03:35+00:00",
    "estratto": "La 31e Conférence des parties (COP31) s’est tenue à Antalya du 9 au 22 novembre 2026, dans un contexte climatique et géopolitique sous hautes tensions, les conflits au Moyen-Orient et la guerre en Ira"
+  },
+  {
+   "area": "globale",
+   "testata": "Arms Control Association",
+   "titolo": "December 2026 Digital Magazine",
+   "link": "https://www.armscontrol.org/node/15591",
+   "data": "2026-12-01T18:25:19+00:00",
+   "estratto": "<span>December 2026 Digital Magazine</span> <div class=\"field field--name-field-description1 field--type-text-long field--label-hidden field--item\"><p>December 2026 Digital Magazine</p></div> <div cla"
+  },
+  {
+   "area": "globale",
+   "testata": "Arms Control Association",
+   "titolo": "Dec 2026 APEC news",
+   "link": "https://www.armscontrol.org/node/15592",
+   "data": "2026-12-01T18:32:08+00:00",
+   "estratto": "<span>Dec 2026 APEC news</span> <div class=\"field field--name-body field--type-text-with-summary field--label-hidden field--item\"><h3>China, Russia, U.S. to Discuss Nuclear Risk Reduction</h3><p>By Xi"
+  },
+  {
+   "area": "globale",
+   "testata": "Arms Control Association",
+   "titolo": "Dec 2026 Midterm news",
+   "link": "https://www.armscontrol.org/node/15593",
+   "data": "2026-12-01T18:34:52+00:00",
+   "estratto": "<span>Dec 2026 Midterm news</span> <div class=\"field field--name-body field--type-text-with-summary field--label-hidden field--item\"><h3>U.S. Midterm Elections Augur Oversight Shift </h3><p>By Xiaodon"
+  },
+  {
+   "area": "globale",
+   "testata": "Arms Control Association",
+   "titolo": "Dec 2026 Iran Talks",
+   "link": "https://www.armscontrol.org/node/15594",
+   "data": "2026-12-01T18:36:51+00:00",
+   "estratto": "<span>Dec 2026 Iran Talks</span> <div class=\"field field--name-body field--type-text-with-summary field--label-hidden field--item\"><h3>Trump Casts Doubt on Iran Talks</h3><p>By Kelsey Davenport and Sh"
+  },
+  {
+   "area": "globale",
+   "testata": "Arms Control Association",
+   "titolo": "Our Responsibility to Do More to Address the Disarmament Deficit",
+   "link": "https://www.armscontrol.org/events-and-remarks/2026-12/our-responsibility-do-more-address-disarmament-deficit",
+   "data": "2026-12-01T19:47:02+00:00",
+   "estratto": "<span>Our Responsibility to Do More to Address the Disarmament Deficit</span> <span><span> [email protected] </span></span> <span>Tue, 12/01/2026 - 14:47</span>"
+  },
+  {
+   "area": "globale",
+   "testata": "Security Council Report",
+   "titolo": "Security Council Programme of Work for December 2026",
+   "link": "https://www.securitycouncilreport.org/whatsinblue/2026/12/security-council-programme-of-work-for-december-2026.php",
+   "data": "2026-12-01T23:26:40+00:00",
+   "estratto": "Liberia is the president of the Security Council in December. Council members were unable to reach agreement on the provisional programme of work for the month, apparently due to objections from China"
   },
   {
    "area": "indopacifico",
@@ -5581,14 +5685,6 @@
   {
    "area": "indopacifico",
    "testata": "Dawn",
-   "titolo": "Insurance Summit: Speakers call for restoring public confidence, simpler policy wording",
-   "link": "https://www.dawn.com/news/2048508/insurance-summit-speakers-call-for-restoring-public-confidence-simpler-policy-wording",
-   "data": "2026-12-02T13:39:29+00:00",
-   "estratto": "DawnMedia’s Insurance Summit 2026 was held on Wednesday at Karachi’s Mövenpick Hotel, where insurance providers, business leaders and industry experts discussed the future of insurance, risk coverage "
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
    "titolo": "Schools in Punjab to observe winter holidays from Dec 24 to Jan 15",
    "link": "https://www.dawn.com/news/2048551/schools-in-punjab-to-observe-winter-holidays-from-dec-24-to-jan-15",
    "data": "2026-12-02T13:40:18+00:00",
@@ -5633,6 +5729,14 @@
    "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
    "data": "2026-12-02T14:06:47+00:00",
    "estratto": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Dawn",
+   "titolo": "Insurance Summit: Speakers highlight vulnerabilities due to widening insurance protection",
+   "link": "https://www.dawn.com/news/2048508/insurance-summit-speakers-highlight-vulnerabilities-due-to-widening-insurance-protection",
+   "data": "2026-12-02T14:13:26+00:00",
+   "estratto": "DawnMedia’s Insurance Summit 2026 was held on Wednesday at Karachi’s Mövenpick Hotel, where insurance providers, business leaders and industry experts discussed the future of insurance, risk coverage "
   },
   {
    "area": "latam",
@@ -7356,6 +7460,14 @@
   },
   {
    "area": "latam",
+   "testata": "El País América",
+   "titolo": "Drew Barrymore, sobre su ingreso en un psiquiátrico a los 13 años: “Si no hubiera sido por esa etapa, nada de esto existiría”",
+   "link": "https://elpais.com/gente/2026-12-02/drew-barrymore-sobre-su-ingreso-en-un-psiquiatrico-a-los-13-anos-si-no-hubiera-sido-por-esa-etapa-nada-de-esto-existiria.html",
+   "data": "2026-12-02T11:50:35+00:00",
+   "estratto": "La actriz se ha sincerado con la autora y presentadora de televisión Keltie Knight en su programa ‘The Drew Barrymore Show’, donde ha hablado sobre el momento “oscuro” que vivió en su adolescencia, pe"
+  },
+  {
+   "area": "latam",
    "testata": "Infobae América",
    "titolo": "El secretario de Estado Marco Rubio advirtió que la guerra en Ucrania puede extenderse a países de la OTAN",
    "link": "https://www.infobae.com/america/mundo/2026/12/02/rubio-llega-a-la-otan-en-medio-del-malestar-europeo-por-la-politica-de-trump-hacia-rusia-y-las-dudas-sobre-las-tropas-de-eeuu/",
@@ -7639,7 +7751,7 @@
    "testata": "El País América",
    "titolo": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
    "link": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html",
-   "data": "2026-12-02T13:59:08+00:00",
+   "data": "2026-12-02T14:13:23+00:00",
    "estratto": "El magistrado Pedraz pregunta a la Fiscalía si plantea al Supremo la imputación del presidente en funciones. La Guardia Civil apunta contra el socialista por su “papel relevante y de responsabilidad”"
   },
   {
@@ -8932,6 +9044,14 @@
   },
   {
    "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Watch: Gaza school builds flood barrier from cooking pots ahead of winter storm",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-gaza-school-builds-flood-barrier-cooking-pots-ahead-winter-storm",
+   "data": "2026-12-02T00:37:06+00:00",
+   "estratto": "Watch: Gaza school builds flood barrier from cooking pots ahead of winter storm Old, damaged cooking pots from World Central Kitchen have been repurposed into a makeshift retaining wall at the Ilham a"
+  },
+  {
+   "area": "mena",
    "testata": "Amwaj.media",
    "titolo": "Clash over ‘oil smuggling’ points to wider contest over Iraq’s political order",
    "link": "https://amwaj.media/en/article/clash-over-oil-smuggling-points-to-wider-contest-over-iraqs-political-order",
@@ -8988,6 +9108,14 @@
   },
   {
    "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Israel saw a surge in Turkish imported goods in 2026",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-saw-surge-turkish-imported-goods-2026",
+   "data": "2026-12-02T02:46:06+00:00",
+   "estratto": "Israel saw a surge in Turkish imported goods in 2026 Imports of Turkish goods to Israel rose by 25 percent in the first ten months of 2026, despite Turkey officially boycotting Israel over the genocid"
+  },
+  {
+   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Like father, like son: Cristiano Ronaldo close to joining elite club of sporting dads",
    "link": "https://www.thenationalnews.com/sport/football/2026/12/02/like-father-like-son-cristiano-ronaldo-close-to-joining-elite-club-of-sporting-dads/",
@@ -9028,6 +9156,22 @@
   },
   {
    "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Yemeni government forces say 19 attacks launched on Houthi positions in Taiz, Lahij",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-say-19-attacks-launched-houthi-positions-taiz",
+   "data": "2026-12-02T03:24:02+00:00",
+   "estratto": "Yemeni government forces say 19 attacks launched on Houthi positions in Taiz, Lahij Yemeni government forces announced they launched 19 aerial attacks against Houthi targets in Taiz and Lahij. “Warpla"
+  },
+  {
+   "area": "mena",
+   "testata": "Amwaj.media",
+   "titolo": "Interview: Can Iraq's Yazidis win a say over Sinjar?",
+   "link": "https://amwaj.media/en/article/interview-can-iraqs-yazidis-win-a-say-over-sinjar",
+   "data": "2026-12-02T03:35:49+00:00",
+   "estratto": "More than a decade after the Islamic State group (IS) killed and enslaved thousands of Yazidis in Sinjar, the district's future is again being largely decided in Baghdad. In October, federal forces be"
+  },
+  {
+   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Is Marco Jansen's IPL retirement a sign of things to come?",
    "link": "https://www.thenationalnews.com/sport/cricket/2026/12/02/is-marco-jansens-ipl-retirement-a-sign-of-things-to-come/",
@@ -9041,6 +9185,14 @@
    "link": "https://www.thenationalnews.com/arts-culture/pop-culture/2026/12/02/google-doodle-celebrates-uaes-55th-eid-al-etihad/",
    "data": "2026-12-02T03:43:47+00:00",
    "estratto": ""
+  },
+  {
+   "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Spain’s Far-Right surge praised by Israel",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/spains-far-right-surge-praised-israel",
+   "data": "2026-12-02T03:48:43+00:00",
+   "estratto": "Spain’s Far-Right surge praised by Israel Social media is a storm with footage of Nazi salutes as the far-right surges in Spain. Prime Minister Pedro Sanchez has conceded defeat after a right wing coa"
   },
   {
    "area": "mena",
@@ -9084,6 +9236,14 @@
   },
   {
    "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "UN investigation finds Israel committed war crimes in Lebanon",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/un-investigation-finds-israel-committed-war-crimes-lebanon",
+   "data": "2026-12-02T04:52:09+00:00",
+   "estratto": "UN investigation finds Israel committed war crimes in Lebanon A United Nations investigation concluded on Tuesday that Israel committed war crimes in Lebanon this year. Investigators cited the forced "
+  },
+  {
+   "area": "mena",
    "testata": "Asharq Al-Awsat (saudita, allineato)",
    "titolo": "Saudi Arabia, Qatar Sign Defense Cooperation Agreement",
    "link": "https://english.aawsat.com/node/5348006",
@@ -9116,11 +9276,27 @@
   },
   {
    "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Rubio praises Lebanon for referring Hezbollah case to high court",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-praises-lebanon-referring-hezbollah-case-high-court",
+   "data": "2026-12-02T05:36:06+00:00",
+   "estratto": "Rubio praises Lebanon for referring Hezbollah case to high court US Secretary of State Marco Rubio has applauded the Lebanese government’s decision to refer a case involving Hezbollah to its high cour"
+  },
+  {
+   "area": "mena",
    "testata": "Asharq Al-Awsat (saudita, allineato)",
    "titolo": "Hamas Sources to Asharq Al-Awsat: Israel Refuses to Commit to Temporary Halt in Attacks",
    "link": "https://english.aawsat.com/node/5348015",
    "data": "2026-12-02T05:49:42+00:00",
    "estratto": ""
+  },
+  {
+   "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Watch: Trump says he and Eisenkot on 'same wavelength' on Iran",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-trump-says-he-and-eisenkot-same-wavelength-iran",
+   "data": "2026-12-02T05:49:53+00:00",
+   "estratto": "Watch: Trump says he and Eisenkot on 'same wavelength' on Iran US President Donald Trump told reporters on Tuesday that he had a \"very good talk\" with Gadi Eisenkot, who is seeking to form a coalition"
   },
   {
    "area": "mena",
@@ -9220,6 +9396,22 @@
   },
   {
    "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Yemeni armed forces say Houthi sites targeted in Marib",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-armed-forces-say-houthi-sites-targetted-marib",
+   "data": "2026-12-02T06:51:11+00:00",
+   "estratto": "Yemeni armed forces say Houthi sites targeted in Marib The Yemeni armed forces said they targeted and destroyed Houthi warehouses, headquarters and supply lines in the Marib governorate."
+  },
+  {
+   "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Houthis claim downing of Israeli drone over Yemen's Saada",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-downing-israeli-drone-over-yemens-saada",
+   "data": "2026-12-02T06:54:12+00:00",
+   "estratto": "Houthis claim downing of Israeli drone over Yemen's Saada The Houthis military spokesperson claimed that the group downed an Israeli drone over Yemen's Saada governorate. He said that the drone was \"c"
+  },
+  {
+   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "The UAE’s expats don’t just live here – they also matter here",
    "link": "https://www.thenationalnews.com/opinion/comment/2026/12/02/uae-nation-expats-emiratis-university-belonging-mattering-national-day-eid-al-etihad/",
@@ -9257,6 +9449,14 @@
    "link": "https://english.aawsat.com/node/5348037",
    "data": "2026-12-02T07:16:32+00:00",
    "estratto": ""
+  },
+  {
+   "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "IRGC Navy says two oil tankers ablaze after hitting naval mines in Hormuz Strait",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-oil-tankers-ablaze-after-hitting-naval-mines-hormuz",
+   "data": "2026-12-02T07:24:30+00:00",
+   "estratto": "IRGC Navy says two oil tankers ablaze after hitting naval mines in Hormuz Strait Iran's Islamic Revolutionary Guard Corps (IRGC) Navy said that two \"offending\" vessels hit naval mines in the Strait of"
   },
   {
    "area": "mena",
@@ -9313,6 +9513,14 @@
    "link": "https://www.aljazeera.com/news/2026/12/2/thailand-court-acquits-thaksin-shinawatra-of-royal-defamation-charge?traffic_source=rss",
    "data": "2026-12-02T07:38:19+00:00",
    "estratto": "Courts find insufficient evidence to prove former leader's 2015 comments violated the country's lese-majeste laws."
+  },
+  {
+   "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Morning update",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-687",
+   "data": "2026-12-02T07:38:49+00:00",
+   "estratto": "Morning update Good morning Middle East Eye readers, Here are the latest developments: Iran's Islamic Revolutionary Guard Corps (IRGC) Navy said that two \"offending\" vessels hit naval mines in the Str"
   },
   {
    "area": "mena",
@@ -9572,6 +9780,14 @@
   },
   {
    "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "As a political cartoonist, I'm shocked by how the algorithm dehumanises Muslims",
+   "link": "https://www.middleeasteye.net/opinion/political-cartoonist-news-caricatures-muslims-islamophobia",
+   "data": "2026-12-02T09:31:24+00:00",
+   "estratto": "As a political cartoonist, I'm shocked by how the algorithm dehumanises Muslims Submitted by Khalid Albaih on Thu, 11/19/2026 - 18:00 My job is to simplify and exaggerate. From Gaza and Sudan to Belfa"
+  },
+  {
+   "area": "mena",
    "testata": "The New Arab",
    "titolo": "UAE says withdrawing from Sudan Quad group 'immediately'",
    "link": "https://www.newarab.com/news/uae-says-withdrawing-sudan-quad-group-immediately",
@@ -9617,6 +9833,14 @@
    "link": "https://www.newarab.com/news/spain-judge-seeks-icc-review-maersk-israel-bound-shipments",
    "data": "2026-12-02T09:51:52+00:00",
    "estratto": "A Spanish judge asked the prosecutor of the International Criminal Court to assess whether to open proceedings against Danish shipping company Maersk."
+  },
+  {
+   "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "20,000 tents sheltering displaced Palestinians flooded in heavy rains across Gaza",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/20000-tents-sheltering-displaced-palestinians-flooded-heavy-rains-across",
+   "data": "2026-12-02T09:51:54+00:00",
+   "estratto": "20,000 tents sheltering displaced Palestinians flooded in heavy rains across Gaza Tens of thousands of tents have been inundated with rain water in Gaza, as the second storm in less than a month batte"
   },
   {
    "area": "mena",
@@ -9713,6 +9937,14 @@
    "link": "https://www.thenationalnews.com/news/europe/2026/12/02/ukraine-war-risks-spreading-to-other-countries-warns-rubio/",
    "data": "2026-12-02T10:28:48+00:00",
    "estratto": ""
+  },
+  {
+   "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Gaza's government instructs emergency teams not to leave posts 'under any circumstances'",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-government-instructs-emergency-teams-not-leave-posts-under-any",
+   "data": "2026-12-02T10:30:50+00:00",
+   "estratto": "Gaza's government instructs emergency teams not to leave posts 'under any circumstances' Gaza's government has issued an alert calling for emergency staff to not leave their posts \"under any circumsta"
   },
   {
    "area": "mena",
@@ -9860,6 +10092,14 @@
   },
   {
    "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Tens of thousands of tents flooded in Gaza by intense rainfall",
+   "link": "https://www.middleeasteye.net/news/tens-thousands-tents-flooded-gaza-intense-rainfall",
+   "data": "2026-12-02T11:24:30+00:00",
+   "estratto": "Tens of thousands of tents flooded in Gaza by intense rainfall Submitted by Alex MacDonald on Wed, 12/02/2026 - 10:29 Israel's blockade on aid entering the enclave has exacerbated a spiralling humanit"
+  },
+  {
+   "area": "mena",
    "testata": "Asharq Al-Awsat (saudita, allineato)",
    "titolo": "Saudi PIF to Subscribe to 25% Stake in Red Sea Aluminium Industrial",
    "link": "https://english.aawsat.com/node/5348178",
@@ -9964,6 +10204,22 @@
   },
   {
    "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Inside Syria’s ‘forgotten city’ floating on a bed of explosives",
+   "link": "https://www.middleeasteye.net/news/inside-syrias-forgotten-city-floating-bed-explosives",
+   "data": "2026-12-02T12:03:10+00:00",
+   "estratto": "Inside Syria’s ‘forgotten city’ floating on a bed of explosives Submitted by Gergana Krasteva on Tue, 12/01/2026 - 10:04 Years of civil war have left Deir Ezzor littered with hundreds of thousands of "
+  },
+  {
+   "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Three hospitalised after building collapses in Gaza City amid heavy rain",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/three-hospitalised-after-building-collapses-gaza-city-amid-heavy-rain",
+   "data": "2026-12-02T12:04:44+00:00",
+   "estratto": "Three hospitalised after building collapses in Gaza City amid heavy rain Three Palestinians have been transferred to hospitals for treatment for injuries sustained after a damaged building collapsed a"
+  },
+  {
+   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "How water infrastructure is increasingly being targeted in wars",
    "link": "https://www.thenationalnews.com/climate/2026/12/02/how-water-infrastructure-is-increasingly-being-targeted-in-wars/",
@@ -9977,6 +10233,14 @@
    "link": "https://www.newarab.com/news/trump-turkey-agreed-remove-russian-systems-f-35-jets",
    "data": "2026-12-02T12:14:51+00:00",
    "estratto": "Turkey, a NATO country, was barred from the US F-35 program in 2019 during Trump's first term, after Ankara purchased Russian-made S-400 missile systems."
+  },
+  {
+   "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Hamas calls on UN, aid agencies to push for entry of shelter aid into Gaza",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-calls-un-aid-agencies-push-entry-shelter-aid-gaza",
+   "data": "2026-12-02T12:16:45+00:00",
+   "estratto": "Hamas calls on UN, aid agencies to push for entry of shelter aid into Gaza Hamas has called on the UN and aid agencies to move to lift Israeli restrictions on shelter materials entering Gaza, as a fre"
   },
   {
    "area": "mena",
@@ -10041,14 +10305,6 @@
    "link": "https://www.newarab.com/features/zaina-arafats-our-arab-explores-palestinian-identity-america",
    "data": "2026-12-02T12:43:10+00:00",
    "estratto": "Book Club: In 'Our Arab', Zaina Arafat traces her family's exile, exploring Palestinian identity, motherhood and preserving cultural roots in America"
-  },
-  {
-   "area": "mena",
-   "testata": "Amwaj.media",
-   "titolo": "Interview: Can Iraq's Yazidis win a say over Sinjar?",
-   "link": "https://amwaj.media/en/article/interview-can-iraqs-yazidis-win-a-say-over-sinjar",
-   "data": "2026-12-02T12:43:58+00:00",
-   "estratto": "More than a decade after the Islamic State group (IS) killed and enslaved thousands of Yazidis in Sinjar, the district's future is again being largely decided in Baghdad. In October, federal forces be"
   },
   {
    "area": "mena",
@@ -10148,6 +10404,14 @@
   },
   {
    "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "How elections exposed Netanyahu's cynical vow to 'protect' the Druze",
+   "link": "https://www.middleeasteye.net/opinion/how-elections-exposed-netanyahus-cynical-vow-protect-druze",
+   "data": "2026-12-02T13:44:14+00:00",
+   "estratto": "How elections exposed Netanyahu's cynical vow to 'protect' the Druze Submitted by Wesam Sharaf on Mon, 11/30/2026 - 21:24 When the community didn't provide the political endorsement he sought, the nar"
+  },
+  {
+   "area": "mena",
    "testata": "The New Arab",
    "titolo": "Rima Hassan sentencing over a tweet is a new low even for France",
    "link": "https://www.newarab.com/opinion/rima-hassan-sentencing-over-tweet-new-low-even-france",
@@ -10188,8 +10452,16 @@
   },
   {
    "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Gaza's health ministry imposes emergency fuel rationing across remaining hospitals",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-health-ministry-imposes-emergency-fuel-rationing-across-remaining",
+   "data": "2026-12-02T13:58:31+00:00",
+   "estratto": "Gaza's health ministry imposes emergency fuel rationing across remaining hospitals Gaza's health ministry has said it has imposed emergency fuel rationing across its remaining hospitals as supplies ha"
+  },
+  {
+   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Modern Lebanon through Joumblatt’s eyes: Multiple paradoxes of the man in his political memoir",
+   "titolo": "Modern Lebanon through Joumblatt’s eyes: Paradoxes of the man in his political memoir",
    "link": "https://www.thenationalnews.com/opinion/comment/2026/12/02/walid-joumblatt-druze-lebanon-memoirs/",
    "data": "2026-12-02T14:00:00+00:00",
    "estratto": ""
@@ -11109,7 +11381,7 @@
   {
    "area": "nordamerica",
    "testata": "War on the Rocks",
-   "titolo": "Mapping the Nvidia Scandal",
+   "titolo": "Jensen Huang Just Testified on the Hill: Here’s the Map of the Nvidia Scandal",
    "link": "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
    "data": "2026-12-02T08:30:21+00:00",
    "estratto": "A growing smuggling and intelligence controversy has engulfed American politics and industry.On Oct. 29, the New York Times reported allegations of a romantic affair between Jensen Huang, the co-found"
@@ -11297,6 +11569,14 @@
    "link": "https://thehill.com/homenews/house/6253377-buddy-carter-donald-trump-thomas-massie-jeffrey-epstein-files-transparency-act-2/",
    "data": "2026-12-02T14:00:04+00:00",
    "estratto": "Rep. Buddy Carter (R-Ga.) on Tuesday said President Trump is expected to sign the second House-passed bill empowering members of Congress, state attorneys general and victims of the convicted sex offe"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Breaking Defense",
+   "titolo": "Turkey’s Aselsan, Chilean shipbuilder unveil the first jointly developed unmanned surface vessel",
+   "link": "https://breakingdefense.com/2026/12/turkeys-aselsan-chilean-shipbuilder-unveil-the-first-jointly-developed-unmanned-surface-vessel/",
+   "data": "2026-12-02T14:06:31+00:00",
+   "estratto": "A new “strategic teaming agreement,” inked at EXPONAVAL 2026 in Chile, expands Aselsan’s footprint in Latin America."
   },
   {
    "area": "trasversale",

@@ -36,6 +36,24 @@
       "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
      }
     ]
+   },
+   {
+    "data": "2026-12-01",
+    "testo": "La coalizione a guida saudita non accoglie la proposta di tregua bilaterale inviata dagli Houthi tramite l'Oman: il portavoce al-Maliki chiede di accettare la roadmap ONU e di negoziare con il governo yemenita, e definisce Aden una «linea rossa». Il 30 novembre il presidente del Consiglio presidenziale al-Alimi ha ammesso in tv che «sono stati commessi errori», dopo che gli Houthi hanno annullato i guadagni dell'offensiva governativa «Alba dello Yemen». Il 1° dicembre si combatte a Marib e Taiz, mentre circolano proposte per ristrutturare il Consiglio presidenziale.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/2026/12/1/military-setbacks-cloud-future-of-yemens-presidential-leadership-council"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread"
+     }
+    ]
    }
   ],
   "id": "yemen-arabia-saudita"
@@ -75,6 +93,20 @@
      {
       "nome": "Actualite.cd",
       "url": "https://actualite.cd/2026/11/30/kinshasa-reprouve-les-ordonnances-de-joseph-kabila-sur-ladministration-des-zones"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-01",
+    "testo": "Il FRN apre una seconda direttrice verso Uvira sugli altipiani (Lemera e Mulenge, 1° dicembre) mentre sulla RN5 la linea FARDC-Wazalendo di Sange tiene in una calma precaria; migliaia di sfollati si ammassano a Kala, a 10 km da Uvira, e alla frontiera con il Burundi, mentre l'esercito riprende Bunyakiri e Kalonge su altri fronti.",
+    "fonti": [
+     {
+      "nome": "Actualite.cd (Kinshasa)",
+      "url": "https://actualite.cd/2026/12/01/crise-dans-lest-de-la-rdc-dans-les-hauts-plateaux-duvira-les-villages-de-lemera-et"
+     },
+     {
+      "nome": "Radio Okapi (emittente della missione ONU MONUSCO con la Fondation Hirondelle)",
+      "url": "https://www.radiookapi.net/2026/12/01/actualite/securite/combats-frn-fardc-dans-la-ruzizi-des-milliers-de-deplaces-se"
      }
     ]
    }
@@ -632,6 +664,24 @@
      {
       "nome": "Israel Hayom (vicino a Netanyahu)",
       "url": "https://www.israelhayom.com/2026/11/30/trump-israel-hold-off-iran-strike-netanyahu-eisenkot-government/"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-01",
+    "testo": "Secondo il New York Times (con Ronen Bergman), ripreso da Ynet il 1° dicembre, e secondo AP, Netanyahu aveva messo in allerta l'aviazione e il Mossad per un attacco su larga scala all'Iran nel fine settimana e aveva chiesto a Washington di partecipare o almeno di dare il via libera; l'amministrazione Trump lo ha scoraggiato. L'ufficio del premier smentisce il resoconto AP, definendolo «fake news». Trump ha detto poi che gli USA «non cercano» un accordo con Teheran, mentre il Qatar dice di lavorare per riaprire i colloqui. Dal 3 dicembre Teheran ospita il vertice dell'ECO, una prova di rottura dell'isolamento.",
+    "fonti": [
+     {
+      "nome": "Ynet News (riprende NYT e AP)",
+      "url": "https://www.ynetnews.com/article/sjxv11d2jql"
+     },
+     {
+      "nome": "Al Jazeera (Qatar, mediatore)",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination"
+     },
+     {
+      "nome": "Al Jazeera (Qatar, mediatore)",
+      "url": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege"
      }
     ]
    }

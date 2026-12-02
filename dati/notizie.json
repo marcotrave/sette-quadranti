@@ -276,6 +276,74 @@
   "id": "2026-12-02_europa"
  },
  {
+  "data": "2026-12-02",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "RD Congo: il FRN apre un secondo asse sugli altipiani di Uvira (Lemera, Mulenge), mentre la piana della Ruzizi resta in tregua precaria",
+    "sintesi": "Sviluppo della voce del 1° dicembre: il 1° dicembre combattenti del FRN (ex AFC/M23) sono entrati a Lemera, capoluogo della chefferie dei Bafuliiru, e a Mulenge, sugli altipiani di Uvira, dove l'ospedale è stato saccheggiato secondo fonti locali; si apre così una seconda direttrice verso Uvira oltre alla RN5, sulla quale dalla mattina del 1° dicembre si registra una calma relativa davanti alla linea FARDC-Wazalendo di Sange (circa 38 km dalla città). Migliaia di famiglie in fuga da Kiliba, Runingu, Sange e altre località si sono ammassate a Kala, a 10 km da Uvira, e al posto di frontiera di Kavimvira verso il Burundi; su altri fronti FARDC e Wazalendo hanno ripreso Bunyakiri (Kalehe) il 28-29 novembre e Kalonge (Walikale) il 29 novembre. Per Lemera e Mulenge fonte unica: Actualite.cd, che parla di presenza visibile dei ribelli più che di controllo consolidato.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Actualite.cd (Kinshasa)",
+      "titolo": "Crise dans l'Est de la RDC : dans les hauts plateaux d'Uvira, les villages de Lemera et Mulenge passent sous contrôle des combattants du FRN",
+      "url": "https://actualite.cd/2026/12/01/crise-dans-lest-de-la-rdc-dans-les-hauts-plateaux-duvira-les-villages-de-lemera-et"
+     },
+     {
+      "nome": "Radio Okapi (emittente della missione ONU MONUSCO con la Fondation Hirondelle)",
+      "titolo": "Combats FRN-FARDC dans la Ruzizi : des milliers de déplacés se regroupent près d'Uvira, d'autres fuient vers le Burundi",
+      "url": "https://www.radiookapi.net/2026/12/01/actualite/securite/combats-frn-fardc-dans-la-ruzizi-des-milliers-de-deplaces-se"
+     },
+     {
+      "nome": "Radio Okapi (emittente della missione ONU MONUSCO con la Fondation Hirondelle)",
+      "titolo": "Sud-Kivu : accalmie précaire dans la plaine de la Ruzizi après l'avancée du FRN",
+      "url": "https://www.radiookapi.net/2026/12/01/actualite/securite/sud-kivu-accalmie-precaire-dans-la-plaine-de-la-ruzizi-apres-lavancee"
+     },
+     {
+      "nome": "Radio Okapi (emittente della missione ONU MONUSCO con la Fondation Hirondelle)",
+      "titolo": "Combats au Kivu : le FRN occupe Luvungi, les FARDC et les Wazalendo reprennent Bunyakiri et Kalonge",
+      "url": "https://www.radiookapi.net/2026/11/30/actualite/securite/combats-au-kivu-le-frn-occupe-luvungi-les-fardc-et-les-wazalendo"
+     }
+    ]
+   },
+   {
+    "titolo": "RD Congo: per Ebuteli i formati di Washington e Doha «non funzionano»",
+    "sintesi": "In un'intervista del 30 novembre pubblicata il 1° dicembre da Actualite.cd, Trésor Kibangula, analista politico dell'istituto congolese di ricerca Ebuteli, sostiene che i processi di Washington e Doha non riducono i combattimenti, che Kinshasa e il fronte ribelle non sono di fatto in trattativa e che i cessate il fuoco firmati non proteggono i civili: il quadro negoziale va ripensato. Il giudizio arriva mentre il FRN avanza su due direttrici verso Uvira.",
+    "natura": "valutazione",
+    "fonti": [
+     {
+      "nome": "Actualite.cd (Kinshasa), intervista a Trésor Kibangula (Ebuteli, istituto di ricerca congolese)",
+      "titolo": "Est de la RDC : Trésor Kibangula relève les limites des processus de paix de Washington et de Doha",
+      "url": "https://actualite.cd/2026/12/01/est-de-la-rdc-tresor-kibangula-releve-les-limites-des-processus-de-paix-de-washington-et"
+     }
+    ]
+   },
+   {
+    "titolo": "Sud Sudan: 2,86 milioni di iscritti nelle liste a pochi giorni dalla chiusura, ma le aree dell'opposizione armata restano fuori",
+    "sintesi": "Sviluppo della voce del 29 novembre: il 1° dicembre a Juba il presidente della Commissione elettorale nazionale (NEC) Gabriel Bol Deng ha annunciato dati provvisori di 2.862.400 registrati (50,5% donne) per il voto dell'11 febbraio 2027, più del doppio della cifra circolata alla scadenza originaria, circa il 17% della popolazione stimata; la registrazione chiude il 5 dicembre e la NEC dice di non voler chiedere altre proroghe, senza indicare una soglia minima di iscritti per tenere il voto. Lo stesso giorno il commissario di Akobo nominato dall'SPLM-IO ha dichiarato che la contea, ripresa dall'opposizione armata il 13 aprile, non partecipa: la NEC non vi ha organizzato la registrazione né alternative nelle contee vicine, e la legge elettorale esclude il voto nelle aree in stato d'emergenza.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Radio Tamazuj (Juba/Amsterdam, indipendente)",
+      "titolo": "Electoral body records 2.86 million voter registrations",
+      "url": "https://www.radiotamazuj.org/en/news/article/electoral-body-records-2-86-million-voter-registrations"
+     },
+     {
+      "nome": "Sudans Post (Juba)",
+      "titolo": "NEC reports 2.86 million registered voters, women Account for 50.5 Percent",
+      "url": "https://www.sudanspost.com/nec-reports-2-86-million-registered-voters-women-account-for-50-5-percent/"
+     },
+     {
+      "nome": "Radio Tamazuj (Juba/Amsterdam, indipendente)",
+      "titolo": "No plan for elections in opposition-held Akobo",
+      "url": "https://www.radiotamazuj.org/en/news/article/no-plan-for-elections-in-opposition-held-akobo"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-02_africa"
+ },
+ {
   "data": "2026-12-01",
   "area": "nordamerica",
   "voci": [

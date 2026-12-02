@@ -7,8 +7,11 @@ Queste regole valgono per tutte le sessioni; il file della sessione (notizie.md,
 aggiunge le regole del suo compito. Le modifiche le decide Marco.
 
 ## Repository e script
-- I contenuti stanno in dati/notizie.json, dati/sommari.json, dati/evidenza.json, dati/editoriali.json, dati/letture.json
-  (array di documenti con campo "id") e dati/stato.json (oggetto). Si leggono con Python (json.load).
+- Editoriali, notizie e letture stanno in un file per mese (dati/editoriali/AAAA-MM.json, dati/notizie/…,
+  dati/letture/…) elencati in dati/indice.json; sommari ed evidenza in dati/sommari.json e dati/evidenza.json;
+  lo stato in dati/stato.json. Non leggere né scrivere questi file a mano: per leggerli in Python usa
+    import sys; sys.path.insert(0, 'tools'); from salva import carica; notizie = carica('notizie')
+  (carica unisce tutti i mesi), oppure gli strumenti qui sotto.
 - Non modificare index.html, mappa.json, tools/ né istruzioni/ (salvo un errore evidente che impedisce alla pagina di funzionare, da segnalare nella nota).
 - Si scrive SOLO con lo script, preparando il documento in un file di lavoro fuori dal repository (es. /tmp/doc.json):
     python3 tools/salva.py <collezione> <id> /tmp/doc.json            (scrive o sostituisce)

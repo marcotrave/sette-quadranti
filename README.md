@@ -14,7 +14,8 @@ Notizie ed editoriali sono selezionati e redatti da un sistema di intelligenza a
 
 - `index.html`: la pagina (HTML, CSS e JavaScript in un solo file; mappe con d3 e topojson).
 - `mappa.json`: confini dei Paesi (world-atlas, Natural Earth 1:50m). La Crimea è disegnata come territorio ucraino.
-- `dati/editoriali.json`, `dati/letture.json`, `dati/notizie.json`, `dati/sommari.json`, `dati/evidenza.json`, `dati/stato.json`: i contenuti.
+- `dati/editoriali/`, `dati/letture/`, `dati/notizie/`: i contenuti, un file per mese (`AAAA-MM.json`), elencati in `dati/indice.json`; `dati/sommari.json`, `dati/evidenza.json`, `dati/stato.json`.
+- `istruzioni/`: le regole delle sessioni automatiche; `tools/`: gli script (salvataggio con controlli, pubblicazione, raccolta dei feed); `raccolta/`: i titoli raccolti ogni notte dai feed.
 - `tools/salva.py`: salva e verifica i documenti (`python3 tools/salva.py --controlla`).
 
 Conservazione: editoriali e letture permanenti; notizie complete per 90 giorni, poi condensate in sommari settimanali per area; le crisi in evidenza mantengono la cronologia intera.

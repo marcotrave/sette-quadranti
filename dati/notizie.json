@@ -141,6 +141,25 @@
   "id": "2026-12-02_indopacifico"
  },
  {
+  "data": "2026-12-02",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Yale: la Russia potrebbe aver trasferito fino a 38.601 bambini ucraini, quasi il doppio del dato ufficiale di Kyiv",
+    "sintesi": "Secondo una stima dello Humanitarian Research Lab dell'Università di Yale, resa nota da CNN il 29 novembre e ripresa da Novaya Gazeta Europe il 30, dall'inizio dell'invasione su larga scala la Russia potrebbe aver trasferito fino a 38.601 bambini ucraini in Russia e nella Crimea occupata: il laboratorio documenta almeno 372 gruppi, in gran parte dal Donbas, 162 dei quali sottoposti a «rieducazione» filorussa e 38 (fino a 3.285 minori) ad addestramento militare, in oltre 210 strutture. Il dato ufficiale ucraino richiamato dalla risoluzione del Parlamento europeo di novembre è di 20.651 bambini registrati come deportati a settembre. La stima pesa sul canale umanitario dei minori, l'unico del negoziato che finora produca rientri (nove bambini il 28 novembre). Fonte unica aperta: Novaya Gazeta Europe (che cita CNN; il servizio CNN e il comunicato del Parlamento europeo non sono stati raggiungibili).",
+    "natura": "valutazione",
+    "fonti": [
+     {
+      "nome": "Novaya Gazeta Europe (russa indipendente, in esilio)",
+      "titolo": "Россия могла вывезти из Украины до 38,6 тысячи детей с начала полномасштабной войны",
+      "url": "https://novayagazeta.eu/articles/2026/11/30/rossiia-mogla-vyvezti-iz-ukrainy-do-386-tysiachi-detei-s-nachala-polnomasshtabnoi-voiny-news"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-02_europa"
+ },
+ {
   "data": "2026-12-01",
   "area": "nordamerica",
   "voci": [

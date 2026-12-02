@@ -10,6 +10,9 @@ Uso:
   python3 tools/salva.py notizie 2026-08-01_africa --cancella        # cancella il documento
   python3 tools/salva.py stato - --unisci < campi.json               # aggiorna lo stato (solo i campi dati)
   python3 tools/salva.py --controlla                                 # verifica tutti i file
+Oltre allo schema, lo script applica le regole meccaniche: niente fonti a pagamento, siti bloccati o aggregatori
+(AllAfrica solo come "Testata (via AllAfrica)" nelle notizie e nelle crisi), niente formule vietate sull'Ucraina,
+negli editoriali niente formule metadiscorsive, "!" o "?", nelle letture analisi di al massimo 10 giorni prima.
 Il file del documento può essere "-" per leggere da stdin.
 """
 import json, re, sys, os
@@ -19,6 +22,81 @@ COLL = ('editoriali', 'notizie', 'sommari', 'evidenza', 'letture')
 AREE = {'europa', 'mena', 'indopacifico', 'nordamerica', 'latam', 'africa', 'globale'}
 NATURE = {'fatto', 'valutazione', 'voce-ufficiale'}
 DATA = re.compile(r'^\d{4}-\d{2}-\d{2}$')
+
+# --- Regole meccaniche (decise da Marco). Bloccano il salvataggio di un documento nuovo;
+# --- con --controlla sui documenti già pubblicati compaiono solo come avvisi.
+A_PAGAMENTO = ('nytimes.com', 'wsj.com', 'ft.com', 'bloomberg.com', 'washingtonpost.com', 'economist.com',
+               'foreignaffairs.com', 'foreignpolicy.com', 'theatlantic.com', 'thetimes.co.uk', 'telegraph.co.uk')
+BLOCCATI = ('thehindu.com', 'indianexpress.com', 'balkaninsight.com')
+AGGREGATORI = ('news.yahoo.com', 'yahoo.com/news', 'newsnow.co.uk', 'politicalwire.com', 'msn.com/')
+FORMULE_UCRAINA = re.compile(r'crimea russa|nuov[ei] regioni russe|nuov[ei] territori russi|regioni russe di (donetsk|luhansk|lugansk|zapori|cherson|kherson)', re.I)
+FORMULE_EDITORIALE = re.compile(r'\btesi\b|\bmia (lettura|inferenza|interpretazione)\b|\bpartiamo da\b|\bveniamo a\b|nota di stamattina|notizie di oggi riportano|non ho potuto leggere', re.I)
+FORMULE_META = re.compile(r'\bin questo (articolo|saggio|pezzo)\b|\bil pezzo si concentra\b|\bun interessante (studio|articolo|saggio)\b', re.I)
+
+
+def dominio_in(url, elenco):
+    u = re.sub(r'^https?://(www\.)?', '', str(url or '').lower())
+    return any(u.startswith(d) or ('.' + d) in u.split('/')[0] or (('/' in d) and d in u) for d in elenco)
+
+
+def regole_fonti(fonti, dove, err, allafrica_ok):
+    for f in fonti or []:
+        if not isinstance(f, dict):
+            continue
+        u, nome = f.get('url'), str(f.get('nome', ''))
+        if dominio_in(u, A_PAGAMENTO): err.append(f'{dove}: fonte a pagamento ({u}): cita una fonte aperta che la riprende')
+        if dominio_in(u, BLOCCATI): err.append(f'{dove}: sito bloccato ({u})')
+        if dominio_in(u, AGGREGATORI): err.append(f'{dove}: aggregatore come fonte ({u}): cita l\'originale')
+        if dominio_in(u, ('allafrica.com',)):
+            if not allafrica_ok: err.append(f'{dove}: AllAfrica non è ammessa qui')
+            elif 'via allafrica' not in nome.lower(): err.append(f'{dove}: AllAfrica va citata come "Testata originale (via AllAfrica)"')
+
+
+def testi_di(c, d):
+    if c == 'notizie':
+        for v in d.get('voci') or []:
+            yield v.get('titolo', ''); yield v.get('sintesi', '')
+    elif c == 'evidenza':
+        yield d.get('titolo', '')
+        for v in d.get('cronologia') or []:
+            yield v.get('testo', '')
+    else:
+        for k in ('titolo', 'sommario', 'testo'):
+            yield d.get(k, '') or ''
+
+
+def regole_doc(c, d):
+    err = []
+    i = d.get('id', '?')
+    testo = '\n'.join(str(t) for t in testi_di(c, d))
+    m = FORMULE_UCRAINA.search(testo)
+    if m: err.append(f'{i}: formula vietata dalla regola sull\'Ucraina: "{m.group(0)}"')
+    if c == 'notizie':
+        if len(d.get('voci') or []) > 4: err.append(f'{i}: più di 4 voci (massimo 4)')
+        for k, v in enumerate(d.get('voci') or []):
+            regole_fonti(v.get('fonti'), f'{i} voce {k}', err, allafrica_ok=True)
+    elif c == 'evidenza':
+        for k, v in enumerate(d.get('cronologia') or []):
+            regole_fonti(v.get('fonti'), f'{i} cronologia {k}', err, allafrica_ok=True)
+    elif c == 'editoriali':
+        regole_fonti(d.get('fonti'), i, err, allafrica_ok=False)
+        for campo in ('titolo', 'sommario', 'testo'):
+            t = d.get(campo) or ''
+            m = FORMULE_EDITORIALE.search(t) or FORMULE_META.search(t)
+            if m: err.append(f'{i}: formula vietata nel {campo}: "{m.group(0)}"')
+            if '!' in t: err.append(f'{i}: punto esclamativo nel {campo}')
+            if '?' in re.sub(r'https?://\S+', '', t): err.append(f'{i}: domanda (punto interrogativo) nel {campo}')
+    elif c == 'letture':
+        regole_fonti([d.get('fonte') or {}], i, err, allafrica_ok=False)
+        m = FORMULE_META.search(d.get('testo') or '')
+        if m: err.append(f'{i}: formula metadiscorsiva "{m.group(0)}"')
+        fd, dd = (d.get('fonte') or {}).get('data'), d.get('data')
+        if fd and dd and DATA.match(str(fd)) and DATA.match(str(dd)):
+            from datetime import date
+            gg = (date.fromisoformat(dd) - date.fromisoformat(fd)).days
+            if gg > 10: err.append(f'{i}: analisi di {gg} giorni prima (massimo 10)')
+            if gg < 0: err.append(f'{i}: data della fonte successiva alla data della lettura')
+    return err
 
 
 def percorso(c):
@@ -108,22 +186,26 @@ def controlla_doc(c, d):
 
 
 def controlla_tutto():
-    err = []
+    err, avvisi = [], []
     for c in COLL:
         ids = set()
         for d in carica(c):
             if d.get('id') in ids: err.append(f'{c}: id doppio {d.get("id")}')
             ids.add(d.get('id'))
             err += [f'{c}/{e}' for e in controlla_doc(c, d)]
+            avvisi += [f'{c}/{e}' for e in regole_doc(c, d)]
     st = carica('stato')
     if not isinstance(st, dict): err.append('stato: deve essere un oggetto')
-    return err
+    return err, avvisi
 
 
 def main(a):
     if a[:1] == ['--controlla']:
-        e = controlla_tutto()
-        print('\n'.join(e) if e else 'Tutto in ordine.')
+        e, av = controlla_tutto()
+        if av:
+            print('AVVISI (regole non rispettate in documenti già pubblicati; non bloccano):')
+            print('\n'.join('  ' + x for x in av))
+        print('ERRORI:\n' + '\n'.join(e) if e else 'Tutto in ordine.')
         sys.exit(1 if e else 0)
     if len(a) < 2:
         print(__doc__); sys.exit(2)
@@ -147,7 +229,7 @@ def main(a):
     if unisci and vecchio:
         doc = {**vecchio, **doc}
     doc['id'] = ident
-    e = controlla_doc(c, doc)
+    e = controlla_doc(c, doc) + regole_doc(c, doc)
     if e:
         sys.exit('Documento NON salvato:\n' + '\n'.join(e))
     dati = [d for d in dati if d.get('id') != ident] + [doc]

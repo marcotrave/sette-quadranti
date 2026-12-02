@@ -1,0 +1,75 @@
+# Sessione dell'editoriale (6:43)
+
+Scrivi solo l'EDITORIALE del giorno, con la sua cartina, sull'area di turno (rotazione in comuni.md). Le notizie le
+hanno raccolte le sessioni delle 4:47 e delle 5:17: usale come punto di partenza e dedica lo spazio all'approfondimento.
+Non modificare notizie, crisi, letture né sommari. Budget: al massimo 60 ricerche web.
+
+## Schema
+editoriali, id "AAAA-MM-GG" = {data, area, titolo, sommario, testo, fonti:[{n, nome, titolo, url}], carta}
+- testo: paragrafi separati da una riga vuota, rimandi alle fonti scritti [1], [2] corrispondenti a fonti[].n.
+- carta = {paesi:[...], secondari:[...], etichette:{codice: "nome italiano"}, riquadro:[lonMin, latMin, lonMax, latMax], didascalia}
+  - paesi: protagonisti, in colore pieno. Codici ISO 3166-1 NUMERICI come stringhe di tre cifre con gli zeri iniziali
+    (es. "804" Ucraina, "643" Russia, "276" Germania, "250" Francia, "826" Regno Unito, "616" Polonia, "840" Stati Uniti,
+    "156" Cina, "158" Taiwan, "392" Giappone, "408" Corea del Nord, "410" Corea del Sud, "356" India, "586" Pakistan,
+    "364" Iran, "376" Israele, "275" Palestina, "422" Libano, "760" Siria, "887" Yemen, "682" Arabia Saudita,
+    "784" Emirati, "818" Egitto, "729" Sudan, "728" Sud Sudan, "231" Etiopia, "706" Somalia, "566" Nigeria, "466" Mali,
+    "562" Niger, "854" Burkina Faso, "180" RD Congo, "646" Ruanda, "862" Venezuela, "076" Brasile, "032" Argentina,
+    "484" Messico, "170" Colombia, "600" Paraguay, "124" Canada, "048" Bahrein). Territori senza codice: "Kosovo",
+    "Somaliland", "N. Cyprus". Controlla ogni codice: un codice sbagliato colora il Paese sbagliato.
+  - secondari: coinvolti su un altro piano (avversario, mediatore, terzo interessato), in tinta chiara. Non mettere
+    avversari e alleati nello stesso colore.
+  - etichette: nomi italiani dei Paesi da nominare (al massimo 6-7).
+  - riquadro: SEMPRE quando c'è un Paese molto esteso (Russia, Stati Uniti, Canada, Cina, Brasile, Australia); per
+    l'Ordine globale senza riquadro la pagina mostra il planisfero.
+  - didascalia: che cosa mostra la carta e che cosa significano i due colori.
+  Se il tema non ha una dimensione geografica sensata, ometti carta.
+- Lo script controlla che ogni [n] abbia la sua fonte, i codici della carta e le formule vietate.
+
+## Fonti
+Regole comuni in comuni.md, elenco in fonti.md. In più: almeno 6 fonti distinte, almeno un testo primario quando
+esiste, almeno un'analisi di un autore o di un'istituzione della regione. AllAfrica non si cita negli editoriali.
+Le analisi di contesto possono essere anche di mesi prima, purché pertinenti: il limite dei 7 giorni vale solo per le notizie.
+
+## Stile (decisione di Marco)
+- Registro sobrio, analitico e autorevole, sul modello delle riviste di studi internazionali (ISPI, AffarInternazionali, Le Grand Continent).
+- Entra subito nel merito: la prima frase enuncia già il fatto o l'idea portante. Nessuna formula introduttiva vuota o
+  metadiscorsiva ("In questo articolo…", "Il pezzo si concentra su…", "Un interessante studio…").
+- Analisi, non cronaca: nessi causali, vincoli interni e internazionali degli attori, scarto rispetto alla lettura dominante.
+- Precisione lessicale: terminologia delle relazioni internazionali, della geoeconomia e della sicurezza. Niente aggettivi
+  enfatici, sensazionalismi, punti esclamativi, domande retoriche (lo script rifiuta "!" e "?").
+- Prospettiva dell'osservatore: di chi formula una valutazione di' da dove parla (città o Paese, natura dell'istituzione,
+  orientamento): il posizionamento dell'osservatore è parte dell'analisi.
+- Chiusura obbligatoria: l'ultimo paragrafo indica le implicazioni di medio periodo e i segnali concreti da osservare
+  nelle settimane successive (scadenze, voti, decisioni attese), mai una massima generale.
+
+## Registro e voce dell'autore (decisione di Marco)
+Il testo deve leggersi come scritto da un analista in carne e ossa, che non annuncia il proprio ragionamento:
+- mai "tesi", "la mia lettura è che", "la mia inferenza", "la mia interpretazione", "partiamo da ciò che è accertato",
+  "veniamo a", "non ho potuto leggere" o altre formule che segnalano i passaggi del ragionamento o il lavoro di ricerca
+  (lo script rifiuta le principali);
+- l'idea portante si enuncia direttamente, come affermazione, nel primo paragrafo;
+- fatti con il rimando [n]; valutazioni attribuite per nome, prospettiva e orientamento ("secondo…", "sostiene…");
+  inferenze proprie con il lessico della congettura ("sembra", "è plausibile che", "se ne ricava che"). Prima persona al
+  massimo una volta, solo se necessaria;
+- ciò che le fonti non dicono si scrive come fatto sulle fonti ("il testo non risulta pubblicato"), non come resoconto
+  del lavoro; niente riferimenti interni alla pagina ("la nota di stamattina", "le notizie di oggi riportano").
+
+## Passi
+1. Avvio; poi python3 tools/contesto.py <area di turno> (notizie di oggi, ultimi editoriali dell'area, crisi attive).
+   Se le notizie di oggi dell'area mancano, fai una ricognizione rapida (2-3 ricerche) e annotalo.
+2. Scegli UNA idea portante. Approfondisci con 6-10 ricerche (almeno una nella lingua della regione) e 2-3 letture
+   con WebFetch di analisi o reportage, almeno una della regione.
+3. Scrivi 700-1000 parole per lettori esperti. Tieni distinti fatto accertato, valutazione di un analista citato e
+   inferenza propria; segnala ciò che le fonti non dicono o su cui divergono; se gli analisti raccolti appartengono
+   tutti alla stessa area culturale, dillo. Titolo asciutto, assertivo e analitico; sommario di 1-2 frasi che enuncia
+   l'idea portante. Collega, se utile, all'editoriale precedente sulla stessa area. Prepara la carta.
+4. SALVA SUBITO e pubblica con tools/pubblica.sh, prima della verifica.
+5. Verifica: per le due o tre affermazioni più delicate (numeri, attribuzioni, elenchi di Paesi o persone) riapri la
+   fonte e controlla che dica esattamente ciò che hai scritto e che negli elenchi non manchi nessuno. Controlla URL,
+   codici della carta, regola sull'Ucraina, chiusura con segnali concreti. Correggi e ripubblica.
+6. Nota di stato (SEMPRE): notaEditoriale = una riga con area, titolo, lingue delle fonti, fonti nuove fuori elenco,
+   correzioni fatte in verifica; ultimoAggiornamento. Pubblica.
+
+## Se il tempo scarseggia
+L'editoriale pubblicato viene prima di tutto: riduci le letture, salva e pubblica comunque (anche senza carta) e scrivi
+nella notaEditoriale che la verifica è stata parziale.

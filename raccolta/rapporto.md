@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-02 14:08 UTC
+# Raccolta feed — 2026-12-02 14:14 UTC
 
-Feed funzionanti: 81 su 111. Voci delle ultime 36 ore: 1518.
+Feed funzionanti: 84 su 111. Voci delle ultime 36 ore: 1553.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -12,8 +12,8 @@ Feed funzionanti: 81 su 111. Voci delle ultime 36 ore: 1518.
 | africa | Daily Maverick | OK | 38 | 52 |  |
 | africa | Daily Nation | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | africa | HumAngle | ERRORE | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
-| africa | ISS Africa | ERRORE | 0 | 0 | ParseError: mismatched tag: line 15, column 2 |
-| africa | Mail & Guardian | OK | 24 | 50 | (feed scoperto: https://mg.co.za/atom/) |
+| africa | ISS Africa | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
+| africa | Mail & Guardian | OK | 26 | 50 | (feed scoperto: https://mg.co.za/atom/) |
 | africa | Premium Times | OK | 15 | 15 |  |
 | africa | RFI Afrique | OK | 23 | 23 |  |
 | africa | Radio Dabanga | OK | 3 | 12 |  |
@@ -40,13 +40,13 @@ Feed funzionanti: 81 su 111. Voci delle ultime 36 ore: 1518.
 | europa | The Moscow Times | OK | 14 | 50 |  |
 | europa | The Times of Central Asia | OK | 10 | 10 |  |
 | europa | Ukrainska Pravda | OK | 20 | 20 |  |
-| globale | Arms Control Association | ERRORE | 0 | 0 | ParseError: junk after document element: line 219, column 0 |
+| globale | Arms Control Association | OK | 10 | 10 |  |
 | globale | Bruegel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | globale | Carbon Brief | OK | 1 | 12 |  |
 | globale | Crisis Group | OK | 0 | 10 |  |
 | globale | IRIS | OK | 5 | 10 |  |
 | globale | SIPRI | OK | 0 | 10 |  |
-| globale | Security Council Report | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found (feed scoperto: https://www.securitycouncilreport.org/index.xml) |
+| globale | Security Council Report | OK | 1 | 10 |  |
 | globale | UN News | OK | 6 | 30 |  |
 | indopacifico | Asia Pacific Report | OK | 7 | 50 |  |
 | indopacifico | CNA Singapore | OK | 20 | 20 |  |
@@ -64,7 +64,7 @@ Feed funzionanti: 81 su 111. Voci delle ultime 36 ore: 1518.
 | indopacifico | The Daily Star | OK | 0 | 10 |  |
 | indopacifico | The Diplomat | OK | 13 | 96 |  |
 | indopacifico | The Irrawaddy | OK | 10 | 10 |  |
-| indopacifico | The Wire | ERRORE | 0 | 0 | ParseError: syntax error: line 1, column 0 |
+| indopacifico | The Wire | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | indopacifico | Yonhap | OK | 103 | 103 |  |
 | latam | Agência Brasil | OK | 10 | 10 |  |
 | latam | Agência Pública | OK | 4 | 10 |  |
@@ -73,8 +73,8 @@ Feed funzionanti: 81 su 111. Voci delle ultime 36 ore: 1518.
 | latam | CIPER | OK | 3 | 16 |  |
 | latam | Confidencial | OK | 16 | 60 |  |
 | latam | Efecto Cocuyo | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
-| latam | El Faro | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
-| latam | El País América | OK | 94 | 112 |  |
+| latam | El Faro | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
+| latam | El País América | OK | 95 | 113 |  |
 | latam | InSight Crime | OK | 0 | 11 |  |
 | latam | Infobae América | OK | 100 | 100 |  |
 | latam | La Silla Vacía | OK | 10 | 10 |  |
@@ -92,14 +92,14 @@ Feed funzionanti: 81 su 111. Voci delle ultime 36 ore: 1518.
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | Enab Baladi | OK | 2 | 20 |  |
 | mena | Mada Masr | OK | 1 | 10 |  |
-| mena | Middle East Eye | ERRORE | 0 | 0 | ParseError: not well-formed (invalid token): line 1, column 0 |
+| mena | Middle East Eye | OK | 20 | 20 |  |
 | mena | Nawaat | OK | 3 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
 | mena | The National (Abu Dhabi, filogovernativo) | OK | 100 | 100 |  |
 | mena | The New Arab | OK | 52 | 115 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
-| nordamerica | Breaking Defense | OK | 14 | 15 |  |
+| nordamerica | Breaking Defense | OK | 15 | 15 |  |
 | nordamerica | CBC Politics | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
 | nordamerica | CBC World | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
 | nordamerica | Defense One | OK | 3 | 24 |  |

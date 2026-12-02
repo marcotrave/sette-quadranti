@@ -1,5 +1,36 @@
 [
  {
+  "titolo": "Guerra in Etiopia (Tigray, Amhara) e tensione con l'Eritrea",
+  "area": "africa",
+  "attiva": true,
+  "aperta": "2026-12-02",
+  "cronologia": [
+   {
+    "data": "2026-12-02",
+    "testo": "Dall'offensiva di terra del TPLF del 23 settembre 2026 l'esercito federale etiopico combatte su più fronti: nel Tigray contro le forze tigrine, in Amhara contro le milizie Fano riunite dal 20 settembre con altri sei movimenti nell'Alleanza per la sopravvivenza, che chiede la caduta del governo Abiy. A novembre i combattimenti si sono estesi alla frontiera eritrea: secondo ACLED, ripreso dal Critical Threats Project, le forze eritree hanno ripreso Badme entro il 15 novembre, mentre Addis Abeba accusa Asmara, il Sudan e l'Egitto di sostenere i ribelli (accuse respinte) e Port Sudan accusa l'Etiopia di aiutare le RSF; il 17 novembre una delegazione guidata dall'ONU è arrivata a Mekelle. In evidenza per il coinvolgimento diretto di più Stati, per il legame con la guerra in Sudan e con la contesa sul Mar Rosso, e per il precedente della guerra del 2020-2022, che secondo le stime citate dalla stampa regionale fece fino a 600.000 morti; dati complessivi sugli sfollati del 2026 non risultano ancora pubblicati.",
+    "fonti": [
+     {
+      "nome": "Daily Nation (Nairobi)",
+      "url": "https://www.nation.africa/kenya/news/africa/what-is-driving-renewed-fighting-in-ethiopia--5615480"
+     },
+     {
+      "nome": "Critical Threats Project, Ethiopia War Security Review (AEI, valutazione)",
+      "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/november-17-2026"
+     },
+     {
+      "nome": "Radio Dabanga (Sudan, indipendente)",
+      "url": "https://www.dabangasudan.org/en/all-news/article/ethiopia-offers-to-host-and-facilitate-inclusive-sudanese-dialogue"
+     },
+     {
+      "nome": "Chatham House (Londra)",
+      "url": "https://www.chathamhouse.org/2026/10/war-has-returned-tigray-time-it-may-not-stay-ethiopia"
+     }
+    ]
+   }
+  ],
+  "id": "guerra-etiopia"
+ },
+ {
   "titolo": "Guerra Yemen-Arabia Saudita (Houthi)",
   "area": "mena",
   "attiva": true,

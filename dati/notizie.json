@@ -88,6 +88,84 @@
  },
  {
   "data": "2026-12-02",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Bolivia: fallisce il dialogo con i trasportatori, il governo Paz non tocca il decreto sul diesel e lo sciopero prosegue",
+    "sintesi": "Sviluppo della voce del 1° dicembre: il 1° dicembre, secondo giorno dello sciopero a oltranza, i dirigenti del trasporto si sono presentati al tavolo convocato a La Paz e lo hanno abbandonato pochi minuti dopo, perché il governo ha escluso l'abrogazione del decreto supremo 5716 e il ritiro delle risoluzioni dell'ANH sul prezzo; il ministro dei Lavori pubblici Mauricio Zamora ha parlato di intenti politici di alcuni dirigenti, il ministro dell'Economia Christian Morales ha detto che l'uscita ha impedito di presentare misure di alleggerimento finanziario. Nemmeno il ribasso del diesel da 20,57 a 18,86 bolivianos al litro deciso dall'ANH il 30 novembre ha fermato la protesta: Cochabamba è al secondo giorno senza trasporto pubblico e senza partenze dal terminal, e i choferes hanno convocato un ampliado per decidere i passi successivi.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Urgente.bo (Bolivia)",
+      "titolo": "Choferes anuncian ampliado y ratifican continuidad del paro indefinido tras ruptura del diálogo",
+      "url": "https://www.urgente.bo/noticia/choferes-anuncian-ampliado-y-ratifican-continuidad-del-paro-indefinido-tras-ruptura-del"
+     },
+     {
+      "nome": "La Patria (Oruro)",
+      "titolo": "“El decreto no se toca”: Gobierno ratifica régimen del diésel",
+      "url": "https://lapatria.bo/actualidad/politica/decreto-no-toca-gobierno-ratifica-regimen-diesel/"
+     },
+     {
+      "nome": "Opinión (Cochabamba)",
+      "titolo": "Cochabamba cumple su segundo día de paro sin transporte público",
+      "url": "https://www.opinion.com.bo/cochabamba/cochabamba-cumple-segundo-dia-paro-transporte-publico/20261201065605999919.html"
+     },
+     {
+      "nome": "BioBioChile",
+      "titolo": "Camioneros en Bolivia protestan por segundo día contra el alza de combustibles",
+      "url": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/01/camioneros-en-bolivia-protestan-por-segundo-dia-contra-el-alza-de-combustibles.shtml"
+     }
+    ]
+   },
+   {
+    "titolo": "Venezuela: Delcy Rodríguez annuncia indulti per dicembre, senza numeri né criteri",
+    "sintesi": "Il 1° dicembre, presentando all'Assemblea nazionale il piano economico «Venezuela Renace», la presidente encargada Delcy Rodríguez ha annunciato indulti nel corso di dicembre per chi è coinvolto nella violenza politica «dall'esercizio partitico» e per detenuti colpiti dalla «criminalizzazione della povertà», senza indicare numeri, procedura né se saranno individuali o collettivi. Foro Penal conta ancora 319 prigionieri politici (149 condannati, 170 senza sentenza); la loro liberazione è chiesta da Washington e dall'opposizione che siede al tavolo il cui quinto ciclo si apre il 10 dicembre. A differenza dell'amnistia di febbraio, un indulto agisce sulla pena e non estingue automaticamente il procedimento: la portata reale dipenderà dai decreti.",
+    "natura": "voce-ufficiale",
+    "fonti": [
+     {
+      "nome": "EFE (via Código Qro, Messico)",
+      "titolo": "Delcy Rodríguez anuncia indultos a presos políticos en diciembre en Venezuela",
+      "url": "https://codigoqro.mx/nota/global/2026/12/01/delcy-rodriguez-anuncia-indultos-presos-politicos-diciembre-venezuela"
+     },
+     {
+      "nome": "Prensa Latina (agenzia statale cubana)",
+      "titolo": "Presidenta encargada de Venezuela anunció indultos para diciembre",
+      "url": "https://www.prensa-latina.cu/2026/12/01/presidenta-encargada-de-venezuela-anuncio-indultos-para-diciembre/"
+     },
+     {
+      "nome": "Infobae",
+      "titolo": "Sin brindar detalles, Delcy Rodríguez prometió más indultos para presos políticos en Venezuela",
+      "url": "https://www.infobae.com/venezuela/2026/12/02/sin-brindar-detalles-delcy-rodriguez-prometio-mas-indultos-para-presos-politicos-en-venezuela/"
+     }
+    ]
+   },
+   {
+    "titolo": "Ecuador: Guayaquil appesa a 4.000 voti e a 397 verbali; il bilancio nazionale non premia Noboa",
+    "sintesi": "Sviluppo della voce del 30 novembre: con il 98,3% dei verbali scrutinati la sera del 30 novembre, Cynthia Viteri (ADN, il partito di Noboa) ha 465.479 voti (36,29%) contro 461.452 (35,97%) di Fiorella Icaza (Partito socialista, area correista); la Junta electoral del Guayas ha disposto la revisione di 397 verbali con anomalie alla presenza delle due candidate, e la legge concede 10 giorni per chiudere lo scrutinio. Nel quadro nazionale, con la Revolución Ciudadana sospesa e costretta a correre con sigle alleate, il CELAG conta per il blocco correista 42 municipi e 5 prefetture contro 23 municipi e 7 prefetture di ADN, giudicando «magro» il risultato del governo; El Comercio rileva che ADN è in testa solo in due capoluoghi di provincia (Guayaquil e Riobamba).",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "El Comercio (Quito)",
+      "titolo": "Guayaquil marca la diferencia en los resultados electorales de las alcaldías en Ecuador",
+      "url": "https://www.elcomercio.com/elecciones/los-alcaldes-electos-en-24-capitales-provinciales-que-pasa-en-guayaquil/"
+     },
+     {
+      "nome": "Primicias (Ecuador)",
+      "titolo": "Resultados de elecciones en Guayaquil· Cynthia Viteri y Fiorella Icaza disputan voto a voto la Alcaldía",
+      "url": "https://www.primicias.ec/politica/elecciones/seccionales-adelantadas-2027/resultados-cne-guayaquil-alcalde-alcaldia-29noviembre-candidatos-138179/"
+     },
+     {
+      "nome": "CELAG (Centro Estratégico Latinoamericano de Geopolítica, think tank progressista, vicino al correismo)",
+      "titolo": "Elecciones seccionales en Ecuador: resultados 2026",
+      "url": "https://www.celag.org/resultados-elecciones-seccionales-ecuador-2026/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-02_latam"
+ },
+ {
+  "data": "2026-12-02",
   "area": "indopacifico",
   "voci": [
    {

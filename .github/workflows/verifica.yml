@@ -1,0 +1,71 @@
+name: Verifica quotidiana
+
+# Ogni mattina controlla che notizie, editoriale e letture del giorno siano usciti e che i file siano integri.
+# Se qualcosa non va apre una segnalazione (issue) "Allarme": GitHub la manda per email al proprietario del
+# repository. Quando tutto torna in ordine, chiude da sola le segnalazioni aperte.
+# 8:07 UTC = 9:07 ora di Roma d'inverno (10:07 con l'ora legale).
+on:
+  schedule:
+    - cron: '7 8 * * *'
+  workflow_dispatch:
+    inputs:
+      data:
+        description: 'Data da verificare (AAAA-MM-GG), vuoto = oggi'
+        required: false
+  push:
+    branches: [main]
+    paths:
+      - 'tools/verifica.py'
+      - '.github/workflows/verifica.yml'
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verifica
+        id: v
+        run: |
+          set +e
+          python3 tools/verifica.py ${{ github.event.inputs.data }} > /tmp/esito.txt
+          echo "codice=$?" >> "$GITHUB_OUTPUT"
+          cat /tmp/esito.txt
+      - name: Segnala il problema
+        if: steps.v.outputs.codice != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          titolo="Allarme Sette quadranti: $(TZ=Europe/Rome date +%d/%m) qualcosa non è uscito"
+          aperta=$(gh issue list --state open --search "Allarme Sette quadranti in:title" --json number --jq '.[0].number')
+          if [ -n "$aperta" ]; then
+            gh issue comment "$aperta" --body-file /tmp/esito.txt
+          else
+            gh issue create --title "$titolo" --body-file /tmp/esito.txt
+          fi
+          exit 1
+      - name: Chiudi le segnalazioni risolte
+        if: steps.v.outputs.codice == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list --state open --search "Allarme Sette quadranti in:title" --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "Verifica del $(TZ=Europe/Rome date +%d/%m): tutto in ordine."
+          done
+
+  prova-allarme:
+    # Solo per provare che l'email arrivi: parte quando un commit contiene "[prova allarme]" nel messaggio.
+    if: github.event_name == 'push' && contains(github.event.head_commit.message, '[prova allarme]')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Apri una segnalazione di prova
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "${{ github.repository }}" \
+            --title "Prova dell'allarme di Sette quadranti (si può chiudere)" \
+            --body "Questa è una prova: se la ricevi per email, l'allarme quotidiano funziona. Puoi chiuderla con il pulsante Close issue."

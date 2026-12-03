@@ -95,7 +95,9 @@ def regole_doc(c, d):
             m = FORMULE_EDITORIALE.search(t) or FORMULE_META.search(t)
             if m: err.append(f'{i}: formula vietata nel {campo}: "{m.group(0)}"')
             if '!' in t: err.append(f'{i}: punto esclamativo nel {campo}')
-            if '?' in re.sub(r'https?://\S+', '', t): err.append(f'{i}: domanda (punto interrogativo) nel {campo}')
+            nq = re.sub(r'https?://\S+', '', t).count('?')
+            if nq > (1 if (domenica(d) and campo == 'testo') else 0):
+                err.append(f'{i}: domanda (punto interrogativo) nel {campo}' + (' (la domenica al massimo una, nel testo)' if domenica(d) else ''))
         if str(d.get('data', '')) >= STILE_DAL:
             err += regole_stile(i, d)
     elif c == 'letture':
@@ -119,8 +121,18 @@ def prima_frase(testo):
     return re.split(r'(?<=\.)\s', str(testo).strip(), maxsplit=1)[0]
 
 
+def domenica(d):
+    from datetime import date
+    try: return date.fromisoformat(str(d.get('data'))).weekday() == 6
+    except ValueError: return False
+
+
 def regole_stile(i, d):
     err = []
+    if domenica(d) and d.get('genere') != 'commento':
+        err.append(f'{i}: la domenica l\'editoriale è un commento d\'autore: aggiungi "genere": "commento"')
+    if not domenica(d) and d.get('genere') == 'commento':
+        err.append(f'{i}: il commento d\'autore è solo domenicale')
     tit, som, testo = str(d.get('titolo') or ''), str(d.get('sommario') or ''), str(d.get('testo') or '')
     n = len(tit.split())
     if not 6 <= n <= 10: err.append(f'{i}: titolo di {n} parole (da 6 a 10)')
@@ -144,7 +156,7 @@ def regole_stile(i, d):
 
 def regole_serie(d, dati):
     """Regole che guardano gli editoriali precedenti: solo al salvataggio di un editoriale nuovo."""
-    if str(d.get('data', '')) < STILE_DAL or not ANTITESI.search(prima_frase(d.get('testo', ''))):
+    if str(d.get('data', '')) < STILE_DAL or domenica(d) or not ANTITESI.search(prima_frase(d.get('testo', ''))):
         return []
     prec = sorted((e for e in dati if e.get('data', '') < d.get('data', '')), key=lambda e: e['data'])[-2:]
     usati = [e['data'] for e in prec if ANTITESI.search(prima_frase(e.get('testo', '')))]

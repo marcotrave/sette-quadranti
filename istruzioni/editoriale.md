@@ -31,7 +31,7 @@ esiste, almeno un'analisi di un autore o di un'istituzione della regione. AllAfr
 Le analisi di contesto possono essere anche di mesi prima, purché pertinenti: il limite dei 7 giorni vale solo per le notizie.
 
 ## Stile (decisione di Marco)
-- Registro sobrio, analitico e autorevole, sul modello delle riviste di studi internazionali (ISPI, AffarInternazionali, Le Grand Continent).
+- Registro sobrio, analitico e autorevole (la domenica vale invece la sezione "commento d'autore"), sul modello delle riviste di studi internazionali (ISPI, AffarInternazionali, Le Grand Continent).
 - Entra subito nel merito: il primo paragrafo enuncia l'idea portante (anche in chiusura di paragrafo, dopo una frase
   che fissa la situazione, come nel modello qui sotto). Nessuna formula introduttiva vuota o
   metadiscorsiva ("In questo articolo…", "Il pezzo si concentra su…", "Un interessante studio…").
@@ -60,6 +60,26 @@ Non si copia, se ne imita il passo. Tratti da riprodurre:
 - enumerazioni lunghe scandite da punto e virgola, con il chiarimento tra parentesi accanto a ogni voce.
 I connettivi di questo modello ("ebbene", "certo", "ormai", "indubbiamente") non diventino a loro volta formule: lo
 script ne accetta al massimo uno per tipo a editoriale.
+
+## Secondo modello (scelto da Marco, 3/12: un editoriale del Grand Continent sul vertice di Shenzhen)
+Se ne prendono tre tratti, non il registro polemico:
+- apertura scenica: una fotografia, una sala, un cerimoniale, la disposizione degli attori letti come documento politico
+  (chi ha regolato la scena, chi sta al centro, chi fa la comparsa). Il dettaglio deve essere accertato e citato;
+- frasi nominali brevi, come inquadrature, alternate ai periodi lunghi del modello ISPI;
+- analogia storica come strumento interpretativo (una Monaco, non una Yalta): al massimo una per editoriale, e sempre
+  argomentata, cioè detta dove il paragone regge e dove no.
+Restano esclusi nei giorni feriali domande retoriche, sarcasmo e caricatura.
+
+## Domenica: commento d'autore (decisione di Marco, 3/12)
+L'editoriale della domenica (area globale) è un commento d'autore: nel documento metti "genere": "commento" (la pagina
+lo segnala ai lettori; lo script lo esige la domenica e lo rifiuta negli altri giorni). Regole più larghe:
+- il giudizio può essere dell'autore e non attribuito, purché argomentato; la tesi può essere netta e polemica;
+- ammessi ironia, una domanda retorica (lo script ne accetta una nel testo), l'apertura antitetica e più di
+  un'analogia storica;
+- restano in vigore: fatti con il rimando [n] e almeno 6 fonti, regola sull'Ucraina, carta, chiusura con segnali
+  concreti, divieto di "oggi/ieri", titolo e sommario, niente prima persona più di una volta;
+- mai la caricatura di persone (aspetto fisico, abbigliamento, gesti), l'insulto o lo scherno: l'ironia colpisce le
+  scelte e le contraddizioni, non le persone.
 
 ## Varietà e forma (decisione di Marco, 3/12; lo script le controlla dal 4/12)
 Le regole precedenti hanno prodotto uno schema fisso: apertura antitetica ("X non è Y: è Z"), paragrafi aperti da frasi

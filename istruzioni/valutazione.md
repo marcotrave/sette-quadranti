@@ -20,6 +20,10 @@ sbagliato. Non riscrivere il pezzo, non cambiarne l'idea portante né lo stile. 
 5. Regole. Regola sull'Ucraina (comuni.md), carta coerente con il testo (codici e etichette), nessun riferimento interno
    alla pagina, prima persona al massimo una volta. Le formule vietate le blocca già lo script.
 
+Domenica: l'editoriale è un commento d'autore (sezione relativa in istruzioni/editoriale.md). Valuta "struttura" e
+"regole" secondo quelle regole più larghe: un giudizio non attribuito ma argomentato o una domanda retorica non sono
+difetti; lo sono la caricatura di persone, lo scherno, un'analogia non argomentata, un fatto senza rimando.
+
 ## Correzioni
 - Passa se tutti i voti sono almeno 4. Altrimenti correggi, con il minimo intervento, solo ciò che ha portato il voto
   sotto 4: un dato sbagliato, un elenco incompleto, un orientamento non dichiarato, una chiusura senza segnali concreti.

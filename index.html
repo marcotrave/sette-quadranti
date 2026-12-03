@@ -222,7 +222,7 @@ const fonte=f=>{const u=safeUrl(f&&f.url);const t=esc(f&&f.nome||'')+(f&&f.titol
 const testo=(t,id)=>String(t||'').split(/\n\s*\n/).filter(p=>p.trim()).map(p=>'<p>'+esc(p.trim()).replace(/\[(\d{1,2})\]/g,(m,n)=>`<span class="rif" role="button" tabindex="0" data-f="${id}-f${n}">[${n}]</span>`)+'</p>').join('');
 const editoriale=(e,full)=>{const a=A[e.area]||A.globale,id='e'+e.data;
  return `<article class="ed" id="${id}" style="--ac:${a.c}">
-<p class="kick"><span class="dot"></span>${esc(a.nome)} · ${fmt(e.data)}</p>
+<p class="kick"><span class="dot"></span>${esc(a.nome)} · ${fmt(e.data)}${e.genere==='commento'?' · Commento d\'autore':''}</p>
 <h2>${esc(e.titolo)}</h2>${e.sommario?`<p class="lead">${esc(e.sommario)}</p>`:''}
 ${full&&e.carta?figCarta(e):''}${full?`<div class="body">${testo(e.testo,id)}</div>${(e.fonti||[]).length?`<ol class="fonti">${e.fonti.map((f,i)=>{const n=f.n||i+1;return `<li id="${id}-f${n}" value="${n}">${fonte(f)}</li>`}).join('')}</ol>`:''}<p class="ia">Editoriale redatto con un sistema di intelligenza artificiale e pubblicato senza revisione umana preventiva.</p>`:`<button class="more" data-open="${esc(e.data)}">Leggi l'editoriale</button>`}
 </article>`};

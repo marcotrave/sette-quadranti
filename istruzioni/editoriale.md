@@ -32,7 +32,8 @@ Le analisi di contesto possono essere anche di mesi prima, purché pertinenti: i
 
 ## Stile (decisione di Marco)
 - Registro sobrio, analitico e autorevole, sul modello delle riviste di studi internazionali (ISPI, AffarInternazionali, Le Grand Continent).
-- Entra subito nel merito: la prima frase enuncia già il fatto o l'idea portante. Nessuna formula introduttiva vuota o
+- Entra subito nel merito: il primo paragrafo enuncia l'idea portante (anche in chiusura di paragrafo, dopo una frase
+  che fissa la situazione, come nel modello qui sotto). Nessuna formula introduttiva vuota o
   metadiscorsiva ("In questo articolo…", "Il pezzo si concentra su…", "Un interessante studio…").
 - Analisi, non cronaca: nessi causali, vincoli interni e internazionali degli attori, scarto rispetto alla lettura dominante.
 - Precisione lessicale: terminologia delle relazioni internazionali, della geoeconomia e della sicurezza. Niente aggettivi
@@ -42,6 +43,23 @@ Le analisi di contesto possono essere anche di mesi prima, purché pertinenti: i
 - Chiusura obbligatoria: l'ultimo paragrafo indica le implicazioni di medio periodo e i segnali concreti da osservare
   nelle settimane successive (scadenze, voti, decisioni attese), mai una massima generale. Ci si entra direttamente,
   con il fatto o la scadenza: niente "Nel medio periodo", "In prospettiva", "In conclusione".
+
+## Modello di ritmo (scelto da Marco, 3/12: un commento ISPI sul vertice NATO di Ankara)
+Non si copia, se ne imita il passo. Tratti da riprodurre:
+- arco narrativo nel primo paragrafo: la situazione e l'attesa ("era visto come un vero e proprio stress test"), poi
+  l'esito in una frase breve e netta ("il test è andato meglio del previsto"). L'idea portante arriva come scioglimento,
+  non come etichetta;
+- paragrafi legati da una vera progressione argomentativa, con connettivi logici e concessivi (certo… ma…, ancora alla
+  vigilia…, eppure, tanto più che): il lettore deve sentire il ragionamento che avanza, non blocchi accostati;
+- frasi di lunghezza molto variabile: periodi lunghi con incisi tra lineette e precisazioni tra parentesi, alternati a
+  frasi brevi che fissano il punto;
+- concretezza dentro l'argomentazione: Paesi, cifre, date entrano nella frase che li usa (le minacce "a Slovenia,
+  Albania e Cechia, che spendono tuttora meno del 2% del PIL"), non in paragrafi di sola cronaca;
+- giudizio dell'autore espresso con misura e senza prima persona ("poco incoraggianti", "meglio del previsto"), con una
+  punta d'ironia controllata quando il fatto la consente ("come in parte richiesto dalla sua job description");
+- enumerazioni lunghe scandite da punto e virgola, con il chiarimento tra parentesi accanto a ogni voce.
+I connettivi di questo modello ("ebbene", "certo", "ormai", "indubbiamente") non diventino a loro volta formule: lo
+script ne accetta al massimo uno per tipo a editoriale.
 
 ## Varietà e forma (decisione di Marco, 3/12; lo script le controlla dal 4/12)
 Le regole precedenti hanno prodotto uno schema fisso: apertura antitetica ("X non è Y: è Z"), paragrafi aperti da frasi

@@ -39,7 +39,8 @@ STILE_DAL = '2026-12-04'
 DEITTICI = re.compile(r'\b(oggi|ieri|domani|stamattina|stamane|stasera|stanotte|l\'altro ieri|dopodomani)\b', re.I)
 ANTITESI = re.compile(r'\bnon\b[^.]{0,160}?(:\s|\bbensì\b|\bma\b|;\s*ne\b)|\bha smesso di essere\b|\bpiù che\b', re.I)
 INCIPIT_VIETATI = re.compile(r'^(nel medio periodo|nel lungo periodo|in prospettiva|in conclusione|(le|gli|i) (valutazioni|voci|analisi|analisti|fonti|commenti) (raccolt|citat|consultat)|(i fatti|la sequenza|il quadro|il nodo|i vincoli|il dispositivo|il contesto)\b[^.]{0,45}\.)', re.I)
-CONGETTURE = ('se ne ricava', 'è plausibile', 'se ne deduce', 'messe in fila', 'ne discende')
+CONGETTURE = ('se ne ricava', 'è plausibile', 'se ne deduce', 'messe in fila', 'ne discende',
+              'ebbene', 'certo,', 'indubbiamente', 'vero e proprio', 'vera e propria')
 FORMULE_META = re.compile(r'\bin questo (articolo|saggio|pezzo)\b|\bil pezzo si concentra\b|\bun interessante (studio|articolo|saggio)\b', re.I)
 
 

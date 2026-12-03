@@ -147,6 +147,34 @@
  },
  {
   "data": "2026-12-03",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "Energia: la Commissione propone un nuovo quadro di sicurezza degli approvvigionamenti e vuole abolire l'obbligo di stoccaggio del gas al 90%",
+    "sintesi": "Il 2 dicembre la Commissione europea ha presentato due regolamenti sulla sicurezza energetica, uno per gas ed elettricità e uno per i combustibili liquidi, citando tra le cause della crisi la chiusura dello Stretto di Hormuz e la guerra in Ucraina. Al posto dell'obbligo uniforme di riempire gli stoccaggi di gas al 90% prima dell'inverno arriverebbero valutazioni del rischio congiunte, standard di fornitura nazionali e scorte di carburanti calibrate sui rischi di ciascun Paese; la proposta arriva con gli stoccaggi UE ai livelli stagionali più bassi dal 2011 e la Germania ferma intorno al 52%. Le ONG ambientaliste temono un mosaico di obblighi nazionali; i testi passano ora a Parlamento e Consiglio.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Commissione europea",
+      "titolo": "Future-proofing Europe's energy system",
+      "url": "https://commission.europa.eu/news-and-media/news/future-proofing-europes-energy-system-2026-12-02_en"
+     },
+     {
+      "nome": "Commissione europea – Regolamento COM/2026/1150 (gas ed elettricità)",
+      "url": "https://energy.ec.europa.eu/publications/regulation-strengthening-energy-security-electricity-and-gas-sectors-com20261150-and-its-annexes_en"
+     },
+     {
+      "nome": "Euronews",
+      "titolo": "EU to scrap mandatory gas storage targets in energy security overhaul",
+      "url": "https://www.euronews.com/2026/12/02/eu-to-scrap-mandatory-gas-storage-targets-in-energy-security-overhaul"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-03_globale"
+ },
+ {
+  "data": "2026-12-03",
   "area": "europa",
   "voci": [
    {

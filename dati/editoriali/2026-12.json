@@ -1,5 +1,126 @@
 [
  {
+  "data": "2026-12-03",
+  "area": "nordamerica",
+  "titolo": "Chi tiene la penna delle licenze: il caso Nvidia sposta i controlli sui chip verso il Congresso",
+  "sommario": "Più che una vicenda di spionaggio, il caso Nvidia è una contesa istituzionale: la Casa Bianca ha trasformato le licenze sui chip in uno strumento negoziale e rimunerativo, e un fronte bipartisan del Congresso cerca di riportarle sotto la legge prima del 3 gennaio. La sessione di fine legislatura decide se i controlli resteranno discrezione dell'esecutivo o diventeranno norma.",
+  "testo": "Il caso Nvidia ha smesso di essere una vicenda di controspionaggio per diventare una contesa su chi governa i controlli sulle esportazioni di semiconduttori avanzati verso la Cina. Nel corso del 2026 l'amministrazione Trump ha fatto delle licenze una leva negoziale e una fonte di entrate; lo scandalo ha offerto a un fronte bipartisan del Congresso l'occasione per riportarle sotto la legge. L'audizione pubblica di Jensen Huang davanti alla commissione Bancaria del Senato, convocata per oggi con il titolo «Protecting America's AI Advantage» [12], è un passaggio di questa contesa più che il suo epilogo.\n\nLa sequenza dei fatti è ormai definita. Huang si è dimesso il 12 novembre, dopo le notizie sui suoi rapporti con Alice Huang, ex dirigente della singaporiana Megaspeed che l'intelligence statunitense ritiene legata al Ministero della Sicurezza di Stato cinese; il consiglio di Nvidia lo ha reintegrato il 23 novembre dopo pressioni di Trump e del vicepresidente Vance [8][5]. Pechino respinge le accuse come un tentativo di diffamare la Cina [1]. Megaspeed, un fornitore di capacità di calcolo nei data center del Sud-est asiatico, ha importato chip Nvidia per almeno 4,6 miliardi di dollari tra il 2023 e il 2025 e li affitta anche a grandi gruppi cinesi come Alibaba, pratica di per sé lecita; il sospetto riguarda la deviazione fisica dei chip, che la società nega e per la quale non ci sono capi d'accusa [4]. Lo stesso 23 novembre il Bureau of Industry and Security ha inserito Megaspeed e sei società collegate, tra Singapore, Malaysia e Thailandia, nella Entity List, con presunzione di diniego per ogni licenza [2][3].\n\nIl nodo politico sta nei tempi e nella regia di quella decisione. Secondo il segretario al Tesoro Scott Bessent, altri dipartimenti chiedevano l'inserimento da mesi e il Commercio di Howard Lutnick si è mosso solo quando lo scandalo è diventato pubblico [1]; secondo i resoconti raccolti dall'Atlantic Council, il Commercio aveva sospeso nell'agosto 2025 un'indagine su Megaspeed dopo un contatto con il consulente legale di Nvidia, e i democratici della Camera indagano sulle partecipazioni in Nvidia della famiglia di Lutnick [5]. La regola del 16 novembre sull'accesso remoto ai chip tramite data center esteri è stata scritta, per sua stessa dicitura, su indicazione del Tesoro e del Consiglio per la sicurezza nazionale: Lize de Kruijf, del GeoEconomics Center dell'Atlantic Council, la legge come il segno di un disaccordo persistente dentro l'amministrazione [5]. Chris McGuire, del Council on Foreign Relations, ha rilevato che l'iscrizione di Megaspeed non richiama la clausola sui prodotti esteri derivati da tecnologia statunitense, che estenderebbe il divieto ai chip fabbricati fuori dagli Stati Uniti; il BIS sostiene che il divieto vale comunque [13]. Se ne ricava che la stretta è arrivata per sottrazione di competenze al Commercio più che per una scelta coerente del vertice.\n\nLa contraddizione di fondo riguarda il chip H200. Nel 2026 la Casa Bianca ne ha autorizzato la vendita alla Cina caso per caso, con un quarto dei ricavi al governo federale e il transito obbligato dei chip sul territorio statunitense per aggirare il divieto costituzionale di tassare le esportazioni [14][4]. Il 19 novembre il presidente repubblicano della commissione Esteri della Camera, Brian Mast, ha usato i poteri dell'Export Control Reform Act per rendere pubbliche le licenze, giudicando la riservatezza contraria all'interesse nazionale [7]: in sei mesi il Commercio ha approvato 21 domande per 879.868 chip H200 e AMD MI325X, su richieste per oltre 3,4 milioni; circa 272.000 sono andati a Tencent, Alibaba, Baidu e BYD, tutte nell'elenco del Pentagono delle aziende legate alle forze armate cinesi. Alla data dei documenti nessun chip risultava spedito, e Nvidia afferma di aver sospeso le consegne [6]. Il controllo sulle esportazioni, nato come strumento di sicurezza, è stato trattato come una concessione negoziabile e remunerata: è questo, più dello spionaggio, che il Congresso contesta.\n\nGli strumenti legislativi sono pronti da mesi. Il Chip Security Act impone la verifica della localizzazione dei chip prima dell'esportazione ed è passato all'unanimità in commissione alla Camera; il Remote Access Security Act, approvato dalla Camera 369 a 22 a gennaio, è fermo al Senato [4]; l'AI OVERWATCH Act darebbe al Congresso trenta giorni per esaminare e bloccare le licenze verso Paesi avversari, e la versione rivista vieterebbe in modo permanente la vendita dei chip più avanzati alla Cina [5][8]. La versione del Senato della legge di autorizzazione della difesa (NDAA) per il 2027 ne contiene tre, quella della Camera nessuno; non esiste ancora un testo di compromesso e al Senato la legge è ferma dopo un voto procedurale fallito [9]. Lo speaker Johnson e il leader democratico Jeffries sostengono l'inserimento [8]; il repubblicano Tom Cotton sostiene che le norme passeranno in un modo o nell'altro [9]. Nella dichiarazione preparata per l'audizione a porte chiuse del 1° dicembre, Huang ha ammesso che la sicurezza nazionale deve porre limiti alle vendite, ma ha ribadito l'opposizione a controlli rigidi [9]. Il precedente pesa: l'anno scorso il GAIN AI Act fu tolto dalla NDAA dopo la pressione dell'industria [10].\n\nLe valutazioni raccolte vengono in gran parte da centri di Washington; fuori dagli Stati Uniti il caso si legge con lenti diverse. Da Taipei, Sylvia Chen del DSET, istituto sotto la supervisione del Consiglio nazionale per la scienza e la tecnologia taiwanese, prevede che i controlli restino su un binario bipartisan e osserva che l'onere della conformità ricadrebbe anzitutto su integratori e spedizionieri, in buona parte taiwanesi [10]. Da Pechino, il Global Times, quotidiano del gruppo del Partito comunista, riporta l'avvertimento del ministero del Commercio cinese che le proposte minerebbero l'ordine commerciale internazionale, e cita He Weiwen del Center for China and Globalization, secondo cui le indagini potrebbero intaccare la legittimità della Casa Bianca [11]. Singapore e Malaysia, chiamate in causa come piattaforme di transito, hanno dichiarato di non voler essere usate per aggirare i controlli [1]. Sembra plausibile che, codificati per legge, i controlli diventino meno negoziabili anche nei rapporti con Pechino, togliendo alla Casa Bianca una moneta di scambio.\n\nNel medio periodo la questione è se la politica sui chip resterà una prerogativa presidenziale contrattabile o diventerà un regime fissato dal Congresso e sorvegliato da commissioni che dal 3 gennaio saranno a guida democratica, con Elizabeth Warren alla presidenza della commissione Bancaria [5][9]. I segnali da osservare sono precisi: il tono dell'audizione di oggi e la deposizione di Lutnick, che ha accettato di testimoniare [5]; la fine, il 23 dicembre, del periodo transitorio per le spedizioni verso le entità iscritte [3]; il testo di compromesso della NDAA, da approvare entro il 31 dicembre, e la sorte di Chip Security e AI OVERWATCH al suo interno [9]; la scadenza della tregua commerciale con Pechino il 10 gennaio [9]; a metà febbraio, la fine del periodo di grazia per i data center esistenti, primo banco di prova della regola sull'accesso remoto [5].",
+  "fonti": [
+   {
+    "n": 1,
+    "nome": "Al Jazeera (Qatar)",
+    "titolo": "US adds Megaspeed to trade blacklist as Nvidia's Huang returns as CEO",
+    "url": "https://aljazeera.com/economy/2026/11/24/us-adds-megaspeed-firm-at-centre-of-nvidia-scandal-to-export-control-list"
+   },
+   {
+    "n": 2,
+    "nome": "Federal Register, BIS (testo primario)",
+    "titolo": "Additions to the Entity List (documento 2026-23999)",
+    "url": "https://www.federalregister.gov/d/2026-23999"
+   },
+   {
+    "n": 3,
+    "nome": "Sandler, Travis & Rosenberg, ST&R Trade Report (studio di diritto del commercio)",
+    "titolo": "Exports Restricted to Seven Entities",
+    "url": "https://www.strtrade.com/trade-news-resources/str-trade-report/november/exports-restricted-to-seven-entities"
+   },
+   {
+    "n": 4,
+    "nome": "Atlantic Council (Washington; M. Nikoladze e L. de Kruijf)",
+    "titolo": "Beyond the spy scandal: What the Nvidia-Megaspeed case reveals about export controls",
+    "url": "https://www.atlanticcouncil.org/dispatches/beyond-the-spy-scandal-what-the-nvidia-megaspeed-case-reveals-about-export-controls/"
+   },
+   {
+    "n": 5,
+    "nome": "Atlantic Council (Washington; L. de Kruijf)",
+    "titolo": "Huang is back at Nvidia. But the fight over who controls chip exports is just beginning",
+    "url": "https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/"
+   },
+   {
+    "n": 6,
+    "nome": "eWeek",
+    "titolo": "US Cleared Nearly 900K AI Chips for Chinese Companies: What the Records Reveal",
+    "url": "https://www.eweek.com/news/us-ai-chip-export-approvals-china-apac/"
+   },
+   {
+    "n": 7,
+    "nome": "South China Morning Post (Hong Kong, proprietà Alibaba)",
+    "titolo": "US Congress releases list of Chinese firms seeking Nvidia chips",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3375135/us-congress-releases-list-chinese-firms-seeking-nvidia-chips"
+   },
+   {
+    "n": 8,
+    "nome": "Tech Policy Press",
+    "titolo": "November 2026 US Tech Policy Roundup",
+    "url": "https://techpolicy.press/november-2026-us-tech-policy-roundup"
+   },
+   {
+    "n": 9,
+    "nome": "National Committee on US-China Relations, China & the Hill (New York, organizzazione per il dialogo USA-Cina)",
+    "titolo": "New U.S. Tariffs Test China Trade Truce, Nvidia's Huang Faces Congress, Lame-Duck Lawmakers Race to Pass China Bills",
+    "url": "https://ncuscr.substack.com/p/new-us-tariffs-test-china-trade-truce"
+   },
+   {
+    "n": 10,
+    "nome": "DSET (Taipei, istituto sotto il Consiglio nazionale per la scienza e la tecnologia; S. Chen)",
+    "titolo": "Washington's Next Moves on Chips: The 2026 Midterms and the Lame-duck Session",
+    "url": "https://dset.tw/en/research/000516/"
+   },
+   {
+    "n": 11,
+    "nome": "Global Times (Pechino, quotidiano del gruppo People's Daily, voce ufficiale)",
+    "titolo": "US chip curbs, investment controls and entity lists against China (Hu Yuwei, Liu Yang)",
+    "url": "https://www.globaltimes.cn/page/202611/1375133.shtml"
+   },
+   {
+    "n": 12,
+    "nome": "Senato USA, commissione Bancaria (testo primario)",
+    "titolo": "Protecting America's AI Advantage: Oversight of U.S. Export Controls",
+    "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+   },
+   {
+    "n": 13,
+    "nome": "Gizmodo",
+    "titolo": "The Trump administration's Megaspeed blacklisting comes with a glaring loophole",
+    "url": "https://gizmodo.com/the-trump-administrations-megaspeed-blacklisting-comes-with-a-glaring-loophole-2000844654"
+   },
+   {
+    "n": 14,
+    "nome": "TechRepublic",
+    "titolo": "US Approves Nvidia H200 Sales to China, But Shipments Remain Stalled",
+    "url": "https://www.techrepublic.com/article/news-nvidia-h200-ai-chip-sales-china-stalled/"
+   }
+  ],
+  "carta": {
+   "paesi": [
+    "840",
+    "156"
+   ],
+   "secondari": [
+    "702",
+    "458",
+    "764",
+    "158"
+   ],
+   "etichette": {
+    "840": "Stati Uniti",
+    "156": "Cina",
+    "702": "Singapore",
+    "458": "Malaysia",
+    "764": "Thailandia",
+    "158": "Taiwan"
+   },
+   "riquadro": [
+    -130,
+    -5,
+    150,
+    55
+   ],
+   "didascalia": "In pieno gli Stati Uniti, che regolano l'export dei chip avanzati, e la Cina, destinataria delle licenze e delle restrizioni; in tinta chiara Singapore, Malaysia e Thailandia, sedi delle società iscritte nella Entity List il 23 novembre, e Taiwan, dove si produce gran parte dei chip e hanno sede molti integratori."
+  },
+  "id": "2026-12-03"
+ },
+ {
   "data": "2026-12-02",
   "area": "indopacifico",
   "titolo": "Corea del Nord, Pechino custode e non più mediatore",

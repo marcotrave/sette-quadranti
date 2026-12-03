@@ -37,6 +37,47 @@
  },
  {
   "data": "2026-12-03",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Iraq: intesa Baghdad-Erbil su petrolio e contrabbando, resta il nodo dell'esercito federale ai confini del Kurdistan",
+    "sintesi": "Sviluppo della voce del 28 novembre: nella riunione di dialogo nazionale del 1° dicembre a Baghdad, sotto l'egida del presidente del Consiglio giudiziario supremo Faiq Zaidan e con il premier al-Zaidi e Masrour Barzani, le parti hanno raggiunto intese su tre dei quattro dossier aperti, tra cui la gestione federale dei giacimenti di petrolio e gas della regione e la lotta al contrabbando, affidandone l'attuazione a un comitato con i due principali partiti curdi. Resta irrisolto il punto più delicato: Baghdad vuole schierare unità dell'esercito sotto il comando diretto del premier lungo i confini internazionali del Kurdistan, Erbil propone invece di rafforzare le guardie di frontiera; nelle stesse ore Trump ha ribadito per telefono il sostegno ad al-Zaidi.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al-Araby al-Jadeed (proprietà qatariota)",
+      "titolo": "أزمة بغداد وأربيل: تفاهمات حول النفط والتهريب وخلاف على انتشار الجيش",
+      "url": "https://www.alaraby.co.uk/politics/%D8%A3%D8%B2%D9%85%D8%A9-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D8%AA%D9%81%D8%A7%D9%87%D9%85%D8%A7%D8%AA-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%88%D8%A7%D9%84%D8%AA%D9%87%D8%B1%D9%8A%D8%A8-%D9%88%D8%AE%D9%84%D8%A7%D9%81-%D8%B9%D9%84%D9%89-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4"
+     },
+     {
+      "nome": "Al Ain (Abu Dhabi, filogovernativo emiratino)",
+      "titolo": "بغداد وأربيل.. تفاهمات أولية تؤجل الخلاف الأمني",
+      "url": "https://al-ain.com/article/new-differences-iraq-solution"
+     }
+    ]
+   },
+   {
+    "titolo": "Israele: senza accordo con UTJ, Eisenkot prepara un governo di minoranza con l'appoggio esterno della Lista Unita",
+    "sintesi": "Sviluppo della voce del 2 dicembre: a quattro giorni dalla scadenza del mandato (6 dicembre), il blocco di Eisenkot conta 48 seggi su 120 e l'intesa con United Torah Judaism si è arenata sulla leva degli ultraortodossi, che per lo stesso Eisenkot non si risolve in una settimana. Secondo Ynet, Yashar valuta di far dimettere i propri deputati contrari a un esecutivo appoggiato dalla Lista Unita, tra cui il presidente della Knesset Kahana, per farli sostituire dai successivi in lista e giurare lunedì 7 dicembre; la squadra prevede Liberman alla Difesa, Bennett alle Finanze, Lapid agli Esteri e Golan alla Sicurezza nazionale, mentre per la fiducia basta avere più sì che no.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Ynet",
+      "titolo": "Gadi Eisenkot weighs replacing dissenting lawmakers to form Israel's next government",
+      "url": "https://www.ynetnews.com/article/syrwu36yml"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Israeli government: Eisenkot lines up key cabinet posts amid speculation he will stake claim without majority",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/02/israeli-government-eisenkot-lines-up-key-cabinet-posts-amid-speculation-he-will-stake-claim-without-majority/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-03_mena"
+ },
+ {
+  "data": "2026-12-03",
   "area": "latam",
   "voci": [
    {

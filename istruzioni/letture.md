@@ -38,9 +38,13 @@ letture, id "AAAA-MM-GG_area" = {data (oggi), area, titolo, fonte:{nome, prospet
 
 ## Passi
 1. Avvio; poi python3 tools/contesto.py (ultime letture per area, editoriale e notizie di oggi).
-2. Per ogni quadrante guarda prima python3 tools/raccolta.py <area>: la raccolta notturna comprende anche i feed di
+2. Per ogni quadrante guarda prima python3 tools/raccolta.py <area>: la raccolta del mattino comprende anche i feed di
    diversi istituti di analisi (OSW, ECFR, Arab Reform Initiative, Lowy, ISEAS Fulcrum, Nueva Sociedad, Amani Africa,
-   African Arguments, The Conversation…), ma solo delle ultime 36 ore: per le analisi fino a 10 giorni serve la ricerca.
+   African Arguments…), ma solo delle ultime 36 ore. È un elenco di titoli: non aprire i suoi link (vengono rifiutati),
+   cerca il titolo con WebSearch e apri il link dei risultati. Per le analisi fino a 10 giorni serve comunque la ricerca.
+   Minimo: almeno 8 ricerche per quadrante prima di saltarlo, di cui 2 nella lingua della regione. Per nordamerica, se
+   gli istituti usati negli ultimi 14 giorni sono esclusi, cerca per nome gli altri dell'elenco (Brookings, CFR, CSIS,
+   AEI, Heritage, Cato, Quincy/Responsible Statecraft, War on the Rocks, CIPS) e i centri canadesi.
 3. Un quadrante alla volta, senza sottoagenti, nell'ordine: africa, latam, mena, indopacifico, europa, globale,
    nordamerica. Cerca (entro il budget, almeno una ricerca nella lingua della regione), apri il testo scelto con
    WebFetch e leggilo davvero, verifica autore, data e accesso libero, scrivi, salva, bash tools/pubblica.sh

@@ -25,7 +25,8 @@ aggiunge le regole del suo compito. Le modifiche le decide Marco.
 - Strumenti di supporto, da usare invece di scrivere codice proprio:
     python3 tools/contesto.py [aree]      titoli degli ultimi 7 giorni, ultimi editoriali, ultime letture, crisi attive
     python3 tools/conta_fonti.py [aree]   testate usate negli ultimi 7 giorni e quelle sopra un terzo (>>>)
-    python3 tools/raccolta.py [aree]      titoli e link delle ultime 36 ore dai feed delle testate (raccolta notturna)
+    python3 tools/raccolta.py [aree]      titoli delle ultime 36 ore dai feed delle testate (da cercare, non da aprire)
+    bash tools/richiedi_raccolta.sh       chiede a GitHub una raccolta fresca e aspetta che arrivi (sessione notizie)
 - ultimoAggiornamento nello stato è sempre l'ora reale, letta con `TZ=Europe/Rome date -Iseconds`.
 
 ## Pubblicazione (punto di controllo obbligatorio)
@@ -44,9 +45,9 @@ annotandolo nella nota.
 - Prima di cercare, guarda con tools/contesto.py che cosa è già uscito, per non spendere ricerche su fatti già coperti.
 
 ## Accesso alle pagine (verificato il 1/12 e il 2/12)
-- Apri con WebFetch gli indirizzi comparsi nei risultati di WebSearch, quelli della raccolta notturna
-  (tools/raccolta.py) e quelli scritti da Marco nelle istruzioni della sessione. Gli indirizzi ricostruiti a memoria,
-  homepage comprese, in una sessione senza nessuno presente vengono rifiutati ("permesso non concesso"): non provarci.
+- Apri con WebFetch SOLO indirizzi comparsi nei risultati di WebSearch di questa sessione. Tutti gli altri (link della
+  raccolta, homepage, indirizzi scritti nelle istruzioni o ricostruiti a memoria) in una sessione senza nessuno presente
+  vengono rifiutati, e ogni rifiuto fa perdere circa 5 minuti (verificato il 3/12: 12 tentativi, 12 rifiuti). Non provarci.
 - Per raggiungere una testata dell'elenco cercane il nome insieme all'argomento (es. "Radio Okapi Uvira",
   "Efecto Cocuyo Machado"), nella lingua della testata, e apri un link dei risultati.
 - Se WebFetch dà un errore temporaneo di verifica ("no verdict", "transient", "try again"), riprova la stessa pagina

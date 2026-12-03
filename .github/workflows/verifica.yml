@@ -22,7 +22,7 @@ on:
       - '.github/workflows/verifica.yml'
 
 permissions:
-  contents: read
+  contents: write
   issues: write
 
 jobs:
@@ -38,6 +38,16 @@ jobs:
           python3 tools/verifica.py ${{ github.event.inputs.data }} > /tmp/esito.txt
           echo "codice=$?" >> "$GITHUB_OUTPUT"
           cat /tmp/esito.txt
+      - name: Aggiorna il cruscotto (controlli/metriche.md)
+        run: |
+          python3 tools/metriche.py > /dev/null
+          git config user.name "Sette quadranti (verifica)"
+          git config user.email "noreply@github.com"
+          git add controlli/metriche.json controlli/metriche.md
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Cruscotto $(TZ=Europe/Rome date +%Y-%m-%d)"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 10; done
+          fi
       - name: Segnala il problema
         if: steps.v.outputs.codice != '0'
         env:

@@ -102,6 +102,51 @@
  },
  {
   "data": "2026-12-03",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "India: la Lok Sabha approva con 363 voti la riforma dei seggi, la Rajya Sabha chiude il dibattito oggi",
+    "sintesi": "Il 1° dicembre la Lok Sabha ha approvato il Constitution (132nd Amendment) Bill e i due testi collegati sulla delimitazione con 363 voti contro 166, dieci sopra la soglia dei due terzi, grazie a defezioni nel fronte INDIA (DMK, NCP-SP e un deputato del TMC) denunciate dall'opposizione come comprate. La Camera passerebbe da 543 a 850 seggi su base del censimento 2011, con proporzioni tra Stati congelate fino al 2051. Il 2 dicembre la Rajya Sabha ha aperto una seduta speciale di due giorni: servono circa 163 voti e la maggioranza ne rivendica 171; dopo il voto servirà la ratifica di almeno 14 assemblee statali.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "ThePrint (Nuova Delhi)",
+      "titolo": "Who skipped, who switched? Lok Sabha vote on Delimitation Bill exposes INDIA bloc rift",
+      "url": "https://theprint.in/politics/who-skipped-who-switched-lok-sabha-vote-on-delimitation-bill-exposes-india-bloc-rifts/3114640/"
+     },
+     {
+      "nome": "Siasat (Hyderabad)",
+      "titolo": "Delimitation Bill moves to Rajya Sabha after LS nod",
+      "url": "https://www.siasat.com/delimitation-bill-rajya-sabha-live-3591538/"
+     },
+     {
+      "nome": "All India Radio News (emittente pubblica indiana)",
+      "url": "https://newsonair.gov.in/rajya-sabha-takes-up-constitution-132nd-amendment-delimitation-uts-laws-bills-for-consideration-and-passing/"
+     }
+    ]
+   },
+   {
+    "titolo": "Shehbaz Sharif al Cremlino: Pakistan e Russia firmano una quindicina di intese, Munir incontra Gerasimov",
+    "sintesi": "Il 1° dicembre, nella prima visita a Mosca di un premier pakistano dal viaggio di Imran Khan del febbraio 2022, Shehbaz Sharif e Putin hanno firmato memorandum e accordi intergovernativi su nucleare civile e sicurezza radiologica, spazio, trasporti e transito, fisco e istruzione, con un obiettivo di 5 miliardi di dollari di interscambio al 2030. Nessun accordo su energia o difesa, ma il capo delle forze armate Asim Munir ha incontrato a Mosca il capo di stato maggiore russo Gerasimov; Mosca ha lodato il ruolo di Islamabad nella mediazione tra Stati Uniti e Iran.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Dawn",
+      "titolo": "In meeting with Putin, PM Shehbaz calls for transforming Pak-Russia ties into economic cooperation",
+      "url": "https://www.dawn.com/news/2048306/in-meeting-with-putin-pm-shehbaz-calls-for-transforming-pak-russia-ties-into-economic-cooperation"
+     },
+     {
+      "nome": "The Express Tribune (Karachi)",
+      "titolo": "Russia trip seals bonanza of deals",
+      "url": "https://tribune.com.pk/story/2643422/russia-trip-seals-bonanza-of-deals"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-03_indopacifico"
+ },
+ {
+  "data": "2026-12-03",
   "area": "africa",
   "voci": [
    {

@@ -49,6 +49,22 @@
  },
  {
   "data": "2026-12-03",
+  "area": "globale",
+  "titolo": "Carbonio navale all'IMO: Washington contesta chi gestisce il fondo, non la tassa",
+  "fonte": {
+   "nome": "Carnegie Endowment for International Peace – Emissary",
+   "prospettiva": "Washington, centro studi statunitense indipendente, orientamento liberal-internazionalista; istituzione esterna al Sud globale",
+   "lingua": "inglese",
+   "autore": "Theodore Zaritsky e Stewart Patrick",
+   "qualifica": "junior fellow e direttore del programma Global Order and Institutions del Carnegie Endowment",
+   "data": "2026-11-23",
+   "url": "https://carnegieendowment.org/emissary/2026/11/imo-shipping-net-zero-framework-us-taxes-seas"
+  },
+  "testo": "Alla vigilia della sessione IMO del 3 e 4 dicembre, il Net-Zero Framework per il trasporto marittimo resta bloccato: ad aprile 51 Stati erano per riaprire il negoziato e 55 contrari. Zaritsky e Patrick sostengono che gli Stati Uniti non rifiutino che le navi paghino le emissioni, ma che le entrate siano raccolte e destinate da un organismo internazionale su cui non hanno veto, linea coerente con la disputa sul diritto del mare del 1982. Uscire dall'IMO non li esenterebbe, perché il regime si applica nei porti stranieri; di qui la scelta dell'ostruzione, appoggiata a una minoranza di blocco e alle bandiere di Liberia, Panama e Isole Marshall. Secondo gli autori il rischio è un mosaico di prelievi nazionali e regionali, dall'UE agli Stati africani, che costerebbe ai Paesi più poveri fino allo 0,4% del PIL. Da osservare: il testo della sessione e la posizione negoziale statunitense.",
+  "id": "2026-12-03_globale"
+ },
+ {
+  "data": "2026-12-03",
   "area": "europa",
   "titolo": "Spagna, PP e Vox convergono su una politica estera allineata a Trump",
   "fonte": {

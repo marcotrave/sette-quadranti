@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-03",
+  "area": "latam",
+  "titolo": "Messico, l'astensione del PAN nel 2027 come protesta contro regole impari",
+  "fonte": {
+   "nome": "Nexos – Amarres, blog di Jorge G. Castañeda",
+   "prospettiva": "Città del Messico, rivista di Héctor Aguilar Camín, area liberale e critica di Morena",
+   "lingua": "spagnolo",
+   "autore": "Jorge G. Castañeda",
+   "qualifica": "politologo, ex ministro degli Esteri del Messico (2000-2003)",
+   "data": "2026-11-30",
+   "url": "https://jorgegcastaneda.nexos.com.mx/no-participar-en-el-2027/"
+  },
+  "testo": "Nel PAN circola l'ipotesi di non presentarsi alle elezioni federali dei deputati del 2027 se verranno riapprovati i criteri del 2024 per l'assegnazione dei seggi proporzionali, che favoriscono Morena e gli alleati. Castañeda sostiene che l'idea vada presa sul serio: le obiezioni correnti, dal precedente venezuelano del 2005 al boicottaggio panista del 1976, pesano meno di quanto sembri. Il partito resterebbe in corsa per 17 governatori, congressi statali, municipi e le 16 alcaldías della capitale e conserverebbe i senatori; un gruppo numeroso di deputati sarebbe comunque irrilevante davanti a una maggioranza qualificata. Il vero costo, secondo l'autore, è finanziario, e un INE allineato potrebbe minacciare la registrazione del partito. Da osservare: la regola di riparto, le decisioni di INE e tribunale elettorale, la reazione dei donatori e di Washington.",
+  "id": "2026-12-03_latam"
+ },
+ {
+  "data": "2026-12-03",
   "area": "africa",
   "titolo": "Gambia, il terzo mandato di Barrow non misura la tenuta democratica",
   "fonte": {

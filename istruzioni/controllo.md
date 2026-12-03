@@ -38,6 +38,11 @@ Errori di fatto: correggili con lo script e pubblica con bash tools/pubblica.sh 
 che è sbagliato, non riscrivere testi né cambiare tesi o stile. Non toccare index.html, mappa.json, tools/ né istruzioni/:
 se servono cambi alle regole, proponili a Marco.
 
+## Cruscotto
+Leggi controlli/metriche.md (si aggiorna ogni mattina) e controlli/valutazioni.json (voti del valutatore
+dell'editoriale). Nel resoconto riporta il confronto tra le ultime due settimane sulle misure che si sono mosse di più,
+e se una regola è cambiata nella settimana di' se i numeri la confermano. Non trarre conclusioni da un solo giorno.
+
 ## Resoconto finale (è ciò che Marco riceve)
 Breve, in prosa: che cosa ha funzionato, errori trovati e corretti (con data e documento), stato delle crisi, problemi
 ricorrenti, fonti mai o troppo usate, esito della pubblicazione progressiva e del budget di ricerca, al massimo due

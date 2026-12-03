@@ -36,6 +36,47 @@
   "id": "2026-12-03_nordamerica"
  },
  {
+  "data": "2026-12-03",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Sudan: gli Emirati escono «con effetto immediato» dalla Quad, Port Sudan applaude e le RSF parlano di una perdita",
+    "sintesi": "Il 2 dicembre il ministero degli Esteri emiratino ha comunicato a Stati Uniti, Arabia Saudita ed Egitto il ritiro dal gruppo dei quattro nato nel 2025 per porre fine alla guerra, motivandolo con il disaccordo sulle priorità (Abu Dhabi chiede un cessate il fuoco immediato e incondizionato e una transizione a un governo civile indipendente) e limitando il proprio ruolo all'aiuto umanitario attraverso le agenzie ONU. Il governo sudanese di Port Sudan, che accusa gli Emirati di armare le RSF (Abu Dhabi nega), ha accolto la decisione chiedendo la fine delle «interferenze»; tra le voci sudanesi raccolte da Radio Dabanga c'è chi vede ora un trio sbilanciato verso l'esercito e chi lega la mossa alla candidatura dell'emiratina Lana Nusseibeh a un alto incarico ONU.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Emarat Al Youm (Dubai, filogovernativo; testo del comunicato WAM)",
+      "titolo": "الإمارات تقرر الانسحاب من المجموعة الرباعية بشأن السودان بأثر فوري",
+      "url": "https://www.emaratalyoum.com/local-section/other/73GAFUJEJRKM3NVI6Z3SJAHRW4/"
+     },
+     {
+      "nome": "Radio Dabanga",
+      "titolo": "Reaction in Sudan mixed as UAE withdraws from Quad group",
+      "url": "https://www.dabangasudan.org/en/all-news/article/reaction-in-sudan-mixed-as-uae-withdraws-from-quad-group"
+     },
+     {
+      "nome": "Xinhua (agenzia statale cinese)",
+      "titolo": "Sudanese gov't welcomes UAE's withdrawal from Quad on Sudan crisis",
+      "url": "https://english.news.cn/africa/20261203/e6fc09f90c224af08eadb7ce445b6897/c.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Guinea-Bissau: il Consiglio di transizione cancella il divieto di candidatura per il generale N'Tam e il premier",
+    "sintesi": "Sviluppo della voce del 27 novembre: il 30 novembre i 65 membri del Consiglio nazionale di transizione hanno approvato all'unanimità la revisione della Carta di transizione proposta dallo stesso generale Horta N'Tam, sopprimendo l'articolo 23 che vietava al presidente della transizione e al primo ministro di candidarsi alle presidenziali e alle legislative. La modifica arriva quattro giorni dopo il decreto che ha rinviato il voto di due anni, al 2028; Unione africana e CEDEAO hanno chiesto di rivedere il calendario. Fonte unica: Madar, che riprende RFI.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Madar (Mauritania, Sahel e Africa occidentale)",
+      "titolo": "Guinée-Bissau : la révision de la charte rend le président de la transition et le Premier ministre éligibles",
+      "url": "https://fr.madar.mr/actualites/international/guinea-bissau-transition-council-revises-charter-transition-president-horta-ntam-prime-minister-eligible-to-run-20261202"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-03_africa"
+ },
+ {
   "data": "2026-12-02",
   "area": "nordamerica",
   "voci": [

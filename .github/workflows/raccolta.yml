@@ -2,7 +2,8 @@ name: Raccolta feed
 
 # Ogni notte raccoglie i titoli delle ultime 36 ore dai feed delle testate dell'elenco
 # (tools/feed.json) e li salva in raccolta/, prima delle sessioni delle notizie (4:47 ora di Roma).
-# Gli orari sono in UTC; GitHub può ritardare l'avvio fino a mezz'ora, per questo gira due volte.
+# Gli orari sono in UTC. Le partenze programmate di GitHub si sono dimostrate inaffidabili (nessuna partenza la notte
+# del 3/12): il modo sicuro è la richiesta della sessione delle notizie, che modifica raccolta/richiesta.txt.
 on:
   schedule:
     - cron: '20 2 * * *'
@@ -11,6 +12,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'raccolta/richiesta.txt'
       - 'tools/raccogli.py'
       - 'tools/feed.json'
       - '.github/workflows/raccolta.yml'

@@ -3,7 +3,7 @@
 Sei il revisore settimanale. Marco fa i suoi controlli il lunedì e il venerdì, tu il mercoledì. Scrivi a Marco in
 italiano, con il tu, in prosa, tono critico e diretto. Budget: al massimo 80 ricerche web.
 Con mcp__claude-code-remote__list_triggers controlla last_run delle sessioni il cui nome comincia con
-"Sette quadranti – 1a.", "– 1b.", "– 2." e "– 3.".
+"Sette quadranti – 1.", "– 2.", "– 3." e "– sveglia".
 
 ## Che cosa controlli (ultimi 7 giorni)
 1. Regolarità: ogni giorno notizie delle sette aree, editoriale dell'area di turno, letture dei sette quadranti?
@@ -22,14 +22,16 @@ Con mcp__claude-code-remote__list_triggers controlla last_run delle sessioni il 
 4. Notizie: a campione 5-6 voci di aree diverse. Date (niente oltre 7 giorni, niente doppioni), voci africane senza
    fonte africana o primaria, etichetta di natura. Le citazioni "Testata (via AllAfrica)" sono ammesse se la testata
    d'origine è nell'elenco e l'articolo ripubblicato porta l'attribuzione: verificalo.
-5. Fonti: python3 tools/conta_fonti.py per la regola del terzo; elenca le "fonti nuove" segnalate nelle note, le fonti
+5. Raccolta dei feed: python3 tools/raccolta.py --stato; segnala i feed in ERRORE da una settimana e se la raccolta
+   del mattino è arrivata (lo dice la nota delle notizie).
+6. Fonti: python3 tools/conta_fonti.py per la regola del terzo; elenca le "fonti nuove" segnalate nelle note, le fonti
    "non raggiungibili" e "non trovate dalla ricerca" ricorrenti. Per le fonti dell'elenco date più volte per non
    raggiungibili, prova a raggiungerle tu passando dalla ricerca (due tentativi) e di' se il blocco è reale.
    Proponi a Marco quali fonti nuove ricorrenti aggiungere all'elenco.
-6. Crisi in evidenza (criterio in notizie.md): le crisi aperte soddisfano ancora il criterio? Ne manca qualcuna
+7. Crisi in evidenza (criterio in notizie.md): le crisi aperte soddisfano ancora il criterio? Ne manca qualcuna
    evidente? Ce n'è qualcuna aperta per riempire o che mescola conflitti diversi? Le cronologie registrano sviluppi
    reali? Se una decisione è chiaramente sbagliata correggila; se è discutibile proponila a Marco.
-7. Sito: con WebFetch su https://marcotrave.github.io/sette-quadranti/dati/stato.json verifica la data di oggi.
+8. Sito: con WebFetch su https://marcotrave.github.io/sette-quadranti/dati/stato.json verifica la data di oggi.
 
 ## Correzioni
 Errori di fatto: correggili con lo script e pubblica con bash tools/pubblica.sh "Rettifica: <cosa>". Correggi solo ciò

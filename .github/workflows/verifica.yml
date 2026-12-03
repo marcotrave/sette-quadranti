@@ -3,7 +3,9 @@ name: Verifica quotidiana
 # Ogni mattina controlla che notizie, editoriale e letture del giorno siano usciti e che i file siano integri.
 # Se qualcosa non va apre una segnalazione (issue) "Allarme": GitHub la manda per email al proprietario del
 # repository. Quando tutto torna in ordine, chiude da sola le segnalazioni aperte.
-# 8:07 UTC = 9:07 ora di Roma d'inverno (10:07 con l'ora legale).
+# 8:07 UTC = 9:07 ora di Roma d'inverno (10:07 con l'ora legale). Poiché le partenze programmate di GitHub
+# si sono dimostrate inaffidabili, parte anche quando una sessione "sveglia" di Claude modifica
+# controlli/sveglia.txt alle 9:07.
 on:
   schedule:
     - cron: '7 8 * * *'
@@ -15,6 +17,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'controlli/sveglia.txt'
       - 'tools/verifica.py'
       - '.github/workflows/verifica.yml'
 

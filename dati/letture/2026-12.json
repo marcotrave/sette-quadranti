@@ -49,6 +49,22 @@
  },
  {
   "data": "2026-12-03",
+  "area": "europa",
+  "titolo": "Spagna, PP e Vox convergono su una politica estera allineata a Trump",
+  "fonte": {
+   "nome": "elDiario.es – La semana internacional",
+   "prospettiva": "Madrid, quotidiano digitale indipendente di orientamento progressista, critico di PP e Vox",
+   "lingua": "spagnolo",
+   "autore": "Javier Biosca Azcoiti",
+   "qualifica": "giornalista, curatore della rubrica di politica internazionale La semana internacional",
+   "data": "2026-12-01",
+   "url": "https://www.eldiario.es/internacional/la-semana-internacional/sera-ahora-politica-exterior-espana-claves-vision-mundo-pp-vox_132_13706479.html"
+  },
+  "testo": "Il voto del 29 novembre, che apre la strada a un governo del PP con Vox, chiude secondo Biosca Azcoiti la cosiddetta eccezione iberica, la scarsa presa dell'estrema destra in Spagna. La tesi è che, contro la lettura corrente che vede i due partiti divisi soprattutto sui temi interni, essi convergano in politica estera: allineamento agli Stati Uniti di Trump, scarso impegno verso il diritto internazionale, abbandono della causa palestinese, ostilità al ruolo regolatore dell'UE e ai fondi per ONG e cooperazione. L'autore contesta la giustificazione di Feijóo delle azioni statunitensi contro Iran e Venezuela come scelta dei diritti umani sul diritto. Le differenze restano su Marocco, dove Vox chiede sanzioni e il PP equilibrio con Algeri, e sui dazi americani, che Vox respinge. Da osservare: obiettivo del 5% del PIL per la difesa, aiuto allo sviluppo, centri di rimpatrio in Paesi terzi, pausa normativa europea.",
+  "id": "2026-12-03_europa"
+ },
+ {
+  "data": "2026-12-03",
   "area": "africa",
   "titolo": "Gambia, il terzo mandato di Barrow non misura la tenuta democratica",
   "fonte": {

@@ -10,9 +10,13 @@ sbagliato. Non riscrivere il pezzo, non cambiarne l'idea portante né lo stile. 
    WebSearch e apri il link dei risultati: gli indirizzi scritti nell'editoriale non si aprono direttamente.
 2. Completezza. Negli elenchi di Paesi, persone, voti o misure non manca nessuno; i numeri hanno l'ordine di grandezza giusto.
 3. Prospettiva. C'è almeno un'analisi di un autore o di un'istituzione della regione; le fonti di parte hanno
-   l'orientamento dichiarato; se gli analisti citati sono tutti della stessa area culturale, il testo lo dice.
+   l'orientamento dichiarato; se gli analisti citati sono tutti della stessa area culturale, il testo lo dice nel punto in cui
+   la loro valutazione pesa (non in un paragrafo dedicato).
 4. Struttura. L'idea portante è enunciata nel primo paragrafo; il testo è analisi e non cronaca (nessi causali, vincoli
-   degli attori, scarto dalla lettura dominante); l'ultimo paragrafo indica implicazioni e segnali concreti da osservare.
+   degli attori, scarto dalla lettura dominante); l'ultimo paragrafo indica implicazioni e segnali concreti da osservare. Confronta con
+   python3 tools/contesto.py --incipit: se attacco e sequenza dei paragrafi ricalcano un editoriale dei giorni
+   precedenti, o un paragrafo apre con una frase che annuncia il contenuto, il voto non supera 3; correggi riformulando
+   solo le frasi d'apertura interessate, senza toccare fatti e fonti.
 5. Regole. Regola sull'Ucraina (comuni.md), carta coerente con il testo (codici e etichette), nessun riferimento interno
    alla pagina, prima persona al massimo una volta. Le formule vietate le blocca già lo script.
 

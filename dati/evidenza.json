@@ -230,6 +230,20 @@
       "url": "https://africa.dailynewsegypt.com/blue-nile-fighting-khor-maganza/"
      }
     ]
+   },
+   {
+    "data": "2026-12-02",
+    "testo": "Gli Emirati comunicano a Stati Uniti, Arabia Saudita ed Egitto l'uscita «con effetto immediato» dalla Quad nata nel 2025 per porre fine alla guerra, per disaccordo sulle priorità, e limitano il proprio ruolo all'aiuto umanitario tramite le agenzie ONU; il governo di Port Sudan, che accusa Abu Dhabi di armare le RSF (gli Emirati negano), accoglie la decisione. Il principale formato di mediazione resta a tre.",
+    "fonti": [
+     {
+      "nome": "Emarat Al Youm (Dubai, filogovernativo; testo del comunicato WAM)",
+      "url": "https://www.emaratalyoum.com/local-section/other/73GAFUJEJRKM3NVI6Z3SJAHRW4/"
+     },
+     {
+      "nome": "Radio Dabanga",
+      "url": "https://www.dabangasudan.org/en/all-news/article/reaction-in-sudan-mixed-as-uae-withdraws-from-quad-group"
+     }
+    ]
    }
   ],
   "id": "guerra-sudan"
@@ -566,8 +580,8 @@
       "url": "https://tass.com/world/2223509"
      },
      {
-      "nome": "Washington Post (via Political Wire)",
-      "url": "https://politicalwire.com/2026/11/23/gop-leaders-open-to-cutting-off-iran-war-funding/"
+      "nome": "Daily Caller (conservatore)",
+      "url": "https://dailycaller.com/2026/11/23/senate-gop-leaders-cut-off-iran-war-funding/"
      }
     ],
     "testo": "22 novembre: l'UKMTO segnala un incidente tra una petroliera e «forze militari» nel Golfo di Oman, sulla linea del blocco USA; Trump si dice incline a riprendere le operazioni dopo Capodanno senza accordo. 23 novembre: la TV di Stato iraniana smentisce il convoglio di petroliere per forzare il blocco. Al Senato USA i vertici repubblicani aprono a un testo di bilancio che neghi fondi alle operazioni offensive senza autorizzazione del Congresso (scadenza 11 dicembre)."
@@ -713,6 +727,24 @@
      {
       "nome": "Al Jazeera (Qatar, mediatore)",
       "url": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-01",
+    "testo": "Alla Casa Bianca, accanto al presidente azero Aliyev, Trump dice che gli Stati Uniti non cercano più un accordo con l'Iran e che il blocco navale dei porti iraniani continuerà finché serve. A Teheran il presidente del Parlamento e capo negoziatore Ghalibaf avverte che se l'Iran non può esportare petrolio dal Golfo non potrà farlo nessun altro e che Hormuz resterà chiuso finché dura il blocco; la marina dei Pasdaran rivendica tre petroliere finite sulle mine a nord di Khasab su rotte «non autorizzate».",
+    "fonti": [
+     {
+      "nome": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+     },
+     {
+      "nome": "CGTN (televisione statale cinese)",
+      "url": "https://news.cgtn.com/news/2026-12-02/Trump-says-US-no-longer-seeking-Iran-deal-amid-Middle-East-tensions-1SxuEcHouFG/p.html"
+     },
+     {
+      "nome": "International Business Times UK",
+      "url": "https://www.ibtimes.co.uk/iran-threatens-gulf-oil-exports-trump-deal-1836250"
      }
     ]
    }

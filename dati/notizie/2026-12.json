@@ -127,7 +127,7 @@
    },
    {
     "titolo": "Shehbaz Sharif al Cremlino: Pakistan e Russia firmano una quindicina di intese, Munir incontra Gerasimov",
-    "sintesi": "Il 1° dicembre, nella prima visita a Mosca di un premier pakistano dal viaggio di Imran Khan del febbraio 2022, Shehbaz Sharif e Putin hanno firmato memorandum e accordi intergovernativi su nucleare civile e sicurezza radiologica, spazio, trasporti e transito, fisco e istruzione, con un obiettivo di 5 miliardi di dollari di interscambio al 2030. Nessun accordo su energia o difesa, ma il capo delle forze armate Asim Munir ha incontrato a Mosca il capo di stato maggiore russo Gerasimov; Mosca ha lodato il ruolo di Islamabad nella mediazione tra Stati Uniti e Iran.",
+    "sintesi": "Il 1° dicembre, in una visita di quattro giorni che arriva quasi quattro anni dopo il viaggio di Imran Khan del febbraio 2022, Shehbaz Sharif e Putin hanno firmato memorandum e accordi intergovernativi su nucleare civile e sicurezza radiologica, spazio, trasporti e transito, fisco e istruzione, con un obiettivo di 5 miliardi di dollari di interscambio al 2030. Nessun accordo su energia o difesa, ma il capo delle forze armate Asim Munir ha incontrato a Mosca il capo di stato maggiore russo Gerasimov; Mosca ha lodato il ruolo di Islamabad nella mediazione tra Stati Uniti e Iran.",
     "natura": "fatto",
     "fonti": [
      {
@@ -144,6 +144,56 @@
    }
   ],
   "id": "2026-12-03_indopacifico"
+ },
+ {
+  "data": "2026-12-03",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "NATO, ministri degli Esteri: nessun consenso sull'abbattimento di missili russi sopra l'Ucraina, Rubio difende il diritto della Polonia",
+    "sintesi": "Alla riunione dei ministri degli Esteri NATO del 2 dicembre a Bruxelles la proposta polacca di intercettare missili e droni a reazione russi ancora sopra l'Ucraina non ha trovato accordo: Rutte ha detto che al momento non c'è consenso. Rubio ha sostenuto il diritto di Varsavia a difendersi, a condizione di coordinarsi con Kyiv, e ha detto di non voler dire all'Ucraina come combattere; i Baltici si sono schierati con la Polonia, mentre Tajani ha messo in guardia contro l'allargamento della guerra al Mediterraneo. I 32 alleati hanno solo ribadito che la Russia è una minaccia di lungo periodo.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al Jazeera",
+      "titolo": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+      "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in"
+     },
+     {
+      "nome": "Euronews",
+      "titolo": "Rubio meets NATO ministers amid deepening divisions over Russia",
+      "url": "https://www.euronews.com/2026/12/02/rubio-meets-nato-ministers-amid-deepening-divisions-over-russia"
+     },
+     {
+      "nome": "TVP World (emittente pubblica polacca)",
+      "titolo": "NATO remains divided over Poland's push to intercept Russian missiles over Ukraine",
+      "url": "https://tvpworld.com/96834879/no-consensus-on-intercepting-russian-missiles-over-ukraine-mark-rutte"
+     }
+    ]
+   },
+   {
+    "titolo": "Pashinyan al Cremlino dopo aver detto che all'Armenia la base russa di Gyumri non serve: nessuna decisione, Putin chiama la scelta europea «una sfida»",
+    "sintesi": "Il 30 novembre Pashinyan ha dichiarato che l'Armenia non vede la necessità della 102ª base russa di Gyumri, in territorio armeno dal 1995 con un accordo prorogato fino al 2044; Putin ha risposto che Mosca è pronta a ritirarsi se Erevan lo decide. Nei colloqui al Cremlino del 2 dicembre Putin ha definito incompatibile l'appartenenza all'Unione economica eurasiatica e all'UE; Pashinyan non ha indicato una scelta e tornerà a Mosca l'11 e il 22 dicembre. In agenda anche i divieti russi all'import di merci armene, una nuova centrale nucleare e la concessione delle ferrovie armene a una controllata delle Ferrovie russe.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Kommersant (quotidiano economico russo, gruppo di Alisher Usmanov)",
+      "titolo": "Путин и Пашинян провели переговоры в Кремле",
+      "url": "https://www.kommersant.ru/doc/9148374"
+     },
+     {
+      "nome": "Kavkazsky Uzel (testata indipendente sul Caucaso, nata da Memorial)",
+      "url": "https://www.kavkaz-uzel.org/articles/428854"
+     },
+     {
+      "nome": "JAMnews (Caucaso; progetto di Go Group sostenuto dallo European Endowment for Democracy)",
+      "titolo": "Armenia, Azerbaijan, and Georgia, top stories this morning",
+      "url": "https://jam-news.net/news-in-azerbaijan-armenia-georgia-30-november-4-december-2026/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-03_europa"
  },
  {
   "data": "2026-12-03",

@@ -4,6 +4,7 @@
 Uso:
   python3 tools/contesto.py                 # tutte le aree
   python3 tools/contesto.py africa latam    # solo alcune aree
+  python3 tools/contesto.py mena --incipit  # in più: come sono costruiti gli ultimi 5 editoriali
 Stampa, per area: i titoli delle notizie degli ultimi 7 giorni (per evitare doppioni),
 gli ultimi 3 editoriali sull'area, le ultime letture e le crisi in evidenza attive con l'ultima voce.
 """
@@ -16,6 +17,19 @@ AREE = ['europa', 'mena', 'indopacifico', 'nordamerica', 'latam', 'africa', 'glo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from salva import carica  # unico punto che conosce la struttura dei file (anche quelli mensili)
+
+
+def incipit():
+    from salva import ANTITESI, prima_frase
+    ed = sorted(carica('editoriali'), key=lambda e: e['data'])[-5:]
+    print('=== COME SONO COSTRUITI GLI ULTIMI 5 EDITORIALI (non riprenderne la costruzione) ===')
+    for e in ed:
+        par = [p for p in e.get('testo', '').split('\n\n') if p.strip()]
+        ant = '  [apertura antitetica]' if ANTITESI.search(prima_frase(e.get('testo', ''))) else ''
+        print(f"{e['data']} ({len(e.get('titolo', '').split())} parole) {e.get('titolo', '')}{ant}")
+        for k, p in enumerate(par, 1):
+            print(f'  §{k} {prima_frase(p)[:110]}')
+    print()
 
 
 def main(aree):
@@ -50,5 +64,7 @@ def main(aree):
 
 
 if __name__ == '__main__':
+    if '--incipit' in sys.argv:
+        incipit()
     scelte = [a for a in sys.argv[1:] if a in AREE] or AREE
     main(scelte)

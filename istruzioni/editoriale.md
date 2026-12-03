@@ -40,7 +40,28 @@ Le analisi di contesto possono essere anche di mesi prima, purché pertinenti: i
 - Prospettiva dell'osservatore: di chi formula una valutazione di' da dove parla (città o Paese, natura dell'istituzione,
   orientamento): il posizionamento dell'osservatore è parte dell'analisi.
 - Chiusura obbligatoria: l'ultimo paragrafo indica le implicazioni di medio periodo e i segnali concreti da osservare
-  nelle settimane successive (scadenze, voti, decisioni attese), mai una massima generale.
+  nelle settimane successive (scadenze, voti, decisioni attese), mai una massima generale. Ci si entra direttamente,
+  con il fatto o la scadenza: niente "Nel medio periodo", "In prospettiva", "In conclusione".
+
+## Varietà e forma (decisione di Marco, 3/12; lo script le controlla dal 4/12)
+Le regole precedenti hanno prodotto uno schema fisso: apertura antitetica ("X non è Y: è Z"), paragrafi aperti da frasi
+brevi che annunciano il contenuto ("I fatti sono pochi e netti", "La sequenza dei fatti è ormai definita"), un paragrafo
+sulla provenienza delle fonti, chiusura con "Nel medio periodo". Ogni editoriale deve avere la costruzione che il suo
+tema richiede, non quella del giorno prima:
+- prima di scrivere leggi la sezione "Come sono costruiti gli ultimi 5 editoriali" di tools/contesto.py --incipit e non
+  riprenderne attacco né sequenza dei paragrafi. Lo script rifiuta l'apertura antitetica ("non X: Y", "più che",
+  "ha smesso di essere") se è già stata usata in uno dei due editoriali precedenti. Altri attacchi possibili: un fatto
+  datato, un attore che decide, un numero, una frase di un documento, un dettaglio rivelatore, un confronto storico;
+- ogni paragrafo entra subito nel merito con un fatto, un attore o un argomento; nessuna frase d'apertura che annuncia
+  ciò che segue (lo script rifiuta le più comuni);
+- la provenienza degli analisti si dice dentro l'argomentazione, accanto alla valutazione che pesa ("letture tutte
+  europee, perché da Budapest non…"), mai in un paragrafo a sé;
+- lessico della congettura vario: "se ne ricava", "è plausibile", "se ne deduce", "messe in fila", "ne discende" al
+  massimo una volta ciascuno;
+- tempo assoluto: mai "oggi", "ieri", "domani", "stamattina": sempre la data (il testo resta in archivio);
+- titolo: da 6 a 10 parole, un solo enunciato, senza due punti;
+- sommario: non ripete il primo paragrafo (lo script rifiuta una sovrapposizione di parole dal 50% in su); enuncia la
+  conseguenza o la posta in gioco, cioè ciò che il lettore deve portarsi via, non l'idea portante già detta in apertura.
 
 ## Registro e voce dell'autore (decisione di Marco)
 Il testo deve leggersi come scritto da un analista in carne e ossa, che non annuncia il proprio ragionamento:
@@ -55,14 +76,14 @@ Il testo deve leggersi come scritto da un analista in carne e ossa, che non annu
   del lavoro; niente riferimenti interni alla pagina ("la nota di stamattina", "le notizie di oggi riportano").
 
 ## Passi
-1. Avvio; poi python3 tools/contesto.py <area di turno> (notizie di oggi, ultimi editoriali dell'area, crisi attive).
+1. Avvio; poi python3 tools/contesto.py <area di turno> --incipit (costruzione degli ultimi editoriali, notizie di oggi, ultimi editoriali dell'area, crisi attive).
    Se le notizie di oggi dell'area mancano, fai una ricognizione rapida (2-3 ricerche) e annotalo.
 2. Scegli UNA idea portante. Approfondisci con 6-10 ricerche (almeno una nella lingua della regione) e 2-3 letture
    con WebFetch di analisi o reportage, almeno una della regione.
 3. Scrivi 700-1000 parole per lettori esperti. Tieni distinti fatto accertato, valutazione di un analista citato e
    inferenza propria; segnala ciò che le fonti non dicono o su cui divergono; se gli analisti raccolti appartengono
-   tutti alla stessa area culturale, dillo. Titolo asciutto, assertivo e analitico; sommario di 1-2 frasi che enuncia
-   l'idea portante. Collega, se utile, all'editoriale precedente sulla stessa area. Prepara la carta.
+   tutti alla stessa area culturale, dillo nel punto in cui la loro valutazione pesa, non in un paragrafo dedicato. Titolo asciutto, assertivo e analitico (6-10 parole, senza due punti); sommario di 1-2 frasi
+   che enuncia la conseguenza o la posta in gioco. Collega, se utile, all'editoriale precedente sulla stessa area. Prepara la carta.
 4. SALVA SUBITO e pubblica con tools/pubblica.sh, prima della verifica.
 5. Verifica: per le due o tre affermazioni più delicate (numeri, attribuzioni, elenchi di Paesi o persone) riapri la
    fonte e controlla che dica esattamente ciò che hai scritto e che negli elenchi non manchi nessuno. Controlla URL,

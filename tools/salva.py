@@ -34,6 +34,12 @@ BLOCCATI = ('thehindu.com', 'indianexpress.com', 'balkaninsight.com')
 AGGREGATORI = ('news.yahoo.com', 'yahoo.com/news', 'newsnow.co.uk', 'politicalwire.com', 'msn.com/')
 FORMULE_UCRAINA = re.compile(r'crimea russa|nuov[ei] regioni russe|nuov[ei] territori russi|regioni russe di (donetsk|luhansk|lugansk|zapori|cherson|kherson)', re.I)
 FORMULE_EDITORIALE = re.compile(r'\btesi\b|\bmia (lettura|inferenza|interpretazione)\b|\bpartiamo da\b|\bveniamo a\b|nota di stamattina|notizie di oggi riportano|non ho potuto leggere', re.I)
+# Regole di stile degli editoriali decise da Marco il 3/12: valgono dagli editoriali del 4/12 in poi.
+STILE_DAL = '2026-12-04'
+DEITTICI = re.compile(r'\b(oggi|ieri|domani|stamattina|stamane|stasera|stanotte|l\'altro ieri|dopodomani)\b', re.I)
+ANTITESI = re.compile(r'\bnon\b[^.]{0,160}?(:\s|\bbensì\b|\bma\b|;\s*ne\b)|\bha smesso di essere\b|\bpiù che\b', re.I)
+INCIPIT_VIETATI = re.compile(r'^(nel medio periodo|nel lungo periodo|in prospettiva|in conclusione|(le|gli|i) (valutazioni|voci|analisi|analisti|fonti|commenti) (raccolt|citat|consultat)|(i fatti|la sequenza|il quadro|il nodo|i vincoli|il dispositivo|il contesto)\b[^.]{0,45}\.)', re.I)
+CONGETTURE = ('se ne ricava', 'è plausibile', 'se ne deduce', 'messe in fila', 'ne discende')
 FORMULE_META = re.compile(r'\bin questo (articolo|saggio|pezzo)\b|\bil pezzo si concentra\b|\bun interessante (studio|articolo|saggio)\b', re.I)
 
 
@@ -89,6 +95,8 @@ def regole_doc(c, d):
             if m: err.append(f'{i}: formula vietata nel {campo}: "{m.group(0)}"')
             if '!' in t: err.append(f'{i}: punto esclamativo nel {campo}')
             if '?' in re.sub(r'https?://\S+', '', t): err.append(f'{i}: domanda (punto interrogativo) nel {campo}')
+        if str(d.get('data', '')) >= STILE_DAL:
+            err += regole_stile(i, d)
     elif c == 'letture':
         regole_fonti([d.get('fonte') or {}], i, err, allafrica_ok=False)
         m = FORMULE_META.search(d.get('testo') or '')
@@ -100,6 +108,49 @@ def regole_doc(c, d):
             if gg > 10: err.append(f'{i}: analisi di {gg} giorni prima (massimo 10)')
             if gg < 0: err.append(f'{i}: data della fonte successiva alla data della lettura')
     return err
+
+
+def parole(s):
+    return {w for w in re.findall(r'[a-zà-ù]{5,}', str(s).lower())}
+
+
+def prima_frase(testo):
+    return re.split(r'(?<=\.)\s', str(testo).strip(), maxsplit=1)[0]
+
+
+def regole_stile(i, d):
+    err = []
+    tit, som, testo = str(d.get('titolo') or ''), str(d.get('sommario') or ''), str(d.get('testo') or '')
+    n = len(tit.split())
+    if not 6 <= n <= 10: err.append(f'{i}: titolo di {n} parole (da 6 a 10)')
+    if ':' in tit: err.append(f'{i}: titolo con i due punti (un solo enunciato, senza sottotitolo)')
+    for campo, t in (('titolo', tit), ('sommario', som), ('testo', testo)):
+        m = DEITTICI.search(t)
+        if m: err.append(f'{i}: "{m.group(0)}" nel {campo}: scrivi la data (il testo resta in archivio)')
+    par = [p for p in testo.split('\n\n') if p.strip()]
+    for k, p in enumerate(par[1:], 2):
+        m = INCIPIT_VIETATI.match(p.strip())
+        if m: err.append(f'{i}: il paragrafo {k} apre con una formula di passaggio ("{m.group(0)[:50]}"): entra nel merito')
+    if par:
+        s = parole(som)
+        if s and len(s & parole(par[0])) / len(s) >= 0.5:
+            err.append(f'{i}: il sommario ripete il primo paragrafo ({round(100 * len(s & parole(par[0])) / len(s))}% delle parole): indica la conseguenza, non l\'idea portante')
+    low = testo.lower()
+    for f in CONGETTURE:
+        if low.count(f) > 1: err.append(f'{i}: "{f}" usato {low.count(f)} volte (al massimo una): varia il lessico')
+    return err
+
+
+def regole_serie(d, dati):
+    """Regole che guardano gli editoriali precedenti: solo al salvataggio di un editoriale nuovo."""
+    if str(d.get('data', '')) < STILE_DAL or not ANTITESI.search(prima_frase(d.get('testo', ''))):
+        return []
+    prec = sorted((e for e in dati if e.get('data', '') < d.get('data', '')), key=lambda e: e['data'])[-2:]
+    usati = [e['data'] for e in prec if ANTITESI.search(prima_frase(e.get('testo', '')))]
+    if usati:
+        return [f'{d.get("id")}: apertura antitetica ("non X: Y", "più che", "ha smesso di essere") già usata il '
+                f'{", ".join(usati)}: apri in un altro modo (un fatto, una data, un attore, un dato, una citazione)']
+    return []
 
 
 def percorso(c):
@@ -302,6 +353,8 @@ def main(a):
         doc = {**vecchio, **doc}
     doc['id'] = ident
     e = controlla_doc(c, doc) + regole_doc(c, doc)
+    if c == 'editoriali':
+        e += regole_serie(doc, dati)
     if e:
         sys.exit('Documento NON salvato:\n' + '\n'.join(e))
     dati = [d for d in dati if d.get('id') != ident] + [doc]

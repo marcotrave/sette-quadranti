@@ -1,5 +1,41 @@
 [
  {
+  "data": "2026-12-03",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Trump annuncia che la Turchia rinuncerà agli S-400 in cambio degli F-35, ma Washington condiziona la vendita a una verifica",
+    "sintesi": "Il 1° dicembre alla Casa Bianca, dopo l'incontro con il presidente azero Aliyev, Trump ha dichiarato che Ankara ha accettato di disfarsi del sistema antiaereo russo S-400 e che gli Stati Uniti le forniranno gli F-35, da cui la Turchia era stata esclusa nel 2019 prima delle sanzioni CAATSA del 2020. Il 2 dicembre Erdoğan ha accolto l'annuncio come una «buona notizia» senza confermare in modo esplicito la cessione dei sistemi russi; il segretario alla Difesa Hegseth ha precisato che Ankara sta cercando dove trasferirli e che solo dopo una verifica sua e di Rubio il presidente valuterà la consegna. Israele ha già contestato in estate la vendita di F-35 ad Ankara come una minaccia all'equilibrio regionale.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Trump says Turkiye will give up Russian defence systems and get F-35s",
+      "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s"
+     },
+     {
+      "nome": "Daily Sabah (Istanbul, filogovernativo turco)",
+      "titolo": "Erdoğan welcomes Trump's decision to provide F-35 jets",
+      "url": "https://www.dailysabah.com/politics/diplomacy/erdogan-welcomes-trumps-decision-to-provide-f-35-jets"
+     }
+    ]
+   },
+   {
+    "titolo": "Caso Nvidia: sotto giuramento Huang ammette per la prima volta chip deviati verso la Cina, e il Congresso prepara norme più severe sull'export",
+    "sintesi": "Sviluppo della voce del 26 novembre: il 1° dicembre Jensen Huang, reintegrato alla guida di Nvidia, è stato interrogato a porte chiuse per quasi 12 ore dalle commissioni Esteri e Cina della Camera e ha riconosciuto per la prima volta che alcuni chip sono stati dirottati verso la Cina, pur negando violazioni consapevoli delle regole sull'export; il presidente della commissione Cina Moolenaar lo ha definito «naive», mentre secondo il democratico Khanna Huang ha confermato una telefonata del vicepresidente Vance al consiglio di Nvidia per il suo reintegro. Il 3 dicembre è attesa la sua audizione pubblica in commissione Bancaria del Senato, e il Congresso valuta di inserire controlli più severi sulle esportazioni di chip nel pacchetto di difesa di fine anno. Fonte unica tra quelle citabili: TechCrunch (i dettagli coincidono con il resoconto AP ripreso da altri siti).",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "TechCrunch",
+      "titolo": "Nvidia CEO Jensen Huang's hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-03_nordamerica"
+ },
+ {
   "data": "2026-12-02",
   "area": "nordamerica",
   "voci": [

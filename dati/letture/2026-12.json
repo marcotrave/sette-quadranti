@@ -33,6 +33,22 @@
  },
  {
   "data": "2026-12-03",
+  "area": "indopacifico",
+  "titolo": "India, la riforma dei seggi compra il Sud e rinvia il conflitto al 2051",
+  "fonte": {
+   "nome": "Citizens for Justice and Peace (CJP)",
+   "prospettiva": "Mumbai, organizzazione indiana per i diritti civili, critica del governo Modi",
+   "lingua": "inglese",
+   "autore": "redazione (CJP Team)",
+   "qualifica": "redazione",
+   "data": "2026-11-30",
+   "url": "https://cjp.org.in/delimitation-bill-2026-a-political-bargain-over-indias-electoral-map-federalism-and-democratic-representation/"
+  },
+  "testo": "Il pacchetto sulla delimitazione ripresentato dal governo Modi dopo la sconfitta di aprile, quando ottenne 298 voti contro 230 senza i due terzi, alza il tetto della Lok Sabha da 550 a 850 seggi con un aumento uniforme del 50% e congela fino al 2051 le quote tra Stati fissate sul censimento del 1971. Secondo CJP la nuova versione disinnesca l'obiezione più urgente, la perdita di peso degli Stati meridionali, e ha portato il DMK al sì, ma rinvia i problemi di fondo: confini ridisegnati sul censimento del 2011, una commissione presieduta da un nominato del governo centrale, deputati del Nord che rappresenteranno più elettori, consultazione pubblica minima. La riserva di un terzo dei seggi alle donne, sostiene il testo, poteva applicarsi senza espansione. Da osservare: tempi del censimento 2027, nomina della commissione, udienze pubbliche, rinvio in commissione parlamentare.",
+  "id": "2026-12-03_indopacifico"
+ },
+ {
+  "data": "2026-12-03",
   "area": "africa",
   "titolo": "Gambia, il terzo mandato di Barrow non misura la tenuta democratica",
   "fonte": {

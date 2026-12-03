@@ -37,6 +37,30 @@
  },
  {
   "data": "2026-12-03",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Bolivia: il governo Paz cambia la formula del diesel e strappa un preaccordo ai trasportatori di La Paz, ma il decreto resta",
+    "sintesi": "Sviluppo della voce del 2 dicembre: al terzo giorno di sciopero, il 2 dicembre, il governo ha ridotto da 100 a 7 giorni il periodo di quotazioni internazionali su cui si calcola il prezzo del diesel, che cambierà solo con variazioni oltre il 5%, senza toccare il Decreto supremo 5716 di cui i sindacati chiedono l'abrogazione; il dialogo con tre ministri si è rotto in meno di dieci minuti, mentre a Cochabamba i trasportatori hanno sospeso la protesta. In serata la Camera dipartimentale dei trasporti di La Paz (Cadetran) ha raggiunto con il ministro Zamora un preaccordo che prevede una sospensione da sottoporre alle basi; la Confederazione dei conducenti incontrerà il governo a Santa Cruz venerdì 4 dicembre.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Página Siete (La Paz)",
+      "titolo": "Tercer día de paro: el diálogo se rompe en minutos, Cochabamba vuelve a trabajar y el Gobierno cambia la fórmula del diésel",
+      "url": "https://paginasiete.bo/tercer-dia-de-paro-el-dialogo-se-rompe-en-minutos-cochabamba-vuelve-a-trabajar-y-el-gobierno-cambia-la-formula-del-diesel/"
+     },
+     {
+      "nome": "Opinión (Cochabamba)",
+      "titolo": "Gobierno y Cadetran llegan a un preacuerdo sobre el precio del diésel",
+      "url": "https://www.opinion.com.bo/pais/gobierno-cadetran-llegan-preacuerdo-precio-diesel/202612022333071000008.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-03_latam"
+ },
+ {
+  "data": "2026-12-03",
   "area": "africa",
   "voci": [
    {

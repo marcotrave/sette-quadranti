@@ -1,5 +1,68 @@
 [
  {
+  "data": "2026-12-04",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Venezuela: Edmundo González Urrutia rientra dopo 27 mesi di esilio, accolto a Maiquetía da María Corina Machado",
+    "sintesi": "Giovedì 3 dicembre, alle 21:15 ora locale, González Urrutia, che secondo i verbali dell'opposizione vinse le presidenziali del luglio 2024, è atterrato a Maiquetía con un volo commerciale da Madrid ed è stato accolto da Machado, rientrata a fine ottobre, mentre l'accesso all'aeroporto era limitato. Il governo di Delcy Rodríguez non ha commentato; il mandato d'arresto del 2024 non risulta formalmente revocato, e la Plataforma Unitaria annuncia una riunione nei prossimi giorni mentre proseguono i colloqui tra governo e opposizione dai quali Machado resta esclusa.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Diario Las Américas (Miami, area dell'esilio venezuelano e cubano)",
+      "titolo": "Edmundo González Urrutia llega a Venezuela tras más de dos años en el exilio",
+      "url": "https://www.diariolasamericas.com/america-latina/edmundo-gonzalez-urrutia-llega-venezuela-mas-dos-anos-el-exilio-n5406230"
+     },
+     {
+      "nome": "El País (Cali), testo Colprensa",
+      "titolo": "Edmundo González volvió a Venezuela y fue recibido por una multitud de venezolanos",
+      "url": "https://www.elpais.com.co/mundo/edmundo-gonzalez-volvio-a-venezuela-y-fue-recibido-por-una-multitud-de-venezolanos-0345.html"
+     },
+     {
+      "nome": "Semana (Bogotà)",
+      "titolo": "Edmundo González, con orden de captura, desafía a Delcy Rodríguez y anuncia fecha de su regreso a Venezuela",
+      "url": "https://www.semana.com/mundo/articulo/edmundo-gonzalez-con-orden-de-captura-desafia-a-delcy-rodriguez-y-anuncia-fecha-de-su-regreso-a-venezuela/202653/"
+     }
+    ]
+   },
+   {
+    "titolo": "Mercosur: alla vigilia del vertice di Montevideo il Brasile minaccia di rivedere il commercio interno e trattare da solo con il Canada",
+    "sintesi": "Giovedì 3 dicembre, al Consiglio del Mercato Comune di Montevideo, il ministro degli Esteri brasiliano Mauro Vieira ha avvertito che, se Argentina e Uruguay continueranno a cercare intese fuori dal blocco (l'accordo commerciale argentino con gli Stati Uniti di febbraio, la domanda di adesione al CPTPP), Brasilia rivedrà le regole del commercio intrazona e si sentirà libera di negoziare per conto proprio, a cominciare dal Canada. Il vertice dei presidenti di oggi, 4 dicembre, passa a Milei la presidenza di turno per il primo semestre 2027, mentre le ambasciate tra Brasile e Argentina restano senza ambasciatore.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "MercoPress",
+      "titolo": "Ultimátum de Brasil a sus socios del Mercosur en la víspera de una tensa cumbre de presidentes",
+      "url": "https://es.mercopress.com/2026/12/04/ultimatum-de-brasil-a-sus-socios-del-mercosur-en-la-vispera-de-una-tensa-cumbre-de-presidentes"
+     },
+     {
+      "nome": "Perfil (Buenos Aires)",
+      "titolo": "Cumbre del Mercosur: entre la apertura comercial y el cara a cara con Lula, Milei toma el mando del bloque para 2027",
+      "url": "https://www.perfil.com/politica/milei-asume-este-viernes-la-presidencia-del-mercosur-en-una-cumbre-clave-en-montevideo-aliDQ7w5YYm2"
+     }
+    ]
+   },
+   {
+    "titolo": "Bolivia: l'ex comandante dell'esercito Zúñiga condannato a 15 anni per la sollevazione del giugno 2024; il tribunale chiede di indagare Arce",
+    "sintesi": "Il 2 dicembre il Tribunale sesto di sentenza penale anticorruzione di La Paz ha condannato all'unanimità Juan José Zúñiga a 15 anni nel carcere di San Pedro per la presa militare di plaza Murillo del 26 giugno 2024; l'ex capo dell'aeronautica Marcelo Zegarra ha avuto 3 anni, un altro imputato 5, e 19 sono stati assolti. Il tribunale ha ordinato alla procura di aprire entro 72 ore un procedimento sull'ex presidente Luis Arce e su ex ministri e capi della polizia citati nel processo; la difesa ricorrerà in appello.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "El Deber (Santa Cruz)",
+      "titolo": "Sentencian a 15 años de cárcel a Juan José Zúñiga por la asonada militar",
+      "url": "https://eldeber.com.bo/pais/sentencian-15-anos-carcel-juan-jose-zuniga-asonada-militar_1796254145"
+     },
+     {
+      "nome": "Urgente.bo",
+      "titolo": "Arce, Del Castillo, Aguilera y otros también serán investigados por la asonada militar del 26J",
+      "url": "https://www.urgente.bo/noticia/arce-del-castillo-aguilera-y-otros-tambien-seran-investigados-por-la-asonada-militar-del-26j"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-04_latam"
+ },
+ {
   "data": "2026-12-03",
   "area": "nordamerica",
   "voci": [

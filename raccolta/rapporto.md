@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-04 03:20 UTC
+# Raccolta feed — 2026-12-04 03:37 UTC
 
-Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1432.
+Feed funzionanti: 84 su 111. Voci delle ultime 36 ore: 1427.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1432.
 | africa | Africa Is a Country | ERRORE | 0 | 0 | feed vuoto o non riconosciuto (feed scoperto: https://africasacountry.com/feed/) |
 | africa | African Arguments | OK | 2 | 10 |  |
 | africa | Amani Africa | OK | 0 | 10 |  |
-| africa | Daily Maverick | OK | 32 | 52 |  |
+| africa | Daily Maverick | OK | 33 | 53 |  |
 | africa | Daily Nation | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | africa | HumAngle | ERRORE | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
 | africa | ISS Africa | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
@@ -34,9 +34,9 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1432.
 | europa | Meduza | OK | 30 | 30 |  |
 | europa | Notes from Poland | OK | 2 | 12 |  |
 | europa | Novaya Gazeta Europe | OK | 25 | 100 |  |
-| europa | OC Media | OK | 11 | 16 |  |
-| europa | OSW | ERRORE | 0 | 0 | HTTPError: HTTP Error 502: Bad Gateway |
-| europa | RFE/RL | OK | 11 | 20 | (feed scoperto: https://www.rferl.org/api/) |
+| europa | OC Media | OK | 10 | 16 |  |
+| europa | OSW | OK | 0 | 10 |  |
+| europa | RFE/RL | OK | 9 | 20 | (feed scoperto: https://www.rferl.org/api/) |
 | europa | The Moscow Times | OK | 17 | 50 |  |
 | europa | The Times of Central Asia | OK | 10 | 10 |  |
 | europa | Ukrainska Pravda | OK | 20 | 20 |  |
@@ -59,7 +59,7 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1432.
 | indopacifico | Lowy Interpreter | OK | 8 | 50 |  |
 | indopacifico | Observer Research Foundation | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | indopacifico | Rappler | OK | 10 | 10 |  |
-| indopacifico | Scroll | OK | 25 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
+| indopacifico | Scroll | OK | 24 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
 | indopacifico | South China Morning Post | OK | 50 | 50 |  |
 | indopacifico | The Daily Star | OK | 0 | 10 |  |
 | indopacifico | The Diplomat | OK | 13 | 96 |  |
@@ -70,7 +70,7 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1432.
 | latam | Agência Pública | OK | 5 | 10 |  |
 | latam | Americas Quarterly | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | latam | Animal Político | ERRORE | 0 | 0 | HTTPError: HTTP Error 504: Gateway Timeout |
-| latam | CIPER | OK | 7 | 16 |  |
+| latam | CIPER | OK | 6 | 16 |  |
 | latam | Confidencial | OK | 10 | 60 |  |
 | latam | Efecto Cocuyo | OK | 10 | 10 |  |
 | latam | El Faro | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
@@ -99,7 +99,7 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1432.
 | mena | The New Arab | OK | 57 | 112 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
-| nordamerica | Breaking Defense | OK | 12 | 15 |  |
+| nordamerica | Breaking Defense | OK | 11 | 15 |  |
 | nordamerica | CBC Politics | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
 | nordamerica | CBC World | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
 | nordamerica | Defense One | OK | 5 | 23 |  |

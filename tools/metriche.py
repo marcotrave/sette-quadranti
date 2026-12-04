@@ -77,7 +77,9 @@ def giorno(d, notizie, editoriali, letture):
 
 
 def ricerche_da_nota(testo):
-    return sum(int(x) for x in re.findall(r'[Rr]icerche(?: web)?(?: usate)?:\s*(\d+)', str(testo or ''))) or None
+    # la prima cifra dichiarata: "Ricerche web 78 in tutto", "Ricerche: 53", "11 ricerche web"
+    m = re.search(r'[Rr]icerche(?: web)?(?: usate)?:?\s*(\d+)|(\d+)\s+ricerche', str(testo or ''))
+    return int(m.group(1) or m.group(2)) if m else None
 
 
 def main():

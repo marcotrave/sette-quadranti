@@ -81,6 +81,12 @@ lo segnala ai lettori; lo script lo esige la domenica e lo rifiuta negli altri g
 - mai la caricatura di persone (aspetto fisico, abbigliamento, gesti), l'insulto o lo scherno: l'ironia colpisce le
   scelte e le contraddizioni, non le persone.
 
+## Proprietà lessicale (decisione di Marco, 4/12)
+Lo stile più narrativo espone a metafore e metonimie sciatte. Ogni frase deve dire chi fa che cosa: niente astratti
+che agiscono come persone ("il mandato rientra nel Paese"), metafore coerenti fino in fondo (una scena non
+"fotografa"), pronomi con l'antecedente esplicito nella stessa frase, termini esatti rispetto ai fatti. Nella verifica
+(passo 5) rileggi il testo anche con questo solo scopo.
+
 ## Varietà e forma (decisione di Marco, 3/12; lo script le controlla dal 4/12)
 Le regole precedenti hanno prodotto uno schema fisso: apertura antitetica ("X non è Y: è Z"), paragrafi aperti da frasi
 brevi che annunciano il contenuto ("I fatti sono pochi e netti", "La sequenza dei fatti è ormai definita"), un paragrafo

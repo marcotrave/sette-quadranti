@@ -17,7 +17,12 @@ sbagliato. Non riscrivere il pezzo, non cambiarne l'idea portante né lo stile. 
    python3 tools/contesto.py --incipit: se attacco e sequenza dei paragrafi ricalcano un editoriale dei giorni
    precedenti, o un paragrafo apre con una frase che annuncia il contenuto, il voto non supera 3; correggi riformulando
    solo le frasi d'apertura interessate, senza toccare fatti e fonti.
-5. Regole. Regola sull'Ucraina (comuni.md), carta coerente con il testo (codici e etichette), nessun riferimento interno
+5. Regole. Comprende la tenuta lessicale (decisione di Marco, 4/12): rileggi ogni frase chiedendoti chi fa che cosa.
+   Difetti da correggere riscrivendo solo la frase: metafore incoerenti ("la scena fotografa"); astratti che compiono
+   azioni da persona ("il mandato rientra nel Paese"); pronomi senza antecedente nella frase ("senza di lui" quando
+   la persona non è nominata); termini usati in senso improprio rispetto ai fatti (un mandato nato da un voto non si
+   "traduce in un voto"). Più di un difetto di questo tipo porta il voto "regole" sotto 4.
+   Il resto del criterio 5: Regola sull'Ucraina (comuni.md), carta coerente con il testo (codici e etichette), nessun riferimento interno
    alla pagina, prima persona al massimo una volta. Le formule vietate le blocca già lo script.
 
 Domenica: l'editoriale è un commento d'autore (sezione relativa in istruzioni/editoriale.md). Valuta "struttura" e

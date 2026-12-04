@@ -1,6 +1,30 @@
 [
  {
   "data": "2026-12-04",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Accordo nucleare civile con l'Arabia Saudita: la risoluzione democratica per bloccarlo attende il voto del Senato a ridosso della fine dei 90 giorni di revisione",
+    "sintesi": "L'accordo «123» trentennale, inviato da Trump al Congresso ad agosto, consente l'export di materiali e tecnologie nucleari civili a Riad e prevede uno studio di due anni sull'arricchimento dell'uranio in territorio saudita, subordinato a un ulteriore consenso statunitense; può entrare in vigore già a dicembre se il Congresso non lo blocca. La risoluzione congiunta di disapprovazione dei senatori Markey e Merkley (S.J.Res.221) è attesa in aula in questi giorni, ma per fermare l'accordo dovrebbe passare in entrambe le camere a maggioranza repubblicana e superare un probabile veto con i due terzi.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Why are Democrats seeking to block Trump's nuclear deal with Saudi Arabia?",
+      "url": "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia"
+     },
+     {
+      "nome": "Congresso USA, testo della S.J.Res.221 (govinfo)",
+      "titolo": "S.J.Res.221",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119sjres221is/html/BILLS-119sjres221is.htm"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-04_nordamerica"
+ },
+ {
+  "data": "2026-12-04",
   "area": "mena",
   "voci": [
    {

@@ -363,8 +363,8 @@
   "letture": 7,
   "letture_non_inglese": 4,
   "letture_fuori_elenco": 4,
-  "ricerche_notizie": null,
-  "ricerche_editoriale": null,
+  "ricerche_notizie": 78,
+  "ricerche_editoriale": 11,
   "ricerche_letture": 53,
   "ed_voto": 4.4
  }

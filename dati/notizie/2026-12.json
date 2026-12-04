@@ -134,6 +134,30 @@
  },
  {
   "data": "2026-12-04",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "Consiglio di sicurezza, dibattito aperto sui marittimi nei conflitti: per l'IMO 150 attacchi nel Golfo e a Hormuz nel 2026 e oltre 170 nel Mar Nero da luglio",
+    "sintesi": "Il 3 dicembre, nella 10282ª seduta presieduta dalla Liberia, il Consiglio ha tenuto il dibattito di alto livello «Lives and lifelines at sea» sulla protezione dei marittimi civili, senza un documento finale. Il segretario generale dell'IMO Arsenio Dominguez ha riferito di 150 attacchi nel Golfo Persico e a Hormuz nel 2026 con 26 morti al 2 dicembre, di oltre 170 attacchi a navi mercantili nel Mar Nero e nel Mar d'Azov da luglio con almeno 53 morti, di circa 40 navi abbandonate nel Golfo da marzo con quasi 600 marittimi a bordo e di 587 navi registrate con bandiere false; ha chiesto al Consiglio di condannare gli attacchi e di garantire rotte aperte e sicure.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "IMO, intervento del segretario generale (testo pubblicato da All About Shipping)",
+      "titolo": "IMO Secretary-General seeks UN Security Council support to protect seafarers and shipping lanes",
+      "url": "https://allaboutshipping.co.uk/2026/12/03/imo-secretary-general-seeks-un-security-council-support-to-protect-seafarers-and-shipping-lanes/"
+     },
+     {
+      "nome": "UN Web TV",
+      "titolo": "(Resumed) Maritime security: Lives and lifelines at sea: Protecting civilian seafarers affected by armed conflict - Security Council, Open debate",
+      "url": "https://webtv.un.org/en/asset/k1o/k1o0pe8y9m"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-04_globale"
+ },
+ {
+  "data": "2026-12-04",
   "area": "europa",
   "voci": [
    {

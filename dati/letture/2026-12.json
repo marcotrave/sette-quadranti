@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-04",
+  "area": "mena",
+  "titolo": "Houthi, la scommessa sull'impazienza saudita fallisce: Riad si attrezza per durare",
+  "fonte": {
+   "nome": "Yemen Monitor (يمن مونيتور) – Unità analisi",
+   "prospettiva": "Yemen, sito d'informazione yemenita vicino al governo riconosciuto e alla coalizione a guida saudita",
+   "lingua": "arabo",
+   "autore": "redazione",
+   "qualifica": "Unità analisi di Yemen Monitor (testo non firmato)",
+   "data": "2026-12-03",
+   "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/189739"
+  },
+  "testo": "Gli Houthi hanno scommesso che il costo degli attacchi in territorio saudita e una proposta di tregua via Oman avrebbero spinto Riad a una concessione rapida. Secondo l'Unità analisi di Yemen Monitor la scommessa non regge: Riad cerca di cambiare le condizioni in cui combatte anziché uscire dalla guerra sotto pressione. Gli argomenti: più droni e meno rischio per gli equipaggi, forze pakistane a difesa del territorio nel quadro del patto della Mecca, ripristino in cinque giorni dell'oleodotto Est-Ovest, quota crescente di spesa militare prodotta in patria e riserve sufficienti a reggere il deficit 2027. Gli scenari: campagna aerea prolungata, tregua omanita che congela senza risolvere, offensiva terrestre, evocata dall'analista saudita Nawaf Obaid. Da osservare: risposta di Riad al canale omanita, ritmo dei lanci, accesso umanitario a Taiz.",
+  "id": "2026-12-04_mena"
+ },
+ {
+  "data": "2026-12-04",
   "area": "latam",
   "titolo": "Ecuador, l'antinoboísmo nasce prima del noboísmo e premia il correismo",
   "fonte": {

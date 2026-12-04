@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "data": "2026-12-04",
+  "voti": {
+   "fonti": 4,
+   "completezza": 4,
+   "prospettiva": 5,
+   "struttura": 4,
+   "regole": 5
+  },
+  "media": 4.4,
+  "giri": 2,
+  "correzioni": [
+   "«voto dell'Assemblea fissato all'11 dicembre [6]» → «conclusione del processo fissata entro l'11 dicembre [14]» (Finanzas Digital/Acceso a la Justicia: l'11/12 è il termine del processo, El Diario 24/10 parla di presentazione in plenaria, non di voto)",
+   "«La stessa organizzazione» (riferibile a El Nacional) → «Acceso a la Justicia» per la tesi di aprile [10]",
+   "«otto deputati su undici» → «otto degli undici deputati» (il comitato ha 23 membri, 11 deputati)",
+   "§5: tolta la frase d'apertura che annunciava il contenuto («Sui tempi reali le valutazioni divergono…», ricalcava il §4 del 1/12); provenienza da Caracas spostata accanto a Caleca"
+  ],
+  "non_verificabili": [
+   "Foro Penal 319 prigionieri politici (Infobae [13] non trovato dalla ricerca)",
+   "otto degli undici deputati filogovernativi secondo le ONG ([6] El Diario 18/11 non trovato dalla ricerca)",
+   "253 seggi su 285 confermati da La Patilla 24/11, non dal testo [7]"
+  ],
+  "note": "Verificati: Rubio a Parigi il 9/11 (sequenza TSJ-CNE-vacanza-sei mesi, «Nadie ha sido arrestado» riferito a Machado) [5]; Acceso a la Justicia via Finanzas Digital su 15/12 e 5/1 [14]; Chatham House 11/8 [12]; Acceso a la Justicia su ausencia forzosa e 90+90 giorni [10]. 12 ricerche web."
+ }
+]

@@ -33,6 +33,22 @@
  },
  {
   "data": "2026-12-04",
+  "area": "indopacifico",
+  "titolo": "Pechino tace sulla denuclearizzazione e Seul resta fuori dal tavolo",
+  "fonte": {
+   "nome": "Busan Ilbo (부산일보) – editoriale",
+   "prospettiva": "Busan, quotidiano regionale sudcoreano",
+   "lingua": "coreano",
+   "autore": "redazione",
+   "qualifica": "editoriale non firmato",
+   "data": "2026-12-03",
+   "url": "https://busan.com/view/busan/view.php?code=2026120218081383002"
+  },
+  "testo": "Il vertice di Pechino tra Kim Jong-un e Xi Jinping si chiude con l'impegno a difendere insieme sovranità e sicurezza e senza alcun riferimento alla denuclearizzazione. Per l'editoriale del Busan Ilbo l'omissione è un segnale politico: la Cina ha abbandonato quel lessico, la Russia sostiene apertamente il riarmo di Pyongyang e le grandi potenze tendono a tollerarne l'arsenale, che Kim definisce «assolutamente inviolabile». Collocato tra il vertice a tre di Shenzhen e il G20 di dicembre negli Stati Uniti, l'incontro darebbe a Kim una carta per trattare con Washington. Lo scenario temuto è un negoziato che parta dal congelamento o dal controllo degli armamenti, con Seul esclusa e priva di strategia; da osservare il lessico dei comunicati e la ripresa dei colloqui con Washington.",
+  "id": "2026-12-04_indopacifico"
+ },
+ {
+  "data": "2026-12-04",
   "area": "africa",
   "titolo": "RD Congo: finché la pace costa più dello stallo, nessuno la firma",
   "fonte": {

@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-04",
+  "area": "latam",
+  "titolo": "Ecuador, l'antinoboísmo nasce prima del noboísmo e premia il correismo",
+  "fonte": {
+   "nome": "Primicias – Firmas",
+   "prospettiva": "Quito, quotidiano digitale ecuadoriano indipendente; l'autore è un politologo accademico",
+   "lingua": "spagnolo",
+   "autore": "Paolo Moncagatta",
+   "qualifica": "professore di scienza politica e decano di Scienze sociali e umanistiche dell'Universidad San Francisco de Quito",
+   "data": "2026-12-01",
+   "url": "https://www.primicias.ec/opinion/paolo-moncagatta/candidatos-elecciones-seccionales-correismo-noboa-ecuador-138374/"
+  },
+  "testo": "Le amministrative di novembre, presentate dal governo come un plebiscito, sono per Paolo Moncagatta una sconfitta politica di Daniel Noboa: a Quito, Cuenca, Machala e Manta hanno vinto candidati legati al correismo, con margini vicini ai venti punti. L'autore avanza tre ipotesi: la base propria del governo è ridotta e concentrata nel Guayas e a Santa Elena, dove la famiglia Noboa ha reti di lunga data; il correismo resta vicino al 40% in varie città; una parte dell'elettorato ha votato correista per contenere ADN. Ne deriva che il noboísmo appare un progetto «sin raíces profundas», mentre l'anticorreismo su cui ADN ha vinto può rovesciarsi in antinoboismo. Da osservare, secondo Moncagatta: l'esito di Guayaquil, il passaggio di ADN dalla polarizzazione a un programma di governo, la persistenza del voto contro Noboa.",
+  "id": "2026-12-04_latam"
+ },
+ {
+  "data": "2026-12-04",
   "area": "africa",
   "titolo": "RD Congo: finché la pace costa più dello stallo, nessuno la firma",
   "fonte": {

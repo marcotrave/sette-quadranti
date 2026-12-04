@@ -26,6 +26,20 @@
       "url": "https://www.chathamhouse.org/2026/10/war-has-returned-tigray-time-it-may-not-stay-ethiopia"
      }
     ]
+   },
+   {
+    "data": "2026-12-03",
+    "testo": "Le due camere del Parlamento federale approvano il primo emendamento costituzionale, che fa di Abiy un presidente capo dello Stato e del governo e tocca la clausola sulla secessione dell'articolo 39; il Tigray è stato escluso dalla procedura dopo che il Consiglio di inchiesta costituzionale ha limitato il requisito dell'approvazione di «tutti i consigli statali» a quelli funzionanti, una scelta che allarga la frattura con Mekelle.",
+    "fonti": [
+     {
+      "nome": "Addis Standard (via AllAfrica)",
+      "url": "https://allafrica.com/stories/202612030365.html"
+     },
+     {
+      "nome": "Dawan Africa (Somalia)",
+      "url": "https://www.dawan.africa/news/ethiopia-parliament-approves-first-constitutional-amendment-making-pm-president"
+     }
+    ]
    }
   ],
   "id": "guerra-etiopia"
@@ -85,6 +99,20 @@
       "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread"
      }
     ]
+   },
+   {
+    "data": "2026-12-03",
+    "testo": "Per la prima volta un attacco houthi colpisce il centro di Riad: i detriti di un ordigno intercettato squarciano i piani alti della Taawanyah Tower ad Al-Olaya, quattro feriti. Lo stesso giorno Riad e Damasco annunciano la morte in Arabia Saudita del comandante della marina siriana Mohammed al-Saud e di altri ufficiali, parlando di incidente in un'esercitazione congiunta; funzionari siriani e gli stessi Houthi la attribuiscono a un attacco houthi. La guerra coinvolge ormai direttamente militari di un Paese che non fa parte della coalizione.",
+    "fonti": [
+     {
+      "nome": "Dawn (Karachi), testo d'agenzia AFP e Reuters",
+      "url": "https://www.dawn.com/news/2048914/houthi-attack-hits-heart-of-saudi-capital"
+     },
+     {
+      "nome": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/why-was-syrias-navy-chief-saudi-arabia-and-what-does-death-mean-yemen-war"
+     }
+    ]
    }
   ],
   "id": "yemen-arabia-saudita"
@@ -138,6 +166,16 @@
      {
       "nome": "Radio Okapi (emittente della missione ONU MONUSCO con la Fondation Hirondelle)",
       "url": "https://www.radiookapi.net/2026/12/01/actualite/securite/combats-frn-fardc-dans-la-ruzizi-des-milliers-de-deplaces-se"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-03",
+    "testo": "Nel territorio di Kalehe le FARDC con i Wazalendo riprendono l'agglomerato di Bitale, che il FRN controllava dal 7 novembre, dopo aver consolidato Kalonge il 2 dicembre: il fronte nord di Bukavu arretra per il FRN mentre resta aperta la sua pressione verso Uvira (fonte unica, testimonianze locali).",
+    "fonti": [
+     {
+      "nome": "Actualite.cd (Kinshasa)",
+      "url": "https://actualite.cd/2026/12/04/kalehe-larmee-pousse-et-reprend-le-controle-de-lagglomeration-de-bitale-apres-des"
      }
     ]
    }

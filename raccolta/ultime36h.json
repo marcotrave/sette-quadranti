@@ -1,14 +1,7 @@
 {
- "generato": "2026-12-04T03:37:12.401810+00:00",
+ "generato": "2026-12-04T03:47:53.085181+00:00",
  "ore": 36,
  "voci": [
-  {
-   "area": "africa",
-   "testata": "African Arguments",
-   "titolo": "Kenya: the 2027 elections and the ‘Ethnic capture’",
-   "link": "https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture",
-   "data": "2026-12-02T15:46:18+00:00"
-  },
   {
    "area": "africa",
    "testata": "Radio Dabanga",
@@ -1121,13 +1114,6 @@
    "titolo": "WHAT WE’RE WATCHING: A Talent for Murder delivers mystery, manipulation and a masterclass in psychological games",
    "link": "https://www.dailymaverick.co.za/article/2026-12-04-a-talent-for-murder-delivers-mystery-manipulation-and-a-masterclass-in-psychological-games/",
    "data": "2026-12-04T05:30:00+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "The Moscow Times",
-   "titolo": "Moscow Summons Albanian and Libyan Ambassadors Over Ukrainian Attack on Warship in Benghazi",
-   "link": "https://www.themoscowtimes.com/2026/12/02/moscow-summons-albanian-and-libyan-ambassadors-over-ukrainian-attack-on-warship-a812431",
-   "data": "2026-12-02T15:40:38+00:00"
   },
   {
    "area": "europa",
@@ -3063,13 +3049,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "FBI identifies Vikash Yadav as Indian Cabinet Secretariat employee in plot to assassinate Sikh leader",
-   "link": "https://www.dawn.com/news/2048729/fbi-identifies-vikash-yadav-as-indian-cabinet-secretariat-employee-in-plot-to-assassinate-sikh-leader",
-   "data": "2026-12-03T05:41:25+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "Industry ministry's budget set at 13.4 tln won next year",
    "link": "https://en.yna.co.kr/view/AEN20261203006800320",
@@ -3340,20 +3319,6 @@
    "titolo": "Delhi Police arrest two for writing ‘traitor’ on DMK MP Kanimozhi’s residence",
    "link": "https://scroll.in/latest/1097508/delhi-police-arrest-two-for-writing-traitor-on-dmk-mp-kanimozhis-residence?utm_source=rss&utm_medium=public",
    "data": "2026-12-03T09:46:04+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "South China Morning Post",
-   "titolo": "Chinese undercover researcher exposes brutal live-streaming gifting wars that still haunt her",
-   "link": "https://www.scmp.com/news/people-culture/trending-china/article/3376727/chinese-undercover-researcher-exposes-brutal-live-streaming-gifting-wars-still-haunt-her",
-   "data": "2026-12-03T10:00:23+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "South China Morning Post",
-   "titolo": "Loyalty first: China overhauls military promotions to root out ‘two-faced’ brass",
-   "link": "https://www.scmp.com/news/china/military/article/3376738/loyalty-first-china-overhauls-military-promotions-root-out-two-faced-brass",
-   "data": "2026-12-03T10:00:25+00:00"
   },
   {
    "area": "indopacifico",
@@ -4520,7 +4485,7 @@
   {
    "area": "indopacifico",
    "testata": "South China Morning Post",
-   "titolo": "Philippines’ Sara Duterte testifies at impeachment trial in fight for political future",
+   "titolo": "Sara Duterte testifies on unexplained wealth in ‘politicised’ impeachment trial",
    "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376798/philippines-sara-duterte-testifies-impeachment-trial-fight-political-future",
    "data": "2026-12-04T03:19:02+00:00"
   },
@@ -4562,14 +4527,14 @@
   {
    "area": "indopacifico",
    "testata": "CNA Singapore",
-   "titolo": "Humanoid AI robot seeks to win over skeptical New Yorkers",
+   "titolo": "US$89,000 humanoid AI robot hits the streets of New York",
    "link": "https://www.channelnewsasia.com/world/humanoid-ai-robot-new-york-6603986",
-   "data": "2026-12-04T03:30:47+00:00"
+   "data": "2026-12-04T03:30:00+00:00"
   },
   {
    "area": "indopacifico",
    "testata": "CNA Singapore",
-   "titolo": "CNA wins 4 awards at Asian Academy Creative Awards 2026, The Violinist bags two",
+   "titolo": "Mediacorp's CNA wins 4 awards at Asian Academy Creative Awards 2026, The Violinist bags two",
    "link": "https://www.channelnewsasia.com/singapore/cna-wins-asian-academy-creative-awards-2026-6603971",
    "data": "2026-12-04T03:33:00+00:00"
   },
@@ -4579,6 +4544,27 @@
    "titolo": "No support for teachers",
    "link": "https://www.dawn.com/news/2048933/no-support-for-teachers",
    "data": "2026-12-04T03:33:39+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "South China Morning Post",
+   "titolo": "Chinese mum, 75, walks 4km on a crutch to visit hospitalised son, moving millions of netizens",
+   "link": "https://www.scmp.com/news/people-culture/trending-china/article/3376799/chinese-mum-75-walks-4km-crutch-visit-hospitalised-son-moving-millions-netizens",
+   "data": "2026-12-04T03:40:21+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "South China Morning Post",
+   "titolo": "Hong Kong’s 5-year plan shows autonomy under constitution, justice chief says",
+   "link": "https://www.scmp.com/news/hong-kong/politics/article/3376800/hong-kongs-5-year-plan-shows-autonomy-under-constitution-justice-chief-says",
+   "data": "2026-12-04T03:44:13+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Dawn",
+   "titolo": "Punjab’s future",
+   "link": "https://www.dawn.com/news/2048931/punjabs-future",
+   "data": "2026-12-04T03:44:36+00:00"
   },
   {
    "area": "latam",
@@ -5205,20 +5191,6 @@
   },
   {
    "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "“Acabamos de empezar”: militares salvadoreños desembarcan en Carrefour, el municipio costero aislado por las pandillas en Haití",
-   "link": "https://www.infobae.com/el-salvador/2026/12/03/acabamos-de-empezar-militares-salvadorenos-desembarcan-en-carrefour-el-municipio-costero-aislado-por-las-pandillas-en-haiti/",
-   "data": "2026-12-03T14:24:55+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Fiscalía desarticuló red criminal que uso de empaques de golosinas para vender drogas a menores en República Dominicana",
-   "link": "https://www.infobae.com/republica-dominicana/2026/12/03/fiscalia-desarticulo-red-criminal-que-uso-de-empaques-de-golosinas-para-vender-drogas-a-menores-en-republica-dominicana/",
-   "data": "2026-12-03T14:26:26+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "El País América",
    "titolo": "Huang tells Senate he will tighten Nvidia controls to prevent chip smuggling to China",
    "link": "https://english.elpais.com/usa/2026-12-03/huang-to-tell-senate-he-will-tighten-nvidia-controls-to-prevent-chip-smuggling-to-china.html",
@@ -5226,45 +5198,10 @@
   },
   {
    "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Exigen aprobar nueva ley para proteger a 1.5 millones de personas con discapacidad en Honduras",
-   "link": "https://www.infobae.com/honduras/2026/12/03/exigen-aprobar-nueva-ley-para-proteger-a-15-millones-de-personas-con-discapacidad-en-honduras/",
-   "data": "2026-12-03T14:28:11+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Seis meses de interrogatorios a Saddam Hussein: la fascinante historia del agente del FBI que ganó su confianza antes de la horca",
-   "link": "https://www.infobae.com/cultura/2026/12/03/seis-meses-de-interrogatorios-a-saddam-hussein-la-fascinante-historia-del-agente-del-fbi-que-gano-su-confianza-antes-de-la-horca/",
-   "data": "2026-12-03T14:31:40+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "La administración tributaria en Guatemala recauda el 94,32% de la meta del impuesto de circulación a un mes del nuevo plazo",
-   "link": "https://www.infobae.com/guatemala/2026/12/03/la-administracion-tributaria-en-guatemala-recauda-el-9432-de-la-meta-del-impuesto-de-circulacion-a-un-mes-del-nuevo-plazo/",
-   "data": "2026-12-03T14:32:35+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "La crisis educativa en Cuba que lleva a jubilados a volver a las aulas y a profesionales a abandonar la enseñanza",
-   "link": "https://www.infobae.com/cuba/2026/12/03/la-crisis-educativa-en-cuba-que-lleva-a-jubilados-a-volver-a-las-aulas-y-a-profesionales-a-abandonar-la-ensenanza/",
-   "data": "2026-12-03T14:35:41+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Razón Pública",
    "titolo": "Warren Buffett: la riqueza y el sentido de la justicia",
    "link": "https://razonpublica.com/warren-buffett-la-riqueza-y-el-sentido-de-la-justicia/",
    "data": "2026-12-03T14:44:47+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "En memoria de Maceo Parker, \"maestro\" del funk que definió el sonido de una era junto a James Brown y Prince",
-   "link": "https://www.infobae.com/cultura/2026/12/03/en-memoria-de-maceo-parker-maestro-del-funk-que-definio-el-sonido-de-una-era-junto-a-james-brown-y-prince/",
-   "data": "2026-12-03T14:48:22+00:00"
   },
   {
    "area": "latam",
@@ -5279,13 +5216,6 @@
    "titolo": "Spotify Wrapped highlights the gender gap in music: ‘Discrimination is reproduced in algorithms’",
    "link": "https://english.elpais.com/culture/2026-12-03/spotify-wrapped-highlights-the-gender-gap-in-music-discrimination-is-reproduced-in-algorithms.html",
    "data": "2026-12-03T14:50:10+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Robots con memoria: el MIT desarrolló un método para que los robots memoricen detalles claves y actúen en tiempo real",
-   "link": "https://www.infobae.com/america/ciencia-america/2026/12/03/robots-con-memoria-el-mit-desarrollo-un-metodo-para-que-los-robots-memoricen-detalles-claves-y-actuen-en-tiempo-real/",
-   "data": "2026-12-03T14:53:19+00:00"
   },
   {
    "area": "latam",
@@ -6352,11 +6282,60 @@
    "data": "2026-12-04T03:33:44+00:00"
   },
   {
-   "area": "mena",
-   "testata": "Enab Baladi",
-   "titolo": "Trump Declares Syria Eligible for US Military and Defense Aid",
-   "link": "https://english.enabbaladi.net/archives/2026/12/trump-declares-syria-eligible-for-us-military-and-defense-aid/",
-   "data": "2026-12-02T15:42:27+00:00"
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Un colombiano y tres ecuatorianos van a prisión en El salvador por tráfico de droga",
+   "link": "https://www.infobae.com/el-salvador/2026/12/04/un-colombiano-y-tres-ecuatorianos-van-a-prision-en-el-salvador-por-trafico-de-droga/",
+   "data": "2026-12-04T03:38:10+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Abogado con colapso emocional termina golpeándose en el rostro tras impedirle el ingreso al Congreso de Guatemala",
+   "link": "https://www.infobae.com/guatemala/2026/12/04/abogado-con-colapso-emocional-termina-golpeandose-en-el-rostro-tras-impedirle-el-ingreso-al-congreso-de-guatemala/",
+   "data": "2026-12-04T03:39:15+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Una excanciller española brinda un diagnóstico incómodo: por qué la estabilidad mundial era una excepción y no la norma",
+   "link": "https://www.infobae.com/cultura/2026/12/03/ana-palacio-y-un-diagnostico-que-incomoda-la-exministra-espanola-revela-por-que-la-estabilidad-mundial-era-una-excepcion-no-la-norma/",
+   "data": "2026-12-04T03:40:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Encuentran más de 70 perros en condiciones de maltrato en una residencia ubicada en Panamá",
+   "link": "https://www.infobae.com/panama/2026/12/04/encuentran-mas-de-70-perros-en-condiciones-de-maltrato-en-una-residencia-ubicada-en-panama/",
+   "data": "2026-12-04T03:41:19+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Esta es la advertencia de la Embajada de EE.UU. a sus ciudadanos por una restricción marítima en el Caribe de Nicaragua",
+   "link": "https://www.infobae.com/nicaragua/2026/12/04/esta-es-la-advertencia-de-la-embajada-de-eeuu-a-sus-ciudadanos-por-una-restriccion-maritima-en-el-caribe-de-nicaragua/",
+   "data": "2026-12-04T03:43:12+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "¿Efecto del medicamento o del adelgazamiento rápido? La explicación médica tras la caída de cabello con péptidos",
+   "link": "https://www.infobae.com/america/2026/12/04/efecto-del-medicamento-o-del-adelgazamiento-rapido-la-explicacion-medica-tras-la-caida-de-cabello-con-peptidos/",
+   "data": "2026-12-04T03:43:51+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Por qué Nicaragua está más expuesta que otros países a un cambio en la política migratoria española",
+   "link": "https://www.infobae.com/nicaragua/2026/12/04/por-que-nicaragua-esta-mas-expuesta-que-otros-paises-a-un-cambio-en-la-politica-migratoria-espanola/",
+   "data": "2026-12-04T03:44:50+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "El dengue se mantiene fuera de temporada en El Salvador y eleva la alerta sanitaria en Centroamérica",
+   "link": "https://www.infobae.com/el-salvador/2026/12/04/el-dengue-se-mantiene-fuera-de-temporada-en-el-salvador-y-eleva-la-alerta-sanitaria-en-centroamerica/",
+   "data": "2026-12-04T03:45:22+00:00"
   },
   {
    "area": "mena",
@@ -7929,13 +7908,6 @@
   {
    "area": "mena",
    "testata": "Al Jazeera",
-   "titolo": "Bitcoin plunges on encryption warnings",
-   "link": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss",
-   "data": "2026-12-03T20:29:09+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Jazeera",
    "titolo": "Eisenkot’s push to form Israel government leaves Bennett isolated",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss",
    "data": "2026-12-03T20:30:29+00:00"
@@ -8173,13 +8145,6 @@
   },
   {
    "area": "mena",
-   "testata": "Amwaj.media",
-   "titolo": "Why emerging regional blocs may not share a strategy on Iran",
-   "link": "https://amwaj.media/en/article/why-emerging-regional-blocs-may-not-share-a-strategy-on-iran",
-   "data": "2026-12-04T01:48:18+00:00"
-  },
-  {
-   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Telegram bans: How extremist groups get around online crackdowns",
    "link": "https://www.thenationalnews.com/podcasts/beyond-the-headlines/2026/12/04/telegram-bans-how-extremist-groups-get-around-online-crackdowns/",
@@ -8222,6 +8187,13 @@
   },
   {
    "area": "mena",
+   "testata": "Amwaj.media",
+   "titolo": "Old News: As Britain withdraws, six Gulf Arab emirates form union",
+   "link": "https://amwaj.media/en/article/old-news-as-britain-withdraws-six-gulf-arab-emirates-form-union",
+   "data": "2026-12-04T02:52:15+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Why is India hosting Australia's Big Bash League season opener?",
    "link": "https://www.thenationalnews.com/sport/cricket/2026/12/04/why-is-india-hosting-australias-big-bash-league-season-opener/",
@@ -8243,6 +8215,13 @@
   },
   {
    "area": "mena",
+   "testata": "Amwaj.media",
+   "titolo": "Why emerging regional blocs may not share a strategy on Iran",
+   "link": "https://amwaj.media/en/article/why-emerging-regional-blocs-may-not-share-a-strategy-on-iran",
+   "data": "2026-12-04T03:06:08+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Al Jazeera",
    "titolo": "Rapturous scenes as Venezuela opposition leader returns from exile",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
@@ -8261,6 +8240,13 @@
    "titolo": "Mamdani says 'systematic' settler violence against Palestinians must end",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/mamdani-says-systematic-settler-violence-against-palestinians-must-end",
    "data": "2026-12-04T03:24:50+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Moscow warns of reciprocal action unless US frees Russian reporter",
+   "link": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
+   "data": "2026-12-04T03:27:17+00:00"
   },
   {
    "area": "nordamerica",

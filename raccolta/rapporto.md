@@ -1,13 +1,13 @@
-# Raccolta feed — 2026-12-04 03:37 UTC
+# Raccolta feed — 2026-12-04 03:47 UTC
 
-Feed funzionanti: 84 su 111. Voci delle ultime 36 ore: 1427.
+Feed funzionanti: 84 su 111. Voci delle ultime 36 ore: 1425.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
 | africa | Actualite.cd | OK | 10 | 10 |  |
 | africa | Addis Standard | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | africa | Africa Is a Country | ERRORE | 0 | 0 | feed vuoto o non riconosciuto (feed scoperto: https://africasacountry.com/feed/) |
-| africa | African Arguments | OK | 2 | 10 |  |
+| africa | African Arguments | OK | 1 | 10 |  |
 | africa | Amani Africa | OK | 0 | 10 |  |
 | africa | Daily Maverick | OK | 33 | 53 |  |
 | africa | Daily Nation | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
@@ -37,7 +37,7 @@ Feed funzionanti: 84 su 111. Voci delle ultime 36 ore: 1427.
 | europa | OC Media | OK | 10 | 16 |  |
 | europa | OSW | OK | 0 | 10 |  |
 | europa | RFE/RL | OK | 9 | 20 | (feed scoperto: https://www.rferl.org/api/) |
-| europa | The Moscow Times | OK | 17 | 50 |  |
+| europa | The Moscow Times | OK | 16 | 50 |  |
 | europa | The Times of Central Asia | OK | 10 | 10 |  |
 | europa | Ukrainska Pravda | OK | 20 | 20 |  |
 | globale | Arms Control Association | OK | 10 | 10 |  |
@@ -86,11 +86,11 @@ Feed funzionanti: 84 su 111. Voci delle ultime 36 ore: 1427.
 | mena | +972 Magazine | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Al Jazeera | OK | 25 | 25 |  |
 | mena | Al-Monitor | OK | 20 | 20 |  |
-| mena | Amwaj.media | OK | 5 | 60 |  |
+| mena | Amwaj.media | OK | 6 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
 | mena | Asharq Al-Awsat (saudita, allineato) | OK | 61 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| mena | Enab Baladi | OK | 8 | 20 |  |
+| mena | Enab Baladi | OK | 7 | 20 |  |
 | mena | Mada Masr | OK | 0 | 10 |  |
 | mena | Middle East Eye | OK | 20 | 20 |  |
 | mena | Nawaat | OK | 3 | 10 |  |

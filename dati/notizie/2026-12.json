@@ -134,6 +134,64 @@
  },
  {
   "data": "2026-12-04",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Kyiv colpita di giorno per il terzo giorno consecutivo: drone sul centro commerciale Oasis, danni all'Opera e all'ambasciata tedesca, Berlino convoca l'ambasciatore russo",
+    "sintesi": "Il 3 dicembre, prima delle 9 e senza allarme aereo, un drone russo ha colpito il centro commerciale Oasis nel quartiere di Obolon uccidendo quattro persone e ferendone 26; in città i morti della giornata sono almeno cinque. Il giorno prima un drone a reazione era caduto tra l'Opera nazionale e l'ambasciata tedesca, in una giornata con otto morti, e negli ultimi giorni sono stati danneggiati anche la residenza dell'ambasciatore britannico e un ospedale pediatrico. La Germania ha convocato l'ambasciatore russo e il ministro Pistorius ha parlato di una provocazione inaccettabile; il sindaco ha proclamato il lutto cittadino per il 4 dicembre.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "RFE/RL (finanziata dal governo USA)",
+      "titolo": "Russia Pounds Kyiv For Third Straight Day, Killing At Least 5 In Shopping Mall Strike",
+      "url": "https://www.rferl.org/a/ukraine-russia-war-deadly-attack-kyiv/33912852.html"
+     },
+     {
+      "nome": "The Irish Times",
+      "titolo": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+      "url": "https://www.irishtimes.com/world/europe/2026/12/03/russia-strikes-shopping-centre-as-it-bombs-kyiv-for-third-consecutive-day/"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina: la Banca nazionale sostituirà il dollaro con l'euro come valuta di riferimento della grivnia, non prima della seconda metà del 2027",
+    "sintesi": "Il 3 dicembre la Banca nazionale d'Ucraina ha annunciato che l'euro prenderà il posto del dollaro come ancoraggio della grivnia, del cambio ufficiale e degli interventi sul mercato valutario, con una data che sarà comunicata a preparativi conclusi e comunque non prima del secondo semestre 2027. La banca motiva la scelta con l'integrazione europea e con il peso dell'UE, che assorbe circa metà delle esportazioni ucraine; restano liberi i contratti e i risparmi in altre valute.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Kyiv Post",
+      "titolo": "Ukraine's Central Bank to Swap Dollar for Euro as Hryvnia Benchmark, No Earlier Than Second Half of 2027",
+      "url": "https://www.kyivpost.com/post/91978"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Ukraine's National Bank to switch from dollar to euro as reference currency amid EU push",
+      "url": "https://kyivindependent.com/ukraines-national-bank-to-switch-from-dollar-to-euro-as-reference-currency-amid-eu-push/"
+     }
+    ]
+   },
+   {
+    "titolo": "UE: i ministri dell'Interno si impegnano a ridurre «al minimo» i visti per i cittadini russi",
+    "sintesi": "Il 3 dicembre il Consiglio Giustizia e affari interni, a presidenza irlandese, ha approvato un impegno politico non vincolante a ridurre i visti per viaggi non essenziali dei russi (turismo, sport), con controlli più severi sulle domande, limiti ai passaporti non biometrici e segnalazioni Schengen condivise per motivi di sicurezza; il divieto di visto per chi ha combattuto in Ucraina passa invece dal 22° pacchetto di sanzioni, non ancora in vigore. Nel 2025 i Paesi Schengen hanno rilasciato oltre 618.000 visti a russi, più dei 541.000 del 2024; l'attuazione resta ai singoli Stati.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Euronews",
+      "titolo": "EU countries agree to curb visas for Russian tourists 'to the minimum'",
+      "url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum"
+     },
+     {
+      "nome": "Meduza (russa indipendente, in esilio)",
+      "titolo": "Russians got more EU visas in 2025 than the year before. Now Europe wants to reverse that.",
+      "url": "https://meduza.io/en/news/2026/12/03/russians-got-more-eu-visas-in-2025-than-the-year-before-now-europe-wants-to-reverse-that"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-04_europa"
+ },
+ {
+  "data": "2026-12-04",
   "area": "africa",
   "voci": [
    {

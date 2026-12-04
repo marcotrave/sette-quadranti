@@ -93,6 +93,47 @@
  },
  {
   "data": "2026-12-04",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "India: anche la Rajya Sabha approva con 177 voti contro 65 la riforma dei seggi, ora tocca agli Stati ratificare",
+    "sintesi": "Sviluppo della voce del 3 dicembre: lo stesso giorno la Camera alta ha approvato con la maggioranza dei due terzi il 132° emendamento costituzionale (177 sì, 65 no, nessun astenuto) insieme alle due leggi collegate. La Lok Sabha potrà salire da 543 a un massimo di 850 seggi, le assemblee statali da 500 a 650, con proporzioni tra Stati ancorate al censimento del 1971 e congelate fino al 2051 e un terzo dei seggi riservato alle donne dal voto del 2029; l'emendamento deve ora essere ratificato da almeno metà delle assemblee statali. La Corte suprema non ha impedito il voto di sette senatori passati dall'AAP al BJP.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "News Today (Chennai)",
+      "titolo": "Parliament passes Delimitation Bills after marathon debate in Rajya Sabha",
+      "url": "https://newstodaynet.com/2026/12/03/parliament-passes-delimitation-bills-after-marathon-debate-in-rajya-sabha/"
+     },
+     {
+      "nome": "The Quint",
+      "titolo": "Rajya Sabha Passes Delimitation Bill With 177 Votes After Debate",
+      "url": "https://www.thequint.com/news/breaking-news/rajya-sabha-delimitation-bill-passes-after-debate"
+     }
+    ]
+   },
+   {
+    "titolo": "Indonesia: almeno 38 morti negli scontri in Papua dopo l'anniversario dell'indipendenza del 1° dicembre",
+    "sintesi": "Il 1° dicembre a Kendari (Sulawesi) la polizia ha disperso studenti papuani che commemoravano la dichiarazione d'indipendenza del 1961 e un gruppo non identificato ha incendiato un loro dormitorio uccidendo una persona; le violenze si sono estese a Jayapura e Sorong, con scontri tra coloni indonesiani e papuani. Secondo dati del ministero coordinatore per la Sicurezza citati da Amnesty, al 2 dicembre i morti erano almeno 38, i feriti 80 e 9.172 le persone in cerca di riparo; media locali parlano di oltre 53 vittime. Amnesty chiede indagini indipendenti e la fine della repressione delle opinioni politiche papuane.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Amnesty International",
+      "titolo": "Indonesia: Authorities must urgently act to prevent escalation of deadly clashes in Papua",
+      "url": "https://www.amnesty.org/en/latest/news/2026/12/indonesia-authorities-must-urgently-act-to-prevent-escalation-of-deadly-clashes-in-papua/"
+     },
+     {
+      "nome": "Asia Pacific Report (ripubblica RNZ Pacific)",
+      "titolo": "At least 38 dead in 'alarming' violence in West Papua",
+      "url": "https://asiapacificreport.nz/2026/12/04/at-least-38-dead-in-alarming-violence-in-west-papua/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-04_indopacifico"
+ },
+ {
+  "data": "2026-12-04",
   "area": "africa",
   "voci": [
    {

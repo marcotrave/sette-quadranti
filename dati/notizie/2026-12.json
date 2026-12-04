@@ -63,6 +63,47 @@
   "id": "2026-12-04_latam"
  },
  {
+  "data": "2026-12-04",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Etiopia: il Parlamento approva il primo emendamento costituzionale, Abiy diventa presidente con poteri di capo dello Stato e del governo",
+    "sintesi": "Il 3 dicembre, in sessione congiunta straordinaria, la Camera dei rappresentanti del popolo e la Camera della Federazione hanno approvato l'emendamento che unifica capo dello Stato e capo del governo nella figura del «presidente», con un mandato di sei anni secondo Addis Standard, e che ammette la proprietà privata e comunitaria della terra rovesciando la riforma agraria del 1975; secondo Dawan Africa cambia anche la clausola dell'articolo 39 sul diritto alla secessione. Il 1° dicembre l'avevano approvato undici consigli regionali su dodici: il Tigray è stato escluso dopo che il Consiglio di inchiesta costituzionale ha limitato il requisito di «tutti i consigli statali» a quelli «funzionanti»; il testo integrale non è pubblico ed entra in vigore con la pubblicazione nella Negarit Gazeta.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Addis Standard (via AllAfrica)",
+      "titolo": "Analysis - Govt Approves Constitutional Amendment After Council of Constitutional Inquiry Interprets Rules to Exclude Tigray",
+      "url": "https://allafrica.com/stories/202612030365.html"
+     },
+     {
+      "nome": "Dawan Africa (Somalia, testata regionale del Corno d'Africa)",
+      "titolo": "Ethiopia Parliament Approves First Constitutional Amendment, Making PM President",
+      "url": "https://www.dawan.africa/news/ethiopia-parliament-approves-first-constitutional-amendment-making-pm-president"
+     }
+    ]
+   },
+   {
+    "titolo": "RD Congo: l'esercito riprende Kalonge e Bitale, nel territorio di Kalehe, perse a novembre contro il FRN",
+    "sintesi": "Fonte unica: Actualite.cd, su testimonianze locali. Le FARDC con i Wazalendo hanno ripreso il 2 dicembre Kalonge e il 3 dicembre, dopo ore di combattimenti, l'agglomerato di Bitale, presso il parco di Kahuzi-Biega a nord di Bukavu, che il FRN di Joseph Kabila controllava dal 7 novembre; è il primo arretramento del FRN nel Kalehe mentre più a sud prosegue la sua pressione su Uvira.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Actualite.cd (Kinshasa)",
+      "titolo": "Kalehe : l'armée pousse et reprend le contrôle de l'agglomération de Bitale après des combats contre le FRN",
+      "url": "https://actualite.cd/2026/12/04/kalehe-larmee-pousse-et-reprend-le-controle-de-lagglomeration-de-bitale-apres-des"
+     },
+     {
+      "nome": "Actualite.cd (Kinshasa)",
+      "titolo": "Kalehe: l'armée se redeploie après avoir repris le contrôle de Kalonge",
+      "url": "https://actualite.cd/2026/12/03/kalehe-larmee-se-redeploie-apres-avoir-repris-le-controle-de-kalonge"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-04_africa"
+ },
+ {
   "data": "2026-12-03",
   "area": "nordamerica",
   "voci": [

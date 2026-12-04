@@ -1,6 +1,35 @@
 [
  {
   "data": "2026-12-04",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Guerra Houthi-Arabia Saudita: morto in territorio saudita il capo della marina siriana, gli Houthi rivendicano; i detriti di un attacco colpiscono per la prima volta il centro di Riad",
+    "sintesi": "Il 3 dicembre Riad e Damasco hanno annunciato la morte in Arabia Saudita del comandante della marina siriana Mohammed al-Saud e di altri ufficiali, attribuendola a un incidente durante un'esercitazione navale congiunta e istituendo una commissione d'inchiesta; funzionari siriani sentiti da Reuters e due esponenti houthi parlano invece di un attacco houthi, e secondo Middle East Eye funzionari occidentali lo collegano ai raid sui campi di addestramento di Jazan e Asir. Lo stesso giorno, nel quartiere di Al-Olaya, i detriti di un attacco intercettato hanno squarciato i piani alti della Taawanyah Tower ferendo quattro persone: è la prima volta che il centro della capitale viene colpito. La presenza di militari siriani discende dall'accordo di difesa firmato a Riad il 4 novembre, i cui dettagli non sono pubblici.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Dawn (Karachi), testo d'agenzia AFP e Reuters",
+      "titolo": "Houthi attack hits heart of Saudi capital",
+      "url": "https://www.dawn.com/news/2048914/houthi-attack-hits-heart-of-saudi-capital"
+     },
+     {
+      "nome": "Middle East Eye",
+      "titolo": "Why was Syria's navy chief in Saudi Arabia and what does his death mean for the Yemen war?",
+      "url": "https://www.middleeasteye.net/news/why-was-syrias-navy-chief-saudi-arabia-and-what-does-death-mean-yemen-war"
+     },
+     {
+      "nome": "Enab Baladi (Siria)",
+      "titolo": "Syria's Military Deal With Saudi Arabia Raises Yemen Questions",
+      "url": "https://english.enabbaladi.net/archives/2026/11/syrias-military-deal-with-saudi-arabia-raises-yemen-questions/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-04_mena"
+ },
+ {
+  "data": "2026-12-04",
   "area": "latam",
   "voci": [
    {

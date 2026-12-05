@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-05 11:47 UTC
+# Raccolta feed — 2026-12-05 11:52 UTC
 
-Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1263.
+Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1367.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -27,7 +27,7 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1263.
 | europa | Carnegie Politika | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | europa | ECFR | OK | 1 | 25 |  |
 | europa | Euractiv | OK | 35 | 100 |  |
-| europa | Eurasianet | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
+| europa | Eurasianet | OK | 0 | 10 | (feed alternativo: https://eurasianet.org/rss) |
 | europa | JAMnews | OK | 6 | 10 |  |
 | europa | Kyiv Independent | OK | 14 | 15 | (feed scoperto: https://kyivindependent.com/news-archive/rss/) |
 | europa | Le Grand Continent | OK | 4 | 10 |  |
@@ -37,9 +37,12 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1263.
 | europa | OC Media | OK | 8 | 16 |  |
 | europa | OSW | OK | 0 | 10 |  |
 | europa | RFE/RL | OK | 8 | 20 | (feed scoperto: https://www.rferl.org/api/) |
+| europa | SEAE (Servizio europeo per l'azione esterna) | ERRORE | 0 | 0 |  |
 | europa | The Moscow Times | OK | 10 | 50 |  |
 | europa | The Times of Central Asia | OK | 10 | 10 |  |
 | europa | Ukrainska Pravda | OK | 20 | 20 |  |
+| globale | AIEA (dichiarazioni del Direttore generale) | OK | 0 | 15 |  |
+| globale | AIEA (notizie) | OK | 0 | 15 |  |
 | globale | Arms Control Association | OK | 2 | 10 |  |
 | globale | Bruegel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | globale | Carbon Brief | OK | 1 | 12 |  |
@@ -52,7 +55,7 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1263.
 | indopacifico | CNA Singapore | OK | 20 | 20 |  |
 | indopacifico | Dawn | OK | 26 | 26 |  |
 | indopacifico | East Asia Forum | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
-| indopacifico | Focus Taiwan (agenzia statale) | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
+| indopacifico | Focus Taiwan (agenzia statale) | OK | 35 | 58 | (feed alternativo: https://feeds.feedburner.com/rsscna/engnews) |
 | indopacifico | ISEAS Fulcrum | OK | 1 | 10 |  |
 | indopacifico | Islands Business | OK | 12 | 12 |  |
 | indopacifico | Kyodo | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
@@ -79,7 +82,7 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1263.
 | latam | Infobae América | OK | 100 | 100 |  |
 | latam | La Silla Vacía | OK | 10 | 10 |  |
 | latam | Latinoamérica21 | OK | 1 | 10 |  |
-| latam | MercoPress | OK | 9 | 10 |  |
+| latam | MercoPress | OK | 8 | 10 |  |
 | latam | Nueva Sociedad | ERRORE | 0 | 0 | HTTPError: HTTP Error 500: Internal Server Error |
 | latam | Ojo Público | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | latam | Razón Pública | OK | 0 | 10 |  |
@@ -104,6 +107,8 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1263.
 | nordamerica | CBC World | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
 | nordamerica | Defense One | OK | 2 | 23 |  |
 | nordamerica | Lawfare | OK | 5 | 5 |  |
+| nordamerica | NPR Politics | OK | 10 | 10 |  |
+| nordamerica | PBS NewsHour Politics | OK | 16 | 20 |  |
 | nordamerica | Politico | OK | 6 | 30 |  |
 | nordamerica | Responsible Statecraft (Quincy) | OK | 5 | 30 |  |
 | nordamerica | The Hill | OK | 83 | 100 |  |
@@ -113,5 +118,7 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1263.
 | trasversale | France 24 | OK | 24 | 24 |  |
 | trasversale | ISPI | OK | 0 | 2 |  |
 | trasversale | Il Post Esteri | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
+| trasversale | NPR World | OK | 8 | 10 |  |
+| trasversale | PBS NewsHour | OK | 20 | 20 |  |
 | trasversale | RFI (en) | OK | 12 | 20 |  |
-| trasversale | The Guardian World | OK | 32 | 45 |  |
+| trasversale | The Guardian World | OK | 33 | 45 |  |

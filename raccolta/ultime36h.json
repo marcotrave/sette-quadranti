@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-05T11:47:27.677994+00:00",
+ "generato": "2026-12-05T11:52:42.553326+00:00",
  "ore": 36,
  "voci": [
   {
@@ -476,14 +476,6 @@
   },
   {
    "area": "africa",
-   "testata": "Premium Times",
-   "titolo": "Tinubu directs MDAs to act on NIPSS recommendations on Orange Economy",
-   "link": "https://www.premiumtimesng.com/news/more-news/930244-tinubu-directs-mdas-to-act-on-nipss-recommendations-on-orange-economy.html",
-   "data": "2026-12-05T05:23:58+00:00",
-   "estratto": "The president says creative sector critical to $1 trillion economy, job creation, non-oil exports. The post Tinubu directs MDAs to act on NIPSS recommendations on Orange Economy appeared first on Premium Times Nigeria ."
-  },
-  {
-   "area": "africa",
    "testata": "Daily Maverick",
    "titolo": "2.4km below the surface, UCT scientist investigates an underwater mountain in the high seas",
    "link": "https://www.dailymaverick.co.za/article/2026-12-05-24km-below-the-surface-uct-scientist-investigates-an-underwater-mountain-in-the-high-seas/",
@@ -761,6 +753,54 @@
    "link": "https://actualite.cd/2026/12/05/pdl-145t-leonard-she-okitundu-plaide-pour-lelargissement-du-programme-aux",
    "data": "2026-12-05T11:29:09+00:00",
    "estratto": "PDL-145T : Léonard She Okitundu plaide pour l’élargissement du programme aux circonscriptions électorales Image media PMaki sam 05/12/2026 - 12:29 Société Le sénateur Léonard She Okitundu a plaidé pour l’élargissement du Programme de développement local des 145 territoires (PDL-145T) aux circonscriptions électorales, afin que les besoins des populations représentées par les élus nationaux soient éga En savoir plus sur PDL-145T : Léonard She Okitundu plaide pour l’élargissement du programme aux circonscriptions électorales"
+  },
+  {
+   "area": "africa",
+   "testata": "Premium Times",
+   "titolo": "The Gambia conducts presidential election as Adama Barrow seeks third term",
+   "link": "https://www.premiumtimesng.com/foreign/world-foreign/930299-the-gambia-conducts-presidential-election-as-adama-barrow-seeks-third-term.html",
+   "data": "2026-12-05T11:48:55+00:00",
+   "estratto": "Voters are gathered around brightly painted metal drums representing the running candidates to cast their votes with glass marbles and bicycle bells. The post The Gambia conducts presidential election as Adama Barrow seeks third term appeared first on Premium Times Nigeria ."
+  },
+  {
+   "area": "europa",
+   "testata": "Eurasianet",
+   "titolo": "Central Asian states express enthusiasm for connectivity initiative",
+   "link": "https://eurasianet.org/central-asian-states-express-enthusiasm-for-connectivity-initiative",
+   "data": null,
+   "estratto": "Worth pursuing, despite lots of obstacles."
+  },
+  {
+   "area": "europa",
+   "testata": "Eurasianet",
+   "titolo": "Turkmenistan's expanding freight transport towards Iran and opportunities for Uzbekistan",
+   "link": "https://eurasianet.org/turkmenistans-expanding-freight-transport-towards-iran-and-opportunities-for-uzbekistan",
+   "data": null,
+   "estratto": "Eurasianet partner post from Central Asia-Caucasus Analyst"
+  },
+  {
+   "area": "europa",
+   "testata": "Eurasianet",
+   "titolo": "United States solidifies its economic and security position in Caucasus",
+   "link": "https://eurasianet.org/united-states-solidifies-its-economic-and-security-position-in-caucasus",
+   "data": null,
+   "estratto": "But Trump sparks controversy by lifting Section 907 restrictions."
+  },
+  {
+   "area": "europa",
+   "testata": "Eurasianet",
+   "titolo": "Predatory Chinese e-commerce practices causing upheaval in Kazakh retail sector",
+   "link": "https://eurasianet.org/predatory-chinese-e-commerce-practices-causing-upheaval-in-kazakh-retail-sector-0",
+   "data": null,
+   "estratto": "China-Central Asia Monitor"
+  },
+  {
+   "area": "europa",
+   "testata": "Eurasianet",
+   "titolo": "Constitutional ratification battle commences in Armenia",
+   "link": "https://eurasianet.org/constitutional-ratification-battle-commences-in-armenia",
+   "data": null,
+   "estratto": "Pashinyan pushes forward-looking document, facing determined opposition."
   },
   {
    "area": "europa",
@@ -1773,14 +1813,6 @@
   {
    "area": "europa",
    "testata": "Ukrainska Pravda",
-   "titolo": "Evening Russian strike on central Kyiv: four injured, including teenager, office building damaged – video, photos",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066124/",
-   "data": "2026-12-04T18:14:00+00:00",
-   "estratto": "Kyiv Mayor Vitali Klitschko has reported that drone debris that crashed in the central Shevchenkivskyi district on 4 December injured four people, including a teenager, and blew out windows at Suspilne's central office."
-  },
-  {
-   "area": "europa",
-   "testata": "Ukrainska Pravda",
    "titolo": "Russia may accuse Ukraine of involvement in nuclear centre explosion to justify escalation",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066125/",
    "data": "2026-12-04T18:21:00+00:00",
@@ -2276,6 +2308,14 @@
   },
   {
    "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "Russian attacks cause power outages in several Ukrainian regions",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066182/",
+   "data": "2026-12-05T10:20:00+00:00",
+   "estratto": "Russian attacks have left some consumers without power in several oblasts on the morning of 5 December, while hourly power outage schedules are in effect in most regions."
+  },
+  {
+   "area": "europa",
    "testata": "Novaya Gazeta Europe",
    "titolo": "Журналистке Le Figaro прислали сообщение от имени коллеги, чтобы убедить в подлинности «стенограммы разговора» Макрона и Бернэма",
    "link": "https://novayagazeta.eu/articles/2026/12/05/zhurnalistke-le-figaro-prislali-soobshchenie-ot-imeni-kollegi-chtoby-ubedit-v-podlinnosti-stenogrammy-razgovora-makrona-i-bernema-news",
@@ -2329,6 +2369,86 @@
    "link": "https://novayagazeta.eu/articles/2026/12/05/peskov-nazval-peregovory-s-uchastiem-evropy-potentsialno-bespoleznymi-i-zaiavil-chto-ona-sozdaet-illiuziiu-gotovnosti-k-dialogu-news",
    "data": "2026-12-05T11:35:25+00:00",
    "estratto": "Дмитрий Песков заявил, что переговоры о прекращении войны в Украине с участием европейских стран могут оказаться «абсолютно бесполезными», а прежде чем менять их формат, Москве необходимо прояснить позицию европейцев. Его слова приводит ТАСС. Накануне европейские страны, ЕС, НАТО и Украина публично подтвердили готовность к мирным переговорам и призвали Россию согласовать дату их начала. 🔵 Что утверждает Кремль. Песков вновь сослался на «стенограмму» разговора президента Франции Эмманюэля Макрона и британского премьера Энди Бернэма, подлинность которой Париж и Лондон категорически отрицают. «Се"
+  },
+  {
+   "area": "globale",
+   "testata": "AIEA (notizie)",
+   "titolo": "Update 378 – IAEA Director General Statement on Situation in Ukraine",
+   "link": "http://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
+   "data": null,
+   "estratto": ""
+  },
+  {
+   "area": "globale",
+   "testata": "AIEA (notizie)",
+   "titolo": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
+   "link": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
+   "data": null,
+   "estratto": ""
+  },
+  {
+   "area": "globale",
+   "testata": "AIEA (notizie)",
+   "titolo": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
+   "link": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-says-italy-is-committed-to-improving-regulatory-framework-for-nuclear-and-radiation-safety",
+   "data": null,
+   "estratto": ""
+  },
+  {
+   "area": "globale",
+   "testata": "AIEA (notizie)",
+   "titolo": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
+   "link": "http://www.iaea.org/newscenter/news/women-in-nuclear-china-hosts-iaea-lise-meitner-programme",
+   "data": null,
+   "estratto": ""
+  },
+  {
+   "area": "globale",
+   "testata": "AIEA (notizie)",
+   "titolo": "IAEA Uses Nuclear Science to Assess Nepal’s Water Resources After Devastating Floods",
+   "link": "http://www.iaea.org/newscenter/pressreleases/iaea-uses-nuclear-science-to-assess-nepals-water-resources-after-devastating-floods",
+   "data": null,
+   "estratto": ""
+  },
+  {
+   "area": "globale",
+   "testata": "AIEA (dichiarazioni del Direttore generale)",
+   "titolo": "IAEA Director General's Introductory Statement to the Board of Governors",
+   "link": "http://www.iaea.org/newscenter/statements/iaea-director-generals-introductory-statement-to-the-board-of-governors-18-november-2026",
+   "data": null,
+   "estratto": "(As prepared for delivery) Just a few weeks ago, I was in New York presenting the IAEA’s annual report – your annual report – to the United Nations General Assembly."
+  },
+  {
+   "area": "globale",
+   "testata": "AIEA (dichiarazioni del Direttore generale)",
+   "titolo": "Director General's Statement to the Seventieth Regular Session of the IAEA General Conference",
+   "link": "http://www.iaea.org/newscenter/statements/director-generals-statement-to-the-seventieth-regular-session-of-the-iaea-general-conference",
+   "data": null,
+   "estratto": "(As prepared for delivery) Excellencies, ladies and gentlemen, Today we begin the 70th General Conference, welcoming the Democratic Republic of Timor-Leste as the IAEA’s one-hundred-and-eighty-second Member State."
+  },
+  {
+   "area": "globale",
+   "testata": "AIEA (dichiarazioni del Direttore generale)",
+   "titolo": "IAEA Director General's Introductory Statement to the Board of Governors",
+   "link": "http://www.iaea.org/newscenter/statements/iaea-director-generals-introductory-statement-to-the-board-of-governors-7-september-2026",
+   "data": null,
+   "estratto": "(As prepared for delivery) Ladies and gentlemen, In a fragmented world, the IAEA is more indispensable than ever. Our impartial and expert work is part of some of the most sensitive and consequential international efforts of our time."
+  },
+  {
+   "area": "globale",
+   "testata": "AIEA (dichiarazioni del Direttore generale)",
+   "titolo": "IAEA Director General's Introductory Statement to the Board of Governors",
+   "link": "http://www.iaea.org/newscenter/statements/iaea-director-generals-introductory-statement-to-the-board-of-governors-8-june-2026",
+   "data": null,
+   "estratto": "(As prepared for delivery) Mr Chairperson, Wars in Europe and in the Middle East are undermining the safety of nuclear facilities, increasing the risk of accidents."
+  },
+  {
+   "area": "globale",
+   "testata": "AIEA (dichiarazioni del Direttore generale)",
+   "titolo": "IAEA Director General's Introductory Statement to the Board of Governors",
+   "link": "http://www.iaea.org/newscenter/statements/iaea-director-generals-introductory-statement-to-the-board-of-governors-5-june-2026",
+   "data": null,
+   "estratto": "(As prepared for delivery) Mr Chairperson, Excellencies, I have just returned from the Gulf area, following my mission to assess and support nuclear safety in the region."
   },
   {
    "area": "globale",
@@ -2492,6 +2612,14 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Taiwan shares open higher",
+   "link": "https://focustaiwan.tw/business/202612040001",
+   "data": "2026-12-04T01:09:44+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) The Taiwan Stock Exchange's main index opened up 305.55 points at 42,348.64 Friday on turnover of NT$15.76 billion (US$478.53 million)."
+  },
+  {
+   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "JCS chief nominee says joint drills with U.S. should reflect changing security landscape",
    "link": "https://en.yna.co.kr/view/AEN20261204001700315",
@@ -2580,11 +2708,27 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Taiwan headline news",
+   "link": "https://focustaiwan.tw/society/202612040002",
+   "data": "2026-12-04T02:21:48+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) The lead stories in major Taiwan dailies on Friday are as follows:"
+  },
+  {
+   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "Lee vows 'pragmatic diplomacy' to further boost exports, lower trade barriers",
    "link": "https://en.yna.co.kr/view/AEN20261204003200315",
    "data": "2026-12-04T02:22:25+00:00",
    "estratto": "SEOUL, Dec. 4 (Yonhap) -- President Lee Jae Myung vowed efforts Friday to lower ..."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "U.S. dollar down in Taipei trading",
+   "link": "https://focustaiwan.tw/business/202612040003",
+   "data": "2026-12-04T02:23:50+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) The U.S. dollar was traded at NT$32.943 at 10 a.m. Friday on the Taipei Foreign Exchange, down NT$0.003 from the previous close."
   },
   {
    "area": "indopacifico",
@@ -2617,6 +2761,14 @@
    "link": "https://en.yna.co.kr/view/AEN20261204003000315",
    "data": "2026-12-04T02:35:16+00:00",
    "estratto": "BUSAN, Dec. 4 (Yonhap) -- Busan welcomed more than 4 million foreign visitors in..."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Lin Yu-ting wins first World Boxing Cup Finals gold",
+   "link": "https://focustaiwan.tw/sports/202612040004",
+   "data": "2026-12-04T02:47:52+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) Taiwan's Olympic boxing champion Lin Yu-ting (林郁婷) won her first World Boxing Cup Finals gold medal Thursday, capturing the women's 60-kilogram title in Tashkent, Uzbekistan."
   },
   {
    "area": "indopacifico",
@@ -2657,6 +2809,14 @@
    "link": "https://scroll.in/reel/1097402/dalimb-review-an-unconvincing-thriller-about-a-missing-child-and-a-fugitive-madman?utm_source=rss&utm_medium=public",
    "data": "2026-12-04T03:15:18+00:00",
    "estratto": "Priya Aven’s Hindi film stars Jitendra Kumar and Priya Bapat."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Premier says he will not countersign NT$20,000 cash handout bill",
+   "link": "https://focustaiwan.tw/politics/202612040006",
+   "data": "2026-12-04T03:18:57+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) Premier Cho Jung-tai (卓榮泰) said Friday that he would not countersign an opposition Kuomintang (KMT)-backed bill authorizing a NT$20,000 (US$607) cash handout."
   },
   {
    "area": "indopacifico",
@@ -2732,6 +2892,14 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "DPP's local election gains could give Lai more room on defense: Scholar",
+   "link": "https://focustaiwan.tw/politics/202612040007",
+   "data": "2026-12-04T05:31:01+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) The ruling Democratic Progressive Party's (DPP) gains in Taiwan's local elections could give President Lai Ching-te's (賴清德) administration more room to strengthen national defense, a political scientist said Friday."
+  },
+  {
+   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "After leaving NCT, Mark Lee returns to starting line with indie album 'Windmill'",
    "link": "https://en.yna.co.kr/view/AEN20261204004400315",
@@ -2756,11 +2924,27 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Taiwan shares close down 2.57%",
+   "link": "https://focustaiwan.tw/business/202612040008",
+   "data": "2026-12-04T05:46:04+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) Taiwan shares ended down 1,079.63 points, or 2.57 percent, at 40,963.46 Friday on turnover of NT$850.77 billion (US$25.83 billion)."
+  },
+  {
+   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "Bourse operator activates sell-side sidecar for KOSPI on sharp fall",
    "link": "https://en.yna.co.kr/view/AEN20261204004600320",
    "data": "2026-12-04T05:46:42+00:00",
    "estratto": "SEOUL, Dec. 4 (Yonhap) -- South Korea's bourse operator on Friday activated a se..."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Fubon Guardians' Tseng agrees to minor league contract with Mets",
+   "link": "https://focustaiwan.tw/sports/202612040009",
+   "data": "2026-12-04T05:58:06+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) Taiwanese pitcher Tseng Jyun-yue (曾峻岳) has agreed to a minor league contract with the New York Mets, American sports news outlet The Athletic reported Friday."
   },
   {
    "area": "indopacifico",
@@ -2785,6 +2969,14 @@
    "link": "https://en.yna.co.kr/view/AEN20261204005000315",
    "data": "2026-12-04T06:03:28+00:00",
    "estratto": "SEOUL, Dec. 4 (Yonhap) -- Lisa of K-pop girl group BLACKPINK released a new seas..."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Man's life sentence for killing co-worker who rejected his advances upheld",
+   "link": "https://focustaiwan.tw/society/202612040010",
+   "data": "2026-12-04T06:07:08+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) A New Taipei man who stabbed a female co-worker to death after she rejected his romantic advances was given a final life sentence by the Supreme Court on Friday."
   },
   {
    "area": "indopacifico",
@@ -2892,6 +3084,14 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "TSMC to continue site search after Cabinet approves Longtan expansion",
+   "link": "https://focustaiwan.tw/business/202612040011",
+   "data": "2026-12-04T07:35:12+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) Taiwan Semiconductor Manufacturing Co. (TSMC) said Friday it would continue working with authorities to evaluate potential sites for new facilities after the Cabinet approved a plan to expand Longtan Science Park in Taoyuan on Wednesday."
+  },
+  {
+   "area": "indopacifico",
    "testata": "Scroll",
    "titolo": "‘Maatrubhumi: May War Rest In Peace’ review: Salman Khan brings an ‘It’s done, bro’ vibe to conflict",
    "link": "https://scroll.in/reel/1097401/maatrubhumi-may-war-rest-in-peace-review-salman-khan-brings-an-its-done-bro-vibe-to-conflict?utm_source=rss&utm_medium=public",
@@ -2980,6 +3180,22 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "U.S. dollar closes higher on Taipei forex market",
+   "link": "https://focustaiwan.tw/business/202612040012",
+   "data": "2026-12-04T08:07:15+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) The U.S. dollar rose against the Taiwan dollar Friday, gaining NT$0.035 to close at NT$32.981."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Taiex plunges over 1,000 points amid fears of tighter U.S. export controls",
+   "link": "https://focustaiwan.tw/business/202612040013",
+   "data": "2026-12-04T08:19:17+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) Shares in Taiwan tumbled more than 1,000 points Friday, led by tech stocks, with the sell-off sparked by growing fears of tighter U.S. scrutiny of chip exports after Nvidia Corp. CEO Jensen Huang (黃仁勳) was grilled in a Senate hearing amid growing national security concerns, dealers said."
+  },
+  {
+   "area": "indopacifico",
    "testata": "The Diplomat",
    "titolo": "Pakistan’s Core Interests Find Space in Moscow Talks",
    "link": "https://thediplomat.com/2026/12/pakistans-core-interests-find-space-in-moscow-talks/",
@@ -3004,6 +3220,22 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Taiwan filmmaker chronicles democracy through mentors' photos",
+   "link": "https://focustaiwan.tw/culture/202612040014",
+   "data": "2026-12-04T08:51:20+00:00",
+   "estratto": "Time passes. Front-page photographs give way to new images, and the stories behind them gradually fade from public memory."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Taiwan reports 1st imported case of new PJ.2.1 COVID-19 variant",
+   "link": "https://focustaiwan.tw/society/202612040015",
+   "data": "2026-12-04T09:00:22+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) A man who returned from Indonesia in mid-November has tested positive for the newly identified PJ.2.1 COVID-19 variant, the first case detected in Taiwan, a Centers for Disease Control (CDC) official said Friday."
+  },
+  {
+   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "Hacking signs detected at Korea Development Bank's pension, banking systems",
    "link": "https://en.yna.co.kr/view/AEN20261204009000320",
@@ -3012,11 +3244,27 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "3 in intensive care after New Taipei gas explosion",
+   "link": "https://focustaiwan.tw/society/202612040016",
+   "data": "2026-12-04T09:09:24+00:00",
+   "estratto": "New Taipei, Dec. 4 (CNA) Three patients remained in intensive care following a gas explosion in New Taipei's Yonghe District on Wednesday, while four others have been discharged from hospitals, Yonghe District chief Chou Ching-chen (周慶珍) said Friday."
+  },
+  {
+   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "(LEAD) Ambassador Kang says possibility of U.S.-N. Korea dialogue remains",
    "link": "https://en.yna.co.kr/view/AEN20261204008951315",
    "data": "2026-12-04T09:15:14+00:00",
    "estratto": "SEOUL, Dec. 4 (Yonhap) -- South Korea's top envoy to the United States said Frid..."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Taiwan's sovereign AI training corpus grows over tenfold: Ministry",
+   "link": "https://focustaiwan.tw/sci-tech/202612040017",
+   "data": "2026-12-04T09:32:27+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) Taiwan's sovereign artificial intelligence (AI) training corpus has grown from 600 million to 6.5 billion tokens in less than a year, with major companies including Foxconn and Google among those granted access to the data, the Ministry of Digital Affairs (MODA) said Friday."
   },
   {
    "area": "indopacifico",
@@ -3092,6 +3340,14 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Taiwanese opera legend Yang Li-hua awarded Order of Brilliant Star",
+   "link": "https://focustaiwan.tw/culture/202612040018",
+   "data": "2026-12-04T10:26:30+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) President Lai Ching-te (賴清德) on Friday awarded Taiwanese opera legend Yang Li-hua (楊麗花) the Order of Brilliant Star, praising her as a national treasure whose contributions have helped preserve and promote Taiwan's traditional performing arts."
+  },
+  {
+   "area": "indopacifico",
    "testata": "Scroll",
    "titolo": "Bilkis Bano moves SC, says convicts were granted bail without hearing her",
    "link": "https://scroll.in/latest/1097532/bilkis-bano-moves-sc-says-convicts-granted-bail-without-hearing-her?utm_source=rss&utm_medium=public",
@@ -3137,6 +3393,14 @@
    "link": "https://asiapacificreport.nz/2026/12/04/death-toll-in-west-papua-riots-sparked-by-indonesian-police-crackdown-rises-to-62/",
    "data": "2026-12-04T10:49:19+00:00",
    "estratto": "Asia Pacific Report Clashes sparked over demands for independence in Indonesia’s eastern Melanesian region of West Papua have killed at least 62 people over two days this week, report national police. “A total of 62 people died, and then 69 people were injured — 54 civilians, two military personnel and 13 police personnel,” police spokesperson"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Cabinet open to expanding stabilization fund's scale to NT$2 trillion",
+   "link": "https://focustaiwan.tw/business/202612040019",
+   "data": "2026-12-04T11:02:33+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) Premier Cho Jung-tai (卓榮泰) said Friday that the Cabinet is open to a legislative proposal to raise the National Financial Stabilization Fund's operating scale fourfold to NT$2 trillion (US$60.64 billion)."
   },
   {
    "area": "indopacifico",
@@ -3196,6 +3460,14 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Taiwan to see warm weekend before front brings showers",
+   "link": "https://focustaiwan.tw/society/202612040020",
+   "data": "2026-12-04T11:43:36+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) Taiwan will see mostly sunny to cloudy skies through Monday, with daytime highs of up to 33 degrees Celsius, before an approaching front brings showers to parts of the country Tuesday, the Central Weather Administration (CWA) said Friday."
+  },
+  {
+   "area": "indopacifico",
    "testata": "The Irrawaddy",
    "titolo": "Myanmar Regime Airstrikes Kill 32 Children Since Genocide Verdict",
    "link": "https://www.irrawaddy.com/news/burma/myanmar-regime-airstrikes-kill-32-children-since-genocide-verdict.html",
@@ -3212,11 +3484,35 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "TSMC obtains approval to invest US$1.88 billion in Sony joint venture",
+   "link": "https://focustaiwan.tw/business/202612040021",
+   "data": "2026-12-04T12:24:39+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) Taiwan Semiconductor Manufacturing Co. (TSMC) obtained approval from the Ministry of Economic Affairs (MOEA) Friday to invest 282 billion Japanese yen (US$1.88 billion) in the establishment of a joint venture with Sony Semiconductor Solutions Corp. in Japan, according to the ministry."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "NHI drug price cuts may affect supply of stroke-prevention drug: Pharmacists",
+   "link": "https://focustaiwan.tw/society/202612040022",
+   "data": "2026-12-04T12:34:41+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) Upcoming cuts to National Health Insurance (NHI) reimbursement prices for certain medicines, including a stroke-prevention drug, could prompt pharmacies to scale back orders or stop stocking them, a pharmacists' group warned Friday."
+  },
+  {
+   "area": "indopacifico",
    "testata": "Scroll",
    "titolo": "‘Maatrubhumi’ film cannot be shown with song showing soldiers drinking alcohol, says HC",
    "link": "https://scroll.in/latest/1097538/what-message-will-it-carry-hc-questions-maatrubhumi-film-song-showing-soldiers-drink-alcohol?utm_source=rss&utm_medium=public",
    "data": "2026-12-04T12:46:58+00:00",
    "estratto": "The producer had sought time from the court to make changes such as possibly muting a word or adding a disclaimer as the movie had been released on Friday."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Italian film museum screens 4 Taiwanese films on authoritarian era",
+   "link": "https://focustaiwan.tw/culture/202612040023",
+   "data": "2026-12-04T12:55:44+00:00",
+   "estratto": "Taipei, Dec. 4 (CNA) Four Taiwanese movies depicting the authoritarian era in Taiwan's history are being screened at Cinema Massimo, a movie theater in Turin, Italy, as part of a film festival organized by Taiwan's representative office in Italy and the Museo Nazionale del Cinema (National Cinema Museum) which operates the cinema."
   },
   {
    "area": "indopacifico",
@@ -3312,7 +3608,7 @@
    "titolo": "South Korean minister nominee slammed for calling Singaporeans world’s ‘filthiest people’",
    "link": "https://www.scmp.com/week-asia/politics/article/3376927/south-korean-minister-nominee-slammed-calling-singaporeans-worlds-filthiest-people",
    "data": "2026-12-04T15:01:46+00:00",
-   "estratto": "A South Korean minister nominee has been criticised over his past comments referring to Singaporeans of various races as “the filthiest people in the world”, with an opposition lawmaker in Seoul calling for his resignation. Interior Minister nominee Han Jun-ho was working as an announcer at broadcaster MBC when he made the controversial remarks during an interview in 2011 with an in-house blog run by the company’s public relations department, according to a report by the Korea JoongAng Daily on..."
+   "estratto": "A South Korean minister nominee has been criticised over his past comments referring to Singaporeans of various races as “the filthiest people in the world”, with an opposition lawmaker in Seoul calling for his resignation. Interior minister nominee Han Jun-ho was working as an announcer at broadcaster MBC when he made the controversial remarks during an interview in 2011 with an in-house blog run by the company’s public relations department, according to a report by the Korea JoongAng Daily on..."
   },
   {
    "area": "indopacifico",
@@ -3393,14 +3689,6 @@
    "link": "https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections",
    "data": "2026-12-04T17:46:23+00:00",
    "estratto": "A small plane with a heart and a peace symbol painted on its wings dropped packets of instant mashed potatoes and leaflets calling for the “independence” of Cubans over the capital Havana on Friday. A State Department official said that “there was no US government involvement” in the flight that scattered a Spanish-language manifesto listing demands ranging from “transparent elections” to a rule that all elected officials “commute to work by bicycle”. An Agence France-Presse photographer saw a..."
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "DPM Dar to visit Qatar, participate in Doha Forum on Dec 5: FO",
-   "link": "https://www.dawn.com/news/2049025/dpm-dar-to-visit-qatar-participate-in-doha-forum-on-dec-5-fo",
-   "data": "2026-12-04T17:53:16+00:00",
-   "estratto": "Deputy Prime Minister and Foreign Minister Ishaq Dar will visit the Qatari capital on Dec 5 (Saturday) to participate in the Doha Forum, the Foreign Office (FO) said on Thursday. The Doha Forum is a “leading international platform that brings together world leaders, policymakers, diplomats and experts” to discuss key regional and global challenges and explore solutions through dialogue and cooperation, the FO statement said.. The deputy premier is attending the forum at the invitation of the government of Qatar, it added. During the forum, DPM Dar will share Pakistan’s perspective on regional "
   },
   {
    "area": "indopacifico",
@@ -3764,11 +4052,27 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "TSMC clarifies U.S. investment remains at US$265 billion",
+   "link": "https://focustaiwan.tw/business/202612050002",
+   "data": "2026-12-05T02:33:04+00:00",
+   "estratto": "Phoenix, Arizona, Dec. 4 (CNA) Taiwan Semiconductor Manufacturing Co. (TSMC) clarified Friday that its planned U.S. investment remained at US$265 billion after President Donald Trump put the figure at US$365 billion at an expansion ceremony attended by TSMC's major customers."
+  },
+  {
+   "area": "indopacifico",
    "testata": "CNA Singapore",
    "titolo": "SIA, Malaysia Airlines to let eligible passengers switch to earlier flights across carriers on Singapore-KL route from 2027",
    "link": "https://www.channelnewsasia.com/singapore/sia-malaysia-airlines-singapore-kl-flights-6606361",
    "data": "2026-12-05T02:34:00+00:00",
    "estratto": "The planned arrangement will give travellers greater flexibility if their plans change, says Prime Minister Lawrence Wong at a joint press conference with his Malaysian counterpart Anwar Ibrahim at their leaders’ retreat in Ipoh."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Taiwan headline news",
+   "link": "https://focustaiwan.tw/society/202612050003",
+   "data": "2026-12-05T02:34:06+00:00",
+   "estratto": "Taipei, Dec. 5 (CNA) The lead stories in major Taiwan dailies on Saturday are as follows:"
   },
   {
    "area": "indopacifico",
@@ -3972,6 +4276,14 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Trump says decision will be made on US$14 billion Taiwan arms sale",
+   "link": "https://focustaiwan.tw/politics/202612050004",
+   "data": "2026-12-05T04:07:10+00:00",
+   "estratto": "Washington, Dec. 4 (CNA) U.S. President Donald Trump said Friday that his administration would decide on a pending US$14 billion arms sale to Taiwan, short of specifying when."
+  },
+  {
+   "area": "indopacifico",
    "testata": "Dawn",
    "titolo": "Maryam unlikely to pursue defamation case against Salik",
    "link": "https://www.dawn.com/news/2049079/maryam-unlikely-to-pursue-defamation-case-against-salik",
@@ -4041,6 +4353,14 @@
    "link": "https://www.scmp.com/sport/hong-kong/article/3376958/record-backing-sports-events-hong-kong-not-diluting-quality-says-m-mark-chief",
    "data": "2026-12-05T05:00:12+00:00",
    "estratto": "The man tasked with deciding which sport promoters in Hong Kong receive funding has denied there is a “quantity over quality” issue, despite supporting a record 26 different events this year. While that number was just one more than in 2025, it marked the third annual increase and was up from the 15 tournaments and one-day competitions the Major Sports Event Committee supported in 2023. Alongside the Cathay/HSBC Hong Kong Sevens, the new football festival and the Standard Chartered Hong Kong..."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Taiwan ranked 10th safest country to visit in 2027 by international magazine",
+   "link": "https://focustaiwan.tw/society/202612050005",
+   "data": "2026-12-05T05:07:13+00:00",
+   "estratto": "Taipei, Dec. 5 (CNA) Taiwan joined Singapore and Japan as the only three Asian countries to make CEOWORLD magazine's top 10 list of safest countries to visit in 2027, according to a report released by the publication last month."
   },
   {
    "area": "indopacifico",
@@ -4172,6 +4492,14 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Taiwan has opportunity to lead in physical AI: Researcher",
+   "link": "https://focustaiwan.tw/sci-tech/202612050006",
+   "data": "2026-12-05T06:52:17+00:00",
+   "estratto": "San Francisco, Dec. 4 (CNA) As countries race to develop robots, U.S.-based Taiwanese entrepreneur Sun Fan-yun (孫凡耘), a longtime researcher in robotics and artificial intelligence (AI), sees an opportunity for Taiwan to help shape the industry's future, saying that Taiwan and the United States could work together more closely as competition between Washington and Beijing intensifies."
+  },
+  {
+   "area": "indopacifico",
    "testata": "Dawn",
    "titolo": "Top US court declines to halt firing squad execution of military base shooter",
    "link": "https://www.dawn.com/news/2049191/top-us-court-declines-to-halt-firing-squad-execution-of-military-base-shooter",
@@ -4228,11 +4556,35 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Central bank intervention sends Taiwan's forex reserves down for 3rd straight month",
+   "link": "https://focustaiwan.tw/business/202612050007",
+   "data": "2026-12-05T07:27:19+00:00",
+   "estratto": "Taipei, Dec. 5 (CNA) A massive fund outflow amid stock market volatility in November prompted the central bank to intervene to support the Taiwan dollar, sending the country's foreign exchange reserves down for a third consecutive month, with the decline totaling nearly US$7 billion, according to the bank."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Taiwan expresses condolences over Fujian tunnel fire that killed 26",
+   "link": "https://focustaiwan.tw/politics/202612050008",
+   "data": "2026-12-05T07:40:22+00:00",
+   "estratto": "Taipei, Dec. 5 (CNA) The Mainland Affairs Council (MAC), Taiwan's top China policy agency, on Saturday extended its condolences to China over the deaths of 26 people in a truck fire inside a tunnel in Ningde, Fujian province around midnight on Friday."
+  },
+  {
+   "area": "indopacifico",
    "testata": "CNA Singapore",
    "titolo": "Niemann increases Australian Open lead as McIllroy cards another 69",
    "link": "https://www.channelnewsasia.com/sport/niemann-increases-australian-open-lead-mcillroy-cards-another-69-6606616",
    "data": "2026-12-05T07:41:32+00:00",
    "estratto": ""
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Boosting defense budget a responsibility, not provocation against China: Lai",
+   "link": "https://focustaiwan.tw/politics/202612050009",
+   "data": "2026-12-05T07:48:24+00:00",
+   "estratto": "New Taipei, Dec. 5 (CNA) President Lai Ching-te (賴清德) said Saturday that strengthening Taiwan's self-defense capabilities by increasing the defense budget was a responsibility shared by all Taiwanese citizens and should not be seen as a provocation against China."
   },
   {
    "area": "indopacifico",
@@ -4324,6 +4676,14 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Man turns himself in after fatal shooting of temple chairman",
+   "link": "https://focustaiwan.tw/society/202612050010",
+   "data": "2026-12-05T08:54:27+00:00",
+   "estratto": "Taipei, Dec. 5 (CNA) A 69-year-old man turned himself into police after allegedly shooting the chairman of Fuhai Temple in Taoyuan to death following a meeting at the temple Saturday, a source familiar with the case told CNA."
+  },
+  {
+   "area": "indopacifico",
    "testata": "CNA Singapore",
    "titolo": "Italy urges firms to map encryption systems as AI, quantum threats grow",
    "link": "https://www.channelnewsasia.com/business/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-6606661",
@@ -4404,11 +4764,35 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Hon Hai posts record November sales on strong cloud demand",
+   "link": "https://focustaiwan.tw/business/202612050011",
+   "data": "2026-12-05T10:11:31+00:00",
+   "estratto": "Taipei, Dec. 5 (CNA) Taiwan-based manufacturing giant Hon Hai Precision Industry Co. reported record sales for November Saturday, citing strong demand for cloud-related products and smart consumer electronics."
+  },
+  {
+   "area": "indopacifico",
    "testata": "Dawn",
    "titolo": "Google, Mozilla move to ditch widely used cryptographic standard after US warning",
    "link": "https://www.dawn.com/news/2049205/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-us-warning",
    "data": "2026-12-05T10:13:27+00:00",
    "estratto": "Web browser makers Google and Mozilla announced on Friday ​they were in the process of ditching a widely used cryptographic standard following an enigmatic warning from the US National Security ‌Agency that unspecified AI-driven discoveries posed a “significant threat” to encryption. The standard is based on elliptic-curve cryptography, which harnesses the mathematical properties of elliptic curves to protect data from eavesdropping or impersonation. Alphabet-owned Google, which runs the Chrome browser, said in a blog post that after March 15, any users navigating to a site ​that uses a digita"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Taiwan plans autonomous bus trial between Taoyuan airport, Tamsui",
+   "link": "https://focustaiwan.tw/society/202612050012",
+   "data": "2026-12-05T10:17:33+00:00",
+   "estratto": "Taipei, Dec. 5 (CNA) Taiwan's Ministry of Transportation and Communications (MOTC) is planning a 32-kilometer autonomous bus trial between Taoyuan International Airport and New Taipei's Tamsui District, with a detailed construction proposal expected in 2027."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Taiwan to send 24 deity statues to Japan for cultural exchange",
+   "link": "https://focustaiwan.tw/culture/202612050013",
+   "data": "2026-12-05T10:25:35+00:00",
+   "estratto": "Taoyuan, Dec. 5 (CNA) Twenty-four statues of deities from 23 temples across Taiwan will travel to Japan next week for a five-day religious and cultural exchange aimed at promoting Taiwan's temple traditions and strengthening ties with Japan."
   },
   {
    "area": "indopacifico",
@@ -4441,6 +4825,14 @@
    "link": "https://www.dawn.com/news/2049174/at-least-5-people-including-security-official-martyred-in-terrorist-attack-on-reko-diq-mining-camp-clearance-operation-underway-govt",
    "data": "2026-12-05T11:00:53+00:00",
    "estratto": "The Balochistan government said on Saturday that a security forces official and four civilians were martyred in a terrorist attack on the Reko Diq mining project camp in Chagai district and the subsequent exchange of fire. “Clearance operation by security forces against terrorists belonging to Fitna-al-Hindustan at Reko Diq mining project camp in District Chagai is ongoing.” In a statement shared by Balochistan Chief Minister Sarfraz Bugti on his official X account, the provincial government said three terrorists have also been killed while four security personnel and 10 civilians were injured"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "Expo organizers highlight Taiwan's strengths in global toy gun industry",
+   "link": "https://focustaiwan.tw/politics/202612050014",
+   "data": "2026-12-05T11:02:38+00:00",
+   "estratto": "Taipei, Dec. 5 (CNA) Organizers of an international outdoor and toy gun exhibition in Taipei highlighted Taiwan's competitive edge in the global toy gun industry, citing its well-developed engineering, machining and mold-making capabilities, as well as relatively low labor costs."
   },
   {
    "area": "indopacifico",
@@ -4483,12 +4875,12 @@
    "estratto": "A blaze in an expressway tunnel in eastern China killed 26 people who were trapped after a truck caught fire, state media reported on Saturday, the world’s deadliest road tunnel fire in years. “A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expressway in Fujian province at around 11:50pm (8:50pm PKT) on Friday, state broadcaster CCTV reported. The fire “produced a large amount of thick smoke”, CCTV said, citing a statement from local emergency authorities, before it was extinguished hours later. The truck’s driver survived"
   },
   {
-   "area": "latam",
-   "testata": "MercoPress",
-   "titolo": "Edmundo González returns to Venezuela after 27 months in exile, with arrest warrant still in place",
-   "link": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "data": "2026-12-03T23:52:00+00:00",
-   "estratto": "Venezuelan opposition leader Edmundo González set off from Madrid on Thursday to return to Venezuela after 27 months in exile in Spain, even though an arrest warrant against him has not been announced as revoked."
+   "area": "indopacifico",
+   "testata": "Dawn",
+   "titolo": "2 killed as Karachi witnesses first spell of winter rainfall",
+   "link": "https://www.dawn.com/news/2049190/2-killed-as-karachi-witnesses-first-spell-of-winter-rainfall",
+   "data": "2026-12-05T11:50:05+00:00",
+   "estratto": "KARACHI: Two people were killed as light rain was reported in parts of the metropolis on Saturday. Gizri Police Station House Officer (SHO) Sadruddin Mirani said that a young man and his mother were travelling on a motorcycle when it spun out of control and slipped at an underpass at Punjab Chowrangi around 9:30am. They sustained critical injuries and were transported to Jinnah Postgraduate Medical Centre by ambulance, where doctors pronounced them dead, he said. The victims were identified as Shabana Majeed, 52, and her son Fahad, 20. Meanwhile, the Pakistan Meteorological Department (PMD) fo"
   },
   {
    "area": "latam",
@@ -7652,14 +8044,6 @@
   },
   {
    "area": "mena",
-   "testata": "Amwaj.media",
-   "titolo": "Old News: As Britain withdraws, six Gulf Arab emirates form union",
-   "link": "https://amwaj.media/en/article/old-news-as-britain-withdraws-six-gulf-arab-emirates-form-union",
-   "data": "2026-12-05T01:23:44+00:00",
-   "estratto": "Old News is a new initiative by Amwaj.media to connect the past to the present. Through “reporting” on pivotal moments in history, we aim to provide a richer backdrop for current dynamics in the region. The story: In what the media in Abu Dhabi have called “one of those historic days,” six Gulf Arab rulers have announced the Union of the Arab Emirates. Previously under British protection, six of the seven Trucial States have agreed to unite with the aim of defending their “independence, sovereignty and security.” Talks among Bahrain, Qatar and the Trucial States about forming a federation bega"
-  },
-  {
-   "area": "mena",
    "testata": "Middle East Eye",
    "titolo": "Bab al-Mandab ship traffic hits highest level since December 2023",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/bab-al-mandab-ship-traffic-hits-highest-level-december-2023",
@@ -8332,6 +8716,14 @@
   },
   {
    "area": "mena",
+   "testata": "Amwaj.media",
+   "titolo": "Old News: As Britain withdraws, six Gulf Arab emirates form union",
+   "link": "https://amwaj.media/en/article/old-news-as-britain-withdraws-six-gulf-arab-emirates-form-union",
+   "data": "2026-12-05T11:35:09+00:00",
+   "estratto": "Old News is a new initiative by Amwaj.media to connect the past to the present. Through “reporting” on pivotal moments in history, we aim to provide a richer backdrop for current dynamics in the region. The story: In what the media in Abu Dhabi have called “one of those historic days,” six Gulf Arab rulers have announced the Union of the Arab Emirates. Previously under British protection, six of the seven Trucial States have agreed to unite with the aim of defending their “independence, sovereignty and security.” Talks among Bahrain, Qatar and the Trucial States about forming a federation bega"
+  },
+  {
+   "area": "mena",
    "testata": "Asharq Al-Awsat (saudita, allineato)",
    "titolo": "UK MI6 Spy Chief Warns of AI Peril, Says Conflict with Russia Not 'Inexorable'",
    "link": "https://english.aawsat.com/node/5349301",
@@ -8356,6 +8748,14 @@
   },
   {
    "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+   "link": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security",
+   "data": "2026-12-03T23:55:55+00:00",
+   "estratto": "In a combative hearing on Capitol Hill, lawmakers doggedly questioned Nvidia CEO Jensen Huang, accusing him of lying about his knowledge of chip smuggling to China and his affair with an alleged spy. The first public congressional appearance for Huang left Democrats and Republicans suspicious of his testimony and underscored the stakes for American national security. Lisa Desjardins reports."
+  },
+  {
+   "area": "nordamerica",
    "testata": "The Hill",
    "titolo": "Panetta calls Hegseth a ‘liability,’ urges Trump to ‘take action to replace him’",
    "link": "https://thehill.com/policy/defense/6258514-leon-panetta-pete-hegseth-liability/",
@@ -8369,6 +8769,14 @@
    "link": "https://thehill.com/homenews/campaign/6175487-johnson-defeats-incumbent-finstad-minnesota/",
    "data": "2026-12-04T00:26:14+00:00",
    "estratto": "Democrat Jake Johnson is projected to win Minnesota’s 1st District, according to Decision Desk HQ (DDHQ). Johnson narrowly defeated incumbent Rep. Brad Finstad (R), pulling off a Democratic pickup in southern Minnesota after a campaign that put President Trump’s economic policies front and center. The Democrat notched 50.05 percent of the vote, while the incumbent…"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "Washington judge halts new ban on transgender girls from girls school sports",
+   "link": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports",
+   "data": "2026-12-04T00:27:56+00:00",
+   "estratto": "Initiative 638 passed in November with 56% of the vote, as Washington joined Arizona, Colorado and Nebraska as the first states with voter-approved measures barring transgender girls and women from some school sports competitions."
   },
   {
    "area": "nordamerica",
@@ -8516,6 +8924,22 @@
   },
   {
    "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+   "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+   "data": "2026-12-04T11:40:42+00:00",
+   "estratto": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed."
+  },
+  {
+   "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+   "data": "2026-12-04T11:42:37+00:00",
+   "estratto": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\""
+  },
+  {
+   "area": "nordamerica",
    "testata": "The Hill",
    "titolo": "Small businesses urge Congress to tackle high costs: Goldman Sachs",
    "link": "https://thehill.com/business/6258456-goldman-sachs-report-rising-costs-congress/",
@@ -8625,6 +9049,14 @@
    "link": "https://thehill.com/homenews/administration/6259135-donald-trump-east-potomac-park-golf-course-overhaul-advances-national-capital-planning-commission/",
    "data": "2026-12-04T14:15:46+00:00",
    "estratto": "The National Capital Planning Commission (NCPC) voted to advance President Trump’s plan to turn Washington’s East Potomac Park into a championship golf course after hours of public testimony opposing the project. The NCPC voted 8-4 to approve the plans, though a current judicial order will keep the course open for now. U.S. District Judge Ana…"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+   "data": "2026-12-04T14:25:02+00:00",
+   "estratto": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park."
   },
   {
    "area": "nordamerica",
@@ -8748,6 +9180,14 @@
   },
   {
    "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified information",
+   "link": "https://www.pbs.org/newshour/politics/ex-trump-adviser-john-bolton-will-be-sentenced-for-sending-classified-material-to-relatives",
+   "data": "2026-12-04T15:36:45+00:00",
+   "estratto": "Bolton was seeking probation instead of prison when U.S. District Judge Theodore Chuang sentenced him in a Maryland courtroom for illegally retaining national defense information, but the judge said probation would be \"insufficient\" and \"some term of imprisonment\" was warranted."
+  },
+  {
+   "area": "nordamerica",
    "testata": "Lawfare",
    "titolo": "The Much-Criticized UN Cybercrime Convention Could Get Worse",
    "link": "https://www.lawfaremedia.org/article/the-much-criticized-un-cybercrime-convention-could-get-worse",
@@ -8796,6 +9236,14 @@
   },
   {
    "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
+   "link": "https://www.pbs.org/newshour/politics/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations",
+   "data": "2026-12-04T16:19:39+00:00",
+   "estratto": "President Donald Trump on Thursday signed 63 pardons and commutations, including for people convicted on drug charges and Clean Air Act violations, the White House said."
+  },
+  {
+   "area": "nordamerica",
    "testata": "The Hill",
    "titolo": "Why silence follows an Iranian singer’s flogging",
    "link": "https://thehill.com/opinion/international/6257555-ahmadi-lashes-human-rights/",
@@ -8804,11 +9252,35 @@
   },
   {
    "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "WATCH: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny",
+   "link": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny",
+   "data": "2026-12-04T16:35:06+00:00",
+   "estratto": "Trump has been one of the AI industry's biggest champions, touting both its economic benefits and the need to stay ahead of China in what he sees as a race for AI dominance."
+  },
+  {
+   "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "WATCH LIVE: Trump defends his foreign policy legacy at Reagan National Defense Forum",
+   "link": "https://www.pbs.org/newshour/politics/watch-live-trump-defends-his-foreign-policy-legacy-at-reagan-national-defense-forum",
+   "data": "2026-12-04T16:36:33+00:00",
+   "estratto": "Trump is the first sitting president to speak at the Reagan National Defense Forum, a yearly gathering of national security leaders centered on the \"peace through strength\" mantra that Ronald Reagan made famous and that Trump frequently invokes."
+  },
+  {
+   "area": "nordamerica",
    "testata": "Breaking Defense",
    "titolo": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
    "link": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
    "data": "2026-12-04T16:42:29+00:00",
    "estratto": "The Pentagon’s Defense Innovation Unit announced Project Hydra prototype awards to three software/AI firms: Anduril, DRS Raft and Snowflake, although the agency did not provide the value or duration of the contracts."
+  },
+  {
+   "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "Democrat Jake Johnson wins Minnesota U.S. House district following recount, flipping GOP-held seat",
+   "link": "https://www.pbs.org/newshour/politics/democrat-jake-johnson-wins-minnesota-u-s-house-district-following-recount-flipping-gop-held-seat",
+   "data": "2026-12-04T16:59:10+00:00",
+   "estratto": "Democrat Jake Johnson was elected to the U.S. House from Minnesota, narrowly defeating Republican Rep. Brad Finstad following a recount requested by Finstad."
   },
   {
    "area": "nordamerica",
@@ -8860,6 +9332,22 @@
   },
   {
    "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
+   "link": "https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project",
+   "data": "2026-12-04T17:31:26+00:00",
+   "estratto": "A second federal judge late Thursday blocked President Donald Trump's proposed memorial arch, putting up an additional legal barrier against one of the administration's most contentious projects meant to reshape the nation's capital."
+  },
+  {
+   "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "FBI interviews former USAID officials about documents newly posted on agency website",
+   "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+   "data": "2026-12-04T17:42:40+00:00",
+   "estratto": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited."
+  },
+  {
+   "area": "nordamerica",
    "testata": "The Hill",
    "titolo": "Federal judge rules Kennedy Center can close for renovations, lifting block",
    "link": "https://thehill.com/regulation/court-battles/6259760-judge-reverses-kennedy-center-closure/",
@@ -8897,6 +9385,14 @@
    "link": "https://thehill.com/homenews/education/6259819-harvard-house-new-member-orientation-picket-line-boycott/",
    "data": "2026-12-04T18:05:37+00:00",
    "estratto": "An incoming member of Congress says that Harvard University had to delay its orientation for new lawmakers after dozens said they would not attend due to ongoing union strikes against the school. Democratic Reps.-elect Claire Valdez (N.Y.), Sam Forstag (Mont.) and Bob Brooks (Pa.) had released a statement saying that more than 60 members would…"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
+   "link": "https://www.pbs.org/newshour/politics/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board",
+   "data": "2026-12-04T18:25:38+00:00",
+   "estratto": "The decision comes days before the Kennedy Center Honors ceremony on Monday, Dec. 7. The ceremony has already been scheduled to take place at the Capital One Arena in Washington D.C."
   },
   {
    "area": "nordamerica",
@@ -8948,6 +9444,14 @@
   },
   {
    "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements",
+   "link": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
+   "data": "2026-12-04T18:52:56+00:00",
+   "estratto": "The high court turned back for now an emergency appeal from the group We The Patriots, which represented the father of a middle-school student who asked for an exception to two required shots."
+  },
+  {
+   "area": "nordamerica",
    "testata": "Lawfare",
    "titolo": "A Pipe Dream Come True",
    "link": "https://www.lawfaremedia.org/article/a-pipe-dream-come-true",
@@ -8980,11 +9484,27 @@
   },
   {
    "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+   "data": "2026-12-04T19:33:51+00:00",
+   "estratto": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president."
+  },
+  {
+   "area": "nordamerica",
    "testata": "Breaking Defense",
    "titolo": "VCNO Kilby retires amid pending Skillman nomination in the Senate",
    "link": "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/",
    "data": "2026-12-04T19:34:09+00:00",
    "estratto": "Kilby has served as the vice chief of naval operations since January 2024."
+  },
+  {
+   "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+   "data": "2026-12-04T19:43:17+00:00",
+   "estratto": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night."
   },
   {
    "area": "nordamerica",
@@ -9068,6 +9588,14 @@
   },
   {
    "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "House GOP looks to extend stock trading restrictions to the president and Supreme Court",
+   "link": "https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court",
+   "data": "2026-12-04T21:11:49+00:00",
+   "estratto": "While they still have the majority, House Republicans are expected to take one final crack next week at passing a bill to curb stock trading by members of Congress and the Supreme Court, as well as the president and vice president."
+  },
+  {
+   "area": "nordamerica",
    "testata": "The Hill",
    "titolo": "Kristi Noem seeks name change in divorce settlement: Reports",
    "link": "https://thehill.com/homenews/administration/6260339-kristi-noem-divorce-settlement-maiden-name/",
@@ -9108,6 +9636,22 @@
   },
   {
    "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "Fact-checking Jensen Huang's Senate testimony against his past comments",
+   "link": "https://www.pbs.org/newshour/politics/fact-checking-jensen-huangs-senate-testimony-against-his-past-comments",
+   "data": "2026-12-04T22:01:41+00:00",
+   "estratto": "During the three-hour-plus hearing before the Senate Banking, Housing and Urban Affairs Committee on Dec. 3, Huang offered several answers that appeared to contradict what he had said previously."
+  },
+  {
+   "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "Democrats learned lessons about investigating Trump. Can they apply them this time?",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
+   "data": "2026-12-04T22:16:55+00:00",
+   "estratto": "As Democrats prepare to take over committee gavels, lessons from the last time they held the majority are informing how they can get the administration to comply with their oversight requests."
+  },
+  {
+   "area": "nordamerica",
    "testata": "The Hill",
    "titolo": "Man shot by ICE agent in San Antonio, police say",
    "link": "https://thehill.com/homenews/state-watch/6260599-person-shot-by-ice-agent-in-san-antonio-police-say/",
@@ -9140,6 +9684,38 @@
   },
   {
    "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "10 years on, how 'Pizzagate' changed political discourse in the U.S.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6060531/10-years-on-how-pizzagate-changed-political-discourse-in-the-u-s",
+   "data": "2026-12-04T23:28:59+00:00",
+   "estratto": "Ten years ago, a man walked into a neighborhood pizza shop in Washington, D.C., and started firing a gun. \"Pizzagate\" — as it's now known — has left a lasting mark on American politics."
+  },
+  {
+   "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "Trump awards posthumous pardon to singer Billie Holiday for 1940s federal drug conviction",
+   "link": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction",
+   "data": "2026-12-04T23:31:15+00:00",
+   "estratto": "Holiday was one of 63 pardons and commutations that the White House said Trump signed Thursday. The Justice Department did not release a full list of those given clemency until Friday."
+  },
+  {
+   "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "Brooks and Capehart on the reaction to Huang's Capitol Hill testimony",
+   "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-the-reaction-to-huangs-capitol-hill-testimony",
+   "data": "2026-12-04T23:35:53+00:00",
+   "estratto": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW join Amna Nawaz to discuss the week in politics, including Jensen Huang's Capitol Hill testimony, Nvidia chips ending up in China, the Trump administration's intervention in Huang's reinstatement and Vice President Vance's pivot to affordability."
+  },
+  {
+   "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "Why the U.S. wants to keep advanced AI chips out of China's hands",
+   "link": "https://www.pbs.org/newshour/show/why-the-u-s-wants-to-keep-advanced-ai-chips-out-of-chinas-hands",
+   "data": "2026-12-04T23:45:03+00:00",
+   "estratto": "President Trump traveled to Arizona to attend the groundbreaking of a computer chip manufacturing facility outside of Phoenix. The visit comes after a week of scrutiny of Nvidia CEO Jensen Huang, who admitted to an affair with a suspected Chinese spy and faced bipartisan criticism of the company's chip sales abroad. Liz Landers reports."
+  },
+  {
+   "area": "nordamerica",
    "testata": "The Hill",
    "titolo": "US F-16 fighter jet goes down near Iran; pilot rescued, source says",
    "link": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/",
@@ -9153,6 +9729,14 @@
    "link": "https://thehill.com/homenews/state-watch/6260781-beriont-challenges-dnc-calendar/",
    "data": "2026-12-05T00:12:47+00:00",
    "estratto": "New Hampshire’s newly elected secretary of state, Carleigh Beriont, suggested that the state will not accept the Democratic National Committee’s (DNC) approved presidential primary date of Feb. 8, 2028, and she will “fight” to retain its first-in-the-nation status. “The Secretary of State’s job is upholding our laws here in New Hampshire and ensuring that I…"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "110 House members and 19 senators will not return to their seats in Congress next term",
+   "link": "https://www.pbs.org/newshour/politics/110-house-members-and-19-senators-will-not-return-to-their-seats-in-congress-next-term",
+   "data": "2026-12-05T00:19:56+00:00",
+   "estratto": "Nearly one in four members of Congress will not return to their current seats when the new Congress convenes in January."
   },
   {
    "area": "nordamerica",
@@ -9212,6 +9796,14 @@
   },
   {
    "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+   "data": "2026-12-05T03:49:54+00:00",
+   "estratto": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing."
+  },
+  {
+   "area": "nordamerica",
    "testata": "The Hill",
    "titolo": "Trump grants posthumous pardon to Billie Holiday",
    "link": "https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday/",
@@ -9225,6 +9817,14 @@
    "link": "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/",
    "data": "2026-12-05T04:40:41+00:00",
    "estratto": "President Trump said Friday that Mike Waltz, ambassador to the United Nations, will be the next White House press secretary, starting in the new year. “I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere…"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+   "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+   "data": "2026-12-05T10:00:00+00:00",
+   "estratto": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties."
   },
   {
    "area": "nordamerica",
@@ -9260,6 +9860,14 @@
   },
   {
    "area": "trasversale",
+   "testata": "NPR World",
+   "titolo": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+   "data": "2026-12-04T06:32:22+00:00",
+   "estratto": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest."
+  },
+  {
+   "area": "trasversale",
    "testata": "The Guardian World",
    "titolo": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
    "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
@@ -9273,6 +9881,14 @@
    "link": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
    "data": "2026-12-04T07:08:07+00:00",
    "estratto": "Shooting at Canley hotel in Sydney’s south-west appears to be ‘targeted attack’, police say Get our breaking news email , free app or daily news podcast A gunman remains at large after walking into a suburban Sydney pub and shooting a man as he sat down for lunch. Investigators suspect a black-clad man entered south-west Sydney’s Canley hotel about noon on Friday and shot the man in the bistro. Continue reading..."
+  },
+  {
+   "area": "trasversale",
+   "testata": "NPR World",
+   "titolo": "Head of Nobel Peace Prize committee won't get second term in rare move",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+   "data": "2026-12-04T07:12:34+00:00",
+   "estratto": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most prestigious honors."
   },
   {
    "area": "trasversale",
@@ -9308,6 +9924,14 @@
   },
   {
    "area": "trasversale",
+   "testata": "NPR World",
+   "titolo": "They left Iraq for a better life. They died on the front lines of Russia's war",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+   "data": "2026-12-04T10:00:00+00:00",
+   "estratto": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine."
+  },
+  {
+   "area": "trasversale",
    "testata": "RFI (en)",
    "titolo": "Who is Alberto Nunez Feijoo, the man poised to be Spain's new prime minister?",
    "link": "https://www.rfi.fr/en/international/20261204-who-is-alberto-nunez-feijoo-the-man-poised-to-be-spain-s-new-prime-minister",
@@ -9329,6 +9953,22 @@
    "link": "https://www.rfi.fr/en/france/20261204-france-summons-russian-envoy-over-macron-burnham-fake-transcript",
    "data": "2026-12-04T10:46:14+00:00",
    "estratto": "France's foreign minister says he's summoned Russia's chargé d'affaires in Paris in response to the release of an alleged transcript of a conversation between President Emmanuel Macron and British Prime Minister Andy Burnham about Ukraine that both France and the United Kingdom say was forged."
+  },
+  {
+   "area": "trasversale",
+   "testata": "NPR World",
+   "titolo": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+   "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+   "data": "2026-12-04T11:40:42+00:00",
+   "estratto": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed."
+  },
+  {
+   "area": "trasversale",
+   "testata": "NPR World",
+   "titolo": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+   "data": "2026-12-04T11:42:37+00:00",
+   "estratto": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\""
   },
   {
    "area": "trasversale",
@@ -9452,6 +10092,14 @@
   },
   {
    "area": "trasversale",
+   "testata": "NPR World",
+   "titolo": "Moscow demands the release of a Russian TV journalist in ICE custody",
+   "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+   "data": "2026-12-04T16:21:45+00:00",
+   "estratto": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson."
+  },
+  {
+   "area": "trasversale",
    "testata": "France 24",
    "titolo": "Russia says hard to imagine negotiating with Europe as 'transcript' dispute escalates",
    "link": "https://www.france24.com/en/video/20261204-russia-says-hard-to-imagine-negotiating-with-europe-as-transcript-dispute-escalates",
@@ -9532,6 +10180,14 @@
   },
   {
    "area": "trasversale",
+   "testata": "NPR World",
+   "titolo": "Planes drop leaflets over Havana calling for free Cuban elections",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+   "data": "2026-12-04T17:45:22+00:00",
+   "estratto": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation."
+  },
+  {
+   "area": "trasversale",
    "testata": "France 24",
    "titolo": "France deports Swedish climate academic Andreas Malm over October 7 comments",
    "link": "https://www.france24.com/en/france/20261204-france-deports-swedish-climate-academic-andreas-malm-over-october-7-comments",
@@ -9580,6 +10236,14 @@
   },
   {
    "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements",
+   "link": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
+   "data": "2026-12-04T18:52:56+00:00",
+   "estratto": "The high court turned back for now an emergency appeal from the group We The Patriots, which represented the father of a middle-school student who asked for an exception to two required shots."
+  },
+  {
+   "area": "trasversale",
    "testata": "BBC World",
    "titolo": "She spent millions on her ex-husband and his family - then they brutally killed her",
    "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
@@ -9593,6 +10257,30 @@
    "link": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
    "data": "2026-12-04T19:14:04+00:00",
    "estratto": "Creative director uses distinctly Irish beetled linen and Donegal tweed at brand’s first ever show in Ireland On Duke Street in the heart of Dublin, a Dior billboard announcing the brand’s first ever fashion show in Ireland has become the hottest selfie-spot in town. As Trinity College’s Old Library was being transformed into a catwalk venue with seating for 200, the Pygmalion bar and restaurant a few streets away was preparing to host a watch party for the show, while outside the Shelbourne hotel a crowd had gathered hoping for a glimpse of the front-row guest Sabrina Carpenter. Continue read"
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Chinese neuroscience researcher at Princeton released from ICE detention",
+   "link": "https://www.pbs.org/newshour/nation/chinese-neuroscience-researcher-at-princeton-released-from-ice-detention",
+   "data": "2026-12-04T19:20:17+00:00",
+   "estratto": "U.S. District Judge Anthony Trenga on Thursday ordered Eva Yi Xie to be freed and barred immigration officials from taking her into custody again while her asylum case is pending. Xie was released around midnight that night."
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake",
+   "link": "https://www.pbs.org/newshour/world/russia-complains-to-uk-and-france-over-alleged-macron-burnham-transcript-branded-as-a-fake",
+   "data": "2026-12-04T19:41:36+00:00",
+   "estratto": "Russia formally complained Friday to Britain and France about what Moscow claimed was a transcript of a conversation between the two countries' leaders about prolonging the war in Ukraine. Western officials said the purported conversation never happened."
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Supreme Court won't halt firing squad execution of Fort Hood shooter Nidal Hasan",
+   "link": "https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter",
+   "data": "2026-12-04T19:57:56+00:00",
+   "estratto": "The court handed down the decision less than 24 hours before Hasan, who also wounded more than 30 people in an attack on fellow soldiers who were preparing to deploy, was set to die Saturday in the U.S. military's first execution since 1961."
   },
   {
    "area": "trasversale",
@@ -9628,6 +10316,14 @@
   },
   {
    "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "House GOP looks to extend stock trading restrictions to the president and Supreme Court",
+   "link": "https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court",
+   "data": "2026-12-04T21:11:49+00:00",
+   "estratto": "While they still have the majority, House Republicans are expected to take one final crack next week at passing a bill to curb stock trading by members of Congress and the Supreme Court, as well as the president and vice president."
+  },
+  {
+   "area": "trasversale",
    "testata": "France 24",
    "titolo": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
    "link": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
@@ -9636,11 +10332,27 @@
   },
   {
    "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Small plane drops leaflets over Havana calling for free elections in Cuba",
+   "link": "https://www.pbs.org/newshour/world/small-plane-drops-leaflets-over-havana-calling-for-free-elections-in-cuba",
+   "data": "2026-12-04T21:40:52+00:00",
+   "estratto": "A small plane dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation."
+  },
+  {
+   "area": "trasversale",
    "testata": "BBC World",
    "titolo": "Trump posthumously pardons jazz legend Billie Holiday",
    "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
    "data": "2026-12-04T21:55:57+00:00",
    "estratto": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics."
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Fact-checking Jensen Huang's Senate testimony against his past comments",
+   "link": "https://www.pbs.org/newshour/politics/fact-checking-jensen-huangs-senate-testimony-against-his-past-comments",
+   "data": "2026-12-04T22:01:41+00:00",
+   "estratto": "During the three-hour-plus hearing before the Senate Banking, Housing and Urban Affairs Committee on Dec. 3, Huang offered several answers that appeared to contradict what he had said previously."
   },
   {
    "area": "trasversale",
@@ -9676,6 +10388,94 @@
   },
   {
    "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "San Antonio police say a person shot by ICE officer is hospitalized in critical condition",
+   "link": "https://www.pbs.org/newshour/nation/san-antonio-police-say-a-person-shot-by-ice-officer-is-hospitalized-in-critical-condition",
+   "data": "2026-12-04T23:09:16+00:00",
+   "estratto": "A person was shot by an ICE officer and taken to a hospital, authorities said Friday after the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he returned to office."
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Hoon Lee and Amna Nawaz discuss representation in Hollywood on 'Settle In'",
+   "link": "https://www.pbs.org/newshour/show/hoon-lee-and-amna-nawaz-discuss-representation-in-hollywood-on-settle-in",
+   "data": "2026-12-04T23:25:33+00:00",
+   "estratto": "A veteran of Broadway and television, actor Hoon Lee is now starring in the Netflix adaptation of John Steinbeck's \"East of Eden.\" His performance has been praised by critics as the beating heart of the series. On \"Settle In,\" Amna Nawaz spoke with Lee about the reaction to the show, representation in Hollywood and his unexpected journey to acting."
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Ava DuVernay explores the history and meaning of the 14th Amendment in new film",
+   "link": "https://www.pbs.org/newshour/show/ava-duvernay-explores-the-history-and-meaning-of-the-14th-amendment-in-new-film",
+   "data": "2026-12-04T23:30:34+00:00",
+   "estratto": "A decade after her Oscar-nominated documentary \"13th\" explored slavery and mass incarceration, filmmaker Ava DuVernay has turned to another part of the Constitution. Her new film, \"14th,\" traces the history of the Fourteenth Amendment, which established birthright citizenship and guarantees equal protection and due process. Amna Nawaz spoke with DuVernay for our arts and culture series, CANVAS."
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Trump awards posthumous pardon to singer Billie Holiday for 1940s federal drug conviction",
+   "link": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction",
+   "data": "2026-12-04T23:31:15+00:00",
+   "estratto": "Holiday was one of 63 pardons and commutations that the White House said Trump signed Thursday. The Justice Department did not release a full list of those given clemency until Friday."
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Brooks and Capehart on the reaction to Huang's Capitol Hill testimony",
+   "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-the-reaction-to-huangs-capitol-hill-testimony",
+   "data": "2026-12-04T23:35:53+00:00",
+   "estratto": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW join Amna Nawaz to discuss the week in politics, including Jensen Huang's Capitol Hill testimony, Nvidia chips ending up in China, the Trump administration's intervention in Huang's reinstatement and Vice President Vance's pivot to affordability."
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Gaza's suffering deepens as heavy rains flood tent camps",
+   "link": "https://www.pbs.org/newshour/show/gazas-suffering-deepens-as-heavy-rains-flood-tent-camps",
+   "data": "2026-12-04T23:40:55+00:00",
+   "estratto": "Punishing rains are flooding Gaza as conditions in the destroyed strip remain atrocious. More than three years into the war, and one year after a U.S.-brokered ceasefire which Israel routinely violates, hundreds of thousands of Palestinians have been suffering in the waterlogged cold since the first storms of the season early last month. With News Hour producer Shams Odeh, Nick Schifrin reports."
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Why the U.S. wants to keep advanced AI chips out of China's hands",
+   "link": "https://www.pbs.org/newshour/show/why-the-u-s-wants-to-keep-advanced-ai-chips-out-of-chinas-hands",
+   "data": "2026-12-04T23:45:03+00:00",
+   "estratto": "President Trump traveled to Arizona to attend the groundbreaking of a computer chip manufacturing facility outside of Phoenix. The visit comes after a week of scrutiny of Nvidia CEO Jensen Huang, who admitted to an affair with a suspected Chinese spy and faced bipartisan criticism of the company's chip sales abroad. Liz Landers reports."
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Flu cases surge across the U.S., fueled by holiday gatherings and shopping",
+   "link": "https://www.pbs.org/newshour/health/flu-cases-surge-across-the-u-s-fueled-by-holiday-gatherings-and-shopping",
+   "data": "2026-12-04T23:45:17+00:00",
+   "estratto": "In its latest update Friday, the Centers for Disease Control and Prevention said 30 states reported high or very high levels of flu-like illness last week — nearly double the number from the week before."
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "News Wrap: John Bolton sentenced to 6 months for mishandling classified information",
+   "link": "https://www.pbs.org/newshour/show/news-wrap-john-bolton-sentenced-to-6-months-for-mishandling-classified-information",
+   "data": "2026-12-04T23:50:29+00:00",
+   "estratto": "In our news wrap Friday, former national security adviser John Bolton was sentenced to six months in federal prison for sending classified information to his relatives, the Supreme Court will not halt the firing squad execution of Fort Hood shooter Nidal Hasan and Russian authorities say a blast killed five people at its top nuclear weapons research facility."
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Nvidia misses SEC deadline for quarterly report as it investigates CEO Jensen Huang's affairs",
+   "link": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs",
+   "data": "2026-12-04T23:51:40+00:00",
+   "estratto": "Nvidia said Friday it missed a deadline for filing a quarterly report after identifying weaknesses in its internal controls over financial reporting."
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Economy 'closer to 1920s' than we should be comfortable with, economist warns",
+   "link": "https://www.pbs.org/newshour/show/economy-closer-to-1920s-than-we-should-be-comfortable-with-economist-warns",
+   "data": "2026-12-04T23:55:38+00:00",
+   "estratto": "The U.S. economy unexpectedly lost 6,000 jobs in November, falling well short of expectations. Economists had predicted a gain of 90,000 jobs. The unemployment rate did tick down to 4% due in part to more Americans dropping out of the labor force. William Brangham spoke with economist Kathryn Anne Edwards to break down what this means for workers trying to navigate the job market."
+  },
+  {
+   "area": "trasversale",
    "testata": "DW",
    "titolo": "Russia: What really happened at the nuclear research center blast?",
    "link": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
@@ -9684,11 +10484,27 @@
   },
   {
    "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
+   "link": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says",
+   "data": "2026-12-05T00:01:12+00:00",
+   "estratto": "President Donald Trump said Friday that an F-16 fighter jet crashed in the Middle East but the pilot is \"fine\" and in \"great shape.\" The president, however, said it's unclear exactly what happened to the plane."
+  },
+  {
+   "area": "trasversale",
    "testata": "BBC World",
    "titolo": "The air in our city is now so toxic, we limit our three-year-old's time outside",
    "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
    "data": "2026-12-05T00:11:33+00:00",
    "estratto": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life."
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "110 House members and 19 senators will not return to their seats in Congress next term",
+   "link": "https://www.pbs.org/newshour/politics/110-house-members-and-19-senators-will-not-return-to-their-seats-in-congress-next-term",
+   "data": "2026-12-05T00:19:56+00:00",
+   "estratto": "Nearly one in four members of Congress will not return to their current seats when the new Congress convenes in January."
   },
   {
    "area": "trasversale",
@@ -9817,14 +10633,6 @@
    "link": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
    "data": "2026-12-05T05:00:16+00:00",
    "estratto": "Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan political system. Then everything fell apart In January 2020, a ponytailed, leftwing former university lecturer with a nice line in rallying cries – “you don’t take heaven by consensus, you take it by force” – cemented his party’s extraordinary rise from protest camps to parliament by becoming one of Spain’s deputy prime ministers. Over the course of six short years, Pablo Iglesias and his anti-austerity Podemos party had succeeded in upending the country’s bipartisan political system and had even briefly threatened to over"
-  },
-  {
-   "area": "trasversale",
-   "testata": "BBC World",
-   "titolo": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-   "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-   "data": "2026-12-05T05:25:10+00:00",
-   "estratto": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat."
   },
   {
    "area": "trasversale",
@@ -9996,6 +10804,14 @@
   },
   {
    "area": "trasversale",
+   "testata": "BBC World",
+   "titolo": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+   "data": "2026-12-05T10:04:08+00:00",
+   "estratto": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+  },
+  {
+   "area": "trasversale",
    "testata": "France 24",
    "titolo": "At least 62 killed in riots over Papua independence movement in Indonesia",
    "link": "https://www.france24.com/en/at-least-62-killed-in-riots-over-papua-independence-movement-in-indonesia",
@@ -10033,6 +10849,14 @@
    "link": "https://www.rfi.fr/en/international/20261205-how-history-and-culture-still-bind-france-to-the-indian-city-of-pondicherry-sunayana-panda",
    "data": "2026-12-05T10:29:19+00:00",
    "estratto": "More than seven decades after French rule ended in Pondicherry, the southern Indian city bears the imprint of its colonial past, from its street names and architecture to its way of life. Indian novelist Sunayana Panda, who has lived there for 60 years, uses her writing to explore this complex relationship and the desire, nostalgia and broken dreams born of the meeting of French and Tamil cultures."
+  },
+  {
+   "area": "trasversale",
+   "testata": "NPR World",
+   "titolo": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+   "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+   "data": "2026-12-05T10:43:08+00:00",
+   "estratto": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage."
   },
   {
    "area": "trasversale",
@@ -10093,10 +10917,18 @@
   {
    "area": "trasversale",
    "testata": "The Guardian World",
-   "titolo": "Use of AI in warfare is bringing ‘frontline closer to home’, warns MI6 chief",
+   "titolo": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
    "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
    "data": "2026-12-05T11:28:06+00:00",
-   "estratto": "Blaise Metreweli says countries such as Russia are using cyber and cognitive warfare to divide and disrupt democracies The head of Britain’s MI6 intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us and disrupt our democracies.” Continue reading..."
+   "estratto": "Blaise Metreweli says se of AI in warfare is bringing ‘frontline closer to home’ The head of Britain’s MI6 intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us and disrupt our democracies.” Continue reading..."
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+   "link": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+   "data": "2026-12-05T11:39:34+00:00",
+   "estratto": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general said in Doha. It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, so long as the uranium is not enriched beyond 3.75% and is subject to UN inspection. Continue reading..."
   },
   {
    "area": "trasversale",

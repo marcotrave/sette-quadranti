@@ -97,6 +97,25 @@
  },
  {
   "data": "2026-12-05",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Ucraina, negoziato: riunione di coordinamento tra Stati Uniti, E5, UE, NATO e Kyiv; gli europei chiedono colloqui multilaterali «il prima possibile», nessuna data con Mosca",
+    "sintesi": "Fonte unica: Kyiv Independent, che riprende anche AFP. Il 4 dicembre gli inviati statunitensi Jared Kushner e Steve Witkoff, il comandante dell'EUCOM Alexus Grynkewich, i consiglieri per la sicurezza nazionale di Francia, Germania, Italia, Polonia e Regno Unito, i rappresentanti di UE e NATO e la squadra negoziale ucraina hanno tenuto una riunione virtuale sulle garanzie di sicurezza del dopoguerra, mentre a Washington i consiglieri di Parigi, Londra e Berlino incontravano di persona Witkoff e Kushner prima di vedere Rubio. Gli europei chiedono di arrivare presto a colloqui multilaterali a livello di inviati, ma dopo il round di Abu Dhabi dell'11 novembre non c'è una data con la Russia; lo stesso giorno Francia e Regno Unito, in una dichiarazione congiunta, hanno chiesto a Mosca di smettere di temporeggiare.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Officials from Europe, Ukraine, US meet to align positions ahead of peace talks with Russia",
+      "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-05_europa"
+ },
+ {
+  "data": "2026-12-05",
   "area": "africa",
   "voci": [
    {

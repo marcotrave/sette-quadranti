@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-05",
+  "area": "nordamerica",
+  "titolo": "Poteri di guerra: il Congresso agisce per il primato, non per principio",
+  "fonte": {
+   "nome": "War on the Rocks – Commentary",
+   "prospettiva": "Washington, rivista online dell'ambiente della sicurezza nazionale statunitense",
+   "lingua": "inglese",
+   "autore": "Elizabeth Beavers",
+   "qualifica": "docente di diritto alla Widener University Delaware Law School",
+   "data": "2026-11-25",
+   "url": "https://warontherocks.com/does-congress-really-want-its-war-powers-back/"
+  },
+  "testo": "La guerra all'Iran, non autorizzata, ha prodotto 39 risoluzioni sui poteri di guerra e 15 votazioni, ma una sola misura approvata da entrambe le Camere; dopo la sentenza Chadha del 1983 ogni risoluzione vincolante si scontra con il veto presidenziale. Beavers sostiene che partigianeria e paura di assumersi responsabilità non bastino a spiegare l'inerzia: il Congresso agisce in modo bipartisan quando un presidente sembra intaccare il primato globale degli Stati Uniti, come nei vincoli al ritiro dalla NATO o alle sanzioni contro la Russia. Anche i leader democratici trattano l'Iran come avversario da contrastare, segno che l'opposizione riguarda questa guerra, non l'espansione del potere esecutivo. Segnali: vincoli di spesa nella legge di finanziamento in scadenza l'11 dicembre, l'azione legale proposta da Meeks e Larson, una scadenza per l'autorizzazione del 2001.",
+  "id": "2026-12-05_nordamerica"
+ },
+ {
+  "data": "2026-12-05",
   "area": "mena",
   "titolo": "Libano: Hezbollah sfida il governo ai punti, evitando lo scontro frontale",
   "fonte": {

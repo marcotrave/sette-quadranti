@@ -1,5 +1,58 @@
 [
  {
+  "data": "2026-12-05",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "RD Congo: Tshisekedi rimaneggia il comando militare e crea tre vice capi di stato maggiore per le grandi zone operative, con il Kivu affidato a Kitongi",
+    "sintesi": "Fonte unica: Actualite.cd, sulla base di ordinanze presidenziali del 1° dicembre rese note il 4. Il tenente generale Johnny Luboya Nkashama assume la Casa militare del capo dello Stato, Martin Malou Bouni diventa segretario generale alla Difesa e, «a titolo eccezionale e temporaneo», tre vice capi di stato maggiore per operazioni e intelligence guidano la Grande Orientale (Constant Ndima), il Grande Katanga (Jacques Ychaligonza) e il Grande Kivu (Jérôme Kitongi), sotto l'autorità diretta del capo di stato maggiore generale. Le nomine arrivano mentre Kinshasa denuncia una nuova offensiva nel Sud Kivu, dove il FRN di Joseph Kabila preme verso Uvira, a un anno dalla firma degli accordi di Washington con il Ruanda.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Actualite.cd (Kinshasa)",
+      "titolo": "RDC : Félix Tshisekedi remanie le commandement militaire, Johnny Luboya Nkashama à la tête de sa maison militaire",
+      "url": "https://actualite.cd/2026/12/04/rdc-felix-tshisekedi-remanie-le-commandement-militaire-johnny-luboya-nkashama-la-tete-de"
+     },
+     {
+      "nome": "Actualite.cd (Kinshasa)",
+      "titolo": "RDC : Félix Tshisekedi crée trois commandements adjoints par grande zone opérationnelle au sein des FARDC",
+      "url": "https://actualite.cd/2026/12/04/rdc-felix-tshisekedi-cree-trois-commandements-adjoints-par-grande-zone-operationnelle-au"
+     }
+    ]
+   },
+   {
+    "titolo": "Burkina Faso: la giunta annuncia l'uscita dall'Iniziativa per la trasparenza nelle industrie estrattive (ITIE) e la sostituisce con un segretariato nazionale",
+    "sintesi": "Fonte unica: AFP ripresa da Africa Radio; nessuna testata burkinabè o fonte primaria trovata dalla ricerca. Al termine del consiglio dei ministri del 3 dicembre il ministro dell'Economia Aboubakar Nacanabo ha annunciato il ritiro dall'ITIE, a cui il Paese aderiva dal 2009, accusandola di «accuse infondate» per le sue prese di posizione sulle restrizioni alla società civile e ai media; al suo posto nascerà un Segretariato permanente per la trasparenza nel settore estrattivo, presentato come scelta di sovranità. L'oro, oltre 94 tonnellate estratte nel 2025, vale circa il 15% delle entrate dello Stato.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Africa Radio (con AFP)",
+      "titolo": "Burkina Faso : le gouvernement annonce son retrait de l'ITIE",
+      "url": "https://www.africaradio.com/actualite-117715-burkina-faso-le-gouvernement-annonce-son-retrait-de-l-itie"
+     }
+    ]
+   },
+   {
+    "titolo": "Sahel: nove Stati UE, tra cui Italia e Germania, chiedono alla Commissione di riprendere la cooperazione con i Paesi dell'AES; Parigi non firma",
+    "sintesi": "Con una lettera presentata al Consiglio Sviluppo dell'UE del 1° dicembre, Germania, Austria, Belgio, Spagna, Italia, Irlanda, Malta, Portogallo e Slovenia chiedono alla commissaria ai Partenariati internazionali di rilanciare con Mali, Burkina Faso e Niger programmi finanziati dall'UE, a partire da quelli per la società civile, sbloccando 195 milioni di euro destinati alla regione e non spesi; la nomina a settembre della rappresentante speciale Birgitte Markussen è indicata come occasione per riaprire il dialogo. Secondo Burkina24, che riprende anche la DW, la Francia invita alla prudenza e non aderisce.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Burkina24 (Ouagadougou)",
+      "titolo": "Neuf membres de l'UE demandent à la Commission européenne de renouer avec les pays de l'AES",
+      "url": "https://burkina24.com/?p=463342"
+     },
+     {
+      "nome": "Koaci (Abidjan)",
+      "titolo": "Sahel : l'Allemagne, l'Italie et l'Espagne poussent l'UE à reprendre la coopération avec l'AES",
+      "url": "https://www.koaci.com/article/2026/12/01/mali/politique/sahel-lallemagne-litalie-et-lespagne-poussent-lue-a-reprendre-la-cooperation-avec-laes_203236.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-05_africa"
+ },
+ {
   "data": "2026-12-04",
   "area": "nordamerica",
   "voci": [

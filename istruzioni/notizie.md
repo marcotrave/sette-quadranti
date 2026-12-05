@@ -18,6 +18,18 @@ NON aprire con WebFetch i link della raccolta: il 3/12 sono stati rifiutati 3 vo
 circa 5 minuti. Per leggere un articolo della raccolta cercane il titolo (o testata + parole chiave) con WebSearch e apri
 il link dei risultati. Se la raccolta non arriva, annotalo e procedi con la sola ricerca.
 
+## Citare dalla raccolta (decisione di Marco, 5/12)
+Quando un articolo della raccolta non compare nei risultati di ricerca (o non si apre al secondo tentativo), il suo link
+si può citare SENZA aprirlo, a queste condizioni:
+- leggi il sommario pubblicato dal feed con   python3 tools/raccolta.py --sommari <area>;
+- il fatto che riporti deve stare nel titolo o nel sommario: la sintesi non aggiunge nulla che non vi sia scritto
+  (niente dettagli, cifre o citazioni dedotti o ricordati), e la data è quella del feed;
+- nella fonte scrivi "Testata (dal feed)", per esempio "Radio Okapi (dal feed)", con il link esatto della raccolta;
+- vale come fonte della testata (anche regionale), ma cerca comunque una seconda fonte; se resta l'unica, la sintesi
+  comincia con "Fonte unica (dal feed): …";
+- resta vietato aprire i link della raccolta con WebFetch. Le citazioni "dal feed" vanno contate nella nota di stato.
+Non vale per le voci senza data né per i sommari vuoti o che ripetono solo il titolo senza il fatto.
+
 ## Quantità (decisione di Marco)
 Per ogni area 2-3 voci; al massimo 4 solo nei giorni davvero movimentati (lo script rifiuta la quinta). Se nulla soddisfa
 i criteri, una sola voce o nessuna (in quel caso non salvare il documento e annotalo nella nota): non riempire mai.
@@ -80,7 +92,7 @@ chiave, fino a 6 fonti), poi cancella quei documenti con --cancella. Editoriali,
    passa alla successiva solo dopo PUBBLICATO.
 3. Crisi in evidenza, poi conservazione; pubblica dopo ciascuna.
 4. Nota di stato (SEMPRE): notaNotizie = "GG/MM: …" con notizie per area (e aree vuote), ricerche fatte per area,
-   fonti regionali e lingue usate, analisi regionali trovate (o perché mancano), fonti nuove fuori elenco, citazioni
+   fonti regionali e lingue usate, analisi regionali trovate (o perché mancano), fonti nuove fuori elenco, citazioni "dal feed", citazioni
    "via AllAfrica", fonti "non raggiungibili" e "non trovate dalla ricerca" (distinte), stato della raccolta (arrivata
    o no, quante voci), crisi aggiornate, aperte o chiuse, ciò che hai saltato. Aggiorna ultimoAggiornamento. Pubblica.
 5. Verifica: python3 tools/salva.py --controlla (gli AVVISI sui documenti vecchi non bloccano; gli ERRORI sì);

@@ -6,7 +6,8 @@ Legge tools/feed.json, scarica i feed, tiene le voci delle ultime 36 ore e scriv
   raccolta/ultime36h.json   voci {area, testata, titolo, link, data, estratto}
   raccolta/rapporto.md      stato di ogni feed (quante voci, errori, feed scoperto in automatico)
 Se un feed indicato non risponde o è vuoto, prova a scoprirlo dalla homepage (<link rel="alternate">).
-Solo libreria standard. Gli estratti sono troncati a 200 caratteri: servono a scegliere, non a sostituire la lettura.
+Solo libreria standard. Gli estratti (il sommario che il feed stesso pubblica) sono troncati a 600 caratteri:
+servono a scegliere e, secondo le regole di istruzioni/notizie.md, a citare un fatto che il sommario contiene.
 """
 import json, os, re, sys, html
 import urllib.request, urllib.error
@@ -18,6 +19,7 @@ from urllib.parse import urljoin
 
 RADICE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 ORE = 36
+ESTRATTO = 600  # caratteri del sommario del feed: bastano a confermare un fatto, non sostituiscono l'articolo
 UA = 'Mozilla/5.0 (compatible; SetteQuadranti-raccolta/1.0; +https://marcotrave.github.io/sette-quadranti/)'
 
 
@@ -82,7 +84,7 @@ def analizza_grezzo(xml):
         d = data_di(campo('pubDate', 'published', 'updated', 'dc:date'))
         if titolo and link:
             voci.append({'titolo': re.sub(r'\s+', ' ', titolo), 'link': link.strip(), 'data': d,
-                         'estratto': re.sub(r'\s+', ' ', campo('description', 'summary'))[:200]})
+                         'estratto': re.sub(r'\s+', ' ', campo('description', 'summary'))[:ESTRATTO]})
     return voci
 
 
@@ -111,7 +113,7 @@ def analizza(xml):
         estratto = testo(figlio(el, 'description', 'summary'))
         if titolo and link:
             voci.append({'titolo': re.sub(r'\s+', ' ', titolo), 'link': link.strip(), 'data': d,
-                         'estratto': re.sub(r'\s+', ' ', estratto)[:200]})
+                         'estratto': re.sub(r'\s+', ' ', estratto)[:ESTRATTO]})
     return voci
 
 

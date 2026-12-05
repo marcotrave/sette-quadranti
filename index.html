@@ -207,14 +207,17 @@ let db=null,dl=null;
 // All'apertura si caricano gli ultimi due mesi; il resto quando serve (archivio, ricerca, esportazione).
 const CO={ed:'editoriali',nw:'notizie',le:'letture'},VERS=Date.now();
 const byData=(x,y)=>x.data<y.data?1:x.data>y.data?-1:0;
-const getJ=async f=>{const r=await fetch('dati/'+f+'.json?v='+VERS,{cache:'no-store'});if(!r.ok)throw new Error(f);return r.json()};
-S.mesi={ed:new Set(),nw:new Set(),le:new Set()};S.ind=null;S.inCorso={};
+// I file che cambiano ogni giorno (indice, stato, evidenza, ultimi due mesi) si scaricano sempre freschi;
+// i mesi più vecchi hanno un indirizzo stabile e il browser li riconvalida (risposta 304 se non sono cambiati).
+const getJ=async(f,stabile)=>{const r=await fetch('dati/'+f+'.json'+(stabile?'':'?v='+VERS),{cache:stabile?'no-cache':'no-store'});if(!r.ok)throw new Error(f);return r.json()};
+const mesiRecenti=()=>{const t=new Date(),m=x=>x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0');return [m(t),m(new Date(t.getFullYear(),t.getMonth()-1,1))]};
+S.mesi={ed:new Set(),nw:new Set(),le:new Set()};S.ind=null;S.inCorso={};S.persi=new Set();
 const mesiDi=k=>S.ind?Object.keys(S.ind[CO[k]]||{}).sort().reverse():[];
-async function caricaMesi(k,mesi){const nuovi=(mesi||[]).filter(m=>!S.mesi[k].has(m)&&mesiDi(k).includes(m));if(!nuovi.length)return false;
- const parti=await Promise.all(nuovi.map(m=>getJ(CO[k]+'/'+m).catch(()=>{S.lost=true;return[]})));
- nuovi.forEach(m=>S.mesi[k].add(m));const ids=new Set(S[k].map(d=>d.id));
+async function caricaMesi(k,mesi){const nuovi=(mesi||[]).filter(m=>!S.mesi[k].has(m)&&!S.persi.has(CO[k]+' '+m)&&mesiDi(k).includes(m));if(!nuovi.length)return false;
+ const rec=mesiRecenti(),parti=await Promise.all(nuovi.map(m=>getJ(CO[k]+'/'+m,!rec.includes(m)).catch(()=>{S.lost=true;S.persi.add(CO[k]+' '+m);return[]})));
+ nuovi.forEach(m=>{if(!S.persi.has(CO[k]+' '+m))S.mesi[k].add(m)});const ids=new Set(S[k].map(d=>d.id));
  S[k]=S[k].concat(parti.flat().filter(d=>d&&!ids.has(d.id))).sort(byData);return true}
-const completo=k=>!S.ind||mesiDi(k).every(m=>S.mesi[k].has(m));
+const completo=k=>!S.ind||mesiDi(k).every(m=>S.mesi[k].has(m)||S.persi.has(CO[k]+' '+m));
 const tutto=k=>completo(k)?Promise.resolve(false):(S.inCorso[k]||(S.inCorso[k]=caricaMesi(k,mesiDi(k)).finally(()=>{S.inCorso[k]=null})));
 const totale=k=>S.ind?Object.values(S.ind[CO[k]]||{}).reduce((a,b)=>a+b,0):S[k].length;
 
@@ -296,7 +299,8 @@ function archivioRes(r){if(r.loading)return '<p class="note">Caricamento…</p>'
 
 function render(){const h=(location.hash||'#oggi').slice(1);const v=/^(oggi|editoriali|letture|evidenza|archivio|area-[a-z]+)$/.test(h)?h:'oggi';
  menu(v);striscia();
- $('#view').innerHTML=v==='oggi'?vOggi():v==='editoriali'?vEditoriali():v==='letture'?vLetture():v==='evidenza'?vEvidenza():v==='archivio'?vArchivio():vArea(v.slice(5));disegnaCarte();
+ $('#view').innerHTML=v==='oggi'?vOggi():v==='editoriali'?vEditoriali():v==='letture'?vLetture():v==='evidenza'?vEvidenza():v==='archivio'?vArchivio():vArea(v.slice(5));
+ if(S.persi.size)$('#view').insertAdjacentHTML('afterbegin',`<div class="wrap"><p class="note" role="status">Alcuni mesi non si sono caricati (${[...S.persi].sort().map(esc).join(', ')}): l'elenco qui sotto può essere incompleto. Ricarica la pagina per riprovare.</p></div>`);disegnaCarte();
  // l'archivio completo degli editoriali serve alla lista, alla ricerca e alle pagine d'area: si carica solo lì
  if(db&&(v==='editoriali'||v.startsWith('area-'))&&!completo('ed'))tutto('ed').then(c=>{if(c)render()})}
 

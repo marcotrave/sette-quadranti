@@ -72,7 +72,8 @@ annotandolo nella nota.
    Economist, Foreign Affairs, Foreign Policy…) né articoli riservati agli iscritti; se la notizia viene da lì, cita una
    fonte aperta che la riprende dichiarandone l'origine.
 6. Copyright: niente citazioni oltre 15 parole, una sola per fonte, il resto parafrasato con parole tue.
-   Mai inventare URL: solo link presi dai risultati di ricerca o dalle pagine lette. Il sito è pubblico.
+   Mai inventare URL: solo link presi dai risultati di ricerca, dalle pagine lette o, nella sessione delle notizie,
+   dalla raccolta dei feed alle condizioni di istruzioni/notizie.md ("Citare dalla raccolta"). Il sito è pubblico.
 7. Fonti esterne all'elenco (decisione di Marco): ammesse solo se identificabili (testata, istituzione o autore con nome),
    con orientamento dichiarato quando ne hanno uno e fuori dalle categorie vietate; vanno segnalate nella nota come
    "fonti nuove", così Marco decide se aggiungerle all'elenco.

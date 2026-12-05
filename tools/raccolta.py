@@ -2,13 +2,14 @@
 """Mostra la raccolta notturna dei feed (raccolta/ultime36h.json) per le aree richieste.
 
 Uso:
-  python3 tools/raccolta.py africa latam      # voci delle ultime 36 ore per area, più recenti prima
-  python3 tools/raccolta.py --trasversali     # agenzie e testate internazionali (BBC, DW, France 24, ...)
-  python3 tools/raccolta.py --stato           # quando è stata generata e quali feed non funzionano
-I link della raccolta sono indirizzi scritti nel repository: aprili con WebFetch come punto di partenza.
-Se un'apertura viene rifiutata, cerca il titolo con WebSearch e apri il link dei risultati.
-Le voci senza data vanno verificate: controlla la data nella pagina dell'articolo.
-"""
+  python3 tools/raccolta.py africa latam            # voci delle ultime 36 ore per area, più recenti prima
+  python3 tools/raccolta.py --sommari africa        # come sopra, con il sommario pubblicato dal feed
+  python3 tools/raccolta.py --trasversali           # agenzie e testate internazionali (BBC, DW, France 24, ...)
+  python3 tools/raccolta.py --stato                 # quando è stata generata e quali feed non funzionano
+NON aprire i link della raccolta con WebFetch: nelle sessioni senza nessuno presente vengono rifiutati.
+Per leggere l'articolo cercane il titolo con WebSearch e apri il link dei risultati. Un link della raccolta si può
+citare senza aprirlo solo alle condizioni di istruzioni/notizie.md ("Citare dalla raccolta").
+Le voci senza data vanno verificate."""
 import json, os, sys
 from datetime import datetime, timezone
 
@@ -32,6 +33,8 @@ def main(a):
         for v in voci:
             d = (v['data'] or 'senza data')[:16].replace('T', ' ')
             print(f"- [{d}] {v['testata']}: {v['titolo']}\n    {v['link']}")
+            if '--sommari' in a and v.get('estratto'):
+                print(f"    > {v['estratto']}")
 
 
 if __name__ == '__main__':

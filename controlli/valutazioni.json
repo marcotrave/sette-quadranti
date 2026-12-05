@@ -22,5 +22,26 @@
    "253 seggi su 285 confermati da La Patilla 24/11, non dal testo [7]"
   ],
   "note": "Verificati: Rubio a Parigi il 9/11 (sequenza TSJ-CNE-vacanza-sei mesi, «Nadie ha sido arrestado» riferito a Machado) [5]; Acceso a la Justicia via Finanzas Digital su 15/12 e 5/1 [14]; Chatham House 11/8 [12]; Acceso a la Justicia su ausencia forzosa e 90+90 giorni [10]. 12 ricerche web."
+ },
+ {
+  "data": "2026-12-05",
+  "voti": {
+   "fonti": 5,
+   "completezza": 4,
+   "prospettiva": 5,
+   "struttura": 4,
+   "regole": 4
+  },
+  "media": 4.4,
+  "giri": 2,
+  "correzioni": [
+   "§6: aggiunti la ripresa federale di Mekelle a inizio ottobre (Al Jazeera 5/10, nuova fonte [9]) e l'amministrazione provvisoria federale di sei mesi annunciata il 16/10 (Al Jazeera 16/10, nuova fonte [10]): il testo descriveva il conflitto fermo ad Alamata e Korem (completezza 3 al primo giro)",
+   "§6 e sommario: «a Mekelle»/«senza Mekelle» → «al TPLF, ormai fuori dal capoluogo»/«senza il Tigray» (Mekelle è sotto controllo federale)",
+   "§7: segnale «combattimenti nel Raya, intorno ad Alamata e Korem» sostituito con la scadenza dell'amministrazione provvisoria (metà aprile 2027); consiglio di Debretsion «che opera fuori da Mekelle»",
+   "Struttura: tolte le frasi d'apertura che annunciavano il contenuto in §4 («Le voci etiopiche raccolte nell'ultimo anno…») e §6 («Un precedente regionale aiuta a misurare il rischio»); §3 riformulata («ne aggrava il peso», antecedente vago)",
+   "Lessico: §5 «La presidenza … ne azzera il calendario» (astratto che agisce) → «il conteggio dei suoi mandati riparte da zero»"
+  ],
+  "non_verificabili": [],
+  "note": "Primo giro: fonti 5, completezza 3, prospettiva 5, struttura 3, regole 3. Verificati: 3News [2] (11 consigli, Tigray senza consiglio funzionante e sei anni senza rappresentanti secondo Addis Standard, sei anni rinnovabili fino al 2039 e giuramento 9/4/2027 secondo Reuters, secessione BBC, lingue e terra AP, Negarit Gazeta, offensiva di settembre); Africanews [5] (438 su 486, Tigray non ha votato, 1/6); Al Jazeera [3] (Getachew Reda) e [4] (Debretsion eletto a maggio, Alamata e Korem, Tsimdo). Il totale di dodici consigli non è nella fonte ma corrisponde agli Stati regionali attuali. Testo salito a circa 1020 parole. 9 ricerche web."
  }
 ]

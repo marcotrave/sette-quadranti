@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-05",
+  "area": "mena",
+  "titolo": "Libano: Hezbollah sfida il governo ai punti, evitando lo scontro frontale",
+  "fonte": {
+   "nome": "Al Jazeera Centre for Studies (مركز الجزيرة للدراسات)",
+   "prospettiva": "Doha, centro studi della rete Al Jazeera, finanziata dallo Stato del Qatar",
+   "lingua": "arabo",
+   "autore": "Shafiq Shuqair (شفيق شقير)",
+   "qualifica": "ricercatore senior, responsabile degli studi sul Levante arabo e sui movimenti islamici",
+   "data": "2026-12-03",
+   "url": "https://studies.aljazeera.net/ar/article/6762"
+  },
+  "testo": "Deferendo al Consiglio di giustizia, tribunale eccezionale per i reati contro lo Stato, il caso dei circa 780 chili di esplosivi sequestrati a Dahr al-Baidar e rivendicati da Hezbollah, il governo libanese sposta la questione delle armi dal terreno politico a quello giudiziario. Secondo Shuqair il partito risponde con una sfida calcolata, condotta «ai punti»: mobilita la base per alzare il costo politico delle decisioni ma evita lo scontro, perché è indebolito militarmente, ha perso i rifornimenti via Siria e subisce una guerra israeliana a bassa intensità. L'autore ridimensiona le letture drastiche: la piazza è meno accesa dei dirigenti, Amal resta prudente e cresce una maggioranza sciita silenziosa critica verso il partito. Segnali: azioni giudiziarie contro dirigenti, raid israeliani oltre le aree attuali, scelte di Amal, un'intesa Iran-Stati Uniti.",
+  "id": "2026-12-05_mena"
+ },
+ {
+  "data": "2026-12-05",
   "area": "africa",
   "titolo": "Nigeria 2027: la credibilità del voto si gioca sull'opacità dell'INEC",
   "fonte": {

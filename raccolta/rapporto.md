@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-05 11:52 UTC
+# Raccolta feed — 2026-12-05 11:55 UTC
 
-Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1367.
+Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1378.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -27,7 +27,7 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1367.
 | europa | Carnegie Politika | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | europa | ECFR | OK | 1 | 25 |  |
 | europa | Euractiv | OK | 35 | 100 |  |
-| europa | Eurasianet | OK | 0 | 10 | (feed alternativo: https://eurasianet.org/rss) |
+| europa | Eurasianet | OK | 0 | 10 |  |
 | europa | JAMnews | OK | 6 | 10 |  |
 | europa | Kyiv Independent | OK | 14 | 15 | (feed scoperto: https://kyivindependent.com/news-archive/rss/) |
 | europa | Le Grand Continent | OK | 4 | 10 |  |
@@ -55,7 +55,7 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1367.
 | indopacifico | CNA Singapore | OK | 20 | 20 |  |
 | indopacifico | Dawn | OK | 26 | 26 |  |
 | indopacifico | East Asia Forum | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
-| indopacifico | Focus Taiwan (agenzia statale) | OK | 35 | 58 | (feed alternativo: https://feeds.feedburner.com/rsscna/engnews) |
+| indopacifico | Focus Taiwan (agenzia statale) | OK | 35 | 58 |  |
 | indopacifico | ISEAS Fulcrum | OK | 1 | 10 |  |
 | indopacifico | Islands Business | OK | 12 | 12 |  |
 | indopacifico | Kyodo | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
@@ -75,7 +75,7 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1367.
 | latam | Animal Político | ERRORE | 0 | 0 | HTTPError: HTTP Error 504: Gateway Timeout |
 | latam | CIPER | OK | 5 | 16 |  |
 | latam | Confidencial | OK | 11 | 60 |  |
-| latam | Efecto Cocuyo | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
+| latam | Efecto Cocuyo | OK | 10 | 10 |  |
 | latam | El Faro | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | latam | El País América | OK | 88 | 112 |  |
 | latam | InSight Crime | OK | 0 | 11 |  |
@@ -91,14 +91,14 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1367.
 | mena | Al-Monitor | OK | 20 | 20 |  |
 | mena | Amwaj.media | OK | 5 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 68 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 69 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | Enab Baladi | OK | 1 | 20 |  |
 | mena | Mada Masr | OK | 1 | 10 |  |
 | mena | Middle East Eye | OK | 20 | 20 |  |
 | mena | Nawaat | OK | 2 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
-| mena | The National (Abu Dhabi, filogovernativo) | OK | 72 | 100 |  |
+| mena | The National (Abu Dhabi, filogovernativo) | OK | 73 | 100 |  |
 | mena | The New Arab | OK | 33 | 104 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
@@ -111,7 +111,7 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1367.
 | nordamerica | PBS NewsHour Politics | OK | 16 | 20 |  |
 | nordamerica | Politico | OK | 6 | 30 |  |
 | nordamerica | Responsible Statecraft (Quincy) | OK | 5 | 30 |  |
-| nordamerica | The Hill | OK | 83 | 100 |  |
+| nordamerica | The Hill | OK | 82 | 100 |  |
 | nordamerica | War on the Rocks | OK | 2 | 100 |  |
 | trasversale | BBC World | OK | 27 | 28 |  |
 | trasversale | DW | OK | 13 | 13 |  |

@@ -66,6 +66,37 @@
  },
  {
   "data": "2026-12-05",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Pakistan: miliziani assaltano il campo del progetto minerario Reko Diq di Barrick in Balochistan e prendono ostaggi, tra cui stranieri",
+    "sintesi": "Fonte unica: Arab News Pakistan, con dati Reuters. Nella notte tra il 4 e il 5 dicembre un gruppo armato ha attaccato il campo del progetto di rame e oro di Reko Diq, nel distretto di Chagai, sequestrando ostaggi (tre o quattro secondo un funzionario militare citato da Reuters), tra cui cittadini stranieri di nazionalità non resa nota; il capo del governo provinciale Sarfraz Bugti attribuisce l'attacco al Baloch Liberation Army, che Islamabad definisce strumento dell'India, e le forze di sicurezza conducono un'operazione per liberarli. Barrick ha confermato l'attacco. Reko Diq, partecipato dallo Stato pakistano e da capitale saudita, è il maggiore investimento minerario estero del Paese e il bersaglio più esposto della campagna separatista contro i progetti estrattivi.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Arab News Pakistan (gruppo saudita SRMG, allineato a Riad)",
+      "titolo": "Militants attack Barick gold mine in southwest Pakistan, take foreign hostages",
+      "url": "https://www.arabnews.pk/pakistan/militants-attack-barick-gold-mine-in-southwest-pakistan-take-foreign-hostages-3009054"
+     }
+    ]
+   },
+   {
+    "titolo": "Singapore e Malaysia firmano a Ipoh l'accordo supplementare che aggiorna le coordinate del confine marittimo nello Stretto di Johor",
+    "sintesi": "Fonte unica: AsiaOne. Al Leaders' Retreat del 5 dicembre a Ipoh, Lawrence Wong e Anwar Ibrahim hanno assistito allo scambio di un accordo supplementare a quello del 1995 sulle acque territoriali nello Stretto di Johor, che riporta 72 coordinate dal vecchio datum geodetico al sistema WGS84 senza spostare il confine, dopo cinque anni di lavoro tecnico, e di un memorandum sulla sicurezza nucleare e radiologica. Restano aperte in negoziato le acque intorno a Pedra Branca e al largo di Tuas.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "AsiaOne (Singapore)",
+      "titolo": "Singapore, Malaysia to strengthen cross-border connectivity, energy co-operation at Leaders' Retreat",
+      "url": "https://www.asiaone.com/singapore/singapore-malaysia-leaders-retreat-ipoh-energy-cooperation-connectivity-energy"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-05_indopacifico"
+ },
+ {
+  "data": "2026-12-05",
   "area": "africa",
   "voci": [
    {

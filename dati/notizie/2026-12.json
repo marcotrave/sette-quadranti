@@ -1,6 +1,47 @@
 [
  {
   "data": "2026-12-05",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Hormuz: un F-16 dell'aeronautica USA cade vicino allo Stretto, il pilota recuperato da un drone navale; Washington indaga su un abbattimento iraniano",
+    "sintesi": "Il 4 dicembre un F-16 statunitense con un solo pilota a bordo è precipitato nei pressi dello Stretto di Hormuz; il pilota è stato recuperato da un drone navale americano, il secondo salvataggio di questo tipo nella guerra con l'Iran dopo quello dell'equipaggio di un Apache a giugno. La causa non è confermata: secondo i media statunitensi le forze armate verificano se l'aereo sia stato colpito dal fuoco iraniano, in un mese in cui il CENTCOM ha già distrutto due droni navali dei Pasdaran che tentavano di posare mine e la tregua parziale in vigore da aprile non regge più sul mare.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Air & Space Forces Magazine (rivista dell'Air & Space Forces Association, associazione dell'aeronautica USA)",
+      "titolo": "US Air Force F-16 Downed Near Iran, Pilot Rescued by Drone Boat",
+      "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
+     },
+     {
+      "nome": "Iran International (opposizione iraniana, finanziamenti contestati)",
+      "titolo": "US F-16 crashes near Strait of Hormuz, pilot rescued",
+      "url": "https://www.iranintl.com/en/202612056578"
+     }
+    ]
+   },
+   {
+    "titolo": "Libano: quarto giorno di proteste di Hezbollah contro il rinvio del caso esplosivi al Consiglio giudiziario, cinque militari feriti da una granata; il comandante Haykal incontra il deputato Fadlallah",
+    "sintesi": "Fonte unica per i fatti del 4 dicembre: Sky News Arabia, su comunicato dell'esercito. I sostenitori di Hezbollah, in piazza da quando il governo ha deferito il 1° dicembre al Consiglio giudiziario il caso degli esplosivi di Dahr al-Baydar (nella prima giornata era morto un soldato), hanno bloccato con camion le strade per l'aeroporto Rafic Hariri e si sono scontrati con le forze di sicurezza vicino al Serraglio; una granata lanciata contro una pattuglia ha ferito cinque militari e l'esercito ha arrestato diversi partecipanti. In serata il comandante dell'esercito Rodolphe Haykal ha incontrato il deputato di Hezbollah Hassan Fadlallah: le due parti hanno ribadito che le mobilitazioni devono restare pacifiche e non colpire le forze di sicurezza.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Sky News Arabia (Abu Dhabi, proprietà emiratina)",
+      "titolo": "اجتماع بين الجيش اللبناني وحزب الله على خلفية أحداث بيروت",
+      "url": "https://www.skynewsarabia.com/middle-east/1909118-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%88%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AE%D9%84%D9%81%D9%8A%D8%A9-%D8%A3%D8%AD%D8%AF%D8%A7%D8%AB-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Lebanese soldier killed during pro-Hezbollah rally in Beirut",
+      "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-05_mena"
+ },
+ {
+  "data": "2026-12-05",
   "area": "latam",
   "voci": [
    {

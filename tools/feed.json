@@ -84,12 +84,8 @@
  {
   "area": "europa",
   "testata": "Eurasianet",
-  "feed": "https://eurasianet.org/feed",
-  "home": "https://eurasianet.org/",
-  "alternativi": [
-   "https://eurasianet.org/rss",
-   "https://eurasianet.org/feed/"
-  ]
+  "feed": "https://eurasianet.org/rss",
+  "home": "https://eurasianet.org/"
  },
  {
   "area": "europa",
@@ -301,11 +297,8 @@
  {
   "area": "indopacifico",
   "testata": "Focus Taiwan (agenzia statale)",
-  "feed": "https://focustaiwan.tw/rss/aall.xml",
-  "home": "https://focustaiwan.tw/",
-  "alternativi": [
-   "https://feeds.feedburner.com/rsscna/engnews"
-  ]
+  "feed": "https://feeds.feedburner.com/rsscna/engnews",
+  "home": "https://focustaiwan.tw/"
  },
  {
   "area": "indopacifico",

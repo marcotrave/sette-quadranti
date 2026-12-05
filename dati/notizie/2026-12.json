@@ -1,6 +1,30 @@
 [
  {
   "data": "2026-12-05",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Mercosur, vertice di Montevideo: Milei prende la presidenza di turno rivendicando accordi separati, Lula avverte che il Brasile negozierà da solo con Paesi terzi",
+    "sintesi": "Al 69° vertice del 4 dicembre l'uruguaiano Orsi ha passato all'Argentina la presidenza semestrale; Milei ha chiesto che nessun socio possa bloccare gli accordi negoziati da soli, a cominciare da quello con gli Stati Uniti appena ratificato dal Senato argentino, mentre Lula ha accusato Argentina e Uruguay di violare l'unione doganale e annunciato che, se la tendenza continua, anche il Brasile tratterà da solo, con il Canada come primo candidato secondo La Nación. Il comunicato generale evita i temi divisivi; una dichiarazione separata giudica incompatibili con la risoluzione ONU 31/49 le esplorazioni unilaterali alle Malvinas/Falkland, e la Bolivia ha partecipato per la prima volta come Stato parte a pieno titolo.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Infobae (Buenos Aires)",
+      "titolo": "Tensión en el Mercosur: Milei advirtió que no tolerará vetos a los acuerdos individuales y Lula anunció que Brasil negociará por su cuenta con otros países",
+      "url": "https://www.infobae.com/politica/2026/12/04/tension-en-el-mercosur-milei-advirtio-que-no-tolerara-vetos-a-los-acuerdos-individuales-y-lula-anuncio-que-brasil-negociara-por-su-cuenta-con-otros-paises/"
+     },
+     {
+      "nome": "La Nación (Buenos Aires)",
+      "titolo": "Tensa cumbre del Mercosur: Milei dijo que no tolerará vetos al acuerdo con EE.UU. y Lula advirtió que negociará con otros países",
+      "url": "https://www.lanacion.com.ar/politica/el-presidente-javier-milei-llego-a-uruguay-para-participar-de-una-cumbre-del-mercosur-cruzada-por-nid04122026/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-05_latam"
+ },
+ {
+  "data": "2026-12-05",
   "area": "africa",
   "voci": [
    {

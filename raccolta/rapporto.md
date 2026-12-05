@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-05 11:14 UTC
+# Raccolta feed — 2026-12-05 11:47 UTC
 
-Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1262.
+Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1263.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -33,8 +33,8 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1262.
 | europa | Le Grand Continent | OK | 4 | 10 |  |
 | europa | Meduza | OK | 29 | 30 |  |
 | europa | Notes from Poland | OK | 4 | 12 |  |
-| europa | Novaya Gazeta Europe | OK | 46 | 100 |  |
-| europa | OC Media | OK | 9 | 16 |  |
+| europa | Novaya Gazeta Europe | OK | 47 | 100 |  |
+| europa | OC Media | OK | 8 | 16 |  |
 | europa | OSW | OK | 0 | 10 |  |
 | europa | RFE/RL | OK | 8 | 20 | (feed scoperto: https://www.rferl.org/api/) |
 | europa | The Moscow Times | OK | 10 | 50 |  |
@@ -48,9 +48,9 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1262.
 | globale | SIPRI | OK | 1 | 10 |  |
 | globale | Security Council Report | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | globale | UN News | OK | 5 | 30 |  |
-| indopacifico | Asia Pacific Report | OK | 4 | 50 |  |
+| indopacifico | Asia Pacific Report | OK | 5 | 50 |  |
 | indopacifico | CNA Singapore | OK | 20 | 20 |  |
-| indopacifico | Dawn | OK | 27 | 27 |  |
+| indopacifico | Dawn | OK | 26 | 26 |  |
 | indopacifico | East Asia Forum | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | indopacifico | Focus Taiwan (agenzia statale) | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | indopacifico | ISEAS Fulcrum | OK | 1 | 10 |  |
@@ -65,12 +65,12 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1262.
 | indopacifico | The Diplomat | OK | 15 | 96 |  |
 | indopacifico | The Irrawaddy | OK | 5 | 10 |  |
 | indopacifico | The Wire | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| indopacifico | Yonhap | OK | 71 | 99 |  |
+| indopacifico | Yonhap | OK | 70 | 99 |  |
 | latam | Agência Brasil | OK | 10 | 10 |  |
 | latam | Agência Pública | OK | 2 | 10 |  |
 | latam | Americas Quarterly | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | latam | Animal Político | ERRORE | 0 | 0 | HTTPError: HTTP Error 504: Gateway Timeout |
-| latam | CIPER | OK | 6 | 16 |  |
+| latam | CIPER | OK | 5 | 16 |  |
 | latam | Confidencial | OK | 11 | 60 |  |
 | latam | Efecto Cocuyo | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | latam | El Faro | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
@@ -88,15 +88,15 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1262.
 | mena | Al-Monitor | OK | 20 | 20 |  |
 | mena | Amwaj.media | OK | 5 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 65 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 68 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | Enab Baladi | OK | 1 | 20 |  |
 | mena | Mada Masr | OK | 1 | 10 |  |
 | mena | Middle East Eye | OK | 20 | 20 |  |
 | mena | Nawaat | OK | 2 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
-| mena | The National (Abu Dhabi, filogovernativo) | OK | 70 | 100 |  |
-| mena | The New Arab | OK | 35 | 106 |  |
+| mena | The National (Abu Dhabi, filogovernativo) | OK | 72 | 100 |  |
+| mena | The New Arab | OK | 33 | 104 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 9 | 15 |  |

@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-05 10:55 UTC
+# Raccolta feed — 2026-12-05 11:14 UTC
 
-Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1259.
+Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1262.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1259.
 | africa | Sudan Tribune | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | africa | The Africa Report | OK | 8 | 10 |  |
 | africa | The Conversation Africa | OK | 2 | 50 |  |
-| africa | The East African | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found (feed scoperto: https://www.theeastafrican.co.ke/rss.xml) |
+| africa | The East African | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | europa | Carnegie Politika | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | europa | ECFR | OK | 1 | 25 |  |
 | europa | Euractiv | OK | 35 | 100 |  |
@@ -37,18 +37,18 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1259.
 | europa | OC Media | OK | 9 | 16 |  |
 | europa | OSW | OK | 0 | 10 |  |
 | europa | RFE/RL | OK | 8 | 20 | (feed scoperto: https://www.rferl.org/api/) |
-| europa | The Moscow Times | OK | 9 | 50 |  |
+| europa | The Moscow Times | OK | 10 | 50 |  |
 | europa | The Times of Central Asia | OK | 10 | 10 |  |
 | europa | Ukrainska Pravda | OK | 20 | 20 |  |
 | globale | Arms Control Association | OK | 2 | 10 |  |
-| globale | Bruegel | OK | 0 | 10 |  |
+| globale | Bruegel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | globale | Carbon Brief | OK | 1 | 12 |  |
 | globale | Crisis Group | OK | 0 | 10 |  |
 | globale | IRIS | OK | 2 | 10 |  |
 | globale | SIPRI | OK | 1 | 10 |  |
 | globale | Security Council Report | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | globale | UN News | OK | 5 | 30 |  |
-| indopacifico | Asia Pacific Report | OK | 5 | 50 |  |
+| indopacifico | Asia Pacific Report | OK | 4 | 50 |  |
 | indopacifico | CNA Singapore | OK | 20 | 20 |  |
 | indopacifico | Dawn | OK | 27 | 27 |  |
 | indopacifico | East Asia Forum | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
@@ -56,7 +56,7 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1259.
 | indopacifico | ISEAS Fulcrum | OK | 1 | 10 |  |
 | indopacifico | Islands Business | OK | 12 | 12 |  |
 | indopacifico | Kyodo | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
-| indopacifico | Lowy Interpreter | OK | 3 | 50 |  |
+| indopacifico | Lowy Interpreter | OK | 2 | 50 |  |
 | indopacifico | Observer Research Foundation | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | indopacifico | Rappler | OK | 10 | 10 |  |
 | indopacifico | Scroll | OK | 42 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
@@ -79,24 +79,24 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1259.
 | latam | Infobae América | OK | 100 | 100 |  |
 | latam | La Silla Vacía | OK | 10 | 10 |  |
 | latam | Latinoamérica21 | OK | 1 | 10 |  |
-| latam | MercoPress | OK | 8 | 10 |  |
+| latam | MercoPress | OK | 9 | 10 |  |
 | latam | Nueva Sociedad | ERRORE | 0 | 0 | HTTPError: HTTP Error 500: Internal Server Error |
 | latam | Ojo Público | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
-| latam | Razón Pública | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
+| latam | Razón Pública | OK | 0 | 10 |  |
 | mena | +972 Magazine | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Al Jazeera | OK | 25 | 25 |  |
 | mena | Al-Monitor | OK | 20 | 20 |  |
 | mena | Amwaj.media | OK | 5 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 64 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 65 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | Enab Baladi | OK | 1 | 20 |  |
 | mena | Mada Masr | OK | 1 | 10 |  |
 | mena | Middle East Eye | OK | 20 | 20 |  |
 | mena | Nawaat | OK | 2 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
-| mena | The National (Abu Dhabi, filogovernativo) | OK | 71 | 100 |  |
-| mena | The New Arab | OK | 34 | 105 |  |
+| mena | The National (Abu Dhabi, filogovernativo) | OK | 70 | 100 |  |
+| mena | The New Arab | OK | 35 | 106 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 9 | 15 |  |
@@ -109,9 +109,9 @@ Feed funzionanti: 83 su 111. Voci delle ultime 36 ore: 1259.
 | nordamerica | The Hill | OK | 83 | 100 |  |
 | nordamerica | War on the Rocks | OK | 2 | 100 |  |
 | trasversale | BBC World | OK | 27 | 28 |  |
-| trasversale | DW | OK | 12 | 13 |  |
+| trasversale | DW | OK | 13 | 13 |  |
 | trasversale | France 24 | OK | 24 | 24 |  |
 | trasversale | ISPI | OK | 0 | 2 |  |
 | trasversale | Il Post Esteri | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
-| trasversale | RFI (en) | OK | 13 | 22 |  |
-| trasversale | The Guardian World | OK | 30 | 45 |  |
+| trasversale | RFI (en) | OK | 12 | 20 |  |
+| trasversale | The Guardian World | OK | 32 | 45 |  |

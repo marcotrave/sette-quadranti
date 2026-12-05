@@ -33,6 +33,22 @@
  },
  {
   "data": "2026-12-05",
+  "area": "globale",
+  "titolo": "COP31, il fallimento di Antalya non dipende solo dai fossili",
+  "fonte": {
+   "nome": "Observer Research Foundation (ORF) – Essay Series",
+   "prospettiva": "Nuova Delhi, think tank vicino alla linea del governo indiano",
+   "lingua": "inglese",
+   "autore": "Harsh V. Pant",
+   "qualifica": "vicepresidente dell'ORF, docente di relazioni internazionali al King's India Institute",
+   "data": "2026-11-26",
+   "url": "https://www.orfonline.org/research/cop31-the-unravelling-of-climate-multilateralism"
+  },
+  "testo": "La COP31 di Antalya si è chiusa senza l'accordo politico generale, per la prima volta dal 2009 a Copenaghen: UE, Regno Unito e altri hanno rifiutato il testo, che non è stato adottato. Pant sostiene che il fallimento non si spiega solo con la resistenza di Arabia Saudita, OPEC e Russia a nominare carbone, petrolio e gas. Pesano anche la finanza, con i Paesi vulnerabili rimasti senza obiettivi vincolanti per l'adattamento dopo proposte di circa 120 miliardi annui al 2035, e la regola del consenso, che consente a pochi di bloccare tutti; l'assenza statunitense ha tolto un mediatore. Per l'autore la sfida è ormai «conciliare le economie politiche concorrenti» della transizione e ricostruire la fiducia; altrimenti le COP diventeranno gestione del disaccordo, con 1,5 gradi sempre più lontani.",
+  "id": "2026-12-05_globale"
+ },
+ {
+  "data": "2026-12-05",
   "area": "europa",
   "titolo": "Russia in un vicolo cieco: l'apertura americana compra tempo al Cremlino",
   "fonte": {

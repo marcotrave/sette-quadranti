@@ -25,7 +25,7 @@ Analisi trasversali: Crisis Group, Carnegie, CSIS, Chatham House, ECFR.
 - Voci ufficiali: Xinhua, Global Times, CGTN, MOFA cinese, KCNA.
 
 ## Nord America (Stati Uniti e Canada)
-- Cronaca: AP, Reuters, Politico, The Hill, Lawfare, Defense One, Breaking Defense, CBC.
+- Cronaca: AP, Reuters, Politico, The Hill, Lawfare, Defense One, Breaking Defense, CBC, NPR (radio pubblica statunitense, finanziata da emittenti locali, fondazioni e ascoltatori), PBS NewsHour (notiziario della TV pubblica statunitense).
 - Primarie: White House, State Department, Congress.gov, Federal Register, Supreme Court.
 - Analisi da bilanciare per orientamento: Brookings, CFR, CSIS, Carnegie, AEI, Heritage, Cato, Quincy Institute/Responsible Statecraft; War on the Rocks (ambiente della sicurezza nazionale statunitense, da dichiarare; solo articoli non riservati ai membri); CIPS – Università di Ottawa (accademico; Canada, disarmo e non proliferazione).
 

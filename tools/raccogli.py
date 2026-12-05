@@ -130,8 +130,9 @@ def scopri(home):
 
 
 def elabora(f):
-    esito = {'area': f['area'], 'testata': f['testata'], 'feed': f.get('feed'), 'voci': [], 'errore': None, 'scoperto': None}
-    tentativi = [u for u in [f.get('feed')] if u]
+    esito = {'area': f['area'], 'testata': f['testata'], 'feed': f.get('feed'), 'configurato': f.get('feed'), 'voci': [], 'errore': None, 'scoperto': None}
+    # 'alternativi': indirizzi da provare se il feed principale fallisce (feed spostati, varianti con o senza /)
+    tentativi = [u for u in [f.get('feed')] + list(f.get('alternativi') or []) if u]
     for url in tentativi + ['__scopri__']:
         try:
             if url == '__scopri__':
@@ -168,6 +169,8 @@ def main():
                              'data': v['data'].isoformat() if v['data'] else None, 'estratto': v['estratto']})
         stato = 'OK' if e['voci'] else 'ERRORE'
         nota = e['errore'] or ''
+        if e['voci'] and e['feed'] != e['configurato'] and not e['scoperto']:
+            nota = f'(feed alternativo: {e["feed"]})'
         if e['scoperto']:
             nota = (nota + ' ' if nota else '') + f'(feed scoperto: {e["scoperto"]})'
         righe.append(f"| {e['area']} | {e['testata']} | {stato} | {len(recenti)} | {len(e['voci'])} | {nota} |")

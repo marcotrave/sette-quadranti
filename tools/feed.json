@@ -33,7 +33,11 @@
   "area": "trasversale",
   "testata": "Il Post Esteri",
   "feed": "https://www.ilpost.it/feed/",
-  "home": "https://www.ilpost.it/esteri/"
+  "home": "https://www.ilpost.it/esteri/",
+  "alternativi": [
+   "https://www.ilpost.it/esteri/feed/",
+   "https://www.ilpost.it/feed/atom/"
+  ]
  },
  {
   "area": "trasversale",
@@ -81,7 +85,11 @@
   "area": "europa",
   "testata": "Eurasianet",
   "feed": "https://eurasianet.org/feed",
-  "home": "https://eurasianet.org/"
+  "home": "https://eurasianet.org/",
+  "alternativi": [
+   "https://eurasianet.org/rss",
+   "https://eurasianet.org/feed/"
+  ]
  },
  {
   "area": "europa",
@@ -279,7 +287,10 @@
   "area": "indopacifico",
   "testata": "Kyodo",
   "feed": "https://english.kyodonews.net/rss/news.xml",
-  "home": "https://english.kyodonews.net/"
+  "home": "https://english.kyodonews.net/",
+  "alternativi": [
+   "https://english.kyodonews.net/list/feed/rss4kyodonews-fzone"
+  ]
  },
  {
   "area": "indopacifico",
@@ -291,7 +302,10 @@
   "area": "indopacifico",
   "testata": "Focus Taiwan (agenzia statale)",
   "feed": "https://focustaiwan.tw/rss/aall.xml",
-  "home": "https://focustaiwan.tw/"
+  "home": "https://focustaiwan.tw/",
+  "alternativi": [
+   "https://feeds.feedburner.com/rsscna/engnews"
+  ]
  },
  {
   "area": "indopacifico",
@@ -339,7 +353,11 @@
   "area": "indopacifico",
   "testata": "Observer Research Foundation",
   "feed": "https://www.orfonline.org/feed",
-  "home": "https://www.orfonline.org/"
+  "home": "https://www.orfonline.org/",
+  "alternativi": [
+   "https://www.orfonline.org/feed/",
+   "https://www.orfonline.org/rss"
+  ]
  },
  {
   "area": "nordamerica",
@@ -447,7 +465,11 @@
   "area": "latam",
   "testata": "Ojo Público",
   "feed": "https://ojo-publico.com/feed",
-  "home": "https://ojo-publico.com/"
+  "home": "https://ojo-publico.com/",
+  "alternativi": [
+   "https://ojo-publico.com/rss.xml",
+   "https://ojo-publico.com/feed/"
+  ]
  },
  {
   "area": "latam",
@@ -597,7 +619,11 @@
   "area": "africa",
   "testata": "ISS Africa",
   "feed": "https://issafrica.org/rss",
-  "home": "https://issafrica.org/iss-today"
+  "home": "https://issafrica.org/iss-today",
+  "alternativi": [
+   "https://issafrica.org/feed",
+   "https://issafrica.org/rss.xml"
+  ]
  },
  {
   "area": "africa",
@@ -664,5 +690,47 @@
   "testata": "Crisis Group",
   "feed": "https://www.crisisgroup.org/rss.xml",
   "home": "https://www.crisisgroup.org/"
+ },
+ {
+  "area": "trasversale",
+  "testata": "NPR World",
+  "feed": "https://feeds.npr.org/1004/rss.xml",
+  "home": "https://www.npr.org/sections/world/"
+ },
+ {
+  "area": "nordamerica",
+  "testata": "NPR Politics",
+  "feed": "https://feeds.npr.org/1014/rss.xml",
+  "home": "https://www.npr.org/sections/politics/"
+ },
+ {
+  "area": "nordamerica",
+  "testata": "PBS NewsHour Politics",
+  "feed": "https://www.pbs.org/newshour/feeds/rss/politics",
+  "home": "https://www.pbs.org/newshour/politics"
+ },
+ {
+  "area": "trasversale",
+  "testata": "PBS NewsHour",
+  "feed": "https://www.pbs.org/newshour/feeds/rss/headlines",
+  "home": "https://www.pbs.org/newshour/"
+ },
+ {
+  "area": "globale",
+  "testata": "AIEA (notizie)",
+  "feed": "https://www.iaea.org/feeds/topnews",
+  "home": "https://www.iaea.org/news"
+ },
+ {
+  "area": "globale",
+  "testata": "AIEA (dichiarazioni del Direttore generale)",
+  "feed": "https://www.iaea.org/feeds/dgstatements",
+  "home": "https://www.iaea.org/newscenter/statements"
+ },
+ {
+  "area": "europa",
+  "testata": "SEAE (Servizio europeo per l'azione esterna)",
+  "feed": null,
+  "home": "https://www.eeas.europa.eu/eeas/press-material_en"
  }
 ]

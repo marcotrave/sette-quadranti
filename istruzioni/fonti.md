@@ -43,7 +43,7 @@ Analisi trasversali: Crisis Group, Carnegie, CSIS, Chatham House, ECFR.
 UN News e comunicati del Consiglio di sicurezza, UN Peace & Security Data Hub (psdata.un.org: voti, veti e dati del Consiglio), UNCTAD (commercio, trasporto marittimo, investimenti), IEA, IAEA, WTO, FMI, OCSE, SIPRI, Arms Control Association, Bruegel, PIIE, Chatham House, IRIS (Parigi), Carbon Brief; per il Sud globale South Centre, Observer Research Foundation e Policy Center for the New South (orientamento dichiarato).
 
 ## Stato di accesso (test del 1/12 e sessioni del 2/12)
-- Bloccati in modo permanente, non tentare: The Hindu, Indian Express, Balkan Insight.
+- Bloccati in modo permanente, non tentare: The Hindu, Indian Express, Balkan Insight; NBC News e France 24 (robots.txt vieta la lettura automatica, verificato il 5/12).
 - Pagine che non mostrano date o articoli recenti in homepage: Mada Masr, Rappler, Irrawaddy, The Diplomat, Sudan Tribune, Latinoamérica21, HumAngle, El Faro (rimanda a una versione beta). Arrivaci dagli articoli trovati con la ricerca e controlla la data nella pagina dell'articolo.
 - La homepage inglese di Ukrainska Pravda mostra contenuti del 2024: usa i link agli articoli dai risultati.
-- Con errori di apertura ricorrenti il 2/12 (riprova una volta, poi passa oltre): Middle East Institute, Orient XXI, Crisis Group, alcune pagine di East Asia Forum.
+- Con errori di apertura ricorrenti il 2/12 (riprova una volta, poi passa oltre): Middle East Institute, Orient XXI, Crisis Group, alcune pagine di East Asia Forum. Il 5/12 (errore del sito, "client_error"): The Hill, CNBC, South China Morning Post.

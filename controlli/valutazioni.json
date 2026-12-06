@@ -43,5 +43,25 @@
   ],
   "non_verificabili": [],
   "note": "Primo giro: fonti 5, completezza 3, prospettiva 5, struttura 3, regole 3. Verificati: 3News [2] (11 consigli, Tigray senza consiglio funzionante e sei anni senza rappresentanti secondo Addis Standard, sei anni rinnovabili fino al 2039 e giuramento 9/4/2027 secondo Reuters, secessione BBC, lingue e terra AP, Negarit Gazeta, offensiva di settembre); Africanews [5] (438 su 486, Tigray non ha votato, 1/6); Al Jazeera [3] (Getachew Reda) e [4] (Debretsion eletto a maggio, Alamata e Korem, Tsimdo). Il totale di dodici consigli non è nella fonte ma corrisponde agli Stati regionali attuali. Testo salito a circa 1020 parole. 9 ricerche web."
+ },
+ {
+  "data": "2026-12-06",
+  "voti": {
+   "fonti": 4,
+   "completezza": 4,
+   "prospettiva": 5,
+   "struttura": 4,
+   "regole": 4
+  },
+  "media": 4.2,
+  "giri": 2,
+  "correzioni": [
+   "Struttura: tolte o riformulate le frasi d'apertura che annunciavano il contenuto in §3 («Il caso americano è il più istruttivo» → «Nel caso americano la contraddizione è dichiarata:»), §4 («…ma la loro agenda è leggibile» → «…divisi come sono – tutti e cinque – sulle guerre…»), §5 («La storia offre due conforti e un avvertimento» eliminata; «…quasi una consuetudine, e un conforto»), §6 («Le prossime tappe sono note» eliminata)",
+   "Lessico: §6 «la presidenza liberiana di Lewis Brown II si è impegnata» → «il liberiano Lewis Brown II, presidente di turno del Consiglio, si è impegnato»; «le consultazioni diranno» → «mostreranno»"
+  ],
+  "non_verificabili": [
+   "Guardian [1] non trovato dalla ricerca: contenuto confermato da Madhyamam e dal Jerusalem Post (Guterres a Doha, arricchimento civile sotto ispezione in base al TNP in cambio della riapertura di Hormuz)"
+  ],
+  "note": "Primo giro: fonti 4, completezza 4, prospettiva 5, struttura 3, regole 4. Verificati: AP/WPXI [4] (voti del decimo sondaggio per i quattro candidati, Nusseibeh da 3 a 1 discourage dei permanenti, Gowan, contingency plans di Waltz, repubblicani e aborto, Pérez de Cuéllar 11/12/1981, Annan 13/12/1996, Lie 1950, custode, Lewis Brown II); El Observador [5] (Guardian: Stati Uniti e Russia contro Grynspan; nove sondaggi su dieci sopra i nove voti; Minh-Thu Pham; cinque nuovi membri dal 1/1); Perfil [6] (Regno Unito, Cina e Russia contro Grossi; U Thant 1961); Al Jazeera [8] (Waltz portavoce dal 1/1, successore «at an appropriate time», tagli al bilancio); Al-Monitor [7] (20/11, «United States' hemisphere»); The National [2]. Difetti minori non corretti: «Guterres vuole tornare a casa [3]» forza un po' la fonte (Al Jazeera: spera e prevede di essere in Portogallo dal 1/1, risposta evasiva sul restare); la conferma al Senato del successore di Waltz non è in [8]; Pérez de Cuéllar «candidato di compromesso» solo implicito in [5]; l'elenco dei voti riporta i quattro candidati più votati su otto. 12 ricerche web."
  }
 ]

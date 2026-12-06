@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-06T10:35:40.264465+00:00",
+ "generato": "2026-12-06T10:56:44.797305+00:00",
  "ore": 36,
  "voci": [
   {
@@ -1004,14 +1004,6 @@
   },
   {
    "area": "europa",
-   "testata": "Ukrainska Pravda",
-   "titolo": "Two people injured in Russian attack on infrastructure facility in Ivano-Frankivsk",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066219/",
-   "data": "2026-12-05T17:00:00+00:00",
-   "estratto": "An infrastructure facility was hit and two people were injured in a Russian attack on Ivano-Frankivsk on Saturday 5 December, the authorities report."
-  },
-  {
-   "area": "europa",
    "testata": "RFE/RL",
    "titolo": "Russian Drone Hits Christmas Tree On Ukrainian Square, Injures Kids",
    "link": "https://www.rferl.org/a/33913991.html",
@@ -1388,6 +1380,14 @@
   },
   {
    "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "Romania scrambles F-16 fighter jets in response to airborne object",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066281/",
+   "data": "2026-12-06T09:51:00+00:00",
+   "estratto": "Two Romanian F-16 fighter jets were deployed to monitor a possible aerial threat detected by radar about 30 km from the Black Sea port of Sulina."
+  },
+  {
+   "area": "europa",
    "testata": "Kyiv Independent",
    "titolo": "Putin could turn to diplomacy if Russia's winter offensive fails, CIA director says",
    "link": "https://kyivindependent.com/putin-could-turn-to-diplomacy-if-russias-winter-offensive-fails-cia-director-says/",
@@ -1481,14 +1481,6 @@
    "link": "http://www.iaea.org/newscenter/statements/iaea-director-generals-introductory-statement-to-the-board-of-governors-5-june-2026",
    "data": null,
    "estratto": "(As prepared for delivery) Mr Chairperson, Excellencies, I have just returned from the Gulf area, following my mission to assess and support nuclear safety in the region."
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Asia Pacific Report",
-   "titolo": "Papuan liberation movement slams ‘democratic suppression’ as death toll mounts",
-   "link": "https://asiapacificreport.nz/2026/12/05/papuan-liberation-movement-slams-democratic-suppression-as-death-toll-mounts/",
-   "data": "2026-12-04T22:37:35+00:00",
-   "estratto": "By Johnny Blades of RNZ Pacific The death toll from unrest that broke out in Indonesia’s Papua region this week has reached 62, as the United Liberation Movement for West Papua (ULMWP) condemned the suppression of democratic rights. The violence was widespread across the region known internationally as West Papua and followed demonstrations to mark"
   },
   {
    "area": "indopacifico",
@@ -1721,14 +1713,6 @@
    "link": "https://scroll.in/article/1097206/december-indian-nonfiction-six-new-titles-to-conclude-another-year-of-reading?utm_source=rss&utm_medium=public",
    "data": "2026-12-05T08:00:01+00:00",
    "estratto": "Essays by an Indian Nobel laureate, a photojournalist’s memories of the Babri Masjid demolition, a history of women’s voting rights in India, and more."
-  },
-  {
-   "area": "indopacifico",
-   "testata": "South China Morning Post",
-   "titolo": "How US and China tech sell-offs are different and the same",
-   "link": "https://www.scmp.com/opinion/china-opinion/article/3376624/how-us-and-china-tech-sell-offs-are-different-and-same",
-   "data": "2026-12-05T08:30:09+00:00",
-   "estratto": "Is China’s stock market a guide for what US equity investors can expect from the artificial intelligence trade? After a run of blockbuster returns, investors everywhere are growing increasingly nervous about the pace of AI-related investment. A sudden correction in US technology stocks early last month only highlighted these concerns, with valuations and earnings now under heavy scrutiny. China’s AI stocks, meanwhile, have been falling for months. The Shanghai Stock Exchange’s Star 50 index,..."
   },
   {
    "area": "indopacifico",
@@ -2049,14 +2033,6 @@
    "link": "https://www.channelnewsasia.com/commentary/health-tracker-sleep-wearable-what-important-6604726",
    "data": "2026-12-05T22:00:00+00:00",
    "estratto": "The greatest value of health trackers is not in diagnosing illness or reducing your personal health to a single metric, says this health researcher."
-  },
-  {
-   "area": "indopacifico",
-   "testata": "CNA Singapore",
-   "titolo": "Will roast goose take off in Singapore? Restaurants, foodies welcome Hainan poultry but question cost, quality",
-   "link": "https://www.channelnewsasia.com/singapore/roast-goose-hainan-poultry-restaurant-singapore-6602356",
-   "data": "2026-12-05T22:00:00+00:00",
-   "estratto": "Eateries such as Kam's Roast and Dian Xiao Er are already looking to test new menu items with goose, but smaller F&B players like hawkers are more reserved."
   },
   {
    "area": "indopacifico",
@@ -2941,18 +2917,34 @@
   {
    "area": "indopacifico",
    "testata": "South China Morning Post",
-   "titolo": "Hiker, 65, dies after collapsing on Hong Kong’s Wilson Trail",
+   "titolo": "Hiker, 62, dies after collapsing on Hong Kong’s Wilson Trail",
    "link": "https://www.scmp.com/news/hong-kong/society/article/3377021/hiker-65-dies-after-collapsing-hong-kongs-wilson-trail",
    "data": "2026-12-06T10:22:40+00:00",
-   "estratto": "A 65-year-old hiker has died in hospital after collapsing while trekking with friends in Hong Kong’s Tai Tam Country Park. Police received a report at about 11.30am on Sunday that the man had suddenly fallen ill near the Twins, a pair of hills on southern Hong Kong Island, while hiking along Section 1 of the Wilson Trail with two friends, all aged in their 60s. The group had reportedly set off from Stanley when the man began to feel dizzy and vomit. He later lost consciousness, prompting his..."
+   "estratto": "A 62-year-old hiker has died in hospital after collapsing while trekking with friends in Hong Kong’s Tai Tam Country Park. Police received a report at about 11.30am on Sunday that the man had suddenly fallen ill near the Twins, a pair of hills on southern Hong Kong Island, while hiking along Section 1 of the Wilson Trail with two friends, all aged in their 60s. The group had reportedly set off from Stanley when the man began to feel dizzy and vomit. He later lost consciousness, prompting his..."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "South China Morning Post",
+   "titolo": "Falling office and shop vacancies signal improving Hong Kong economy, Paul Chan says",
+   "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377022/falling-office-and-shop-vacancies-signal-improving-hong-kong-economy-paul-chan-says",
+   "data": "2026-12-06T10:39:42+00:00",
+   "estratto": "Falling vacancy rates for prime offices and street shops in major retail districts over recent months point to an improving business environment and economy in Hong Kong, the financial chief has said. Financial Secretary Paul Chan Mo-po also said he would lead a 20-member delegation on a five-day visit to Xian, Chongqing and Chengdu in mainland China from Monday, as the government stepped up efforts to attract higher-value-added operations and help companies expand in the city. In his weekly..."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "CNA Singapore",
+   "titolo": "Abu Dhabi to host Formula 1 races through at least 2040",
+   "link": "https://www.channelnewsasia.com/sport/abu-dhabi-host-formula-1-races-through-least-2040-6607711",
+   "data": "2026-12-06T10:43:35+00:00",
+   "estratto": ""
   },
   {
    "area": "indopacifico",
    "testata": "Dawn",
-   "titolo": "Balochistan CM, Interior minister address press conference after Reko Diq attack",
-   "link": "https://www.dawn.com/news/2049428/balochistan-cm-interior-minister-address-press-conference-after-reko-diq-attack",
-   "data": "2026-12-06T10:34:35+00:00",
-   "estratto": "Balochistan Chief Minister Sarfaraz Bugti and Interior Minister Mohsin Naqvi are addressing a press conference. The presser comes a day after a terrorist attack on the Reko Diq mining project camp in Balochistan’s Chagai district. Eight people, including three foreigners, were killed after terrorists attacked the copper-and-gold mining project camp and took some hostages. At least 1,000 people were rescued in the ensuing day-long clearance operation, while all seven terrorists were eliminated and a soldier embraced martyrdom during the action. The Foreign Office (FO) confirmed that the victims"
+   "titolo": "Balochistan CM, interior minister provide details of Reko Diq attack, ensuing clearance operation",
+   "link": "https://www.dawn.com/news/2049428/balochistan-cm-interior-minister-provide-details-of-reko-diq-attack-ensuing-clearance-operation",
+   "data": "2026-12-06T10:54:57+00:00",
+   "estratto": "Balochistan Chief Minister Sarfaraz Bugti and Interior Minister Mohsin Naqvi are addressing a press conference, with the chief minister providing details of a terrorist attack on the Reko Diq mining project camp in Balochistan’s Chagai district. Eight people, including three foreigners, were killed after terrorists attacked the copper-and-gold mining project camp and took some hostages. At least 1,000 people were rescued in the ensuing day-long clearance operation, while all seven terrorists were eliminated and a soldier embraced martyrdom during the action. The Foreign Office (FO) confirmed t"
   },
   {
    "area": "latam",
@@ -3092,14 +3084,6 @@
   },
   {
    "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Los mensajes que Marset enviaba en una plataforma utilizada por criminales para describir asesinatos y envíos de droga",
-   "link": "https://www.infobae.com/america/america-latina/2026/12/05/los-mensajes-que-marset-enviaba-en-una-plataforma-utilizada-por-criminales-para-describir-asesinatos-y-envios-de-droga/",
-   "data": "2026-12-05T07:00:00+00:00",
-   "estratto": "El narco uruguayo describió a través de Sky ECC crímenes “con lujo de detalles”, traslados de cocaína a Bélgica y códigos para lavar millones de dólares. La Fiscalía estadounidense los quiere como prueba para el proceso que inicia en enero"
-  },
-  {
-   "area": "latam",
    "testata": "CIPER",
    "titolo": "Promoción escolar y desigualdad territorial: las tensiones del Decreto 67",
    "link": "https://www.ciperchile.cl/2026/12/05/promocion-escolar-y-desigualdad-territorial-las-tensiones-del-decreto-67/?utm_source=rss&utm_medium=rss&utm_campaign=promocion-escolar-y-desigualdad-territorial-las-tensiones-del-decreto-67",
@@ -3137,14 +3121,6 @@
    "link": "https://www.ciperchile.cl/2026/12/05/personas-en-situacion-de-calle-en-magallanes/?utm_source=rss&utm_medium=rss&utm_campaign=personas-en-situacion-de-calle-en-magallanes",
    "data": "2026-12-05T08:00:57+00:00",
    "estratto": "La entrada Personas en situación de calle en Magallanes se publicó primero en CIPER Chile ."
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Un grupo de insurgentes atacó una mina de oro y cobre en Pakistán: al menos cinco muertos y 14 heridos",
-   "link": "https://www.infobae.com/america/mundo/2026/12/05/un-grupo-de-insurgentes-ataco-una-mina-de-oro-y-cobre-en-pakistan-tomaron-30-rehenes-y-piden-mediacion-de-la-onu/",
-   "data": "2026-12-05T08:06:35+00:00",
-   "estratto": "El primer ministro, Shehbaz Sharif, condenó este sábado la ofensiva de integrantes del Frente de Liberación de Baluchistán y prometió que los responsables del asalto responderán ante la Justicia"
   },
   {
    "area": "latam",
@@ -3364,6 +3340,14 @@
   },
   {
    "area": "latam",
+   "testata": "Efecto Cocuyo",
+   "titolo": "La caravana de Machado es agredida por grupos violentos en la vía a la peregrinación",
+   "link": "https://efectococuyo.com/politica/la-caravana-de-machado-es-agredida-por-grupos-violentos-en-la-via-a-la-peregrinacion/",
+   "data": "2026-12-05T14:47:44+00:00",
+   "estratto": "Grupos de personas vestidas con franelas rojas gritaban \"Fuera, Machado. Asesina\"."
+  },
+  {
+   "area": "latam",
    "testata": "La Silla Vacía",
    "titolo": "2026: las redes sociales se volvieron asunto de Estado",
    "link": "https://www.lasillavacia.com/red-de-expertos/red-de-democracia-y-tecnologia/2026-el-ano-en-que-las-redes-sociales-se-volvieron-asunto-de-estado/",
@@ -3436,6 +3420,14 @@
   },
   {
    "area": "latam",
+   "testata": "Efecto Cocuyo",
+   "titolo": "Un consulado móvil de Venezuela será habilitado en Chile tras dos años sin atención",
+   "link": "https://efectococuyo.com/la-humanidad/un-consulado-movil-de-venezuela-sera-habilitado-en-chile-tras-dos-anos-sin-atencion/",
+   "data": "2026-12-05T15:17:40+00:00",
+   "estratto": "Venezolanos en Chile podrán sacar pasaportes y actualizar información biométrica"
+  },
+  {
+   "area": "latam",
    "testata": "Infobae América",
    "titolo": "Lula reafirmó su ultimátum al Mercosur y advirtió que Brasil defenderá sus intereses: “No nos quedaremos de brazos cruzados”",
    "link": "https://www.infobae.com/america/america-latina/2026/12/05/lula-reafirmo-su-ultimatum-al-mercosur-y-advirtio-que-brasil-defendera-sus-intereses-no-nos-quedaremos-de-brazos-cruzados/",
@@ -3465,6 +3457,14 @@
    "link": "https://www.infobae.com/cultura/2026/12/05/la-seccion-digital-de-art-basel-miami-beach-interroga-sobre-la-supervivencia-de-lo-humano-frente-a-las-maquinas/",
    "data": "2026-12-05T16:33:00+00:00",
    "estratto": "El espacio ‘Zero 10′ presenta, por segundo año consecutivo, piezas digitales elaboradas por creadores que examinan las limitaciones de la IA y su influencia creciente en el arte contemporáneo"
+  },
+  {
+   "area": "latam",
+   "testata": "Efecto Cocuyo",
+   "titolo": "Familiares de presos políticos protestan y exigen liberaciones en Navidad",
+   "link": "https://efectococuyo.com/la-humanidad/familiares-de-presos-politicos-protestan-y-exigen-liberaciones-en-navidad/",
+   "data": "2026-12-05T16:42:26+00:00",
+   "estratto": "El pasado 2 de diciembre, la presidenta interina anunció que otorgará indultos a presos políticos y prisioneros en condición de vulnerabilidad"
   },
   {
    "area": "latam",
@@ -3577,6 +3577,14 @@
    "link": "https://elpais.com/internacional/2026-12-05/el-avance-de-vox-en-espana-apuntala-la-normalizacion-de-le-pen-y-la-ultraderecha-europea.html",
    "data": "2026-12-05T17:48:27+00:00",
    "estratto": "El Reagrupamiento Nacional, animado por el crecimiento de sus socios europeos, prepara ya su asalto a la normativa de la UE"
+  },
+  {
+   "area": "latam",
+   "testata": "Efecto Cocuyo",
+   "titolo": "Indultos bajo la lupa: defensores advierten exclusión, opacidad y falta de garantías",
+   "link": "https://efectococuyo.com/la-humanidad/indultos-bajo-la-lupa-defensores-advierten-exclusiones-opacidad-y-falta-de-garantias/",
+   "data": "2026-12-05T18:00:00+00:00",
+   "estratto": "ONG alertan que limitar el beneficio al ámbito partidista podría excluir a 171 militares, así como a periodistas, activistas, manifestantes sin militancia y familiares detenidos."
   },
   {
    "area": "latam",
@@ -3828,6 +3836,14 @@
   },
   {
    "area": "latam",
+   "testata": "Efecto Cocuyo",
+   "titolo": "¿Qué rol juega Edmundo González tras su regreso?",
+   "link": "https://efectococuyo.com/politica/consenso-y-reunificacion-en-oposicion-rol-que-politologos-atribuyen-a-edmundo-gonzalez-tras-su-regreso/",
+   "data": "2026-12-05T21:00:00+00:00",
+   "estratto": "Para Luis Remiro, la llegada del ex diplomático representa esperanza y expectativas. Raniero Cassoni señala que junto a Machado presionará por elecciones en 2027"
+  },
+  {
+   "area": "latam",
    "testata": "Infobae América",
    "titolo": "Las niñas concentraron el 48% de las víctimas de trata sexual detectadas en Centroamérica y el Caribe",
    "link": "https://www.infobae.com/el-salvador/2026/12/05/las-ninas-concentraron-el-48-de-las-victimas-de-trata-sexual-detectadas-en-centroamerica-y-el-caribe/",
@@ -3876,6 +3892,14 @@
   },
   {
    "area": "latam",
+   "testata": "Efecto Cocuyo",
+   "titolo": "Edmundo González frente a los hostigamientos: Nada puede empañar este momento",
+   "link": "https://efectococuyo.com/politica/edmundo-gonzalez-frente-a-los-hostigamientos-nada-puede-empanar-este-momento/",
+   "data": "2026-12-05T21:50:29+00:00",
+   "estratto": "María Corina Machado considera que lo que ocurrió es la manifestación de un régimen criminal que se extingue"
+  },
+  {
+   "area": "latam",
    "testata": "Infobae América",
    "titolo": "Incendios forestales destruyeron 188 mil hectáreas en Honduras durante 2026 y el ICF prepara nuevas brigadas",
    "link": "https://www.infobae.com/honduras/2026/12/05/incendios-forestales-destruyeron-188-mil-hectareas-en-honduras-durante-2026-y-el-icf-prepara-nuevas-brigadas/",
@@ -3913,6 +3937,14 @@
    "link": "https://www.infobae.com/cuba/2026/12/05/padres-deben-comprar-insumos-para-tratamientos-de-ortodoncia-infantil-en-sancti-spiritus/",
    "data": "2026-12-05T23:07:50+00:00",
    "estratto": "La falta de recursos no solo condiciona el acceso a las consultas, sino también el seguimiento de procedimientos que requieren acompañamiento familiar y controles periódicos."
+  },
+  {
+   "area": "latam",
+   "testata": "Razón Pública",
+   "titolo": "Protocolo de ingreso de la Policía a las universidades, no, pero sí.",
+   "link": "https://razonpublica.com/protocolo-de-ingreso-de-la-policia-a-las-universidades-no-pero-si/",
+   "data": "2026-12-05T23:08:30+00:00",
+   "estratto": "La entrada Protocolo de ingreso de la Policía a las universidades, no, pero sí. se publicó primero en Razón Pública ."
   },
   {
    "area": "latam",
@@ -4009,6 +4041,14 @@
    "link": "https://elpais.com/us/migracion/2026-12-06/el-inmigrante-herido-de-bala-por-un-agente-del-ice-esta-estable-pero-critico.html",
    "data": "2026-12-06T01:09:41+00:00",
    "estratto": "Testigos y organizaciones cuestionan la versión oficial del operativo en que fue herido el hondureño José Marcos Izaguirre"
+  },
+  {
+   "area": "latam",
+   "testata": "Efecto Cocuyo",
+   "titolo": "Delcy Rodríguez sobre sucesos en Guanare: No más odio, confrontación ni violencia política",
+   "link": "https://efectococuyo.com/politica/delcy-rodriguez-sobre-sucesos-en-guanare-no-mas-odio-confrontacion-ni-violencia-politica/",
+   "data": "2026-12-06T01:43:47+00:00",
+   "estratto": "La gobernante interina dijo que la \"fe es lo más sagrado que tiene una persona\" y que ya \"basta de politizarla\"."
   },
   {
    "area": "latam",
@@ -4468,6 +4508,14 @@
   },
   {
    "area": "latam",
+   "testata": "Efecto Cocuyo",
+   "titolo": "Plan Venezuela Tierra de Gracia en seis claves: entre lo positivo y dudas por viabilidad política y costos",
+   "link": "https://efectococuyo.com/politica/plan-venezuela-tierra-de-gracia-en-seis-claves-entre-lo-positivo-y-dudas-por-viabilidad-politica-y-costos/",
+   "data": "2026-12-06T06:15:00+00:00",
+   "estratto": "Ricardo Ríos señala que una economía de libre mercado puede encontrar resistencia. Luis Rendueles teme que comparacion de planes de gobierno distraiga atención sobre ruta electoral"
+  },
+  {
+   "area": "latam",
    "testata": "Infobae América",
    "titolo": "República Dominicana donará cinco vehículos blindados al contingente salvadoreño en Haití, afirmó Félix Ulloa",
    "link": "https://www.infobae.com/el-salvador/2026/12/06/republica-dominicana-donara-cinco-vehiculos-blindados-al-contingente-salvadoreno-en-haiti-afirmo-felix-ulloa/",
@@ -4476,11 +4524,19 @@
   },
   {
    "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Latinoamérica y su autobloqueo",
-   "link": "https://www.infobae.com/america/opinion/2026/12/06/latinoamerica-y-su-autobloqueo/",
-   "data": "2026-12-06T07:00:00+00:00",
-   "estratto": "Es claro que algunos países de América Latina prefieren cualquier cosa antes que sea un latinoamericano el secretario general de la ONU"
+   "testata": "Efecto Cocuyo",
+   "titolo": "Luis Izquiel advierte que la opacidad oficial impide conocer la magnitud real del delito en Venezuela",
+   "link": "https://efectococuyo.com/sucesos/luis-izquiel-advierte-que-la-opacidad-oficial-impide-conocer-la-magnitud-real-del-delito-en-venezuela/",
+   "data": "2026-12-06T06:27:00+00:00",
+   "estratto": "El Cicpc reconoció 136 casos de secuestro virtual en 2026, un alza de 30 % frente a 2025, una modalidad criminal en auge."
+  },
+  {
+   "area": "latam",
+   "testata": "Efecto Cocuyo",
+   "titolo": "El “juego estratégico” de Venezuela Renace: los bemoles económicos y políticos, según analistas",
+   "link": "https://efectococuyo.com/politica/juego-estrategico-venezuela-renace-bemoles-economicos-politicos/",
+   "data": "2026-12-06T06:45:00+00:00",
+   "estratto": "Trepiccione habla de una \"guerra de narrativas\" entre Rodríguez y Machado. Exdiputado Matta señala que plan reconoce desastre económico pero no las causas"
   },
   {
    "area": "latam",
@@ -4505,6 +4561,14 @@
    "link": "https://www.infobae.com/america/america-latina/2026/12/06/sin-fecha-ni-convocatoria-la-eleccion-del-fiscal-general-esta-bloqueada-en-la-asamblea-legislativa-de-bolivia/",
    "data": "2026-12-06T07:00:00+00:00",
    "estratto": "Los legisladores aún trabajan en la ley para convocar la selección del nuevo fiscal, mientras se acerca el fin del interinato de José Armando Urioste. El receso parlamentario reduce el margen para completar un procedimiento de al menos 45 días"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Latinoamérica y su autobloqueo",
+   "link": "https://www.infobae.com/america/opinion/2026/12/06/latinoamerica-y-su-autobloqueo/",
+   "data": "2026-12-06T07:00:00+00:00",
+   "estratto": "Es claro que algunos países de América Latina prefieren cualquier cosa antes que sea un latinoamericano el secretario general de la ONU"
   },
   {
    "area": "latam",
@@ -4667,12 +4731,20 @@
    "estratto": "La salida del líder socialista español anuncia un repliegue de los defensores de una UE más integrada"
   },
   {
-   "area": "mena",
-   "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Nvidia misses SEC filing deadline due to issues with 'internal control over financial reporting'",
-   "link": "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/",
-   "data": "2026-12-04T22:54:18+00:00",
-   "estratto": ""
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Jensen Huang, el Congreso de EEUU y la Teoría de las Élites",
+   "link": "https://www.infobae.com/america/opinion/2026/12/06/jensen-huang-el-congreso-de-eeuu-y-la-teoria-de-las-elites/",
+   "data": "2026-12-06T10:50:15+00:00",
+   "estratto": "Muchas cosas pueden cambiar con la IA, pero no la importancia del poder"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Tensión en Líbano: tras cinco días de violentas protestas, el Gobierno pidió frenar la escalada y Hezbollah prometió no parar",
+   "link": "https://www.infobae.com/america/mundo/2026/12/06/tension-en-libano-tras-cinco-dias-de-violentas-protestas-el-gobierno-pidio-frenar-la-escalada-y-hezbollah-prometio-no-parar/",
+   "data": "2026-12-06T10:52:19+00:00",
+   "estratto": "Las manifestaciones empezaron el martes, cuando el gobierno envió a la Justicia el caso de una carga de explosivos que el grupo terrorista reconoció como suya. Desde entonces hubo bloqueos, choques y más de 80 militares y policías heridos"
   },
   {
    "area": "mena",
@@ -5524,27 +5596,11 @@
   },
   {
    "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "Iran war live: Houthi drones destroyed; tankers on fire in Hormuz",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
-   "data": "2026-12-06T00:00:00+00:00",
-   "estratto": "Top diplomats from six countries meet in Doha and call for intensified diplomacy to de-escalate tensions, Riyadh says."
-  },
-  {
-   "area": "mena",
    "testata": "Middle East Eye",
    "titolo": "IRGC says five tankers using 'unauthorised route' catch fire in Hormuz",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz",
    "data": "2026-12-06T00:01:16+00:00",
    "estratto": "IRGC says five tankers using 'unauthorised route' catch fire in Hormuz Iran's Revolutionary Guards said Saturday that five tankers were hit by explosions and caught fire while allegedly trying to transport crude through the Strait of Hormuz via a route Tehran considers to be off limits. \"Five violating oil tankers -- which had committed multiple violations, including the illicit transport of crude oil, the use of unauthorised routes, and the transfer of cargo to larger vessels -- were struck by explosions and intense fires,\" the Guards' naval forces said in a statement carried by state TV. The"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "Cars swept away as floods devastate Portugal’s Azores",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
-   "data": "2026-12-06T00:21:19+00:00",
-   "estratto": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores."
   },
   {
    "area": "mena",
@@ -5569,14 +5625,6 @@
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-air-defences-intercept-houthi-drone-over-riyadh",
    "data": "2026-12-06T00:57:56+00:00",
    "estratto": "Saudi-led coalition air defences intercept Houthi drone over Riyadh region A drone fired by Houthi fighters towards Saudi Arabia's Riyadh region was intercepted and destroyed by air defences of the Saudi-led coalition forces, according to Turki al-Maliki, spokesman for the coalition. التحالف: الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. https://t.co/pkj3m3UVKY — المتحدث الرسمي باسم قوات التحالف (@CJFCSpox) December 6, 2026"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "New Yorkers march to honour Chinese chef killed in subway attack",
-   "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-   "data": "2026-12-06T01:04:55+00:00",
-   "estratto": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York."
   },
   {
    "area": "mena",
@@ -6181,10 +6229,10 @@
   {
    "area": "mena",
    "testata": "Al-Monitor",
-   "titolo": "Israeli military says chief of Hamas' armed wing killed in Gaza strike",
-   "link": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike",
+   "titolo": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+   "link": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-chief-hamas-armed-wing-gaza-strike",
    "data": "2026-12-06T08:46:28+00:00",
-   "estratto": "TEL AVIV, Dec 6 (Reuters) - The Israeli military said on Sunday it had killed the head of Hamas' military wing, Nafez Sbeih, in an overnight strike on Gaza. In a joint statement with his defence minister, Prime Minister Benjamin Netanyahu said Sbeih had been involved in attacks on Israeli civilians and soldiers. Hamas has not publicly confirmed Sbeih was killed and Reuters was not immediately able to reach the group for comment. The joint Israeli statement said Israel would continue to \"settle accounts\" with all of Hamas' leaders."
+   "estratto": "TEL AVIV, Dec 6 (Reuters) - Israel's military said on Sunday it had killed the head of Hamas' armed wing in an overnight strike on Gaza that local residents and medics said had killed six people in total, including two children. The Hamas leader, Nafez Sbeih, was killed in the aerial strike on Gaza City, the military said in a statement. A Hamas spokesperson confirmed Sbeih's death in a post on X."
   },
   {
    "area": "mena",
@@ -6428,6 +6476,22 @@
   },
   {
    "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+   "data": "2026-12-06T10:23:58+00:00",
+   "estratto": "Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait."
+  },
+  {
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+   "link": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
+   "data": "2026-12-06T10:25:33+00:00",
+   "estratto": "President urges protesters to show restraint after Hezbollah calls for 'open-ended' demonstrations."
+  },
+  {
+   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Israel says it killed Hamas military wing chief in Gaza city strike",
    "link": "https://www.thenationalnews.com/news/mena/2026/12/06/israel-says-it-killed-hamas-military-wing-chief-in-gaza-city-strike/",
@@ -6451,20 +6515,28 @@
    "estratto": "Israeli forces on Sunday killed the commander of Hamas's military wing, the fifth in his position to die since the start of the Gaza war, with Palestinian officials saying two children also died in the pre-dawn strike. Nafiz Sobahe had taken over as head of Hamas's Ezzedine Al-Qassam Brigades in May. Israel and Hamas entered into a US-brokered ceasefire in October 2025 but Israel has vowed to keep striking Hamas."
   },
   {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "ICE-involved shooting reported in San Antonio",
-   "link": "https://thehill.com/homenews/state-watch/6260614-ice-involved-shooting-san-antonio-texas/",
-   "data": "2026-12-04T22:35:53+00:00",
-   "estratto": "An officer with the Immigration and Customs Enforcement (ICE) shot and injured a person in San Antonio, Texas, the city’s police department confirmed during a Friday evening press conference. During the briefing, San Antonion Police Department (SAPD) authorities said two agents from ICE’s Enforcement and Removal Operations division shot a man while they were pursuing…"
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
+   "link": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
+   "data": "2026-12-06T10:30:54+00:00",
+   "estratto": "Doctors back growing research showing potential links between the city's air pollution and birth complications."
   },
   {
-   "area": "nordamerica",
-   "testata": "Defense One",
-   "titolo": "DIU picks three companies for ‘Project Hydra,’ to connect Space Force ground systems",
-   "link": "https://www.defenseone.com/business/2026/12/diu-picks-three-companies-project-hydra-connect-space-force-ground-systems/417584/",
-   "data": "2026-12-04T22:36:52+00:00",
-   "estratto": "Anduril, Raft, and Snowflake will develop software prototypes to link the Space Force’s fragmented ground architecture."
+   "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "Resilience of Taiz Fronts Thwarts Houthi Attacks",
+   "link": "https://english.aawsat.com/node/5349648",
+   "data": "2026-12-06T10:43:29+00:00",
+   "estratto": ""
+  },
+  {
+   "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "Abu Dhabi to Host Formula 1 Races Through at Least 2040",
+   "link": "https://english.aawsat.com/node/5349650",
+   "data": "2026-12-06T10:47:58+00:00",
+   "estratto": ""
   },
   {
    "area": "nordamerica",
@@ -7284,59 +7356,11 @@
   },
   {
    "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "US rescues pilot after F-16 lost near Iran as Tehran says friendly fire hit jet",
-   "link": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire",
-   "data": "2026-12-05T14:55:22+00:00",
-   "estratto": "The pilot of a US F-16 lost near Iran is in \"great shape\" after being rescued, US President Donald Trump said on Friday. Trump said it was unclear whether the jet was hit, while Iran's military said another US F-16 downed it. The Islamic Revolutionary Guard Corps also said it captured a US unmanned surface vessel sent to rescue the pilot."
-  },
-  {
-   "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "France to halve number of tourist visas to Russians amid growing fears of foreign interference",
-   "link": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference",
-   "data": "2026-12-05T15:27:36+00:00",
-   "estratto": "French foreign minister Jean-Noël Barrot on Saturday said that Paris will halve the number of tourist visas issued to Russian nationals. European partners have warned of the risk of foreign interference linked to Russian nationals within the Schengen area."
-  },
-  {
-   "area": "trasversale",
    "testata": "PBS NewsHour",
    "titolo": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
    "link": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
    "data": "2026-12-05T15:29:06+00:00",
    "estratto": "His move to leave the U.N. to become the most visible representative of the administration after Trump is a sign that Waltz has recovered his standing in the president's inner circle."
-  },
-  {
-   "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "Ethiopia: Major constitutional reform paves the way for PM Abiy Ahmed to become president",
-   "link": "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president",
-   "data": "2026-12-05T15:30:46+00:00",
-   "estratto": "Ethiopian Prime Minister Abiy Ahmed could remain in power until 2039. On Thursday, Parliament passed a sweeping constitutional reform that alters the balance of power and eliminates the right of ethnic communities to secede. Abiy Ahmed is expected to become president next April for a six-year term. He could be reelected once by Parliament. Details by FRANCE 24 correspondent in Addis Ababa, Tom Canetti."
-  },
-  {
-   "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "Missing in Uganda: Where is human rights activist Praise Alokin Opoloje?",
-   "link": "https://www.france24.com/en/missing-in-uganda-where-is-human-rights-activist-praise-alokin-opoloje",
-   "data": "2026-12-05T15:33:21+00:00",
-   "estratto": "In Uganda, lawyers for Praise Alokin Opoloje have filed a lawsuit. The 27-year-old activist has not been heard from since her arrival at Entebbe Airport on November 25. Her disappearance comes amid growing concern over secret detentions and abductions of opposition figures in Uganda. On social media platform X, General Kainerugaba himself regularly claims to be holding opposition figures in his basement. Details by FRANCE 24 regional correspondent in Rwanda, Aurore Bayoud."
-  },
-  {
-   "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "Why are Niger’s Arab communities being forced out of the country?",
-   "link": "https://www.france24.com/en/why-are-niger-s-arab-communities-being-forced-out-of-the-country",
-   "data": "2026-12-05T15:35:47+00:00",
-   "estratto": "Over a thousand people from Niger’s Arab communities have been expelled to neighbouring Chad. For months, Nigerien authorities have targeted and harassed people identified as Arab, including people born in both Chad and Niger, forcing them out of the country. FRANCE24 correspondent Harold Girard met some of the first people to arrive on the Chadian side of the border."
-  },
-  {
-   "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "In Nigeria, the economic crisis is forcing corporate workers to turn to street trading",
-   "link": "https://www.france24.com/en/in-nigeria-the-economic-crisis-is-forcing-corporate-workers-to-turn-to-street-trading",
-   "data": "2026-12-05T15:36:37+00:00",
-   "estratto": "In Nigeria, economic hardship is forcing many professionals to turn to street trading. In the southern city of Ibadan, one former banker is doing just that - without giving up his corporate attire. Story by Olivia Bizot."
   },
   {
    "area": "trasversale",
@@ -7353,14 +7377,6 @@
    "link": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood",
    "data": "2026-12-05T15:52:19+00:00",
    "estratto": "His execution — the first conducted by the military since 1961 and the only one by a firing squad since 1945 — was witnessed by around 55 people including relatives of the victims and some of the 30 or so people wounded in the attack."
-  },
-  {
-   "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
-   "link": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
-   "data": "2026-12-05T15:55:18+00:00",
-   "estratto": "France and Britain have dismissed as a \"crude forgery\" a transcript of a purported phone call between their leaders about the need to keep the war in Ukraine going, accusing Russia of a \"new low\" aimed at distracting from peace efforts in Ukraine. The European Union has described the alleged transcript as \"taken directly from the Russian propaganda playbook\". Cormac Smith, a former advisor to Ukraine’s foreign ministry, tells FRANCE 24 that \"Western leaders are slowly waking up to the scale of Russian disinformation\"."
   },
   {
    "area": "trasversale",
@@ -7525,18 +7541,18 @@
   {
    "area": "trasversale",
    "testata": "France 24",
-   "titolo": "Food fighters & the French feast police",
-   "link": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
-   "data": "2026-12-05T19:27:20+00:00",
-   "estratto": "The “Giant Banquet that makes France Dance” is the strap line of the Canon Francais, a french touring banquet company that goes up and down the country organising feasts for thousands of people. They sit at long tables sharing regional food, wear berets and sing old chansons. It is constantly sold out. For two consecutive weekends, it has become the target of left wing protesters, claiming it is a Trojan horse, a banquet that blankets attempts to spread far right ideology. Hundreds of riot officers have been deployed to the city of Vannes today, to police the feast. The company says it’s a vic"
-  },
-  {
-   "area": "trasversale",
-   "testata": "France 24",
    "titolo": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
    "link": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
    "data": "2026-12-05T19:27:20+00:00",
    "estratto": "Hezbollah leader Naim Qassem said Saturday that the Iran-backed group would continue its campaign of protests and other forms of civil action against Lebanon's government, which he accused of threatening the militant group's \"existence\". Prime Minister Nawaf Salam said more than 80 soldiers and security forces have been hurt in clashes this week."
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "Food fighters & the French feast police",
+   "link": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
+   "data": "2026-12-05T19:27:20+00:00",
+   "estratto": "The “Giant Banquet that makes France Dance” is the strap line of the Canon Francais, a french touring banquet company that goes up and down the country organising feasts for thousands of people. They sit at long tables sharing regional food, wear berets and sing old chansons. It is constantly sold out. For two consecutive weekends, it has become the target of left wing protesters, claiming it is a Trojan horse, a banquet that blankets attempts to spread far right ideology. Hundreds of riot officers have been deployed to the city of Vannes today, to police the feast. The company says it’s a vic"
   },
   {
    "area": "trasversale",
@@ -7604,11 +7620,27 @@
   },
   {
    "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
+   "link": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan",
+   "data": "2026-12-05T21:56:42+00:00",
+   "estratto": "A US Army firing squad executed Nidal Hasan, a former Army psychiatrist who killed 13 people in a 2009 terrorist attack at the Fort Hood military base, on Saturday. The execution took place in Texas and was the first carried out by the US military since 1961. Details and analysis by FRANCE 24 correspondent in Los Angeles, Loïc Pialat."
+  },
+  {
+   "area": "trasversale",
    "testata": "The Guardian World",
    "titolo": "Two men die during Channel crossing, taking toll to three in two days",
    "link": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
    "data": "2026-12-05T22:01:49+00:00",
    "estratto": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the Channel over the last two days. Kent police were notified at 12.55pm on Saturday of “concern for two men during a small vessel crossing in the English Channel”. Continue reading..."
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "Eight killed, including three foreigners, in separatist attack on Pakistan's Reko Diq mine",
+   "link": "https://www.france24.com/en/video/20261205-eight-killed-including-three-foreigners-in-separatist-attack-on-pakistan-s-reko-diq-mine",
+   "data": "2026-12-05T22:02:53+00:00",
+   "estratto": "All seven attackers and a Pakistani soldier were also killed during the rescue operation that was launched at the Reko Diq mining project in Chagai district after militants took hostages, including two South Africans and two Australians who worked at the camp. The other five hostages killed were Pakistani civilians."
   },
   {
    "area": "trasversale",
@@ -7741,7 +7773,7 @@
   {
    "area": "trasversale",
    "testata": "France 24",
-   "titolo": "Middle East live: Israel says it killed Hamas military chief in Gaza strike",
+   "titolo": "Middle East live: Israel kills head of Hamas military wing in Gaza strike",
    "link": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
    "data": "2026-12-06T06:15:29+00:00",
    "estratto": "The Israeli army killed Nafez Sabih, the commander of Hamas's military wing, in an overnight strike in Gaza, Israel's Prime Minister Benjamin Netanyahu said Sunday. It comes as the US military is investigating whether ​friendly fire led to the downing of an F-16 fighter jet near the ​Strait ‌of Hormuz. Follow our live coverage for the latest updates from the Middle East."
@@ -7777,6 +7809,14 @@
    "link": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
    "data": "2026-12-06T07:00:49+00:00",
    "estratto": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coup The UK’s prosecution of Myanmar’s ousted ambassador “undermines” sanctions and a recent judgment by the world’s highest court that found the south-east Asia country guilty of genocide, a human rights campaigner has warned. The former ambassador is on trial over trespassing charges for refusing to leave a London diplomatic residence in 2021. He was locked out of the embassy for declaring his loyalty to the deposed civilian leader Aung San Suu Kyi "
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+   "link": "https://www.france24.com/en/video/20261206-israel-s-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+   "data": "2026-12-06T07:16:55+00:00",
+   "estratto": "Israel's ex-military chief Gadi Eisenkot, who is vying to unseat Prime Minister Benjamin Netanyahu, faces a Sunday night deadline to announce he has managed to form a new government or request another two weeks to try to ​do so. FRANCE 24's Jerusalem correspondent Noga Tarnopolsky has the details."
   },
   {
    "area": "trasversale",
@@ -7868,14 +7908,6 @@
   },
   {
    "area": "trasversale",
-   "testata": "BBC World",
-   "titolo": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-   "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-   "data": "2026-12-06T09:12:23+00:00",
-   "estratto": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration."
-  },
-  {
-   "area": "trasversale",
    "testata": "NPR World",
    "titolo": "Fire breaks out in Chinese traffic tunnel, killing 26",
    "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
@@ -7888,7 +7920,7 @@
    "titolo": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
    "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
    "data": "2026-12-06T09:33:29+00:00",
-   "estratto": "Thousands attend event, including prime minister, New South Wales premier and loved ones of people who died on 14 December Get our breaking news email , free app or daily news podcast Australia’s prime minister, Anthony Albanese, has told a crowd at Sydney’s Bondi beach “you do not stand alone” as thousands turned out to honour the victims of last year’s terror attack. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue reading..."
+   "estratto": "Thousands attend event, including prime minister, New South Wales premier and loved ones of people who died on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack. On Sunday, the same place was home to the largest Jewish gathering in the nation’s history. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue reading..."
   },
   {
    "area": "trasversale",
@@ -7953,6 +7985,46 @@
    "link": "https://www.france24.com/en/france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances",
    "data": "2026-12-06T10:16:44+00:00",
    "estratto": "French presidential election frontrunner Marine Le Pen meets Italian Prime Minister Giorgia Meloni on Sunday as she looks to build key alliances in Europe in case of victory."
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
+   "link": "https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians",
+   "data": "2026-12-06T10:29:52+00:00",
+   "estratto": "Australia's Prime ⁠Minister Anthony Albanese said ​this weekend would be hard for the country's Jewish community ​ahead of a commemoration at Bondi Beach nearly one year on from the shooting there that killed 15 at a Hanukkah celebration."
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "Meloni meets Le Pen : the rise of far-right parties in Europe",
+   "link": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe",
+   "data": "2026-12-06T10:35:23+00:00",
+   "estratto": "Richard Werly, France & Europe correspondent for swiss media Blick, is our guest."
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "France to halve number of tourist visas to Russians says officials",
+   "link": "https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials",
+   "data": "2026-12-06T10:37:46+00:00",
+   "estratto": "France will halve the number of tourist visas it issues to Russians next year compared to 2025 in the latest measure over Russia's war in Ukraine, its foreign minister said Saturday."
+  },
+  {
+   "area": "trasversale",
+   "testata": "BBC World",
+   "titolo": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+   "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+   "data": "2026-12-06T10:51:18+00:00",
+   "estratto": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration."
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "Premier League: Chelsea impress in victory over 10-man Liverpool",
+   "link": "https://www.france24.com/en/tv-shows/sports/20261206-premier-league-chelsea-impress-in-victory-over-10-man-liverpool",
+   "data": "2026-12-06T10:51:55+00:00",
+   "estratto": "Chelsea registered successive Premier League wins for the first time since mid-October by beating 10-man Liverpool at Stamford Bridge (3-0)."
   }
  ]
 }

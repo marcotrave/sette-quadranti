@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-06 10:35 UTC
+# Raccolta feed — 2026-12-06 10:56 UTC
 
-Feed funzionanti: 89 su 118. Voci delle ultime 36 ore: 994.
+Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1003.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -51,7 +51,7 @@ Feed funzionanti: 89 su 118. Voci delle ultime 36 ore: 994.
 | globale | SIPRI | OK | 0 | 10 |  |
 | globale | Security Council Report | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | globale | UN News | OK | 0 | 30 |  |
-| indopacifico | Asia Pacific Report | OK | 4 | 50 |  |
+| indopacifico | Asia Pacific Report | OK | 3 | 50 |  |
 | indopacifico | CNA Singapore | OK | 20 | 20 |  |
 | indopacifico | Dawn | OK | 29 | 29 |  |
 | indopacifico | East Asia Forum | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
@@ -75,7 +75,7 @@ Feed funzionanti: 89 su 118. Voci delle ultime 36 ore: 994.
 | latam | Animal Político | ERRORE | 0 | 0 | HTTPError: HTTP Error 504: Gateway Timeout |
 | latam | CIPER | OK | 4 | 16 |  |
 | latam | Confidencial | OK | 8 | 60 |  |
-| latam | Efecto Cocuyo | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
+| latam | Efecto Cocuyo | OK | 10 | 10 |  |
 | latam | El Faro | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | latam | El País América | OK | 75 | 102 |  |
 | latam | InSight Crime | OK | 0 | 11 |  |
@@ -85,33 +85,33 @@ Feed funzionanti: 89 su 118. Voci delle ultime 36 ore: 994.
 | latam | MercoPress | OK | 4 | 10 |  |
 | latam | Nueva Sociedad | ERRORE | 0 | 0 | HTTPError: HTTP Error 500: Internal Server Error |
 | latam | Ojo Público | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
-| latam | Razón Pública | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
+| latam | Razón Pública | OK | 1 | 10 |  |
 | mena | +972 Magazine | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Al Jazeera | OK | 25 | 25 |  |
 | mena | Al-Monitor | OK | 20 | 20 |  |
 | mena | Amwaj.media | OK | 3 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 75 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 77 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | Enab Baladi | OK | 6 | 20 |  |
 | mena | Mada Masr | OK | 0 | 10 |  |
 | mena | Middle East Eye | OK | 20 | 20 |  |
 | mena | Nawaat | OK | 1 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
-| mena | The National (Abu Dhabi, filogovernativo) | OK | 50 | 98 |  |
-| mena | The New Arab | OK | 23 | 89 |  |
+| mena | The National (Abu Dhabi, filogovernativo) | OK | 49 | 96 |  |
+| mena | The New Arab | OK | 23 | 87 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 7 | 15 |  |
 | nordamerica | CBC Politics | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
 | nordamerica | CBC World | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
-| nordamerica | Defense One | OK | 1 | 23 |  |
+| nordamerica | Defense One | OK | 0 | 23 |  |
 | nordamerica | Lawfare | OK | 1 | 1 |  |
 | nordamerica | NPR Politics | OK | 10 | 10 |  |
 | nordamerica | PBS NewsHour Politics | OK | 8 | 20 |  |
 | nordamerica | Politico | OK | 2 | 30 |  |
 | nordamerica | Responsible Statecraft (Quincy) | OK | 1 | 30 |  |
-| nordamerica | The Hill | OK | 41 | 100 |  |
+| nordamerica | The Hill | OK | 40 | 100 |  |
 | nordamerica | War on the Rocks | OK | 0 | 100 |  |
 | trasversale | BBC World | OK | 22 | 24 |  |
 | trasversale | DW | OK | 8 | 13 |  |

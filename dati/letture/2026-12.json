@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-06",
+  "area": "mena",
+  "titolo": "Libano, la piazza di Hezbollah misura il declino del partito, non la forza",
+  "fonte": {
+   "nome": "An-Nahar (النهار) – commento",
+   "prospettiva": "Beirut, quotidiano libanese indipendente, critico verso Hezbollah",
+   "lingua": "arabo",
+   "autore": "Joe Hammoura (جو حمّورة)",
+   "qualifica": "editorialista",
+   "data": "2026-12-04",
+   "url": "https://annahar.com/articles/372319/%D9%85%D8%B8%D8%A7%D9%87%D8%B1%D8%A7%D8%AA-%D8%AF%D9%88%D9%86-%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B3%D9%85%D9%85-%D9%85%D8%B2%D8%A7%D8%AC-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA"
+  },
+  "testo": "Le proteste contro il rinvio al Consiglio giudiziario del caso degli esplosivi di Dahr al-Baydar sono per Joe Hammoura un segno di debolezza: il partito scende in strada perché non può più cambiare l'esito per vie politiche. La decisione, sostiene, ha la copertura di una maggioranza ministeriale e parlamentare, di un'opinione pubblica ostile alle armi fuori dallo Stato e di sponde internazionali. Il confronto con il 2006 e con il maggio 2008, quando la piazza produsse fatti politici e militari, mostra secondo l'autore una mobilitazione ridotta a poche migliaia di persone. Lo scenario che ne trae: il governo non può arretrare, la ripetizione di blocchi stradali non sposterà la decisione e rafforzerà l'idea di un partito che condiziona le istituzioni.",
+  "id": "2026-12-06_mena"
+ },
+ {
+  "data": "2026-12-06",
   "area": "latam",
   "titolo": "Mercosur, la presidenza Milei può ridurre l'unione doganale a zona di libero scambio",
   "fonte": {

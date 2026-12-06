@@ -49,6 +49,22 @@
  },
  {
   "data": "2026-12-06",
+  "area": "globale",
+  "titolo": "Sicurezza energetica europea: regole decise prima, non scorte imposte durante la crisi",
+  "fonte": {
+   "nome": "Bruegel – Policy Brief 24/2026",
+   "prospettiva": "Bruxelles, think tank europeo di economia, finanziato da Stati membri UE e imprese, orientamento pro-mercato; istituzione esterna al Sud globale",
+   "lingua": "inglese",
+   "autore": "Jono Henderson, Ugnė Keliauskaitė, Georg Zachmann",
+   "qualifica": "assistente di ricerca Bruegel; consigliera del ministero dell'Energia lituano; senior fellow Bruegel",
+   "data": "2026-12-02",
+   "url": "https://www.bruegel.org/policy-brief/how-ensure-european-energy-security-beyond-current-crisis"
+  },
+  "testo": "La chiusura di Hormuz dal marzo 2026 è per gli autori la seconda crisi energetica dell'UE in cinque anni, e mostra che le rinnovabili non bastano: nel 2024 l'Unione importava il 57% dell'energia, l'85% del gas. Henderson, Keliauskaitė e Zachmann sostengono che gli shock non si prevedono e che la difesa debba poggiare sui mercati e su regole fissate in anticipo. Criticano l'obbligo di riempire gli stoccaggi al 90% come discrezionale, perché sostituisce le scelte private, e propongono un'unica scala normale-allerta-crisi per elettricità, gas e petrolio con misure nazionali dichiarate prima e attivabili solo in crisi. Raccomandano centrali a lignite in riserva fredda e costi ripartiti per origine e beneficiario. Da seguire: sabotaggi, differenziali di prezzo estate-inverno, colli di bottiglia nel gasolio.",
+  "id": "2026-12-06_globale"
+ },
+ {
+  "data": "2026-12-06",
   "area": "europa",
   "titolo": "Crimea occupata senza ponte stradale: il colpo è al turismo più che alla logistica",
   "fonte": {

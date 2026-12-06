@@ -1,6 +1,62 @@
 [
  {
   "data": "2026-12-06",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Bilancio della difesa: al Reagan Forum Hegseth chiama i 1.500 miliardi un «requisito assoluto», i democratici li giudicano irrealistici a sei giorni dalla scadenza dei fondi",
+    "sintesi": "Il 5 dicembre, al Reagan National Defense Forum, il segretario alla Difesa Pete Hegseth ha definito la richiesta di 1.500 miliardi di dollari per la difesa un requisito irrinunciabile, sostenendo che senza di essa linee di produzione, sottomarini e missili non arriveranno; il direttore dell'OMB Russ Vought ha detto che la Casa Bianca punta a un'intesa bipartisan ma ha altre opzioni per chiudere entro fine anno, mentre i democratici hanno segnalato che la cifra non è realistica. I fondi federali scadono l'11 dicembre e i democratici del Senato chiedono di vincolare qualsiasi proroga al divieto di finanziare la guerra all'Iran.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Breaking Defense (dal feed)",
+      "titolo": "Hegseth calls $1.5T ask an 'absolute requirement'",
+      "url": "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/"
+     },
+     {
+      "nome": "Breaking Defense (dal feed)",
+      "titolo": "OMB chief still wants $1.5T for defense, but Dems signal that's 'not realistic'",
+      "url": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/"
+     },
+     {
+      "nome": "KEYE/7News (WJLA)",
+      "titolo": "Congress faces Dec. 11 deadline to avoid another government shutdown",
+      "url": "https://cbsaustin.com/news/nation-world/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: l'esercito fucila Nidal Hasan a Fort Hood, prima esecuzione militare per fucilazione dalla Seconda guerra mondiale",
+    "sintesi": "Il 5 dicembre, poco dopo l'ultimo rifiuto della Corte suprema di sospenderla, l'esercito ha eseguito a Fort Hood (Texas) la condanna a morte per fucilazione dell'ex maggiore Nidal Hasan, autore della strage del 2009 in cui uccise 13 persone: è la prima fucilazione eseguita dalle forze armate statunitensi dalla Seconda guerra mondiale. Trump l'ha salutata come un atto di giustizia; il difensore di Hasan l'ha definita illegittima e uno spettacolo politicizzato.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Hill (dal feed)",
+      "titolo": "Supreme Court again denies Hasan's motion to delay execution",
+      "url": "https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/"
+     },
+     {
+      "nome": "The Hill (dal feed)",
+      "titolo": "Fort Hood shooter Nidal Hasan executed by firing squad",
+      "url": "https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood/"
+     },
+     {
+      "nome": "France 24 (dal feed)",
+      "titolo": "US Army firing squad executes Fort Hood shooter, Trump hails 'act of justice'",
+      "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan"
+     },
+     {
+      "nome": "The Hill (dal feed)",
+      "titolo": "Fort Hood shooter's attorney calls execution a 'barbaric and politicized spectacle'",
+      "url": "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-06_nordamerica"
+ },
+ {
+  "data": "2026-12-06",
   "area": "mena",
   "voci": [
    {

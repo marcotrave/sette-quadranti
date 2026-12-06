@@ -125,6 +125,47 @@
  },
  {
   "data": "2026-12-06",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Pakistan, assalto al campo minerario di Reko Diq: otto ostaggi uccisi, tra cui un australiano e due sudafricani; Islamabad accusa «Fitna al-Hindustan»",
+    "sintesi": "Il 5 dicembre il governo pakistano ha dichiarato conclusa l'operazione al campo del progetto rame-oro Reko Diq della canadese Barrick, nel distretto di Chagai (Belucistan), assaltato nella notte tra il 4 e il 5 dicembre: otto le vittime, cinque pakistani, due sudafricani e un australiano, e sette assalitori uccisi. Islamabad attribuisce l'attacco ai gruppi armati beluci che designa come «Fitna al-Hindustan», sostenendo che siano sponsorizzati dall'India; il premier australiano Albanese ha condannato l'attacco come terroristico. È il colpo più grave al principale investimento minerario straniero del Paese.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Dawn (dal feed)",
+      "titolo": "Govt says 8, including 3 foreigners, martyred in terrorist attack on Reko Diq camp as rescue operation concludes",
+      "url": "https://www.dawn.com/news/2049174/govt-says-8-including-3-foreigners-martyred-in-terrorist-attack-on-reko-diq-camp-as-rescue-operation-concludes"
+     },
+     {
+      "nome": "The Guardian (dal feed)",
+      "titolo": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+     }
+    ]
+   },
+   {
+    "titolo": "Pakistan: il governo chiede al Parlamento in seduta congiunta di prorogare di due mesi il governo del governatore nel Khyber Pakhtunkhwa",
+    "sintesi": "Fonte unica (dal feed): il presidente Zardari ha approvato la convocazione per l'8 dicembre di una seduta congiunta del Parlamento con un solo punto all'ordine del giorno, la proroga di due mesi del governo del governatore nel Khyber Pakhtunkhwa, la provincia governata dal partito di Imran Khan; secondo il ministro Tariq Fazal lo stato d'emergenza proseguirà oltre, e il PPP sosterrebbe la risoluzione. Il governo del governatore era stato approvato dal Parlamento a metà ottobre per due mesi, con motivazioni di sicurezza.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Dawn (dal feed)",
+      "titolo": "Joint sitting on 8th to extend governor's rule",
+      "url": "https://www.dawn.com/news/2049356/joint-sitting-on-8th-to-extend-governors-rule"
+     },
+     {
+      "nome": "ARY News",
+      "titolo": "Parliament approves two-month Governor's Rule, emergency in KP",
+      "url": "https://arynews.tv/parliament-approves-two-month-governors-rule-emergency-in-kp"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-06_indopacifico"
+ },
+ {
+  "data": "2026-12-06",
   "area": "globale",
   "voci": [
    {

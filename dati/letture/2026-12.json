@@ -33,6 +33,22 @@
  },
  {
   "data": "2026-12-06",
+  "area": "indopacifico",
+  "titolo": "Taiwan, il voto locale non premia nessuno e rinvia lo scontro sullo Stretto",
+  "fonte": {
+   "nome": "HK01 (香港01) – 中國觀察, serie «Taiwan Election Observation»",
+   "prospettiva": "Hong Kong, testata digitale vicina all'establishment filo-Pechino",
+   "lingua": "cinese",
+   "autore": "陳鄭為 (Chen Cheng-wei)",
+   "qualifica": "commentatore di HK01 (redazione Cina)",
+   "data": "2026-11-30",
+   "url": "https://www.hk01.com/中國觀察/60416559/台灣選舉觀察-國民黨敗選後的三堂課-民進黨也未必真贏了"
+  },
+  "testo": "Le amministrative taiwanesi del 28 novembre, con il KMT sceso a 11 esecutivi locali e il DPP salito da 5 a 10, non hanno secondo Chen Cheng-wei un vincitore netto. Il KMT conserva Taipei, New Taipei, Keelung e Taoyuan, ma la perdita di Taichung e di Yilan e Chiayi, presentate come modelli dell'intesa con il TPP, mette in dubbio il valore elettorale dell'alleanza «blu-bianca». Il DPP cresce al centro e tiene il sud, ma non sfonda al nord. L'autore si scosta dalla lettura corrente: il voto si è deciso su casa, prezzi e trasporti più che su identità e sicurezza, e il KMT ha pagato l'abitudine a considerare i governi locali acquisiti. In vista del 2028, sostiene, il KMT deve ricostruire al centro, formare successori e sciogliere la divisione interna sulla linea verso Washington e Pechino.",
+  "id": "2026-12-06_indopacifico"
+ },
+ {
+  "data": "2026-12-06",
   "area": "africa",
   "titolo": "AES, la rottura con l'UE è strutturale: ripartire dalla reciprocità",
   "fonte": {

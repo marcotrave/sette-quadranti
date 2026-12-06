@@ -1,6 +1,84 @@
 [
  {
   "data": "2026-12-06",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Hormuz: i Pasdaran annunciano esplosioni e incendi su cinque petroliere che usavano una «rotta non autorizzata»",
+    "sintesi": "Il 5 dicembre la marina dei Guardiani della rivoluzione ha dichiarato, in un comunicato diffuso dalla TV di Stato, che cinque petroliere accusate di trasporto illecito di greggio, uso di rotte non autorizzate e trasbordi su navi più grandi sono state colpite da esplosioni e incendi nello Stretto di Hormuz; non ci sono conferme indipendenti né i nomi delle navi. Lo stesso giorno, a margine del Forum di Doha, il ministro degli Esteri iraniano Araghchi e il saudita Faisal bin Farhan si sono incontrati e, secondo Teheran, hanno convenuto sulla necessità di prevenire un'ulteriore escalation, mentre si intensifica la guerra tra Houthi e Arabia Saudita.",
+    "natura": "voce-ufficiale",
+    "fonti": [
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "titolo": "IRGC says five tankers using 'unauthorised route' catch fire in Hormuz",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz"
+     },
+     {
+      "nome": "Al Jazeera (dal feed)",
+      "titolo": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
+     },
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "titolo": "Araghchi, Prince Faisal call for 'preventing escalation of insecurity'",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-prince-faisal-call-preventing-escalation-insecurity"
+     }
+    ]
+   },
+   {
+    "titolo": "Israele: i sei deputati usciti dal partito di Bennett si fondono con Yashar, Eisenkot pari al Likud con 27 seggi alla vigilia della scadenza del mandato",
+    "sintesi": "Il 5 dicembre Yashar di Gadi Eisenkot ha annunciato la fusione «al più presto» con i sei deputati che il 3 dicembre avevano rotto con Naftali Bennett, diventando con 27 seggi il primo partito della Knesset alla pari con il Likud di Netanyahu. Il mandato di Eisenkot per formare il governo scade il 6 dicembre: senza intesa con UTJ sulla leva degli ultraortodossi, i cui leader discutevano ancora la proposta, resta l'ipotesi di un governo di minoranza con l'appoggio esterno o l'astensione dei partiti arabi.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "titolo": "Eisenkot gains six Knesset members, bringing Yashar level with Likud",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-gains-six-knesset-members-bringing-yashar-level-likud"
+     },
+     {
+      "nome": "Ynet",
+      "titolo": "Eisenkot prepares to swear in new Israeli government after Bennett revolt as Haredi talks intensify",
+      "url": "https://www.ynetnews.com/article/ryadz2ckxx"
+     },
+     {
+      "nome": "The Times of Israel",
+      "titolo": "Eisenkot aiming to swear in government before mandate expires Sunday, even without UTJ — report",
+      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-aiming-to-swear-in-government-before-mandate-expires-sunday-even-without-utj-report/"
+     },
+     {
+      "nome": "Al Jazeera (dal feed)",
+      "titolo": "Israeli ultra-Orthodox leaders discuss Eisenkot's coalition proposal",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "titolo": "Libano: quinto giorno di proteste, Qassem promette di continuare «a tempo indeterminato»; per Salam oltre 80 militari e agenti feriti",
+    "sintesi": "Il 5 dicembre i sostenitori di Hezbollah sono scesi in strada per il quinto giorno contro il deferimento al Consiglio giudiziario del caso degli esplosivi sequestrati; il segretario generale Naim Qassem ha promesso proteste a oltranza e annunciato un movimento politico per difendere l'esistenza del partito, mentre il premier Nawaf Salam ha contato più di 80 tra soldati e agenti feriti da martedì. Per Michael Young (Carnegie Middle East Center, Beirut) la posizione di Hezbollah è sempre più insostenibile, ma il governo deve evitare di alienarsi la comunità sciita.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (dal feed)",
+      "titolo": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+      "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares"
+     },
+     {
+      "nome": "BBC (dal feed)",
+      "titolo": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "nome": "Carnegie Middle East Center – Diwan (Michael Young)",
+      "titolo": "Hezbollah's Position Is Increasingly Untenable",
+      "url": "https://carnegieendowment.org/middle-east/diwan/2026/12/hezbollahs-position-is-increasingly-untenable"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-06_mena"
+ },
+ {
+  "data": "2026-12-06",
   "area": "latam",
   "voci": [
    {

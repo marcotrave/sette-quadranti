@@ -1,5 +1,46 @@
 [
  {
+  "data": "2026-12-06",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "Guterres al Forum di Doha: Hormuz riaperto in cambio del riconoscimento del diritto iraniano all'arricchimento",
+    "sintesi": "Il 5 dicembre, al 24° Forum di Doha, il segretario generale uscente dell'ONU António Guterres ha indicato una via d'uscita dalla guerra tra Stati Uniti e Iran: la riapertura dello Stretto di Hormuz da parte di Teheran contro l'accettazione americana dell'arricchimento dell'uranio sul territorio iraniano, che a suo dire il TNP consente per usi civili fino al 3,75% sotto ispezione. È una presa di posizione rara per un diplomatico dell'ONU sul nodo centrale del negoziato; Guterres ha anche chiesto al suo successore di difendere la Carta.",
+    "natura": "voce-ufficiale",
+    "fonti": [
+     {
+      "nome": "The Guardian (dal feed)",
+      "titolo": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+     },
+     {
+      "nome": "Press TV (TV di Stato iraniana)",
+      "titolo": "UN chief recognizes Iran's right to enrich uranium under NPT",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/05/782417/un-chief-recognizes-irans-right-to-enrich-uranium-under-npt"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: Waltz lascia l'ambasciata all'ONU per diventare portavoce della Casa Bianca, successore non ancora indicato",
+    "sintesi": "Nella notte tra il 4 e il 5 dicembre Trump ha annunciato che l'ambasciatore all'ONU Mike Waltz sarà dal 1° gennaio 2027 il nuovo portavoce della Casa Bianca; il successore al Palazzo di Vetro sarà nominato «al momento opportuno». Washington perde così il suo rappresentante permanente mentre il Consiglio di sicurezza resta bloccato sulla successione a Guterres; Trump ha rivendicato a Waltz i tagli di miliardi al bilancio dell'ONU.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Trump names UN envoy Mike Waltz as White House press secretary",
+      "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
+     },
+     {
+      "nome": "DW (dal feed)",
+      "titolo": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+      "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-06_globale"
+ },
+ {
   "data": "2026-12-05",
   "area": "mena",
   "voci": [

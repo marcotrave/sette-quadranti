@@ -41,6 +41,64 @@
   "id": "2026-12-06_globale"
  },
  {
+  "data": "2026-12-06",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Gambia: voto tranquillo alle presidenziali, Barrow cerca il terzo mandato contro un'opposizione divisa; risultati attesi oggi",
+    "sintesi": "Il 5 dicembre oltre 1,14 milioni di elettori gambiani sono stati chiamati a scegliere tra sette candidati, tra cui il presidente uscente Adama Barrow (NPP) e Ousainou Darboe (UDP, alla sesta candidatura); il voto si è svolto nella calma, con elettori esclusi per nomi mancanti nelle liste, e il presidente della commissione elettorale Joseph Colley ha annunciato i risultati per il 6 dicembre. Secondo l'analisi di African Arguments, la costituzione del 1997, senza limiti di mandato, il sistema a maggioranza relativa e tre coalizioni d'opposizione rivali favoriscono Barrow nonostante il malcontento per la crisi elettrica del 2026.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "RFI Afrique (dal feed)",
+      "titolo": "Présidentielle en Gambie: après un vote dans le calme et marqué par l'affluence, place au décompte",
+      "url": "https://www.rfi.fr/fr/afrique/20261205-pr%C3%A9sidentielle-en-gambie-apr%C3%A8s-un-vote-dans-le-calme-et-marqu%C3%A9-par-l-affluence-place-au-d%C3%A9compte"
+     },
+     {
+      "nome": "Anadolu Agency (agenzia di Stato turca)",
+      "titolo": "Gambia awaits results after presidential polls as Barrow seeks 3rd term",
+      "url": "https://www.aa.com.tr/en/world/gambia-awaits-results-after-presidential-polls-as-barrow-seeks-3rd-term/4148854"
+     },
+     {
+      "nome": "African Arguments (Maxwell Bone)",
+      "titolo": "Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term",
+      "url": "https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/"
+     }
+    ]
+   },
+   {
+    "titolo": "Madagascar: mandati d'arresto internazionali contro l'ex presidente Rajoelina e l'ex premier Ntsay per i Boeing finiti in Iran",
+    "sintesi": "Il 4 dicembre Antananarivo ha annunciato l'emissione di mandati d'arresto internazionali contro Andry Rajoelina, riparato a Dubai il 12 ottobre 2025 dopo tre settimane di proteste della Gen Z, e contro il suo ex primo ministro Christian Ntsay. L'inchiesta riguarda i cinque Boeing 777 immatricolati provvisoriamente in Madagascar e consegnati clandestinamente a una compagnia aerea iraniana nel luglio 2025; la richiesta dei mandati era stata avanzata dalla procura anticorruzione a fine novembre.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "RFI Afrique (dal feed)",
+      "titolo": "Madagascar: l'ex-président Andry Rajoelina visé par un mandat d'arrêt international",
+      "url": "https://www.rfi.fr/fr/afrique/20261205-madagascar-l-ex-pr%C3%A9sident-andry-rajoelina-vis%C3%A9-par-un-mandat-d-arr%C3%AAt-international"
+     },
+     {
+      "nome": "Africanews",
+      "titolo": "Madagascar seeks arrest warrants for former president Rajoelina and ex-premier",
+      "url": "https://www.africanews.com/2026/11/24/madagascar-seeks-arrest-warrants-for-former-president-rajoelina-and-ex-premier/"
+     }
+    ]
+   },
+   {
+    "titolo": "RD Congo: Stati Uniti, Francia e Gruppo di contatto internazionale chiedono al FRN di fermare «immediatamente» l'avanzata verso Uvira",
+    "sintesi": "Fonte unica (dal feed): nella notte del 6 dicembre gli Stati Uniti, la Francia e gli altri membri del Gruppo di contatto internazionale per i Grandi Laghi hanno chiesto al FRN di cessare subito la progressione verso Uvira, capoluogo provvisorio del Sud Kivu ancora controllato da Kinshasa, mentre i combattimenti si avvicinano alla città.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Actualite.cd (dal feed)",
+      "titolo": "Sud-Kivu: les USA, la France et les autres membres du GCI appellent le FRN à cesser « immédiatement » sa progression vers Uvira",
+      "url": "https://actualite.cd/2026/12/06/sud-kivu-les-usa-la-france-et-les-autres-membres-du-gci-appellent-le-frn-cesser"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-06_africa"
+ },
+ {
   "data": "2026-12-05",
   "area": "mena",
   "voci": [

@@ -207,6 +207,74 @@
  },
  {
   "data": "2026-12-06",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Zaporižžja: in vigore la nona tregua locale mediata dall'AIEA per riallacciare la centrale nucleare occupata alla rete",
+    "sintesi": "Il 5 dicembre è entrato in vigore il nono cessate il fuoco locale mediato dall'AIEA, per consentire la riparazione della linea esterna della centrale di Zaporižžja, occupata dalla Russia: i lavori per ripristinare l'alimentazione sono in corso. L'impianto aveva perso il 25 novembre, per attività militari, il collegamento con la linea da 330 kV Ferosplavna-1, l'ultima rimasta, ed era passato per la 28ª volta dall'inizio della guerra ai generatori diesel d'emergenza.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Ukrainska Pravda (dal feed)",
+      "titolo": "Local ceasefire takes effect at Zaporizhzhia nuclear plant to restore external power",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066228/"
+     },
+     {
+      "nome": "Kyiv Independent (dal feed)",
+      "titolo": "Localized ceasefire in effect for crucial Zaporizhzhia Nuclear Power Plant repairs",
+      "url": "https://kyivindependent.com/localized-ceasefire-in-effect-for-crucial-zaporizhzhia-nuclear-power-plant-repairs/"
+     },
+     {
+      "nome": "American Nuclear Society – Nuclear Newswire",
+      "titolo": "Latest localized ceasefire in the works at Zaporizhzhia",
+      "url": "https://www.ans.org/news/2026-12-02/article-8627/latest-localized-ceasefire-in-the-works-at-zaporizhzhia/"
+     }
+    ]
+   },
+   {
+    "titolo": "G20 di Miami: il Cremlino conferma che Putin non andrà, la delegazione russa sarà guidata da Lavrov; l'Ucraina non è stata invitata",
+    "sintesi": "Il 5 dicembre il Cremlino ha confermato che Vladimir Putin non parteciperà al vertice del G20 del 14-15 dicembre a Miami e che la Russia sarà rappresentata dal ministro degli Esteri Sergej Lavrov. L'ambasciata ucraina a Washington ha confermato che Kyiv non ha ricevuto un invito, dopo che Zelensky si era detto pronto a incontrare Putin al vertice.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Novaya Gazeta Europe (russa indipendente) (dal feed)",
+      "titolo": "Кремль подтвердил, что Путин не поедет на саммит G20 в США. Российскую делегацию возглавит Лавров",
+      "url": "https://novayagazeta.eu/articles/2026/12/05/kreml-podtverdil-chto-putin-ne-poedet-na-sammit-g20-v-ssha-rossiiskuiu-delegatsiiu-vozglavit-lavrov-news"
+     },
+     {
+      "nome": "Kyiv Independent (dal feed)",
+      "titolo": "Ukraine yet to receive G20 invitation as Putin opts to send Lavrov to Miami",
+      "url": "https://kyivindependent.com/ukraine-yet-to-receive-g20-invitation-as-putin-opts-to-send-lavrov-to-miami/"
+     }
+    ]
+   },
+   {
+    "titolo": "Francia: Barrot conferma che nel 2027 i visti turistici ai cittadini russi saranno dimezzati",
+    "sintesi": "Il 5 dicembre il ministro degli Esteri Jean-Noël Barrot ha confermato che nel 2027 la Francia rilascerà ai cittadini russi la metà dei visti turistici concessi nel 2025, citando i rischi di ingerenza legati ai cittadini russi nello spazio Schengen. Parigi, che nel 2025 era il Paese UE con più visti concessi ai russi, si allinea così all'impegno preso il 4 dicembre dai ministri dell'Interno dell'UE di ridurli «al minimo».",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Novaya Gazeta Europe (russa indipendente) (dal feed)",
+      "titolo": "Франция подтвердила, что вдвое сократит выдачу туристических виз россиянам в 2027 году",
+      "url": "https://novayagazeta.eu/articles/2026/12/05/frantsiia-podtverdila-chto-vdvoe-sokratit-vydachu-turisticheskikh-viz-rossiianam-v-2027-godu-news"
+     },
+     {
+      "nome": "France 24 (dal feed)",
+      "titolo": "France to halve number of tourist visas to Russians amid growing fears of foreign interference",
+      "url": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference"
+     },
+     {
+      "nome": "Evropeiska Pravda",
+      "titolo": "France plans to halve tourist visas for Russians in 2027",
+      "url": "https://www.eurointegration.com.ua/eng/news/2026/12/3/7251351/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-06_europa"
+ },
+ {
+  "data": "2026-12-06",
   "area": "africa",
   "voci": [
    {

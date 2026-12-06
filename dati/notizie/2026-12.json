@@ -1,6 +1,52 @@
 [
  {
   "data": "2026-12-06",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Venezuela: gruppi chavisti assaltano la carovana di Machado diretta al pellegrinaggio di Guanare, primo appuntamento pubblico con González Urrutia",
+    "sintesi": "Il 5 dicembre, all'uscita dallo Stato di Lara, gruppi vestiti di rosso hanno colpito con bastoni e pietre i veicoli blindati della carovana di María Corina Machado diretta a Guanare per il pellegrinaggio dell'anno giubilare della Vergine di Coromoto, dove era atteso Edmundo González Urrutia, rientrato il 3 dicembre; non ci sono feriti, e scaramucce si sono registrate anche alla messa finale. Lo stesso giorno i familiari dei detenuti politici hanno manifestato a Caracas per chiedere alla presidente ad interim Delcy Rodríguez di tradurre in scarcerazioni le promesse di indulto della settimana.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "El Comercio (Lima), dispaccio EFE",
+      "titolo": "Venezuela: La caravana de María Corina Machado es agredida por grupos chavistas en la vía a la peregrinación",
+      "url": "https://elcomercio.pe/mundo/venezuela/venezuela-la-caravana-de-maria-corina-machado-es-agredida-por-grupos-chavistas-en-la-via-a-la-peregrinacion-guanare-lara-chavismo-ultimas-noticia/"
+     },
+     {
+      "nome": "El País América (dal feed)",
+      "titolo": "Las tensiones entre chavistas y opositores marcan la primera convocatoria popular de María Corina Machado y Edmundo González",
+      "url": "https://elpais.com/america/2026-12-05/la-caravana-de-maria-corina-machado-atacada-durante-su-peregrinacion-catolica-en-venezuela.html"
+     },
+     {
+      "nome": "Confidencial (Nicaragua, in esilio) (dal feed)",
+      "titolo": "Familiares de presos políticos protestan en Caracas exigiendo liberaciones en Navidad",
+      "url": "https://confidencial.digital/mundo/familiares-de-presos-politicos-protestan-en-caracas-exigiendo-liberaciones-en-navidad/"
+     }
+    ]
+   },
+   {
+    "titolo": "Ecuador: Cynthia Viteri (ADN) vince Guayaquil per 3.937 voti, il correismo contesta 1.340 verbali",
+    "sintesi": "Chiuso il 2 dicembre lo scrutinio del 100% dei verbali, la candidata del movimento di governo ADN Cynthia Viteri risulta eletta sindaca di Guayaquil con il 36,28% contro il 35,99% di Fiorella Icaza, uno scarto di 3.937 voti; il correismo ha presentato un reclamo formale su 1.340 verbali che giudica incoerenti. Il risultato dà a Noboa la principale città del Paese dopo un voto amministrativo che a Quito e Cuenca ha premiato la Revolución Ciudadana.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Primicias",
+      "titolo": "Cynthia Viteri es la virtual alcaldesa de Guayaquil, mientras el correísmo pide recuento de votos",
+      "url": "https://www.primicias.ec/politica/elecciones/seccionales-adelantadas-2027/resultados-cne-alcaldia-guayaquil-cinthya-viteri-fiorella-icaza-138235/"
+     },
+     {
+      "nome": "El Mercurio (Cuenca)",
+      "titolo": "Finaliza el conteo de votos en Guayaquil: Cynthia Viteri es la alcaldesa electa",
+      "url": "https://elmercurio.com.ec/actualidad/2026/12/02/conteo-votos-guayaquil-cynthia-viteri-alcaldesa-electa/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-06_latam"
+ },
+ {
+  "data": "2026-12-06",
   "area": "globale",
   "voci": [
    {

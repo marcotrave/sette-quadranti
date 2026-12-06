@@ -49,6 +49,22 @@
  },
  {
   "data": "2026-12-06",
+  "area": "europa",
+  "titolo": "Crimea occupata senza ponte stradale: il colpo è al turismo più che alla logistica",
+  "fonte": {
+   "nome": "Riddle Russia",
+   "prospettiva": "rivista online indipendente di analisi sulla Russia, di autori russi critici del Cremlino, finanziata da donazioni",
+   "lingua": "inglese",
+   "autore": "Oleg Loginov",
+   "qualifica": "giornalista economico",
+   "data": "2026-12-03",
+   "url": "https://ridl.io/crimea-without-the-bridge-supply-lines-tourism-and-the-road-of-death/"
+  },
+  "testo": "Con la campata navigabile del ponte di Kerč' finita in fondo allo Stretto dopo gli attacchi ucraini, la carreggiata stradale verso la Crimea occupata è fuori uso. Oleg Loginov sostiene che l'effetto sia soprattutto simbolico: già dal 2024 il grosso dei rifornimenti militari non passava di lì, e Kherson e Zaporižžja occupate sono servite dalla ferrovia. Il danno reale, secondo l'autore, colpisce il turismo, arrivato per oltre il 60% dal ponte: i dati Rosstat di gennaio-settembre mostrano servizi a pagamento in calo di quasi il 20% e ricavi di sanatori e resort giù del 40%. La ricostruzione sotto il fuoco è irrealistica. Segnali da osservare: danni al ponte ferroviario, attacchi sul corridoio terrestre R-280, code per il carburante e blackout.",
+  "id": "2026-12-06_europa"
+ },
+ {
+  "data": "2026-12-06",
   "area": "africa",
   "titolo": "AES, la rottura con l'UE è strutturale: ripartire dalla reciprocità",
   "fonte": {

@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-06",
+  "area": "nordamerica",
+  "titolo": "Dazi sulla sovraccapacità: il conto per i consumatori americani supera i 30 miliardi",
+  "fonte": {
+   "nome": "American Action Forum – The Shipment",
+   "prospettiva": "Washington, think tank di centro-destra favorevole al libero mercato, fondato da Douglas Holtz-Eakin",
+   "lingua": "inglese",
+   "autore": "Jacob Jensen",
+   "qualifica": "direttore delle politiche commerciali dell'American Action Forum",
+   "data": "2026-12-03",
+   "url": "https://www.americanactionforum.org/shipment/the-section-301-tariff-regime-grows/"
+  },
+  "testo": "I dazi tra il 15 e il 35% proposti dall'USTR il 25 novembre contro 14 economie servono secondo Jacob Jensen a ricostruire i livelli tariffari degli accordi commerciali persi quando la Corte suprema ha annullato il regime IEEPA. L'autore osserva che le aliquote ricalcano quelle degli accordi e non variano con le conclusioni delle indagini, e giudica senza precedenti le aliquote «alternative» più alte per chi non chiude un'intesa: una leva negoziale recuperata. Stima un costo annuo di 31-33 miliardi di dollari per consumatori e imprese, che salirebbe oltre i 40 se scattassero le aliquote punitive e scenderebbe a 23-26 se India, Singapore e Vietnam rispettassero gli impegni. Segnali: le udienze dal 25 gennaio 2027, l'esito dei negoziati e la data di applicazione.",
+  "id": "2026-12-06_nordamerica"
+ },
+ {
+  "data": "2026-12-06",
   "area": "mena",
   "titolo": "Libano, la piazza di Hezbollah misura il declino del partito, non la forza",
   "fonte": {

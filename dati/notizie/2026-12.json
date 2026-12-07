@@ -1,5 +1,58 @@
 [
  {
+  "data": "2026-12-07",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Slovenia: il referendum boccia la legge d'intervento di Janša su tasse e sanità, il governo resta con le mani legate per un anno",
+    "sintesi": "Al referendum del 6 dicembre, secondo i risultati parziali con oltre il 98% delle schede scrutinate, quasi il 59% dei votanti ha respinto la legge d'intervento del governo di Janez Janša, che riduceva le imposte sui redditi alti e liberalizzava in parte la sanità. Janša ha ammesso la sconfitta già in serata, ha definito il voto un referendum sulle tasse che a suo dire la Costituzione non consentirebbe e ha negato che sia una sfiducia al governo; le misure respinte non potranno essere riproposte per un anno.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Žurnal24 (Slovenia)",
+      "titolo": "Prva izjava Janeza Janše po očitnem porazu",
+      "url": "https://www.zurnal24.si/slovenija/prva-izjava-janeza-janse-po-ocitnem-porazu-469344"
+     },
+     {
+      "nome": "Euractiv (dal feed)",
+      "titolo": "Slovenians reject contested tax, healthcare reform",
+      "url": "https://www.rapporteur.com/news/slovenians-reject-contested-tax-healthcare-reform/"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina, negoziato: i consiglieri europei fissano con gli inviati USA una struttura a gruppi di lavoro e preparano il ripristino automatico delle sanzioni",
+    "sintesi": "Secondo Politico, ripreso il 6 dicembre da Kyiv Independent e Ukrainska Pravda, i consiglieri per la sicurezza europei hanno definito con gli inviati statunitensi una struttura negoziale con gruppi di lavoro separati su questioni territoriali, monitoraggio del cessate il fuoco, garanzie di sicurezza per l'Ucraina e futuro della sicurezza europea, e stanno scrivendo regole per ripristinare le sanzioni se la Russia violasse un accordo. Fonte unica (dal feed): entrambe le testate riprendono lo stesso articolo di Politico, non verificato altrove.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent (dal feed)",
+      "titolo": "Europe outlines framework for Russia peace talks, develops sanctions 'snapback' mechanism, Politico reports",
+      "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"
+     },
+     {
+      "nome": "Ukrainska Pravda (dal feed)",
+      "titolo": "EU developing mechanism to swiftly reimpose sanctions if Russia breaches peace deal – Politico",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066337/"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina-FMI: chiusa la trattativa sulla tranche da 1,6 miliardi di dollari del programma da 8,1 miliardi",
+    "sintesi": "Fonte unica (dal feed): il 6 dicembre il Kyiv Independent riferisce che Kyiv ha raggiunto l'intesa sulla tranche da 1,6 miliardi di dollari, a conclusione dei colloqui con la missione del Fondo monetario aperti un mese fa per esaminare due tappe del programma da 8,1 miliardi.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent (dal feed)",
+      "titolo": "Ukraine reaches deal on $1.6 billion IMF tranche as negotiations conclude",
+      "url": "https://kyivindependent.com/ukraine-reaches-deal-on-1-6-billion-imf-tranche-as-negotiations-conclude/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-07_europa"
+ },
+ {
   "data": "2026-12-06",
   "area": "nordamerica",
   "voci": [

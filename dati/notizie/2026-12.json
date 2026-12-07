@@ -1,6 +1,52 @@
 [
  {
   "data": "2026-12-07",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Caso Nvidia: il procuratore generale Blanche dice che il Dipartimento di Giustizia non ha prove di violazioni dei controlli all'export",
+    "sintesi": "Il 6 dicembre, a Meet the Press, il procuratore generale Todd Blanche ha detto che il Dipartimento di Giustizia non ha prove che Nvidia abbia violato i controlli sulle esportazioni, mentre cresce in Congresso la richiesta di un rinvio penale per Jensen Huang, e ha attribuito il contrabbando di chip verso aziende legate all'esercito cinese a società intermediarie. Lo stesso giorno il senatore repubblicano John Kennedy ha accusato il Dipartimento del Commercio di fughe di notizie e proposto di affidare i controlli all'export al Tesoro o al Dipartimento di Stato.",
+    "natura": "voce-ufficiale",
+    "fonti": [
+     {
+      "nome": "The Hill (dal feed)",
+      "titolo": "Blanche: DOJ doesn't have evidence of Nvidia breaking laws",
+      "url": "https://thehill.com/homenews/administration/6262198-todd-blanche-no-evidence-nvidia-breaking-law/"
+     },
+     {
+      "nome": "The Hill (dal feed)",
+      "titolo": "Kennedy accuses Commerce of 'leaking like sieve', floats handing export control to Bessent, Rubio",
+      "url": "https://thehill.com/homenews/senate/6261996-kennedy-accuses-commerce-nvidia-leak/"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: Schumer, appena rieletto leader dei democratici al Senato, annuncia che non si ricandiderà nel 2028",
+    "sintesi": "Il 6 dicembre Chuck Schumer, 76 anni, rieletto pochi giorni prima leader dei democratici al Senato battendo Chris Van Hollen per 38 voti a 12, ha annunciato che lascerà alla fine del mandato nel 2028, dicendo che è tempo di passare il testimone dopo le ampie vittorie del partito alle elezioni di metà mandato di novembre. Guiderà dunque la nuova maggioranza democratica negli ultimi due anni, a ridosso della scadenza dei fondi federali dell'11 dicembre e dello scontro sul finanziamento della guerra all'Iran.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "NPR (dal feed)",
+      "titolo": "Democratic leader Chuck Schumer to retire at the end of 2028",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
+     },
+     {
+      "nome": "The Hill (dal feed)",
+      "titolo": "Schumer says leadership challenge did not influence retirement decision",
+      "url": "https://thehill.com/homenews/senate/6262091-schumer-senate-leader-retirement/"
+     },
+     {
+      "nome": "WJLA (Washington)",
+      "titolo": "Congress faces Dec. 11 deadline to avoid another government shutdown",
+      "url": "https://wjla.com/news/local/story/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-07_nordamerica"
+ },
+ {
+  "data": "2026-12-07",
   "area": "mena",
   "voci": [
    {

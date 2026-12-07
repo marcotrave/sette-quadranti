@@ -49,6 +49,22 @@
  },
  {
   "data": "2026-12-07",
+  "area": "europa",
+  "titolo": "Georgia, Mosca usa il vino per spingere Tbilisi verso il modello bielorusso",
+  "fonte": {
+   "nome": "Novaya Gazeta Europe – Opinione",
+   "prospettiva": "Riga, testata russa indipendente in esilio",
+   "lingua": "russo",
+   "autore": "Ia Barateli",
+   "qualifica": "giornalista, pubblicista e analista",
+   "data": "2026-12-06",
+   "url": "https://novayagazeta.eu/articles/2026/12/06/chego-rossiia-khochet-ot-gruzii"
+  },
+  "testo": "Il bando russo sui vini di sette aziende georgiane, deciso a metà ottobre e confermato dal viceministro degli Esteri Galuzin, mostra secondo Ia Barateli che Mosca intende dettare le condizioni, e smentisce la tesi di Sogno georgiano di poter gestire le ambizioni del Cremlino senza cedere sovranità. Il mercato russo assorbe circa due terzi dell'export di vino georgiano, e ai colloqui di Minsk Mosca ha offerto gemellaggi universitari anziché la revoca. L'obiettivo, sostiene l'analisi, è far accettare a Tbilisi la nuova realtà di Abcasia e Ossezia del Sud, territori georgiani occupati, avvicinandola a un assetto di tipo bielorusso; il governo oppone la linea rossa del non riconoscimento, in parte per calcolo tattico. Segnali: l'allungamento della lista nera, il transito stradale e ferroviario verso l'Abcasia, l'esito dei colloqui di Ginevra.",
+  "id": "2026-12-07_europa"
+ },
+ {
+  "data": "2026-12-07",
   "area": "africa",
   "titolo": "Sudan, l'uscita emiratina dalla Quad baratta il consenso con la leva bilaterale",
   "fonte": {

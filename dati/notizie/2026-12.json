@@ -53,6 +53,69 @@
   "id": "2026-12-07_europa"
  },
  {
+  "data": "2026-12-07",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Gambia: Barrow rieletto per un terzo mandato con il 39% dei voti contro sei sfidanti",
+    "sintesi": "Il 6 dicembre la Commissione elettorale indipendente ha proclamato in diretta Adama Barrow vincitore delle presidenziali del 5 dicembre, con il 39% dei voti secondo RFI: è il suo terzo mandato consecutivo. Sei gli sfidanti, tra cui Ousainou Darboe e l'ex sindaco Talib Ahmed Bensouda; il voto si è svolto nonostante il malcontento per prezzi e disoccupazione, che spinge migliaia di gambiani verso le traversate per l'Europa.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "RFI Afrique (dal feed)",
+      "titolo": "Présidentielle en Gambie: le sortant Adama Barrow réélu pour un troisième mandat",
+      "url": "https://www.rfi.fr/fr/afrique/20261206-pr%C3%A9sidentielle-en-gambie-le-sortant-adama-barrow-r%C3%A9%C3%A9lu-pour-un-troisi%C3%A8me-mandat"
+     },
+     {
+      "nome": "Premium Times (Nigeria, dal feed)",
+      "titolo": "UPDATED: President Adama Barrow re-elected for third term in The Gambia",
+      "url": "https://www.premiumtimesng.com/news/headlines/930529-updated-president-adama-barrow-re-elected-for-third-term-in-the-gambia.html"
+     },
+     {
+      "nome": "Daily Maverick (testo Reuters, dal feed)",
+      "titolo": "Gambia's Barrow holds off six challengers to win third term as president",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-06-gambias-barrow-holds-off-six-challengers-to-win-third-term-as-president/"
+     }
+    ]
+   },
+   {
+    "titolo": "Sud Sudan: chiusa la registrazione degli elettori con oltre 3,5 milioni di iscritti, Renk resta fuori",
+    "sintesi": "Fonte unica (dal feed): il 5 dicembre la Commissione elettorale nazionale ha chiuso la registrazione degli elettori in tutto il Paese con più di 3,5 milioni di iscritti, contro i 2,86 milioni annunciati pochi giorni prima; Radio Tamazuj segnala che alcune zone di Renk sono rimaste senza registrazione. Il 6 dicembre il generale d'opposizione Stephen Buay Rolnyang è rientrato a Juba dopo un accordo.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Radio Tamazuj (Sud Sudan, dal feed)",
+      "titolo": "NEC closes voter registration with 3.5 million enrolled",
+      "url": "https://www.radiotamazuj.org/en/news/article/nec-closes-voter-registration-with-3-5-million-enrolled"
+     },
+     {
+      "nome": "Radio Tamazuj (Sud Sudan, dal feed)",
+      "titolo": "Renk areas left without voter registration as exercise closes",
+      "url": "https://www.radiotamazuj.org/en/news/article/renk-areas-left-without-voter-registration-as-exercise-closes"
+     },
+     {
+      "nome": "Radio Tamazuj (Sud Sudan, dal feed)",
+      "titolo": "Top opposition general returns to Juba after deal",
+      "url": "https://www.radiotamazuj.org/en/news/article/south-sudan-opposition-general-returns-to-juba-after-deal"
+     }
+    ]
+   },
+   {
+    "titolo": "Sudan, Nilo Azzurro: per gli Emergency Lawyers oltre 50.000 famiglie sfollate in quattro località",
+    "sintesi": "Fonte unica (dal feed): il 6 dicembre Radio Dabanga riporta la denuncia del gruppo Emergency Lawyers secondo cui più di 50.000 famiglie sono state sfollate in quattro località dello Stato del Nilo Azzurro, dove dall'inizio del mese l'esercito da una parte e RSF con l'SPLM-N dall'altra si contendono le posizioni attorno a Damazin.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Radio Dabanga (dal feed)",
+      "titolo": "Emergency Lawyers: '50,000 families displaced in Sudan's Blue Nile state'",
+      "url": "https://www.dabangasudan.org/en/all-news/article/emergency-lawyers-50000-families-displaced-in-sudans-blue-nile-state"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-07_africa"
+ },
+ {
   "data": "2026-12-06",
   "area": "nordamerica",
   "voci": [

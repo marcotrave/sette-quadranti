@@ -205,6 +205,35 @@
  },
  {
   "data": "2026-12-07",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "OMS: la violenza nell'est della RD Congo rende «quasi impossibile» la risposta all'Ebola, uccisi due autisti umanitari",
+    "sintesi": "Il 6 dicembre l'Organizzazione mondiale della sanità ha avvertito che l'escalation della violenza nell'est della Repubblica democratica del Congo sta facendo deragliare la risposta all'epidemia di Ebola Bundibugyo e la rende «quasi impossibile»: nella notte gruppi armati hanno ucciso due autisti impegnati negli aiuti. A metà novembre l'epidemia, dichiarata il 15 maggio, contava 11.114 casi e 5.433 decessi confermati.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "UN News (dal feed)",
+      "titolo": "Deadly fighting derails Ebola response in DR Congo",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168941"
+     },
+     {
+      "nome": "RFI Afrique (dal feed)",
+      "titolo": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l'OMS",
+      "url": "https://www.rfi.fr/fr/afrique/20261206-rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-dit-l-oms"
+     },
+     {
+      "nome": "Health Policy Watch",
+      "titolo": "Six Months into Ebola Bundibugyo Outbreak, Conflict is Biggest Obstacle to Response",
+      "url": "https://healthpolicy-watch.news/six-months-into-ebola-bundibugyo-outbreak-conflict-is-biggest-obstacle-to-response/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-07_globale"
+ },
+ {
+  "data": "2026-12-07",
   "area": "europa",
   "voci": [
    {

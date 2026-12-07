@@ -119,11 +119,11 @@
     "testo": "Un drone houthi colpisce direttamente la Faisaliah Tower, grattacielo simbolo di Riad, con danni limitati e nessun ferito: è il quinto attacco a una torre di uffici della capitale da novembre, rivendicato come rappresaglia per il raid saudita su un impianto petrolifero di Sanaa. Gli Houthi colpiscono anche la centrale elettrica dell'isola di Farasan, sul Mar Rosso; i portavoce dei due campi rivendicano centinaia di attacchi in un solo giorno.",
     "fonti": [
      {
-      "nome": "Al-Monitor (testo Reuters)",
+      "nome": "Al-Monitor (testo Reuters) (dal feed)",
       "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack"
      },
      {
-      "nome": "Middle East Eye",
+      "nome": "Middle East Eye (dal feed)",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthis-attacked-farasan-power-plant"
      }
     ]
@@ -312,7 +312,7 @@
     "testo": "Sul nuovo fronte del Nilo Azzurro il gruppo Emergency Lawyers conta oltre 50.000 famiglie sfollate in quattro località dello Stato.",
     "fonti": [
      {
-      "nome": "Radio Dabanga",
+      "nome": "Radio Dabanga (dal feed)",
       "url": "https://www.dabangasudan.org/en/all-news/article/emergency-lawyers-50000-families-displaced-in-sudans-blue-nile-state"
      }
     ]
@@ -378,11 +378,11 @@
     "testo": "Nonostante la tregua, un raid aereo israeliano su Gaza City uccide Nafez Sbeih, capo delle Brigate al-Qassam da maggio e quinto comandante dell'ala armata di Hamas eliminato dall'inizio della guerra, con tre comandanti e, secondo le autorità sanitarie palestinesi, sei persone in tutto tra cui due bambini; l'esercito israeliano accusa Hamas di ricostruire le proprie capacità e ostacolare il disarmo.",
     "fonti": [
      {
-      "nome": "Al-Monitor (testo Reuters)",
+      "nome": "Al-Monitor (testo Reuters) (dal feed)",
       "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-chief-hamas-armed-wing-gaza-strike"
      },
      {
-      "nome": "The Hill",
+      "nome": "The Hill (dal feed)",
       "url": "https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/"
      }
     ]
@@ -598,11 +598,11 @@
     "testo": "Secondo Politico, i consiglieri per la sicurezza europei hanno definito con gli inviati statunitensi una struttura negoziale a gruppi di lavoro separati (territorio, monitoraggio del cessate il fuoco, garanzie di sicurezza per l'Ucraina, sicurezza europea) e preparano un meccanismo per ripristinare le sanzioni se la Russia violasse un accordo.",
     "fonti": [
      {
-      "nome": "Kyiv Independent",
+      "nome": "Kyiv Independent (dal feed)",
       "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"
      },
      {
-      "nome": "Ukrainska Pravda",
+      "nome": "Ukrainska Pravda (dal feed)",
       "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066337/"
      }
     ]
@@ -885,11 +885,11 @@
     "testo": "Il CENTCOM attribuisce la caduta dell'F-16 del 4 dicembre a un «puntamento errato» da parte di un altro aereo statunitense, in un contesto di minacce di droni e missili dei Pasdaran, smentendo l'ipotesi di un abbattimento iraniano; lo stesso giorno un aereo USA mette fuori uso con munizioni di precisione la petroliera M/T Fogas che cercava di forzare il blocco navale nel Golfo di Oman, mentre l'esercito iraniano segnala un'altra petroliera immobilizzata da una mina.",
     "fonti": [
      {
-      "nome": "Al-Monitor (testo Reuters)",
+      "nome": "Al-Monitor (testo Reuters) (dal feed)",
       "url": "https://www.al-monitor.com/originals/2026/12/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-military"
      },
      {
-      "nome": "Middle East Eye",
+      "nome": "Middle East Eye (dal feed)",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-commercial-tanker-violating-naval-blockade-disabled-gulf"
      }
     ]

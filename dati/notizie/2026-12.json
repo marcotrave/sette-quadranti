@@ -1,6 +1,106 @@
 [
  {
   "data": "2026-12-07",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Israele: Eisenkot comunica a Herzog di aver formato un governo d'emergenza di minoranza, fiducia alla Knesset entro domenica",
+    "sintesi": "Il 6 dicembre, poco prima della scadenza del mandato, Gadi Eisenkot ha informato il presidente Herzog di aver formato un governo d'emergenza con intese preliminari tra Yashar, Yesh Atid, Yisrael Beiteinu e i Democratici, appoggiato da 46 deputati e dipendente dal sostegno esterno dei partiti arabi (Ra'am resta fuori dall'esecutivo). Il voto di fiducia deve tenersi entro una settimana; Netanyahu, premier ad interim, ha convocato una protesta davanti alla Knesset contro una coalizione che si regge su partiti arabi, e Smotrich parla di un governo dipendente dai «nemici di Israele».",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Israeli opposition leader Eisenkot forms a government. What's next?",
+      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+     },
+     {
+      "nome": "Al-Monitor (testo Reuters, dal feed)",
+      "titolo": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+      "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-announces-new-government-set-unseat-netanyahu"
+     },
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "titolo": "Israeli opposition leader Eisenkot announces new government",
+      "url": "https://www.middleeasteye.net/news/israeli-opposition-leader-eisenkot-announces-new-government"
+     }
+    ]
+   },
+   {
+    "titolo": "Gaza: Israele uccide Nafez Sbeih, capo delle Brigate al-Qassam, nonostante la tregua; sei morti tra cui due bambini",
+    "sintesi": "Nella notte tra il 5 e il 6 dicembre un raid aereo israeliano su un palazzo di Gaza City ha ucciso Nafez Sbeih, 52 anni, al vertice dell'ala armata di Hamas da maggio dopo l'uccisione dei due predecessori: è il quinto capo delle Brigate al-Qassam ucciso dall'inizio della guerra. Hamas dice che sono morti anche tre suoi comandanti; le autorità sanitarie palestinesi contano sei morti, tra cui due bambini di 6 e 17 anni, e 12 feriti. Un altro raid su Sheikh Radwan ha ucciso almeno due persone all'alba del 7 dicembre.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (testo Reuters, dal feed)",
+      "titolo": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+      "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-chief-hamas-armed-wing-gaza-strike"
+     },
+     {
+      "nome": "Al-Monitor (testo AFP, dal feed)",
+      "titolo": "Israel kills Hamas military chief in Gaza",
+      "url": "https://www.al-monitor.com/originals/2026/12/israel-kills-hamas-military-chief-gaza"
+     },
+     {
+      "nome": "The New Arab (proprietà qatariota, dal feed)",
+      "titolo": "Israeli strike on Gaza kills children and three Hamas figures",
+      "url": "https://www.newarab.com/news/israeli-strike-gaza-kills-children-and-three-hamas-figures"
+     },
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "titolo": "Israeli strike on Gaza kills two, wounds several others",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-gaza-kills-two-wounds-several-others"
+     }
+    ]
+   },
+   {
+    "titolo": "Guerra Houthi-Arabia Saudita: un drone colpisce la Faisaliah Tower di Riad, attaccata anche la centrale di Farasan",
+    "sintesi": "La sera del 6 dicembre un drone houthi ha colpito la Faisaliah Tower, grattacielo simbolo di Riad, con danni limitati e nessun ferito secondo la protezione civile saudita: è il quinto attacco houthi a una torre di uffici della capitale da novembre, rivendicato come risposta al raid della coalizione su un impianto petrolifero di Sanaa. La coalizione riferisce anche di un attacco alla centrale elettrica dell'isola di Farasan, sul Mar Rosso, dopo il missile sul molo del porto del giorno prima; gli Houthi denunciano 128 raid della coalizione su sette governatorati.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (testo Reuters, dal feed)",
+      "titolo": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
+      "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack"
+     },
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "titolo": "Saudi-led coalition says Houthis attacked Farasan power plant",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthis-attacked-farasan-power-plant"
+     },
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "titolo": "Saudi-led coalition carried out 128 attacks in seven governorates, Houthis say",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-carried-out-128-attacks-seven-governorates-houthis"
+     }
+    ]
+   },
+   {
+    "titolo": "Hormuz: per il CENTCOM l'F-16 caduto il 4 dicembre fu abbattuto da un altro aereo americano; colpita una petroliera che forzava il blocco",
+    "sintesi": "Il 6 dicembre il Comando centrale USA ha comunicato che, secondo una valutazione preliminare, l'F-16 caduto vicino allo Stretto di Hormuz è stato colpito per un «puntamento errato» da un altro velivolo statunitense, in un contesto di minacce di droni e missili dei Pasdaran contro il traffico commerciale. Lo stesso giorno un aereo militare USA ha messo fuori uso con munizioni di precisione la petroliera M/T Fogas, battente bandiera angolana, che secondo il CENTCOM cercava di violare il blocco navale contro l'Iran nel Golfo di Oman; l'esercito iraniano riferisce di un'altra petroliera immobilizzata da una mina in una zona interdetta.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (testo Reuters, dal feed)",
+      "titolo": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+      "url": "https://www.al-monitor.com/originals/2026/12/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-military"
+     },
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "titolo": "Centcom says tanker 'violating' naval blockade disabled in Gulf of Oman",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-commercial-tanker-violating-naval-blockade-disabled-gulf"
+     },
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "titolo": "Another tanker strikes mine, says Iran's army",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/another-tanker-strikes-mine-says-irans-army"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-07_mena"
+ },
+ {
+  "data": "2026-12-07",
   "area": "latam",
   "voci": [
    {

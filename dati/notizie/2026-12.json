@@ -242,14 +242,19 @@
     ]
    },
    {
-    "titolo": "Ucraina-FMI: chiusa la trattativa sulla tranche da 1,6 miliardi di dollari del programma da 8,1 miliardi",
-    "sintesi": "Fonte unica (dal feed): il 6 dicembre il Kyiv Independent riferisce che Kyiv ha raggiunto l'intesa sulla tranche da 1,6 miliardi di dollari, a conclusione dei colloqui con la missione del Fondo monetario aperti un mese fa per esaminare due tappe del programma da 8,1 miliardi.",
+    "titolo": "Cipro Nord: il CTP favorevole alla riunificazione vince le legislative con 25 seggi su 50, a uno dalla maggioranza",
+    "sintesi": "Alle elezioni parlamentari del 6 dicembre nella parte settentrionale dell'isola, riconosciuta come Stato solo dalla Turchia, il Partito repubblicano turco (CTP, centrosinistra, favorevole alla riunificazione) ha ottenuto secondo i risultati quasi definitivi il 40,3% e 25 seggi su 50, uno in meno della maggioranza. Il voto arriva un anno dopo l'elezione del presidente Tufan Erhürman, anch'egli favorevole alla riunificazione, e rafforza le prospettive di una ripresa dei negoziati con i greco-ciprioti.",
     "natura": "fatto",
     "fonti": [
      {
-      "nome": "Kyiv Independent (dal feed)",
-      "titolo": "Ukraine reaches deal on $1.6 billion IMF tranche as negotiations conclude",
-      "url": "https://kyivindependent.com/ukraine-reaches-deal-on-1-6-billion-imf-tranche-as-negotiations-conclude/"
+      "nome": "France 24 (dal feed)",
+      "titolo": "Pro-reunification opposition tops Northern Cyprus parliamentary election",
+      "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election"
+     },
+     {
+      "nome": "RFI (dal feed)",
+      "titolo": "Northern Cyprus votes in parliamentary, local elections",
+      "url": "https://www.rfi.fr/en/international/20261206-northern-cyprus-votes-in-parliamentary-local-elections"
      }
     ]
    }

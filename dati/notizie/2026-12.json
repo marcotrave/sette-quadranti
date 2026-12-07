@@ -1,6 +1,52 @@
 [
  {
   "data": "2026-12-07",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Venezuela: la Casa Bianca avverte Machado di non toccare i contratti petroliferi negoziati con il governo di Delcy Rodríguez",
+    "sintesi": "Il 6 dicembre, secondo Axios, funzionari dell'amministrazione Trump hanno avvertito María Corina Machado che gli accordi petroliferi negoziati da Washington con il governo ad interim di Delcy Rodríguez sono «permanenti» e non tollereranno interferenze, dopo che il suo consigliere Gustavo Baquero aveva detto a Reuters che una nuova legge sugli idrocarburi potrebbe rivedere o annullare alcuni contratti. Baquero ha poi precisato che un governo Machado rispetterebbe i contratti stipulati legalmente con imprese statunitensi e che ogni transizione a un nuovo quadro giuridico sarebbe concordata.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "El Carabobeño (Venezuela)",
+      "titolo": "Axios: Gobierno de Trump advierte a Machado que no tolerará cambios en pactos energéticos con Venezuela",
+      "url": "https://www.el-carabobeno.com/axios-gobierno-de-trump-advierte-a-machado-que-no-tolerara-cambios-en-pactos-energeticos-con-venezuela/"
+     },
+     {
+      "nome": "El País América (dal feed)",
+      "titolo": "Washington advierte a Machado contra cambios en los acuerdos petroleros con Venezuela",
+      "url": "https://elpais.com/america/2026-12-06/washington-advierte-a-machado-contra-cambios-en-los-acuerdos-petroleros-con-venezuela.html"
+     },
+     {
+      "nome": "MercoPress",
+      "titolo": "Washington advierte a Machado que no toque los acuerdos petroleros firmados con Venezuela",
+      "url": "https://es.mercopress.com/2026/12/07/washington-advierte-a-machado-que-no-toque-los-acuerdos-petroleros-firmados-con-venezuela"
+     }
+    ]
+   },
+   {
+    "titolo": "Brasile: maggioranza nel Supremo tribunale federale per la costituzionalità della Lei da Dosimetria, che riduce le pene dell'8 gennaio",
+    "sintesi": "Il 6 dicembre, nel plenario virtuale, il voto di Flávio Dino (con riserve) ha dato la maggioranza alla tesi del relatore Alexandre de Moraes, seguito anche da Toffoli, Gilmar Mendes, Zanin e Nunes Marques: la legge, promulgata l'8 maggio dopo che il Congresso aveva superato il veto di Lula e sospesa da Moraes il giorno dopo, è costituzionale. La norma vieta di sommare le pene per abolizione violenta dello Stato di diritto e golpe e riduce da un terzo a due terzi quelle per i reati commessi in mezzo alla folla, escludendo finanziatori e capi; dovrebbe avvantaggiare anche Jair Bolsonaro. Moraes ha precisato che amnistia o indulto per quei crimini resterebbero incostituzionali.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Agência Brasil (agenzia pubblica, dal feed)",
+      "titolo": "STF forma maioria a favor da Lei da Dosimetria",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria"
+     },
+     {
+      "nome": "Rádio Itatiaia (da CNN Brasil)",
+      "titolo": "Lei da Dosimetria: STF tem quatro votos pela constitucionalidade",
+      "url": "https://www.itatiaia.com.br/politica/lei-da-dosimetria-stf-votos-constitucionalidade-8-janeiro"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-07_latam"
+ },
+ {
+  "data": "2026-12-07",
   "area": "europa",
   "voci": [
    {

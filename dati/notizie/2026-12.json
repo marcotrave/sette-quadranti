@@ -147,6 +147,64 @@
  },
  {
   "data": "2026-12-07",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Reko Diq: Islamabad accusa l'intelligence indiana dell'assalto alla miniera, Nuova Delhi parla di «espedienti mal orchestrati»",
+    "sintesi": "Il 6 dicembre il ministro dell'Interno pakistano Mohsin Naqvi ha detto di non avere dubbi che dietro l'attacco del 5 dicembre al campo minerario di Reko Diq ci sia il RAW indiano, ha denunciato l'uso del territorio afghano e annunciato che il Pakistan chiederà a tutti i membri del Consiglio di sicurezza di mettere al bando il BLA; secondo le autorità gli assalitori hanno fatto esplodere un'autobomba con 2.000 kg di esplosivo e preso oltre venti ostaggi, con otto morti tra cui tre stranieri. Il ministero degli Esteri indiano ha respinto l'accusa invitando Islamabad a smettere di incolpare altri per i propri fallimenti interni.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Dawn (Pakistan, dal feed)",
+      "titolo": "'RAW was the mastermind': Naqvi says India behind attack on Reko Diq mining project camp",
+      "url": "https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp"
+     },
+     {
+      "nome": "Scroll (India, dal feed)",
+      "titolo": "'Poorly orchestrated gimmicks': MEA rejects Pakistan claim linking India to Balochistan mine attack",
+      "url": "https://scroll.in/latest/1097571/poorly-orchestrated-gimmicks-mea-rejects-pakistan-claim-linking-india-to-balochistan-mine-attack"
+     },
+     {
+      "nome": "Al-Monitor (testo Reuters, dal feed)",
+      "titolo": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+      "url": "https://www.al-monitor.com/originals/2026/12/huge-car-bomb-was-used-pakistan-gold-mine-attack-regional-minister-says"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-Pakistan: il 10 dicembre a Islamabad riprende il dialogo politico dopo quasi dieci anni",
+    "sintesi": "Fonte unica (dal feed): secondo Dawn, Pakistan e Stati Uniti riprenderanno il 10 dicembre a Islamabad le consultazioni politiche in presenza dopo un'interruzione di quasi un decennio, guidate dalla sottosegretaria di Stato Allison Hooker e dal segretario agli Esteri Asim Iftikhar Ahmad, su rapporti politici e strategici, sicurezza regionale ed economia; il progetto minerario di Reko Diq dovrebbe avere un posto di rilievo.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Dawn (Pakistan, dal feed)",
+      "titolo": "US, Pakistan to resume dialogue after a decade",
+      "url": "https://www.dawn.com/news/2049530/us-pakistan-to-resume-dialogue-after-a-decade"
+     }
+    ]
+   },
+   {
+    "titolo": "Filippine: almeno tre navi cinesi di «ricerca e test» al largo di Batanes e dell'Ilocos Norte, provincia di Marcos",
+    "sintesi": "Il 7 dicembre la Guardia costiera filippina segnala almeno tre navi cinesi di ricerca nelle acque al largo di Batanes e dell'Ilocos Norte, provincia d'origine del presidente Marcos. Dal 26 novembre la Tan Suo Er Hao dell'Accademia cinese delle scienze, nave madre per sommergibili, operava nella zona economica esclusiva filippina a nord-ovest di Burgos senza autorizzazione del ministero degli Esteri; per il portavoce Jay Tarriela la mappatura dei fondali può servire ai sommergibili cinesi ed esporre la posizione dei cavi sottomarini.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Rappler (Filippine, dal feed)",
+      "titolo": "What we know: China research ships off the coast of Ilocos Norte, Batanes",
+      "url": "https://www.rappler.com/philippines/things-to-know-china-research-ship-batanes-ilocos-norte-december-2026/"
+     },
+     {
+      "nome": "GMA News (Filippine)",
+      "titolo": "PCG sends patrol vessel to challenge Chinese research ship off Ilocos Norte",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1011203/pcg-sends-patrol-vessel-to-challenge-chinese-research-ship-off-ilocos-norte/story"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-07_indopacifico"
+ },
+ {
+  "data": "2026-12-07",
   "area": "europa",
   "voci": [
    {

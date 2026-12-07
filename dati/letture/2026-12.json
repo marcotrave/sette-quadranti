@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-07",
+  "area": "mena",
+  "titolo": "Sicurezza del Golfo: l'Iran rientra nel perimetro del dibattito, non dell'accordo",
+  "fonte": {
+   "nome": "Amwaj.media",
+   "prospettiva": "Londra, testata indipendente su Iran, Iraq e Penisola arabica, con firme della regione",
+   "lingua": "inglese",
+   "autore": "Faezeh Foroutan",
+   "qualifica": "analista politica iraniana",
+   "data": "2026-12-07",
+   "url": "https://amwaj.media/en/article/will-china-gcc-consensus-lead-to-rethink-of-irans-regional-role"
+  },
+  "testo": "L'iniziativa in quattro punti di Xi Jinping per un'architettura di sicurezza regionale riapre secondo Faezeh Foroutan la questione del posto dell'Iran nel Golfo dopo la guerra con Israele e Stati Uniti. L.autrice ricompone i tasselli: la riunione di ottobre a Teheran con funzionari pakistani, sauditi e turchi; il piano omanita di un quadro tra i sei del CCG, Iran e Iraq con un patto di non aggressione; l'apertura del Qatar; le condizioni emiratine su nucleare, missili e navigazione. Il dato nuovo, sostiene, è l'ampiezza del dibattito, non un'intesa: Pechino offre sostegno politico ma non si impegna come garante né definisce un ruolo iraniano. Segnali: le risposte di Riad e Abu Dhabi al patto, l'atteggiamento di Washington verso un ruolo cinese, il coordinamento tra Oman e Iran su un corridoio sicuro a Hormuz.",
+  "id": "2026-12-07_mena"
+ },
+ {
+  "data": "2026-12-07",
   "area": "latam",
   "titolo": "San Andrés, il decreto colombiano non sposta la frontiera ma apre Quitasueño",
   "fonte": {

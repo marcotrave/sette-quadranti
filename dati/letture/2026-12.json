@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-07",
+  "area": "nordamerica",
+  "titolo": "Accordo nucleare saudita: l'eccezione sulle ispezioni indebolisce Washington con Teheran",
+  "fonte": {
+   "nome": "Arms Control Association – Arms Control Now",
+   "prospettiva": "Washington, associazione statunitense non partitica per il controllo degli armamenti e la non proliferazione",
+   "lingua": "inglese",
+   "autore": "Kelsey Davenport",
+   "qualifica": "direttrice per la politica di non proliferazione dell'Arms Control Association",
+   "data": "2026-12-02",
+   "url": "https://www.armscontrol.org/node/15596"
+  },
+  "testo": "L'accordo di cooperazione nucleare civile tra Stati Uniti e Arabia Saudita rende secondo Kelsey Davenport più difficile risolvere la questione nucleare iraniana. Il testo rinuncia al Protocollo aggiuntivo dell'AIEA a favore di un accordo bilaterale di salvaguardie, che l'autrice giudica più debole, e dopo uno studio biennale apre a un arricchimento saudita sotto il 5%, estendibile al 20%. Mentre Washington chiede a Teheran ispezioni intrusive e una moratoria pluriennale sull'arricchimento, l'eccezione concessa a Riad offre all'Iran un argomento per rifiutare, dato che Teheran ripete di non voler subire restrizioni riservate solo a sé. Davenport chiede al Congresso di approvare la risoluzione di disapprovazione di Merkley e Markey e di legare la cooperazione al Protocollo. Segnali: il voto del Senato, la posizione iraniana sulla moratoria, l'esito dello studio.",
+  "id": "2026-12-07_nordamerica"
+ },
+ {
+  "data": "2026-12-07",
   "area": "mena",
   "titolo": "Sicurezza del Golfo: l'Iran rientra nel perimetro del dibattito, non dell'accordo",
   "fonte": {

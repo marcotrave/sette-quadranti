@@ -160,6 +160,74 @@
  },
  {
   "data": "2026-12-08",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "Diritto umanitario: ad Amman 133 Stati firmano una dichiarazione per difendere le regole della guerra, Israele e Myanmar non aderiscono",
+    "sintesi": "Il 7 dicembre, alla riunione ministeriale in Giordania dell'iniziativa globale per rilanciare l'impegno politico sul diritto internazionale umanitario, promossa con il CICR da Brasile, Cina, Francia, Kazakistan, Sudafrica e Giordania, 133 Stati hanno firmato una dichiarazione che definisce «intollerabili» costo umano e distruzioni dei conflitti contemporanei; Israele e Myanmar non sono tra i firmatari. Lo stesso giorno Guterres ha parlato di un «grave attacco» al diritto umanitario, citando l'aumento delle uccisioni di civili, la distruzione di ospedali e scuole, la fame usata come arma e il blocco degli aiuti.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (testo Reuters, dal feed)",
+      "titolo": "More than 100 states sign declaration to uphold rules of war amid rising global violations",
+      "url": "https://www.al-monitor.com/originals/2026/12/more-100-states-sign-declaration-uphold-rules-war-amid-rising-global-violations"
+     },
+     {
+      "nome": "Al Jazeera (dal feed)",
+      "titolo": "More than 100 states pledge to uphold rules of war at Jordan conference",
+      "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss"
+     },
+     {
+      "nome": "UN News (dal feed)",
+      "titolo": "Guterres: International humanitarian law under serious attack worldwide",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168944"
+     },
+     {
+      "nome": "CICR",
+      "titolo": "Joint statement on the Global Initiative to galvanize political commitment to international humanitarian law",
+      "url": "https://www.icrc.org/en/statement/joint-statement-global-initiative-galvanize-political-commitment-international-humanitarian-law"
+     }
+    ]
+   },
+   {
+    "titolo": "Corte penale internazionale: i 125 Stati parte approvano all'unanimità i termini per trattare con Washington sulle sanzioni americane",
+    "sintesi": "Il 7 dicembre l'Assemblea degli Stati parte della CPI, riunita all'Aia, ha approvato all'unanimità una risoluzione che fissa i termini dei contatti diplomatici con gli Stati Uniti, nel tentativo di attenuare o rinviare le sanzioni contro la Corte annunciate da Washington il 9 ottobre con una scadenza di 180 giorni. La disputa riguarda la giurisdizione della Corte sui cittadini di Stati non membri, comprese le truppe americane; le organizzazioni della società civile avevano avvertito che anche il solo «dialogo» rischia di diventare una concessione sulla giurisdizione.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (testo Reuters, dal feed)",
+      "titolo": "ICC states adopt resolution for trying to mitigate or delay US sanctions",
+      "url": "https://www.al-monitor.com/originals/2026/12/icc-states-adopt-resolution-trying-mitigate-or-delay-us-sanctions"
+     },
+     {
+      "nome": "JusticeInfo.net (Fondation Hirondelle)",
+      "titolo": "Sanctions américaines : quelle sera la réponse des États parties à la CPI ?",
+      "url": "https://www.justiceinfo.net/fr/169358-sanctions-americaines-quelle-sera-la-reponse-des-etats-parties-a-la-cpi.html"
+     }
+    ]
+   },
+   {
+    "titolo": "ONU: lanciato l'appello umanitario per il 2027, 37 miliardi di dollari per 148 milioni di persone in 41 Paesi",
+    "sintesi": "Il 7 dicembre a Ginevra le Nazioni Unite e i partner hanno lanciato l'appello umanitario globale per il 2027: 37 miliardi di dollari per assistere 148 milioni di persone in 41 Paesi, con bisogni spinti da conflitti, disastri ed epidemie. Per la sola Siria la richiesta è di 5,6 miliardi.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "UN News (dal feed)",
+      "titolo": "Humanitarians seek $37 billion for aid operations in 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168943"
+     },
+     {
+      "nome": "Enab Baladi (dal feed)",
+      "titolo": "UN Seeks $5.6 Billion for Syria Response in 2027",
+      "url": "https://english.enabbaladi.net/archives/2026/12/un-seeks-56-billion-for-syria-response-in-2027/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-08_globale"
+ },
+ {
+  "data": "2026-12-08",
   "area": "europa",
   "voci": [
    {

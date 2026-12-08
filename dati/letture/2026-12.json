@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-08",
+  "area": "nordamerica",
+  "titolo": "Chip a Pechino, il caso Nvidia smonta il controllo delegato alle imprese",
+  "fonte": {
+   "nome": "Council on Foreign Relations – Article",
+   "prospettiva": "New York, centro studi statunitense di politica estera, area centrista",
+   "lingua": "inglese",
+   "autore": "Chris McGuire",
+   "qualifica": "senior fellow per Cina e tecnologie emergenti del CFR",
+   "data": "2026-12-05",
+   "url": "https://www.cfr.org/articles/after-jensen-huangs-testimony-can-washington-stop-ai-chip-smuggling"
+  },
+  "testo": "Nella prima testimonianza pubblica, davanti alla commissione Bancaria del Senato, Jensen Huang ha ammesso che Nvidia seppe verosimilmente dal 2025 di possibili deviazioni di chip verso la Cina, senza dare numeri sulle forniture alla singaporiana Megaspeed. Per Chris McGuire la domanda decisiva, quanti chip siano stati dirottati, resta aperta, ma le audizioni mostrano il limite di affidare alle imprese il controllo delle esportazioni: Megaspeed, senza clienti né esperienza, divenne fornitore certificato pochi giorni dopo un cambio di proprietà, e una scappatoia consente ancora di vendere senza licenza alle affiliate statunitensi di gruppi cinesi. Le regole del Commercio del 16 novembre e tre leggi attese entro l'anno sono per l'autore necessarie ma insufficienti: propone una licenza globale per acquirenti non affidabili, verifiche sul cliente modellate sulle sanzioni e rendiconti trimestrali al Congresso.",
+  "id": "2026-12-08_nordamerica"
+ },
+ {
+  "data": "2026-12-08",
   "area": "mena",
   "titolo": "Israele, il voto arabo decide i governi ma resta fuori dalle coalizioni",
   "fonte": {

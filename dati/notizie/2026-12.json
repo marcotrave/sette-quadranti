@@ -69,11 +69,57 @@
  },
  {
   "data": "2026-12-08",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Ecuador: il Tribunale contenzioso elettorale proroga fino a marzo 2028 la sospensione di Revolución Ciudadana, il partito di Correa",
+    "sintesi": "Il 5 dicembre, cinque giorni prima della scadenza della sospensione provvisoria di nove mesi decisa a marzo, il giudice del TCE Joaquín Viteri ha accolto la richiesta della Procura e l'ha prorogata di altri 15 mesi, fino al massimo di 24 previsto dal Codice della democrazia: il movimento resta congelato nel registro delle organizzazioni politiche fino a marzo 2028. La misura è legata all'indagine «Caja Chica» per presunto riciclaggio e finanziamento irregolare, forse venezuelano, della campagna presidenziale del 2023; Revolución Ciudadana ha chiesto la nullità e annuncia ricorsi a OSA, CIDH e Comitato ONU per i diritti umani, mentre Correa parla di dittatura.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Infobae",
+      "titolo": "El partido de Rafael Correa seguirá suspendido en Ecuador hasta 2028 por una investigación sobre su financiamiento",
+      "url": "https://www.infobae.com/america/america-latina/2026/12/07/el-partido-de-rafael-correa-seguira-suspendido-en-ecuador-hasta-2028-por-una-investigacion-sobre-su-financiamiento/"
+     },
+     {
+      "nome": "Vistazo (Ecuador)",
+      "titolo": "Revolución Ciudadana queda suspendida 15 meses más tras pedido de Fiscalía al TCE",
+      "url": "https://www.vistazo.com/politica/2026-12-06-revolucion-ciudadana-suspendida-15-meses-fiscalia-tce-AG11355225"
+     },
+     {
+      "nome": "El Diario (Ecuador)",
+      "titolo": "Tribunal Contencioso Electoral amplía hasta marzo de 2028 la suspensión de la Revolución Ciudadana",
+      "url": "https://www.eldiario.ec/ecuador/tribunal-contencioso-electoral-amplia-hasta-marzo-de-2028-la-suspension-de-la-revolucion-ciudadana-06122026/"
+     }
+    ]
+   },
+   {
+    "titolo": "Colombia: in quattro mesi il governo De la Espriella espelle 1.379 stranieri, quasi tutti venezuelani, e prepara la stretta sugli irregolari",
+    "sintesi": "Secondo i dati diffusi il 7 dicembre, tra agosto e inizio dicembre il governo di Abelardo de la Espriella ha espulso 1.379 stranieri, in maggioranza venezuelani, contro i 5.965 dei quattro anni di Petro. Finora le espulsioni hanno colpito persone con precedenti penali o sanzioni di convivenza, ma l'esecutivo intende estenderle ai migranti in situazione irregolare.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "El País América (dal feed)",
+      "titolo": "Más de 1.000 expulsados en cuatro meses: De la Espriella estrena su política migratoria con mano dura",
+      "url": "https://elpais.com/america-colombia/2026-12-07/mas-de-1000-expulsados-en-cuatro-meses-de-la-espriella-estrena-su-politica-migratoria-con-mano-dura.html"
+     },
+     {
+      "nome": "MercoPress (dal feed)",
+      "titolo": "De la Espriella steps up migrant expulsions and sets sights on undocumented Venezuelans",
+      "url": "https://en.mercopress.com/2026/12/07/de-la-espriella-steps-up-migrant-expulsions-and-sets-sights-on-undocumented-venezuelans"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-08_latam"
+ },
+ {
+  "data": "2026-12-08",
   "area": "africa",
   "voci": [
    {
     "titolo": "Somalia: due giorni di combattimenti a Baidoa tra esercito federale e milizie dell'ex presidente del Sud-Ovest Laftagareen, almeno 40 morti; Laftagareen rivendica la città",
-    "sintesi": "Dall'alba del 6 dicembre le forze fedeli ad Abdiaziz Laftagareen, deposto a marzo quando le truppe di Mogadiscio entrarono a Baidoa dopo la sua rielezione contestata, hanno attaccato il capoluogo dello Stato del Sud-Ovest; un anziano e un residente contano almeno 40 morti nel solo 6 dicembre e un ospedale è stato colpito. Il 7 dicembre Laftagareen ha detto di aver ripreso il controllo della città, mentre l'amministrazione regionale e il governo federale, il cui mandato secondo la Corte suprema è scaduto, sostengono di aver respinto un attacco che attribuiscono anche ad al-Shabaab; la sera del 7 la situazione restava confusa.",
+    "sintesi": "Dall'alba del 6 dicembre le forze fedeli ad Abdiaziz Laftagareen, deposto a marzo quando le truppe di Mogadiscio entrarono a Baidoa dopo la sua rielezione contestata, hanno attaccato il capoluogo dello Stato del Sud-Ovest; un anziano e un residente contano almeno 40 morti nel solo 6 dicembre. Il 7 dicembre Laftagareen ha detto di aver ripreso il controllo della città, mentre l'amministrazione regionale e il governo federale, il cui mandato secondo la Corte suprema è scaduto, sostengono di aver respinto un attacco che attribuiscono anche ad al-Shabaab; la sera del 7 la situazione restava confusa.",
     "natura": "fatto",
     "fonti": [
      {
@@ -127,7 +173,7 @@
    },
    {
     "titolo": "Sud Sudan: Kiir concede l'amnistia incondizionata al generale d'opposizione Stephen Buay Rolnyang e ne ordina l'integrazione nell'esercito",
-    "sintesi": "Fonte unica (dal feed): il 6 dicembre il generale d'opposizione Stephen Buay Rolnyang è rientrato a Juba con suoi rappresentanti dopo un accordo, e il 7 dicembre il presidente Salva Kiir gli ha concesso un'amnistia incondizionata ordinandone l'integrazione nelle forze armate (SSPDF). Il rientro avviene mentre si chiude la registrazione degli elettori in vista del voto.",
+    "sintesi": "Fonte unica (dal feed): il 6 dicembre il generale d'opposizione Stephen Buay Rolnyang è rientrato a Juba con suoi rappresentanti dopo un accordo, e il 7 dicembre il presidente Salva Kiir gli ha concesso un'amnistia incondizionata ordinandone l'integrazione nelle forze armate (SSPDF).",
     "natura": "fatto",
     "fonti": [
      {

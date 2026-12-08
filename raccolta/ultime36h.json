@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-08T13:26:54.037349+00:00",
+ "generato": "2026-12-08T13:42:52.363042+00:00",
  "ore": 36,
  "voci": [
   {
@@ -68,6 +68,14 @@
   },
   {
    "area": "africa",
+   "testata": "RFI Afrique",
+   "titolo": "Soudan: la candidate émirienne pour diriger l’ONU a contribué au «déni sur l'implication de son pays», selon HRW",
+   "link": "https://www.rfi.fr/fr/afrique/20261207-soudan-la-candidate-%C3%A9mirienne-pour-diriger-l-onu-a-contribu%C3%A9-au-d%C3%A9ni-sur-l-implication-de-son-pays-selon-hrw",
+   "data": "2026-12-07T11:26:04+00:00",
+   "estratto": "Le mandat d’Antonio Guterres au secrétariat général des Nations unies (ONU) arrivant à échéance à la fin de l’année, plusieurs candidats se sont lancés ces derniers mois pour briguer la succession du Portugais. Parmi eux, il y a l’ex-ambassadrice émirienne auprès de l’ONU dont le profil suscite des critiques, en raison des liens de son pays avec la guerre au Soudan qui oppose depuis avril 2023 l’armée aux Forces de soutien rapide (FSR). « Le problème n'est pas seulement que Lana Nusseibeh vienne d'un pays qui viole les droits de l'homme de manière notoire, mais c'est surtout que, au cours des "
+  },
+  {
+   "area": "africa",
    "testata": "Daily Maverick",
    "titolo": "Humanity faces a choice: Radical change or rising fascism",
    "link": "https://www.dailymaverick.co.za/opinionista/2026-12-07-humanity-faces-a-choice-radical-change-or-rising-fascism/",
@@ -116,14 +124,6 @@
   },
   {
    "area": "africa",
-   "testata": "RFI Afrique",
-   "titolo": "Gambie: Adama Barrow réélu président plus difficilement qu’en 2021, mais sans grande contestation",
-   "link": "https://www.rfi.fr/fr/afrique/20261207-gambie-adama-barrow-r%C3%A9%C3%A9lu-pr%C3%A9sident-plus-difficilement-qu-en-2021-mais-sans-grande-contestation",
-   "data": "2026-12-07T13:50:37+00:00",
-   "estratto": "Au pouvoir depuis 10 ans, le président gambien sortant Adama Barrow a été réélu pour un troisième mandat avec 39% des voix face à six concurrents, dont les deux principaux ont reconnu sa victoire."
-  },
-  {
-   "area": "africa",
    "testata": "The Conversation Africa",
    "titolo": "Why families in Eswatini still cook with firewood even when they have electricity – research",
    "link": "https://theconversation.com/why-families-in-eswatini-still-cook-with-firewood-even-when-they-have-electricity-research-294581",
@@ -137,14 +137,6 @@
    "link": "https://theconversation.com/drc-and-sudan-wars-whats-blocking-peace-and-what-might-make-progress-possible-298263",
    "data": "2026-12-07T13:59:51+00:00",
    "estratto": "Policymakers should focus on building conditions that allow for incremental steps to end the fighting."
-  },
-  {
-   "area": "africa",
-   "testata": "RFI Afrique",
-   "titolo": "Ouganda: les funérailles de Jose Chameleone ciblées par la désinformation",
-   "link": "https://www.rfi.fr/fr/afrique/20261207-ouganda-les-fun%C3%A9railles-de-jose-chameleone-cibl%C3%A9es-par-la-d%C3%A9sinformation",
-   "data": "2026-12-07T14:03:19+00:00",
-   "estratto": "Véritable icône de la scène musicale africaine, le chanteur ougandais Jose Chameleone, de son vrai nom Joseph Mayanja, est mort le 1er décembre, à l’âge de 47 ans. Sur les réseaux sociaux, les funérailles nationales organisées pour l’artiste n’échappent pas à la désinformation. Images détournées, vidéos artificielles : des comptes exploitent l’attention médiatique autour de ces obsèques pour générer de l’audience."
   },
   {
    "area": "africa",
@@ -281,14 +273,6 @@
    "link": "https://mg.co.za/politics/2026-12-07-kenny-kunene-kicked-to-the-kerb/",
    "data": "2026-12-07T18:15:38+00:00",
    "estratto": "Patriotic Alliance leader Gayton McKenzie has ousted his deputy Kenny Kunene as a City of Johannesburg councillor following poor election results across Gauteng."
-  },
-  {
-   "area": "africa",
-   "testata": "RFI Afrique",
-   "titolo": "RDC: libération de 13 des 15 Français détenus à Kolwezi pour soupçons d’activités minières illicites",
-   "link": "https://www.rfi.fr/fr/afrique/20261207-rdc-lib%C3%A9ration-de-13-des-15-fran%C3%A7ais-d%C3%A9tenus-%C3%A0-kolwezi-pour-soup%C3%A7ons-d-activit%C3%A9s-mini%C3%A8res-illicites",
-   "data": "2026-12-07T18:57:02+00:00",
-   "estratto": "En République démocratique du Congo, 13 ressortissants français, tous d’anciens militaires, ont quitté Kinshasa pour Paris dimanche 6 décembre après avoir été arrêtés le 10 novembre à Kolwezi, dans le sud-est du pays, avec d’autres professionnels de la sécurité de plusieurs nationalités. Pendant plusieurs semaines, ils ont été interrogés par les renseignements militaires congolais. Mais deux Français restent détenus à Kinshasa, dont un homme d’affaires soupçonné par les autorités d’avoir dirigé cette équipe. Une affaire sur fond de sécurisation de concessions minières et des rumeurs de lien av"
   },
   {
    "area": "africa",
@@ -620,14 +604,6 @@
   },
   {
    "area": "africa",
-   "testata": "Premium Times",
-   "titolo": "2027 Presidency: Igbo quest legitimate but vote for Peter Obi is waste – Shettima",
-   "link": "https://www.premiumtimesng.com/news/top-news/930913-2027-presidency-igbo-quest-legitimate-but-vote-for-peter-obi-is-waste-shettima.html",
-   "data": "2026-12-08T09:01:47+00:00",
-   "estratto": "The Igbo people in the South-east have been unsuccessfully agitating to produce Nigeria's president for the first time The post 2027 Presidency: Igbo quest legitimate but vote for Peter Obi is waste – Shettima appeared first on Premium Times Nigeria ."
-  },
-  {
-   "area": "africa",
    "testata": "Radio Tamazuj",
    "titolo": "UN and partners launch $37 billion aid appeal for 2027",
    "link": "https://www.radiotamazuj.org/en/news/article/un-and-partners-launch-37-billion-aid-appeal-for-2027",
@@ -636,27 +612,11 @@
   },
   {
    "area": "africa",
-   "testata": "Actualite.cd",
-   "titolo": "La RDC veut se doter de son premier document formel de politique étrangère",
-   "link": "https://actualite.cd/2026/12/08/la-rdc-veut-se-doter-de-son-premier-document-formel-de-politique-etrangere",
-   "data": "2026-12-08T09:08:17+00:00",
-   "estratto": "La RDC veut se doter de son premier document formel de politique étrangère Image media PMaki mar 08/12/2026 - 10:08 Politique Les travaux de la XIIIᵉ Conférence diplomatique de la République démocratique du Congo se sont ouverts lundi 7 décembre 2026 à Kinshasa, sous le thème : « De l’indispensable à l’incontournable : pour une diplom En savoir plus sur La RDC veut se doter de son premier document formel de politique étrangère"
-  },
-  {
-   "area": "africa",
    "testata": "The Africa Report",
    "titolo": "Vincent Bolloré trial in Paris: A slap and the ‘African ports’ case is under way",
    "link": "https://www.theafricareport.com/438843/vincent-bollore-trial-in-paris-a-slap-and-the-african-ports-case-is-under-way/",
    "data": "2026-12-08T09:11:48+00:00",
    "estratto": "Charged with bribing a foreign public official in Togo, Vincent Bolloré was jostled even before he reached the courtroom on 7 December. On the first day, his defence team launched a string of challenges aimed at stopping the hearings going ahead."
-  },
-  {
-   "area": "africa",
-   "testata": "Premium Times",
-   "titolo": "2027: I won’t allow Ashiru to contest Kaduna governorship election on ADC platform – Mikati",
-   "link": "https://www.premiumtimesng.com/regional/nwest/930915-2027-i-wont-allow-ashiru-to-contest-kaduna-governorship-election-on-adc-platform-mikati.html",
-   "data": "2026-12-08T09:12:55+00:00",
-   "estratto": "Mr Mikati says whether the party should recognise the Appeal Committee's position or hold another primary election remains a critical issue that needs clarification. The post 2027: I won’t allow Ashiru to contest Kaduna governorship election on ADC platform – Mikati appeared first on Premium Times Nigeria ."
   },
   {
    "area": "africa",
@@ -809,14 +769,6 @@
    "link": "https://mg.co.za/news/south-africa/2026-12-08-mogotsi-s-bail-bid-delayed-again/",
    "data": "2026-12-08T10:02:03+00:00",
    "estratto": "Alleged political fixer Brown Mogotsi is set to return to the Pretoria Magistrate’s Court following the postponement of his perjury case tied to testimony given at the Madlanga commission."
-  },
-  {
-   "area": "africa",
-   "testata": "RFI Afrique",
-   "titolo": "Kenya: la Haute Cour annule un accord de santé signé avec les États-Unis en 2025",
-   "link": "https://www.rfi.fr/fr/en-bref/20261208-kenya-la-haute-cour-annule-un-accord-de-sant%C3%A9-sign%C3%A9-avec-les-%C3%A9tats-unis-en-2025",
-   "data": "2026-12-08T10:03:23+00:00",
-   "estratto": "La Haute Cour du Kenya a conclu ce 8 décembre 2026 que l’accord de financement de santé signé par Nairobi avec les États-Unis, d’un montant global de 2,5 milliards de dollars, est nul et non avenu. Motif invoqué par la justice kényane : la procédure ayant conduit à sa conclusion et à sa mise en œuvre est contraire à certaines dispositions de la Constitution du pays. Cet accord, conclu le 4 décembre 2025, prévoit notamment le versement par Washington d'1,6 milliard de dollars sur cinq ans pour financer la lutte contre des maladies infectieuses telles que le VIH, le paludisme ou la tuberculose. "
   },
   {
    "area": "africa",
@@ -1060,11 +1012,59 @@
   },
   {
    "area": "africa",
+   "testata": "RFI Afrique",
+   "titolo": "Est de la RDC: à Bukavu, une manifestation pour un couloir humanitaire et la cessation des hostilités",
+   "link": "https://www.rfi.fr/fr/afrique/20261208-est-de-la-rdc-%C3%A0-bukavu-une-manifestation-pour-un-couloir-humanitaire-et-la-cessation-des-hostilit%C3%A9s",
+   "data": "2026-12-08T13:20:59+00:00",
+   "estratto": "Dans l’est de la République démocratique du Congo (RDC), des milliers d’habitants de Bukavu sont descendus dans la rue ce 8 décembre 2026 pour réclamer l’ouverture d’un couloir humanitaire et la cessation des hostilités dans la province du Sud-Kivu. La marche, organisée par la société civile et des mouvements citoyens, est partie du centre-ville jusqu’au Bureau de coordination des affaires humanitaires des Nations unies (OCHA) où un mémorandum a été déposé."
+  },
+  {
+   "area": "africa",
    "testata": "The Africa Report",
    "titolo": "At the heart of Zimbabwe’s economy, Tagwirei inserts himself, albeit under sanctions",
    "link": "https://www.theafricareport.com/438889/at-the-heart-of-zimbabwes-economy-tagwirei-inserts-himself-albeit-under-sanctions/",
    "data": "2026-12-08T13:21:08+00:00",
    "estratto": "Zimbabwe’s political and economic future increasingly depends on the relationship between President Emmerson Mnangagwa and sanctioned business tycoon Kudakwashe Tagwirei."
+  },
+  {
+   "area": "africa",
+   "testata": "Premium Times",
+   "titolo": "PT State of the Race: ADC, NDC seek presidential unity after fielding rival candidates in 414 legislative contests",
+   "link": "https://www.premiumtimesng.com/politics/930965-pt-state-of-the-race-adc-ndc-seek-presidential-unity-after-fielding-rival-candidates-in-414-legislative-contests.html",
+   "data": "2026-12-08T13:27:13+00:00",
+   "estratto": "The ADC and NDC both had nominees in 414 of the 469 National Assembly contests in September. The parties are negotiating a common presidential candidate but have not publicly explained how they would coordinate their legislative campaigns. The post PT State of the Race: ADC, NDC seek presidential unity after fielding rival candidates in 414 legislative contests appeared first on Premium Times Nigeria ."
+  },
+  {
+   "area": "africa",
+   "testata": "RFI Afrique",
+   "titolo": "Guinée: au procès «des trois tonnes d’or» disparues, un ex-adjoint à la Banque centrale passe de témoin à prévenu",
+   "link": "https://www.rfi.fr/fr/afrique/20261208-guin%C3%A9e-au-proc%C3%A8s-des-trois-tonnes-d-or-disparues-un-ex-adjoint-%C3%A0-la-banque-centrale-passe-de-t%C3%A9moin-%C3%A0-pr%C3%A9venu",
+   "data": "2026-12-08T13:28:46+00:00",
+   "estratto": "En Guinée, nouveau rebondissement dans l’affaire « des trois tonnes d’or », ces 3 135 kilos au centre d’un procès à la Cour de répression des infractions économiques et financières (Crief). Le métal précieux, confié par la Banque centrale (BCRG) à la société belge Affinor pour être raffiné et monétisé, n’aurait jamais été recouvré par Conakry. L’ancien gouverneur de la BCRG est poursuivi pour « détournement de deniers publics, enrichissement illicite et corruption ». Mais coup de théâtre ce 7 décembre 2026 : son ancien adjoint est passé du statut de témoin à celui de prévenu."
+  },
+  {
+   "area": "africa",
+   "testata": "RFI Afrique",
+   "titolo": "Algérie et Maroc continuent de se disputer la paternité du zellige, art décoratif reconnu par l'Unesco",
+   "link": "https://www.rfi.fr/fr/afrique/20261208-alg%C3%A9rie-et-maroc-continuent-de-se-disputer-la-paternit%C3%A9-du-zellige-art-d%C3%A9coratif-reconnu-par-l-unesco",
+   "data": "2026-12-08T13:32:21+00:00",
+   "estratto": "L'Unesco a inscrit le 3 décembre 2026 l'art du zellige au Patrimoine culturel immatériel de l'humanité, validant une candidature de l'Algérie qui a revendiqué une victoire symbolique face au Maroc sur fond de rivalité récurrente entre les deux pays. Mais, depuis, Alger et Rabat continuent de se disputer la paternité de cet art de la mosaïque en céramique émaillée, connu pour ses motifs géométriques ornant depuis des siècles monuments, palais et demeures traditionnels du Maghreb."
+  },
+  {
+   "area": "africa",
+   "testata": "Premium Times",
+   "titolo": "Namadi welcomes ADC defectors to APC in Kaugama, Jigawa State",
+   "link": "https://www.premiumtimesng.com/promoted/930970-namadi-welcomes-adc-defectors-to-apc-in-kaugama-jigawa-state.html",
+   "data": "2026-12-08T13:36:31+00:00",
+   "estratto": "Speaking on behalf of the group, the former ADC Local Government Chairman, Murtala Kanya, attributed their decision to Governor Namadi's administration's developmental strides across the state The post Namadi welcomes ADC defectors to APC in Kaugama, Jigawa State appeared first on Premium Times Nigeria ."
+  },
+  {
+   "area": "africa",
+   "testata": "Actualite.cd",
+   "titolo": "Assemblée nationale : le député Elvis Atsongya adresse une question orale avec débat au DG provisoire du FNRSIT, sur licenciement présumé abusif des agents et aux irrégularités salariales",
+   "link": "https://actualite.cd/2026/12/08/assemblee-nationale-le-depute-elvis-atsongya-adresse-une-question-orale-avec-debat-au-dg",
+   "data": "2026-12-08T13:38:09+00:00",
+   "estratto": "Assemblée nationale : le député Elvis Atsongya adresse une question orale avec débat au DG provisoire du FNRSIT, sur licenciement présumé abusif des agents et aux irrégularités salariales Image media PMaki mar 08/12/2026 - 14:38 Politique Le député national Elvis Atsongya, élu de Beni ville, passe au contrôle parlementaire sur le dossier des présumées irrégularités administratives et salariales au Fonds national de la recherche scientifique et de l'innovation technologique (FNRSIT) En savoir plus sur Assemblée nationale : le député Elvis Atsongya adresse une question orale avec débat au DG pro"
   },
   {
    "area": "europa",
@@ -2044,14 +2044,6 @@
   },
   {
    "area": "europa",
-   "testata": "Kyiv Independent",
-   "titolo": "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
-   "link": "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
-   "data": "2026-12-07T19:04:39+00:00",
-   "estratto": "Key developments on Dec. 7: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says Zelensky endorses extending UK's nuclear deterrent to Ukraine as post-war guarantee 'I know that we will win' — Commander-in-Chief Drapatyi wants to reclaim all of Ukraine Russia launched"
-  },
-  {
-   "area": "europa",
    "testata": "Euractiv",
    "titolo": "EU carbon market reform clears first parliamentary hurdle",
    "link": "https://www.rapporteur.com/news/eu-carbon-market-reform-clears-first-parliamentary-hurdle/",
@@ -2340,14 +2332,6 @@
   },
   {
    "area": "europa",
-   "testata": "Ukrainska Pravda",
-   "titolo": "Serviceman killed in explosion in Zhytomyr: two young suspects detained",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066602/",
-   "data": "2026-12-08T08:12:00+00:00",
-   "estratto": "Law enforcement officers have detained two suspects in the contract killing of a Ukrainian serviceman in Zhytomyr."
-  },
-  {
-   "area": "europa",
    "testata": "Meduza",
    "titolo": "U.S. government plane lands in Moscow for the second time in three days. The reason for the visits remains unknown.",
    "link": "https://meduza.io/en/news/2026/12/08/u-s-government-plane-lands-in-moscow-for-the-second-time-in-three-days-the-reason-for-the-visits-remains-unknown",
@@ -2557,18 +2541,18 @@
   {
    "area": "europa",
    "testata": "Ukrainska Pravda",
-   "titolo": "Ukraine expects over €100m in funding for shelters following summit in Finland",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066634/",
-   "data": "2026-12-08T10:04:00+00:00",
-   "estratto": "Ukraine expects commitments worth over €100 million from the Shelter Coalition summit in Finland to protect civilians from Russian attacks."
-  },
-  {
-   "area": "europa",
-   "testata": "Ukrainska Pravda",
    "titolo": "Finnish PM announces expansion of Shelter Coalition for Ukraine",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066632/",
    "data": "2026-12-08T10:04:00+00:00",
    "estratto": "PM Petteri Orpo has welcomed nine new members to Ukraine's Shelter Coalition and announced €10 million in combined funding and equipment."
+  },
+  {
+   "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "Ukraine expects over €100m in funding for shelters following summit in Finland",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066634/",
+   "data": "2026-12-08T10:04:00+00:00",
+   "estratto": "Ukraine expects commitments worth over €100 million from the Shelter Coalition summit in Finland to protect civilians from Russian attacks."
   },
   {
    "area": "europa",
@@ -2673,14 +2657,6 @@
    "link": "https://www.rapporteur.com/news/budget-brief-gifts-for-italy/",
    "data": "2026-12-08T11:00:21+00:00",
    "estratto": "New ‘nego box’, Irish digital tax takedown, ETS exclusive and more"
-  },
-  {
-   "area": "europa",
-   "testata": "The Times of Central Asia",
-   "titolo": "ECO Summit in Tehran: Why Regional Trade Remains Hostage to Politics",
-   "link": "https://timesca.com/eco-summit-in-tehran-why-regional-trade-remains-hostage-to-politics/",
-   "data": "2026-12-08T11:04:28+00:00",
-   "estratto": "The member states of the Economic Cooperation Organization (ECO) aim to double intraregional trade to $276 billion by 2035, according"
   },
   {
    "area": "europa",
@@ -2916,11 +2892,27 @@
   },
   {
    "area": "europa",
+   "testata": "Euractiv",
+   "titolo": "Finland to send Ukraine a new €341 million military aid package",
+   "link": "https://www.rapporteur.com/news/finland-to-send-ukraine-a-new-e341-million-military-aid-package/",
+   "data": "2026-12-08T12:40:39+00:00",
+   "estratto": "Orpo and Zelenskyy met in Finland for the Civil Protection Shelter Coalition"
+  },
+  {
+   "area": "europa",
    "testata": "OC Media",
    "titolo": "Dozens of protesters detained after Azerbaijan sentences opposition leader Ali Karimli to 17 years",
    "link": "https://oc-media.org/dozens-of-protesters-detained-after-azerbaijan-sentences-opposition-leader-ali-karimli-to-17-years/",
    "data": "2026-12-08T12:41:32+00:00",
    "estratto": "Karimli and another senior opposition figure were convicted in a case linked to Ramiz Mehdiyev, while police detained protesters demanding the opposition leader’s release."
+  },
+  {
+   "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "Zelenskyy answers whether he wants to be president after the war",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066679/",
+   "data": "2026-12-08T12:44:00+00:00",
+   "estratto": "Ukrainian President Volodymyr Zelenskyy told Australia's 7NEWS Spotlight he hopes not to remain president after the war and wants to focus on his family."
   },
   {
    "area": "europa",
@@ -2964,6 +2956,14 @@
   },
   {
    "area": "europa",
+   "testata": "Euractiv",
+   "titolo": "EU’s AI Opportunity: Building Economic Power From the Bottom Up [Promoted Content]",
+   "link": "https://www.rapporteur.com/opinion/eus-ai-opportunity-building-economic-power-from-the-bottom-up/",
+   "data": "2026-12-08T13:00:00+00:00",
+   "estratto": "Europe's 450 million consumers are an overlooked strategic asset in the AI race. By recognising a right to digital delegation and enabling independent agents to aggregate demand, Europe could build a competitive, demand-side AI ecosystem before platforms entrench their power."
+  },
+  {
+   "area": "europa",
    "testata": "OC Media",
    "titolo": "Armenian football federation race turns hostile amid bankruptcy claims",
    "link": "https://oc-media.org/armenian-football-federation-race-turns-hostile-amid-bankruptcy-claims/",
@@ -2993,6 +2993,30 @@
    "link": "https://meduza.io/en/news/2026/12/08/yerevan-schools-to-close-classes-taught-in-foreign-languages-including-russian",
    "data": "2026-12-08T13:12:04+00:00",
    "estratto": "Yerevan Mayor Tigran Avinyan said schools in the Armenian capital will stop teaching classes in foreign languages, including Russian."
+  },
+  {
+   "area": "europa",
+   "testata": "Kyiv Independent",
+   "titolo": "Ukraine secures funding for shelters, air defense during Zelensky's visit to Finland",
+   "link": "https://kyivindependent.com/ukraine-secures-funding-for-shelters-air-defense-during-zelenskys-visit-to-finland/",
+   "data": "2026-12-08T13:22:55+00:00",
+   "estratto": "\"We will not disclose the specific content of the package in order to help the Russians, but I can assure you of a strong package, we are grateful for that once again,\" Zelensky said during a joint press conference."
+  },
+  {
+   "area": "europa",
+   "testata": "Euractiv",
+   "titolo": "Moldovan defence minister quits over procurement corruption allegations",
+   "link": "https://www.rapporteur.com/news/moldovan-defence-minister-quits-over-procurement-corruption-allegations/",
+   "data": "2026-12-08T13:27:38+00:00",
+   "estratto": "Anatolie Nosatîi said he alerted the National Anti-Corruption Centre (CNA) in early 2026"
+  },
+  {
+   "area": "europa",
+   "testata": "The Times of Central Asia",
+   "titolo": "Who Will Buy Uzbekistan’s Carbon Credits?",
+   "link": "https://timesca.com/who-will-buy-uzbekistans-carbon-credits/",
+   "data": "2026-12-08T13:31:43+00:00",
+   "estratto": "Uzbekistan is looking to international carbon markets to help finance its energy transition, including upgrades to its electricity networks. The"
   },
   {
    "area": "globale",
@@ -4108,14 +4132,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Over 90 Pindi police officials face departmental action",
-   "link": "https://www.dawn.com/news/2049713/over-90-pindi-police-officials-face-departmental-action",
-   "data": "2026-12-08T01:11:33+00:00",
-   "estratto": "RAWALPINDI: The Rawalpindi police have taken departmental action against 91 officials for serious negligence, links with criminal elements and corruption, with 29 personnel dismissed from service and nine demoted as part of an ongoing accountability drive. A police spokesman said on Monday that the action followed the assumption of charge by City Police Officer (CPO) Dr Sardar Ghias Gul on November 18. Since then, the CPO has continued strict departmental accountability, with former station house officers (SHOs), investigation officers and other personnel facing disciplinary proceedings. In a "
-  },
-  {
-   "area": "indopacifico",
    "testata": "Scroll",
    "titolo": "NCP(SP) spokesperson Anish Gawande resigns over party’s support for delimitation bill",
    "link": "https://scroll.in/latest/1097597/ncp-sp-spokesperson-anish-gawande-resigns-over-partys-support-for-delimitation-bill?utm_source=rss&utm_medium=public",
@@ -4161,14 +4177,6 @@
    "link": "https://en.yna.co.kr/view/AEN20261208002900320",
    "data": "2026-12-08T01:44:26+00:00",
    "estratto": "SEOUL, Dec. 8 (Yonhap) -- Canadian coffee chain Tim Hortons said Tuesday it aims..."
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "GTA fever",
-   "link": "https://www.dawn.com/news/2049820/gta-fever",
-   "data": "2026-12-08T01:44:35+00:00",
-   "estratto": "OF all the hours I spent playing the infamous action game Call of Duty, the few minutes I remember best took place in an airport. The mission was called ‘No Russian’, and you played as an American undercover agent, embedded with a band of terrorists who raid an airport and carry out a massacre, killing hundreds of civilian, unarmed passengers. I was an adult when I played it. My son is 10, and I thought of that airport when I heard that some of his friends have permission to play the newly launched game, Grand Theft Auto VI. Some took a day off from school for it. Somewhere between buying the "
   },
   {
    "area": "indopacifico",
@@ -4236,14 +4244,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "FCC eyes provincial expansion by mid-2027 as caseload mounts",
-   "link": "https://www.dawn.com/news/2049772/fcc-eyes-provincial-expansion-by-mid-2027-as-caseload-mounts",
-   "data": "2026-12-08T02:31:04+00:00",
-   "estratto": "• Permanent registries planned to spare litigants travel to Islamabad • Govt earmarks plot for FCC’s own building ISLAMABAD: The Fed­eral Constitutional Court (FCC) is set to expand its operations to all four provinces by June next year, with the government planning permanent registries in provincial capitals to assist litigants and reduce the backlog of constitutional cases. Official sources in the Min­istry of Law and Just­i­ce told Dawn that the exp­a­nsion blueprint has been finalised and specific sites have been selected for the four regional offices. The move aims to stren­g­then the ins"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "Seoul stocks up late Tues. morning amid AI woes",
    "link": "https://en.yna.co.kr/view/AEN20261208004300320",
@@ -4252,27 +4252,11 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Poonch sit-in ended with ‘no strings attached’: AJK PM",
-   "link": "https://www.dawn.com/news/2049771/poonch-sit-in-ended-with-no-strings-attached-ajk-pm",
-   "data": "2026-12-08T02:32:54+00:00",
-   "estratto": "MUZAFFARABAD: Azad Jammu and Kashmir (AJK) Prime Minister Iftikhar Gilani on Monday said no terms and conditions had been agr­e­ed upon with the proscribed Jammu Kashmir Joint Awami Action Committee (JAAC) to bring an end to the Rawalakot sit-in, adding that all matters arising from the recent unrest would be dealt with strictly in accordance with the Constitution and law. Welcoming the end of the protest, he thanked religious scholars, local notables and other members of civil society in Poonch for their role in resolving the situation, which had disrupted public life, education, healthcare a"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "(2nd LD) Justice ministry to lower minimum age of criminal responsibility by one year to 13",
    "link": "https://en.yna.co.kr/view/AEN20261208002852315",
    "data": "2026-12-08T02:36:54+00:00",
    "estratto": "SEOUL, Dec. 8 (Yonhap) -- The justice ministry will seek to revise the law to lo..."
-  },
-  {
-   "area": "indopacifico",
-   "testata": "South China Morning Post",
-   "titolo": "Chinese youth embrace prenuptial agreements covering fidelity, housework, parenting",
-   "link": "https://www.scmp.com/news/people-culture/trending-china/article/3377215/chinese-youth-embrace-prenuptial-agreements-covering-fidelity-housework-parenting",
-   "data": "2026-12-08T02:39:09+00:00",
-   "estratto": "While China’s marriage rate has declined in recent years, more people are taking a rational approach to marriage. One sign of this is the growing number of couples signing prenuptial agreements. Once associated mainly with celebrities and wealthy families, the trend runs counter to a common saying in China: talking about money harms a relationship. But many couples are changing their mindset, embracing prenuptial agreements as a way to protect their rights and avoid acrimonious divorces. The..."
   },
   {
    "area": "indopacifico",
@@ -4329,22 +4313,6 @@
    "link": "https://en.yna.co.kr/view/AEN20261208002300320",
    "data": "2026-12-08T03:00:20+00:00",
    "estratto": "SEOUL, Dec. 8 (Yonhap) -- The South Korean economy appears to be continuing its ..."
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Search for missing plane MH370 resumes after 12 years",
-   "link": "https://www.dawn.com/news/2049764/search-for-missing-plane-mh370-resumes-after-12-years",
-   "data": "2026-12-08T03:01:37+00:00",
-   "estratto": "THE search for the long-missing Malaysia Airlines plane has resumed, and families of victims expressed hope that one of aviation’s greatest mysteries would finally be solved, BBC News reported. Numerous attempts to find MH370 have been unsuccessful. The current search, led by exploration firm Ocean Infinity, resumed on Sunday in the southern Indian Ocean. Flight MH370, a Boeing 777, was carrying 239 people when it disappeared in 2014 while travelling from Kuala Lumpur to Beijing, sparking the largest search in aviation history. “We remain hopeful that this renewed search effort will bring us c"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Belgian prisoner escapes after swapping clothes with daughter",
-   "link": "https://www.dawn.com/news/2049765/belgian-prisoner-escapes-after-swapping-clothes-with-daughter",
-   "data": "2026-12-08T03:08:20+00:00",
-   "estratto": "BRUSSELS: A Belgian prisoner serving 30 years for murder escaped from jail by swapping clothes with her 15-year-old daughter and slipping past the guards, authorities said on Monday. Jessica Lancini pulled off the spectacular escape from Haren prison in Brussels on Sunday when her partner and two daughters visited her, Belgium’s prison administration told AFP. “Haren is a hi-tech prison, everything is computerised, automated. If there were a bit more human control, I think Sunday’s escape would not have been possible,” said Mohamed Bercha, head of the CSC union, on public broadcaster RTBF . “T"
   },
   {
    "area": "indopacifico",
@@ -4428,22 +4396,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Lahore’s air quality improves significantly",
-   "link": "https://www.dawn.com/news/2049703/lahores-air-quality-improves-significantly",
-   "data": "2026-12-08T04:14:09+00:00",
-   "estratto": "LAHORE: Lahore’s air quality improved significantly on Monday, with the Air Quality Index (AQI) dropping by 56 per cent from 265 at 8am to 117 by 5pm, as stronger winds, rising temperatures and improved atmospheric conditions helped disperse pollutants. Senior Provincial Minister Marriyum Aurangzeb shared the update on social media, saying the afternoon reading had surpassed the earlier forecast of an AQI between 170 and 185. According to her, a strong temperature inversion during the morning, caused by clear overnight skies and temperatures falling to 12 degrees Celsius, had trapped pollutant"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Ruckus in Sindh Assembly after move to table resolution against ‘Sindhudesh’ denied",
-   "link": "https://www.dawn.com/news/2049751/ruckus-in-sindh-assembly-after-move-to-table-resolution-against-sindhudesh-denied",
-   "data": "2026-12-08T04:18:02+00:00",
-   "estratto": "• Noisy protest by MQM-P members forces speaker to put off sitting in half hour • Muttahida alleges national flag, Quaid monument desecrated under patronage of ‘pro-Sindhudesh parties’ • Minister Nasir Shah says those accusing PPP of supporting nationalists should be ashamed of themselves • PTI, JI lawmakers choose not to join their opposition colleagues KARACHI: The Sindh Assembly plunged into chaos on Monday as the opposition Muttahida Qaumi Movement-Pakistan staged a noisy protest after being denied permission by the chair for the second time during the current session to move a resolution "
-  },
-  {
-   "area": "indopacifico",
    "testata": "Islands Business",
    "titolo": "The spirit of the Rarotonga Treaty",
    "link": "https://islandsbusiness.com/opinion/the-spirit-of-the-rarotonga-treaty/",
@@ -4484,27 +4436,11 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "High energy costs, expensive financing hit export growth",
-   "link": "https://www.dawn.com/news/2049789/high-energy-costs-expensive-financing-hit-export-growth",
-   "data": "2026-12-08T04:44:34+00:00",
-   "estratto": "ISLAMABAD: The Ministry of Commerce has informed the National Assembly Standing Committee on Finance that high energy costs and expensive financing remain major impediments to export growth, prompting lawmakers to call for a coherent strategy to address the economy’s underlying structural weaknesses. While export performance traditionally falls within the purview of the National Assembly Standing Committee on Commerce, the NA Standing Committee on Finance took up the issue at an unusual meeting on Monday to examine the challenges facing the country’s export sector. Chaired by MNA Naveed Qamar,"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "(URGENT) Some 5.7 million pieces of personal information leaked via hacking from digital wallet platform NHN PAYCO",
    "link": "https://en.yna.co.kr/view/AEN20261208005300320",
    "data": "2026-12-08T04:56:55+00:00",
    "estratto": "fairydust@yna.co.kr (END)"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "‘Slow internet’ from today as cable maintenance begins",
-   "link": "https://www.dawn.com/news/2049781/slow-internet-from-today-as-cable-maintenance-begins",
-   "data": "2026-12-08T04:59:10+00:00",
-   "estratto": "ISLAMABAD: Trans­w­orld Associates (TWA) cu­­stomers may experience slo­wer internet speeds from Dec 8 to 19 due to repair and maintenance work on one of the company’s submarine internet cables. The company has info­r­med its customers that the maintenance work will be­­gin on Dec 8. To minimise the impact on connectivity, TWA has arranged ad­­ditional cap­acity and will closely monitor network performance throughout the repair period. “During this period, you may experience slow­­er int­­ernet speeds on social me­­dia platforms and video streaming apps, particular­­ly during evening hours,” T"
   },
   {
    "area": "indopacifico",
@@ -4532,22 +4468,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "UN Security Council condemns Reko Diq attack as ‘heinous and cowardly’",
-   "link": "https://www.dawn.com/news/2049835/un-security-council-condemns-reko-diq-attack-as-heinous-and-cowardly",
-   "data": "2026-12-08T05:07:16+00:00",
-   "estratto": "WASHINGTON: The United Nations Security Council (UNSC) has strongly condemned the terrorist attack on the Reko Diq mining project camp in Balochistan, expressing condolences to the families of the nine people killed in the attack. In a press statement issued on Monday, the 15-member council condemned in the strongest terms what it described as a “heinous and cowardly terrorist attack” on the mining project camp in District Chagai, Balochistan, on December 4-5. The attack claimed nine lives, including six Pakistanis — five civilians and one law enforcement personnel — as well as one Australian "
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "No change in country’s position on freedoms ranking",
-   "link": "https://www.dawn.com/news/2049787/no-change-in-countrys-position-on-freedoms-ranking",
-   "data": "2026-12-08T05:16:17+00:00",
-   "estratto": "KARACHI: The continued criminalisation of activists, repression of protests and targeting of journalists mean that Pakistan’s needle has not moved in the latest ranking of fundamental freedoms across 198 countries and territories. The ninth edition of Civicus Monitor’s annual data and ratings report — People Power Under Attack 2026 — names Pakistan among 52 nations that have received the ‘repres­sed’ classification, including Bangladesh, India, Thailand and Cambodia. The report is expected to be unveiled in Brussels today (Tuesday). According to Civicus, a ‘repressed’ rating means civic space,"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "Personal info of some 5.7 mln digital wallet service users breached in cyberattack",
    "link": "https://en.yna.co.kr/view/AEN20261208005351320",
@@ -4569,14 +4489,6 @@
    "link": "https://focustaiwan.tw/culture/202612080007",
    "data": "2026-12-08T05:23:24+00:00",
    "estratto": "London, Dec. 8 (CNA) A Taiwanese expatriate group in the United Kingdom hosted a multicultural show in London on Saturday, bringing together performers from Taiwan, Britain, and elsewhere to celebrate cultural diversity and freedom through music, dance and theater."
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "CDA demolishes boundary walls, structures of Bari Imam House",
-   "link": "https://www.dawn.com/news/2049729/cda-demolishes-boundary-walls-structures-of-bari-imam-house",
-   "data": "2026-12-08T05:27:19+00:00",
-   "estratto": "ISLAMABAD: The Capital Development Authority (CDA) on Monday carried out a demolition operation to raze the boundary walls and structures of Bari Imam House as part of its efforts to complete the retrieval of state land in the area. Last year, the civic agency had demolished slums and retrieved hundreds of kanals of state land. However, it kept pending the operation at Bari Imam House, which the civic agency said was set up by private individuals and self-claimed caretakers of the shrine. The house is located on the opposite side of the intervening road in front of Bari Imam Complex. According"
   },
   {
    "area": "indopacifico",
@@ -4632,7 +4544,7 @@
    "titolo": "Winter blues? Not for long, as Hong Kong braces for warmer, wetter weather",
    "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3377243/winter-blues-not-long-hong-kong-braces-warmer-wetter-weather",
    "data": "2026-12-08T05:49:35+00:00",
-   "estratto": "Hong Kong is set to experience a warmer and rainier winter and spring because of a super El Nino and a weaker northeast monsoon, a leading climate expert has said after the city recorded another record-high December minimum temperature. Leung Wing-mo, a former assistant director at the Hong Kong Observatory, said on Tuesday that some of the weaker northeast monsoons that usually brought colder weather had not reached the city this month, pushing temperatures higher. “Under the influence of a..."
+   "estratto": "Hong Kong is set for a warmer, rainier winter and spring because of a super El Nino and a weaker northeast monsoon, a leading climate expert has said, after the city set another record-high December minimum temperature. Leung Wing-mo, a former assistant director at the Hong Kong Observatory, said on Tuesday that some of the weaker northeast monsoons that usually brought colder weather had not reached the city this month, pushing temperatures higher. “Under the influence of a super El Nino, we..."
   },
   {
    "area": "indopacifico",
@@ -4732,14 +4644,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "THE PARADOX OF THE MODERN WAR",
-   "link": "https://www.dawn.com/news/2049316/the-paradox-of-the-modern-war",
-   "data": "2026-12-08T06:09:10+00:00",
-   "estratto": "PROLOGUE William Shakespeare immortalised the gruelling siege and surrender of Harfleur by Henry V’s army with the line, “Once more unto the breach, dear friends, once more.” Act 4 of the play Henry V then gives us the famous “band of brothers” speech at Agincourt, the battle that is etched in English memory with such others as Trafalgar, Waterloo and the Battle of Britain. The fact is that Henry didn’t seek battle at Agincourt. The French blocked his way to the safety of Calais near the castle of Agincourt and forced his hand. The English, though outnumbered, utilised terrain and longbowmen ("
-  },
-  {
-   "area": "indopacifico",
    "testata": "Scroll",
    "titolo": "‘I ... prayed that the world be saved’: A monastic focus on the joyous noise of life experiences",
    "link": "https://scroll.in/article/1097476/i-prayed-that-the-world-be-saved-a-monastic-focus-on-the-joyous-noise-of-life-experiences?utm_source=rss&utm_medium=public",
@@ -4753,14 +4657,6 @@
    "link": "https://scroll.in/latest/1097608/centre-says-ugc-panel-reviewing-equity-rules-sc-expects-report-in-eight-weeks?utm_source=rss&utm_medium=public",
    "data": "2026-12-08T06:14:05+00:00",
    "estratto": "The court had stayed the 2026 University Grants Commission Promotion of Equity in Higher Education Institutions Regulations in January amid protests."
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "India-Bangladesh water treaty vital to millions nears expiry",
-   "link": "https://www.dawn.com/news/2049845/india-bangladesh-water-treaty-vital-to-millions-nears-expiry",
-   "data": "2026-12-08T06:14:46+00:00",
-   "estratto": "A 30-year treaty governing how India and Bangladesh share the waters of the Ganges river will expire within days, casting doubt over life-sustaining supplies to tens of millions of people. Shining silver in dawn light, the Ganges wends its way from India into Bangladesh, bringing the water that is essential to people’s farms, fisheries and livelihoods. The agreement governing how the two countries share the Ganges’ waters expires on December 12, with no decision yet on its renewal casting uncertainty over what happens to flows downstream shortly before the dry season. The 1996 treaty governs d"
   },
   {
    "area": "indopacifico",
@@ -4796,14 +4692,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Rappler",
-   "titolo": "FACT CHECK: No verdict yet on VP Sara impeachment",
-   "link": "https://www.rappler.com/newsbreak/fact-check/no-verdict-yet-on-sara-duterte-impeachment-case/",
-   "data": "2026-12-08T06:30:00+00:00",
-   "estratto": "The Senate impeachment trial against Duterte has not yet concluded; the closing arguments are scheduled on December 16, with voting tentatively scheduled the following day"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "(URGENT) Seoul stocks snap 2-day losses despite AI woes",
    "link": "https://en.yna.co.kr/view/AEN20261208005700320",
@@ -4833,14 +4721,6 @@
    "link": "https://www.scmp.com/business/banking-finance/article/3377246/wealth-hub-bet-citi-bolsters-team-hong-kong-mainland-china-rich-ranks-grow",
    "data": "2026-12-08T06:41:50+00:00",
    "estratto": "Citigroup’s wealth business has promoted two Hong Kong-based executives to managing director as the US bank seeks to deepen its local footprint amid ongoing wealth creation in the city and mainland China. Dana Chen, a business executive head of Citi Private Bank in Asia-Pacific, and Voon Hsien Lee, a senior equity adviser, were named managing directors, according to a note from the bank on Tuesday. Chen and Lee were among five senior wealth leaders in Asia promoted to managing director, with the..."
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "WEIGHTLIFTING: THE STRENGTH WITHIN",
-   "link": "https://www.dawn.com/news/2049311/weightlifting-the-strength-within",
-   "data": "2026-12-08T06:45:14+00:00",
-   "estratto": "Kulsoom Abdullah in action | Courtesy Kulsoom Abdullah “I treat lifting as data,” says Pakistan’s pioneering woman weightlifter, Kulsoom Abdullah, who also happens to be a data scientist. “I write down everything I do, and my coach and I look at the patterns and trends.” In this way, Kulsoom’s two careers complement each other. Kulsoom is a Pakistani-American woman who has defied tradition and stereotypes in the Pakistani and American context since she took up weightlifting at the age of 34 in 2010. She forced the International Weightlifting Federation (IWF) to make the sport more inclusive fo"
   },
   {
    "area": "indopacifico",
@@ -4929,30 +4809,6 @@
    "link": "https://en.yna.co.kr/view/AEN20261208005951320",
    "data": "2026-12-08T07:15:41+00:00",
    "estratto": "SEOUL, Dec. 8 (Yonhap) -- Seoul stocks snapped a two-day decline to close sharpl..."
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "9 dead, 6 injured as vehicle carrying wedding party plunges into ravine in KP's Lower Kohistan",
-   "link": "https://www.dawn.com/news/2049841/9-dead-6-injured-as-vehicle-carrying-wedding-party-plunges-into-ravine-in-kps-lower-kohistan",
-   "data": "2026-12-08T07:17:09+00:00",
-   "estratto": "MANSEHRA: A couple was among nine people who died, while six others were seriously injured on Tuesday when a coach carrying members of a wedding party plunged into a deep ravine in the Guloz Banda area of Lower Kohistan. The coach, which was travelling from Gilgit to Kohat, went out of the driver’s control and plunged into a deep ravine after skidding off the Karakoram Highway. Lower Kohistan District Police Officer (DPO) Zafar Ahmad Khan confirmed the casualties, adding that the bodies were being taken to their respective native areas in Khyber Pakhtunkhwa and Gilgit-Baltistan. He further sai"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Rappler",
-   "titolo": "ICC states adopt resolution to mitigate or delay US sanctions",
-   "link": "https://www.rappler.com/world/europe/icc-states-resolution-mitigate-delay-us-sanctions/",
-   "data": "2026-12-08T07:17:33+00:00",
-   "estratto": "The ICC says it would create a contact group of member states to engage non-member states 'with immediate priority given to engagement on lifting measures which are threatening the functioning of the court'"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "AI sovereignty is an illusion",
-   "link": "https://www.dawn.com/news/2049852/ai-sovereignty-is-an-illusion",
-   "data": "2026-12-08T07:19:13+00:00",
-   "estratto": "“Sovereign AI” is now a high priority for many governments. South Korea, for example, is pursuing a strategy to build the “Full Stack AI Factory” at home, from chips and cloud computing to data, and the United Kingdom has created a Sovereign AI unit to invest in domestic start-ups. But the idea that anyone can own the whole “stack” is fanciful. Given the global scope of the AI supply chain, with its many interdependencies, national strength lies not in self-sufficiency, but in understanding one’s bargaining power. The conventional view treats AI sovereignty as a matter of a few visible assets:"
   },
   {
    "area": "indopacifico",
@@ -5156,19 +5012,11 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Govt raises $471m through inaugural rupee-linked bond",
-   "link": "https://www.dawn.com/news/2049851/govt-raises-471m-through-inaugural-rupee-linked-bond",
-   "data": "2026-12-08T08:41:40+00:00",
-   "estratto": "ISLAMABAD: Pakistan has raised $471 million (Rs130 billion) through its inaugural rupee-denominated, US dollar-settled bond, Adviser to the Finance Minister Khurram Schehzad announced on Tuesday. “The Ministry of Finance had successfully priced its inaugural PKR-denominated, US dollar-settled international sovereign bond under its Global Medium-Term Note (GMTN) Programme,” a statement by the finance ministry, shared by Schehzad on X, said. Schehzad said this was Pakistan’s fifth bond transaction in the international market in 2026, adding that $471m was raised through a three-year bond at a 12"
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
-   "titolo": "Hong Kong mediation body seeks wider global reach as membership climbs to 51",
+   "titolo": "Hong Kong mediation body seeks wider global reach with 51 states now on board",
    "link": "https://www.scmp.com/news/hong-kong/politics/article/3377272/hong-kong-mediation-body-seeks-wider-global-reach-member-states-climb-51",
    "data": "2026-12-08T08:45:16+00:00",
-   "estratto": "A Hong Kong-based intergovernmental mediation body is setting its sights on Africa, Central Asia and Latin America as it seeks to broaden the use of alternative dispute resolution, with membership now at 51 signatory and acceding states amid the city’s bid to become a global arbitration hub. Teresa Cheng Yeuk-wah, secretary general of the International Organisation for Mediation, said demand for mediation would only grow as geopolitical tensions rose. She argued that an independent third party..."
+   "estratto": "A Hong Kong-based organisation dedicated to resolving international disputes through mediation has set its sights on Africa, Central Asia and Latin America, with 51 states now on board amid the city’s bid to become a global arbitration hub. Teresa Cheng Yeuk-wah, secretary general of the International Organisation for Mediation (IOMed), said demand for mediation would only grow as geopolitical tensions rose. She argued that an independent third party could bring greater neutrality to interstate..."
   },
   {
    "area": "indopacifico",
@@ -5256,7 +5104,7 @@
    "titolo": "Double-decker bus collision with light goods vehicle in Hong Kong injures more than 10",
    "link": "https://www.scmp.com/news/hong-kong/transport/article/3377287/double-decker-bus-collision-light-goods-vehicle-hong-kong-injures-more-10",
    "data": "2026-12-08T09:21:37+00:00",
-   "estratto": "At least 10 people have sustained minor injuries after a KMB double-decker bus collided with a light goods vehicle and mounted a concrete barrier at the exit of Hong Kong’s Tseung Kwan O Tunnel. The incident occurred at around 2.37pm on Tuesday along Tseung Kwan O Tunnel Road heading towards Po Lam, just outside the tunnel exit. The crash left at least seven men and three women with minor injuries, including both the bus driver and the driver of the light goods vehicle. Photos and reports from..."
+   "estratto": "At least 10 people have sustained minor injuries after a KMB double-decker bus collided with a light goods vehicle and mounted a concrete barrier at the exit of Hong Kong’s Tseung Kwan O Tunnel. KMB said on Tuesday evening that it had suspended the bus captain from driving. The incident occurred at around 2.37pm on Tuesday along Tseung Kwan O Tunnel Road heading towards Po Lam, just outside the tunnel exit. The crash left at least seven men and three women with minor injuries, including both the..."
   },
   {
    "area": "indopacifico",
@@ -5372,14 +5220,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "PCB reopens direct signing window for PSL 12 after franchise push",
-   "link": "https://www.dawn.com/news/2049864/pcb-reopens-direct-signing-window-for-psl-12-after-franchise-push",
-   "data": "2026-12-08T10:12:56+00:00",
-   "estratto": "The Pakistan Cricket Board (PCB) has approved additional direct player signings for the eight HBL Pakistan Super League (PSL) franchises ahead of the 12th edition, reversing its earlier decision to restrict each team to one such signing. The decision was taken at a late-night meeting chaired by PCB chairman Mohsin Naqvi and attended by PSL chief executive Salman Naseer and franchise representatives on Monday. The participants discussed various proposals concerning squad composition before unanimously agreeing to expand the direct-signing provision in the interest of the league. The official PS"
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "Hong Kong temperatures to fall to 16 degrees after record December warmth",
    "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3377303/hong-kong-temperatures-fall-16-degrees-after-record-december-warmth",
@@ -5417,14 +5257,6 @@
    "link": "https://www.scmp.com/week-asia/politics/article/3377307/indonesia-pledged-20000-troops-gaza-why-wont-it-deploy-yet",
    "data": "2026-12-08T10:32:05+00:00",
    "estratto": "Indonesia’s hesitation to commit troops to Gaza highlights a growing dilemma for Jakarta over how to support Palestinian independence from within a US-led peace initiative. Analysts say the Southeast Asian giant is concerned that its soldiers could end up fighting the very people it seeks to protect. The uncertainty has only grown since Israel’s cabinet on November 29 approved an initial deployment of the International Stabilisation Force (ISF), which was created under US President Donald..."
-  },
-  {
-   "area": "indopacifico",
-   "testata": "CNA Singapore",
-   "titolo": "Arsenal midfielder Rice signs long-term contract",
-   "link": "https://www.channelnewsasia.com/sport/arsenal-midfielder-rice-signs-long-term-contract-6635826",
-   "data": "2026-12-08T10:32:28+00:00",
-   "estratto": ""
   },
   {
    "area": "indopacifico",
@@ -5501,22 +5333,6 @@
   {
    "area": "indopacifico",
    "testata": "CNA Singapore",
-   "titolo": "Man who smuggled four birds from Batam to Singapore in inner shirt pocket fined S$7,500",
-   "link": "https://www.channelnewsasia.com/singapore/man-fined-smuggling-bird-ferry-batam-6633266",
-   "data": "2026-12-08T10:56:09+00:00",
-   "estratto": "Judiyanto's wife disapproved of him keeping birds at home, so he decided to bring them to Singapore but wanted to avoid the time and costs involved in quarantine."
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "UK to ban social media for under-16s from May",
-   "link": "https://www.dawn.com/news/2049867/uk-to-ban-social-media-for-under-16s-from-may",
-   "data": "2026-12-08T10:58:37+00:00",
-   "estratto": "A UK social media ban for children under 16 is to come into force in May next year, the government has said, as a growing number of countries move to curb young people’s access to the platforms. The ban is to include YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads and Twitch, as well as Discord and Pinterest, according to a statement released late on Monday. More than 20 countries have taken steps to block or restrict children going online on social media, according to an AFP tally in September. According to British media, approximately 200 platforms are expected to fall wit"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "CNA Singapore",
    "titolo": "UK plans to extend online safety law to standalone AI chatbots",
    "link": "https://www.channelnewsasia.com/business/uk-plans-extend-online-safety-law-standalone-ai-chatbots-6636396",
    "data": "2026-12-08T10:58:46+00:00",
@@ -5545,14 +5361,6 @@
    "link": "https://www.channelnewsasia.com/business/exclusive-five-us-state-leaders-want-delay-anthropics-index-entry-citing-spacex-volatility-6636391",
    "data": "2026-12-08T11:02:19+00:00",
    "estratto": ""
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Apple Pay launches in Pakistan as country moves towards cashless economy",
-   "link": "https://www.dawn.com/news/2049858/apple-pay-launches-in-pakistan-as-country-moves-towards-cashless-economy",
-   "data": "2026-12-08T11:09:37+00:00",
-   "estratto": "Apple Pay on Tuesday launched its services in Pakistan, confirmed IT Minister Shaza Fatima Khawaja, describing it as a significant milestone in the country’s digital economy. “Welcome to Pakistan Apple Pay! Glad to see this added to Apple services in Pakistan after successful launch of Apple TV and Apple Music in September this year,” Khawaja wrote on X. She described the launch as a “testament to a robust digital ecosystem developed” under Prime Minister Shehbaz Sharif’s vision. “Apple Pay’s entry marks a milestone in Pakistan’s journey towards a digitally empowered, cashless economy,” Khawaj"
   },
   {
    "area": "indopacifico",
@@ -5585,14 +5393,6 @@
    "link": "https://scroll.in/latest/1097604/ed-arrests-tmc-mp-in-money-laundering-case-party-links-it-to-his-vote-against-delimitation?utm_source=rss&utm_medium=public",
    "data": "2026-12-08T11:15:32+00:00",
    "estratto": "The central agency alleged that a newspaper owned by the legislator inflated its circulation figures to secure advertisements from the West Bengal government."
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Pakistan expects world support in fight against terrorism, PM tells federal cabinet after Reko Diq attack",
-   "link": "https://www.dawn.com/news/2049859/pakistan-expects-world-support-in-fight-against-terrorism-pm-tells-federal-cabinet-after-reko-diq-attack",
-   "data": "2026-12-08T11:15:58+00:00",
-   "estratto": "Prime Minister Shehbaz Sharif on Tuesday said Pakistan expected the international community to “stand fully” with it in the fight against terrorism, as he spoke about the Reko Diq attack during a federal cabinet meeting. The attack on the Reko Diq mining camp in Balochistan’s Chagai district last week claimed nine lives, including six Pakistanis — five civilians and a security official — one Australian and two South African nationals . Seventeen other people were injured. Chairing a federal cabinet meeting in Islamabad, the prime minister termed the attack “tragic”, noting that it targeted a s"
   },
   {
    "area": "indopacifico",
@@ -5687,7 +5487,7 @@
    "testata": "CNA Singapore",
    "titolo": "Wall Street now trades 23 hours a day, but news events still drive activity: Analysts",
    "link": "https://www.channelnewsasia.com/singapore/us-stocks-wall-street-investing-trading-6633126",
-   "data": "2026-12-08T11:57:03+00:00",
+   "data": "2026-12-08T11:57:00+00:00",
    "estratto": "Observers say longer hours may not translate to higher trading volume, which continues to rise and fall with news developments."
   },
   {
@@ -5804,14 +5604,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack",
-   "link": "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack",
-   "data": "2026-12-08T12:29:36+00:00",
-   "estratto": "Pakistan successfully targeted a “terrorist planning and facilitation complex” in Afghanistan’s Nimroz province, killing more than three dozen terrorists, including a “few high-value targets”, the information minister said on Tuesday. In a post on X, Information Minister Attaullah Tarar said the strike was carried out on the night of Dec 7/8. Tarar said more than three dozen terrorists, including a few high-value targets (HVTs), “linked to planning and orchestration of the international terrorist attack on Reko Diq mining company were neutralised”. The HVTs included Sudais Baloch, whom the min"
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "Trumpism is not a glitch, but a system failure",
    "link": "https://www.scmp.com/opinion/world-opinion/article/3377072/trumpism-not-glitch-system-failure",
@@ -5924,67 +5716,43 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "4 soldiers martyred in exchange of fire with terrorists along Pak-Afghan border in Kurram: ISPR",
-   "link": "https://www.dawn.com/news/2049883/4-soldiers-martyred-in-exchange-of-fire-with-terrorists-along-pak-afghan-border-in-kurram-ispr",
-   "data": "2026-12-08T13:24:42+00:00",
-   "estratto": "Four security personnel were martyred during an exchange of fire with terrorists along the Pak-Afghan border in Khyber Pakhtunkhwa’s Kurram district, the military’s media affairs wing said on Tuesday. Eleven terrorists of Fitna-al-Khawarij were also killed during the engagement, the Inter-Services Public Relations (ISPR) said in a statement. The state uses the term Fitna-al-Khawarij for the banned Tehreek-i-Taliban Pakistan. The ISPR said security forces detected the movement of these terrorists along the Pak-Afghan border in Kurram on the night between Dec 6 and Dec 7. The troops “skillfully”"
+   "testata": "CNA Singapore",
+   "titolo": "UK PM Burnham and OpenAI's Altman discuss international AI safeguards",
+   "link": "https://www.channelnewsasia.com/business/uk-pm-burnham-and-openais-altman-discuss-international-ai-safeguards-6639841",
+   "data": "2026-12-08T13:30:05+00:00",
+   "estratto": ""
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Joint parliament session approves resolution for extension of governor's rule in KP amid opposition outcry",
-   "link": "https://www.dawn.com/news/2049855/joint-parliament-session-approves-resolution-for-extension-of-governors-rule-in-kp-amid-opposition-outcry",
-   "data": "2026-12-08T13:25:57+00:00",
-   "estratto": "ISLAMABAD: A joint session of the Senate and National Assembly on Tuesday approved a resolution extending governor’s rule in Khyber Pakhtunkhwa amid the opposition’s outcry. The Centre had imposed governor’s rule in KP on Oct 11 for an initial period of two months, along with emergency, citing the PTI-led provincial government’s “deliberate disengagement” from the fight against terrorism. As the session began on Tuesday, Parliamentary Affairs Minister Tariq Fazal Chaudhry moved the resolution for the extension while the opposition protested. Meanwhile, PPP Chairman Bilawal Bhutto-Zardari spoke"
+   "testata": "CNA Singapore",
+   "titolo": "Injury made me feel like a 'rotten potato', says Ireland's Crowley",
+   "link": "https://www.channelnewsasia.com/sport/injury-made-me-feel-rotten-potato-says-irelands-crowley-6639846",
+   "data": "2026-12-08T13:33:33+00:00",
+   "estratto": ""
   },
   {
-   "area": "latam",
-   "testata": "MercoPress",
-   "titolo": "Canadian pilot who dropped leaflets over Havana missing after crash in the Everglades",
-   "link": "https://en.mercopress.com/2026/12/07/canadian-pilot-who-dropped-leaflets-over-havana-missing-after-crash-in-the-everglades?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "data": "2026-12-07T01:30:00+00:00",
-   "estratto": "Canadian pilot Steven Mylrea, 37, who on Friday flew over Havana without authorisation and dropped leaflets against the Cuban government, is missing after his ultralight aircraft crashed on Sunday night somewhere in Everglades National Park in Florida, Monroe County Sheriff Rick Ramsay said."
+   "area": "indopacifico",
+   "testata": "Rappler",
+   "titolo": "Ocasio-Cortez says she will run for US Senate in 2028",
+   "link": "https://www.rappler.com/world/us-canada/alexandria-ocasio-cortez-senate-run-2028/",
+   "data": "2026-12-08T13:34:43+00:00",
+   "estratto": "Alexandria Ocasio-Cortez says she will formally launch a campaign in the new year"
   },
   {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "El gobierno de la escucha social",
-   "link": "https://razonpublica.com/el-gobierno-de-la-escucha-social/",
-   "data": "2026-12-07T01:42:09+00:00",
-   "estratto": "La entrada El gobierno de la escucha social se publicó primero en Razón Pública ."
+   "area": "indopacifico",
+   "testata": "Rappler",
+   "titolo": "‘Pieta’ photojournalist Raffy Lerma testifies in Duterte’s ICC case",
+   "link": "https://www.rappler.com/philippines/photojournalist-raffy-lerma-witness-rodrigo-duterte-icc-case/",
+   "data": "2026-12-08T13:37:00+00:00",
+   "estratto": "Lerma is the fourth witness, and the third Filipino to take the witness stand in Duterte's case"
   },
   {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "Detector de humo: contra el desorden informativo (88) Aplausos falsos y silencios reales",
-   "link": "https://razonpublica.com/detector-de-humo-contra-el-desorden-informativo-88-aplausos-falsos-y-silencios-reales/",
-   "data": "2026-12-07T01:43:36+00:00",
-   "estratto": "La entrada Detector de humo: contra el desorden informativo (88) Aplausos falsos y silencios reales se publicó primero en Razón Pública ."
-  },
-  {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "¿Seguridad o control de la protesta?: cuando la seguridad entra al campus",
-   "link": "https://razonpublica.com/seguridad-o-control-de-la-protesta-cuando-la-seguridad-entra-al-campus/",
-   "data": "2026-12-07T01:45:45+00:00",
-   "estratto": "La entrada ¿Seguridad o control de la protesta?: cuando la seguridad entra al campus se publicó primero en Razón Pública ."
-  },
-  {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "¿Basta este ajuste para frenar la deuda? Ley de Rescate: lo que sirve, lo que sobra y lo que falta",
-   "link": "https://razonpublica.com/basta-este-ajuste-para-frenar-la-deuda-ley-de-rescate-lo-que-sirve-lo-que-sobra-y-lo-que-falta/",
-   "data": "2026-12-07T01:49:09+00:00",
-   "estratto": "La entrada ¿Basta este ajuste para frenar la deuda? Ley de Rescate: lo que sirve, lo que sobra y lo que falta se publicó primero en Razón Pública ."
-  },
-  {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "Rescatar las finanzas públicas: recaudar más no es suficiente",
-   "link": "https://razonpublica.com/rescatar-las-finanzas-publicas-recaudar-mas-no-es-suficiente/",
-   "data": "2026-12-07T01:58:16+00:00",
-   "estratto": "La entrada Rescatar las finanzas públicas: recaudar más no es suficiente se publicó primero en Razón Pública ."
+   "area": "indopacifico",
+   "testata": "South China Morning Post",
+   "titolo": "India says birds, not drones, flew into Bangladesh airspace amid border row",
+   "link": "https://www.scmp.com/news/asia/south-asia/article/3377334/india-says-birds-not-drones-flew-bangladesh-airspace-amid-border-row",
+   "data": "2026-12-08T13:42:12+00:00",
+   "estratto": "India denied on Tuesday that it sent a fleet of nine drones into Bangladesh’s airspace, calling the accusation “erroneous” and saying the objects were more likely migratory birds. Relations between the two countries have soured since Bangladesh’s former leader Sheikh Hasina, 79, fled to India, her long-time ally, following a 2024 uprising. Bangladesh’s military said on Monday that nine unmanned aerial vehicles had entered the country’s airspace from the west and northwest, along the..."
   },
   {
    "area": "latam",
@@ -6057,14 +5825,6 @@
    "link": "https://elpais.com/internacional/2026-12-07/la-onu-se-asoma-al-vertigo-de-la-ingobernabilidad.html",
    "data": "2026-12-07T04:45:01+00:00",
    "estratto": "Estados Unidos impulsa la candidatura de la emiratí Nusseibeh, criticada por el papel de su país en la guerra de Sudán, frente a la costarricense Grynspan, la que ha recibido más apoyos en el Consejo de Seguridad"
-  },
-  {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "De Lenin a Chagall y de Abelardo a Doris Salcedo",
-   "link": "https://razonpublica.com/de-lenin-a-chagall-y-de-abelardo-a-doris-salcedo/",
-   "data": "2026-12-07T05:01:44+00:00",
-   "estratto": "La entrada De Lenin a Chagall y de Abelardo a Doris Salcedo se publicó primero en Razón Pública ."
   },
   {
    "area": "latam",
@@ -6172,14 +5932,6 @@
   },
   {
    "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "Caricatura Abelardo impuestos para el rescate",
-   "link": "https://razonpublica.com/caricatura-abelardo-impuestos-para-el-rescate/",
-   "data": "2026-12-07T13:28:23+00:00",
-   "estratto": "La entrada Caricatura Abelardo impuestos para el rescate se publicó primero en Razón Pública ."
-  },
-  {
-   "area": "latam",
    "testata": "El País América",
    "titolo": "El Real Madrid es ‘intocable’: de tres a ocho puntos del Barcelona tras salirse del molde del Camp Nou",
    "link": "https://elpais.com/deportes/futbol/2026-12-07/el-real-madrid-es-intocable-de-tres-a-ocho-puntos-del-barcelona-tras-salirse-del-molde-del-camp-nou.html",
@@ -6225,22 +5977,6 @@
    "link": "https://english.elpais.com/culture/2026-12-07/cara-delevingne-ive-never-regretted-doing-drugs-i-think-i-have-learned-a-lot-about-myself.html",
    "data": "2026-12-07T15:41:56+00:00",
    "estratto": "The British model, actress and singer is going through her best moment, with a music album to her name and a role in one of the movies of the year, ‘Club Kid’. She talks with EL PAÍS about life without drugs (but with parties) and about her LGTBQ+ activism"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "El Gobierno dominicano entregó 570 títulos de propiedad en Azua para formalizar la tenencia de terrenos",
-   "link": "https://www.infobae.com/republica-dominicana/2026/12/07/el-gobierno-dominicano-entrego-570-titulos-de-propiedad-en-azua-para-formalizar-la-tenencia-de-terrenos/",
-   "data": "2026-12-07T15:54:06+00:00",
-   "estratto": "La jornada alcanzó a 2.280 personas de cinco comunidades de Azua, que durante décadas ocuparon solares municipales sin documentos que reconocieran legalmente su derecho sobre los inmuebles en el municipio"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Dónde concentrará El Salvador el mayor despliegue de seguridad ante la llegada masiva de visitantes en diciembre",
-   "link": "https://www.infobae.com/el-salvador/2026/12/07/donde-concentrara-el-salvador-el-mayor-despliegue-de-seguridad-ante-la-llegada-masiva-de-visitantes-en-diciembre/",
-   "data": "2026-12-07T15:55:08+00:00",
-   "estratto": "La zona capitalina prevé una afluencia inédita, con puestos operativos, ambulancias y personal interinstitucional distribuido desde escenarios centrales hasta espacios recreativos habilitados para la temporada navideña durante jornadas de alta demanda"
   },
   {
    "area": "latam",
@@ -6369,14 +6105,6 @@
    "link": "https://www.infobae.com/cuba/2026/12/07/cuba-aboga-por-una-justicia-no-selectiva-ante-la-corte-penal-internacional-en-medio-de-cuestionamientos-sobre-control-estatal/",
    "data": "2026-12-07T17:28:16+00:00",
    "estratto": "La embajadora Eva Yelina Silva pidió en La Haya un modelo no selectivo y complementario de los sistemas nacionales durante la Asamblea de los Estados Partes del tribunal penal internacional"
-  },
-  {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "EDICIÓN DEL 07 DE DICIEMBRE AL 13 DE DICIEMBRE DEL 2026",
-   "link": "https://razonpublica.com/edicion-del-07-de-diciembre-al-13-de-diciembre-del-2026/",
-   "data": "2026-12-07T17:28:36+00:00",
-   "estratto": "La entrada EDICIÓN DEL 07 DE DICIEMBRE AL 13 DE DICIEMBRE DEL 2026 se publicó primero en Razón Pública ."
   },
   {
    "area": "latam",
@@ -7876,14 +7604,6 @@
   },
   {
    "area": "latam",
-   "testata": "El País América",
-   "titolo": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
-   "link": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
-   "data": "2026-12-08T12:31:19+00:00",
-   "estratto": "El candidato radical Ulrich Siegmund formará gobierno en ese ‘land’, al fallar el cordón sanitario del resto de los partidos"
-  },
-  {
-   "area": "latam",
    "testata": "Agência Brasil",
    "titolo": "Brasil emprega mais jovens inexperientes que países da América Latina",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina",
@@ -7916,14 +7636,6 @@
   },
   {
    "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "La cultura del atajo",
-   "link": "https://razonpublica.com/la-cultura-del-atajo/",
-   "data": "2026-12-08T13:00:58+00:00",
-   "estratto": "La entrada La cultura del atajo se publicó primero en Razón Pública ."
-  },
-  {
-   "area": "latam",
    "testata": "Infobae América",
    "titolo": "Por las omisiones sobre su ex amante china, Huang será interrogado en el Comité de Inteligencia por representantes republicanos y demócratas",
    "link": "https://www.infobae.com/america/2026/12/08/por-las-omisiones-sobre-su-ex-amante-china-huang-sera-interrogado-en-el-comite-de-inteligencia-por-representantes-republicanos-y-democratas/",
@@ -7937,6 +7649,30 @@
    "link": "https://www.infobae.com/america/mundo/2026/12/08/un-partido-de-ultraderecha-gobernara-un-estado-aleman-por-primera-vez-desde-la-era-nazi/",
    "data": "2026-12-08T13:13:19+00:00",
    "estratto": "Ulrich Siegmund, de Alternativa para Alemania, quedó al frente de Sajonia-Anhalt. Prometió una “ofensiva de deportación” y sacar a la región de la radiodifusión pública. Es un nuevo golpe para el gobierno de Friedrich Merz"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Las ocho modalidades de fintech que el Banco Central de Cuba habilitó para operar en el sistema de pagos de la isla",
+   "link": "https://www.infobae.com/cuba/2026/12/08/las-ocho-modalidades-de-fintech-que-el-banco-central-de-cuba-habilito-para-operar-en-el-sistema-de-pagos-de-la-isla/",
+   "data": "2026-12-08T13:21:18+00:00",
+   "estratto": "La apertura regulatoria incorpora actores privados a un mercado dominado históricamente por entidades estatales, con exigencias diferenciadas según el nivel de riesgo de cada figura autorizada"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Bolivia anuncia la expulsión de Junior de Almeida y refuerza la seguridad tras el ataque armado en una clínica",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/08/bolivia-anuncia-la-expulsion-de-junior-de-almeida-y-refuerza-la-seguridad-tras-el-ataque-armado-en-una-clinica/",
+   "data": "2026-12-08T13:24:25+00:00",
+   "estratto": "El Gobierno boliviano anunció la expulsión del presunto narcotraficante brasileño internado en un centro de salud. El lunes en la madrugada, cerca de 30 hombres armados intentaron liberarlo"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
+   "link": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
+   "data": "2026-12-08T13:25:06+00:00",
+   "estratto": "El candidato radical Ulrich Siegmund formará gobierno en ese ‘land’, al fallar el cordón sanitario del resto de los partidos"
   },
   {
    "area": "mena",
@@ -8316,14 +8052,6 @@
   },
   {
    "area": "mena",
-   "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Iran's Araghchi believes Hezbollah is not in a position to decide to disarm",
-   "link": "https://www.thenationalnews.com/news/mena/2026/12/07/irans-araghchi-believes-hezbollah-is-not-in-a-position-to-decide-to-disarm/",
-   "data": "2026-12-07T10:22:21+00:00",
-   "estratto": ""
-  },
-  {
-   "area": "mena",
    "testata": "The New Arab",
    "titolo": "For some candidates who lost, fight continues after US midterms",
    "link": "https://www.newarab.com/news/some-candidates-who-lost-fight-continues-after-us-midterms",
@@ -8633,14 +8361,6 @@
    "link": "https://www.thenationalnews.com/business/markets/2026/12/07/moodys-to-buy-stake-in-saudi-arabias-first-domestic-credit-rating-agency/",
    "data": "2026-12-07T15:57:48+00:00",
    "estratto": ""
-  },
-  {
-   "area": "mena",
-   "testata": "Al-Monitor",
-   "titolo": "Lebanon-Hezbollah standoff escalates as 115 security personnel injured",
-   "link": "https://www.al-monitor.com/originals/2026/12/lebanon-hezbollah-standoff-escalates-115-security-personnel-injured",
-   "data": "2026-12-07T16:11:49+00:00",
-   "estratto": "As Hezbollah presses ahead with its protests against the government to pressure it to reverse its decisions against the group, Lebanese authorities remain committed to moving the case of seized explosives to the top judicial authority, which foretells a protracted and costly situation for the country."
   },
   {
    "area": "mena",
@@ -9229,16 +8949,16 @@
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Could the UN Water Conference finally turn dry promises into action?",
-   "link": "https://www.thenationalnews.com/opinion/editorial/2026/12/08/un-water-conference-abu-dhabi-uae/",
+   "titolo": "Actis seeks sovereign funds tie-up for AI and renewable deals in Gulf and beyond",
+   "link": "https://www.thenationalnews.com/business/banking/2026/12/08/exclusive-actis-sovereign-funds-ai-renewables-gulf/",
    "data": "2026-12-08T03:00:00+00:00",
    "estratto": ""
   },
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Actis seeks sovereign funds tie-up for AI and renewable deals in Gulf and beyond",
-   "link": "https://www.thenationalnews.com/business/banking/2026/12/08/exclusive-actis-sovereign-funds-ai-renewables-gulf/",
+   "titolo": "Could the UN Water Conference finally turn dry promises into action?",
+   "link": "https://www.thenationalnews.com/opinion/editorial/2026/12/08/un-water-conference-abu-dhabi-uae/",
    "data": "2026-12-08T03:00:00+00:00",
    "estratto": ""
   },
@@ -9444,43 +9164,11 @@
   },
   {
    "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "Failed UN leadership is failing UN staff",
-   "link": "https://www.aljazeera.com/opinions/2026/12/8/failed-un-leadership-is-failing-un-staff?traffic_source=rss",
-   "data": "2026-12-08T06:35:48+00:00",
-   "estratto": "The dismissal of 70 UNRWA staff is not meant to protect their colleagues. It is meant to appease the US and Israel."
-  },
-  {
-   "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "Australian man arrested on suspicion of spying for China",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
-   "data": "2026-12-08T06:37:18+00:00",
-   "estratto": "Australian police have arrested a 40-year-old man accused of spying for China’s Ministry of State Security."
-  },
-  {
-   "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "California sentences Park Fire arsonist to 34 years to life in prison",
-   "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
-   "data": "2026-12-08T06:38:08+00:00",
-   "estratto": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law."
-  },
-  {
-   "area": "mena",
    "testata": "Asharq Al-Awsat (saudita, allineato)",
    "titolo": "Saudi Football Federation Appoints Official Spokesperson",
    "link": "https://english.aawsat.com/node/5350320",
    "data": "2026-12-08T06:43:37+00:00",
    "estratto": ""
-  },
-  {
-   "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "Attacks on water systems are now a common feature of war",
-   "link": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
-   "data": "2026-12-08T06:46:53+00:00",
-   "estratto": "Urgent action is needed to uphold international law and stop the targeting of water infrastructure in war."
   },
   {
    "area": "mena",
@@ -9577,14 +9265,6 @@
    "link": "https://english.aawsat.com/node/5350331",
    "data": "2026-12-08T07:27:53+00:00",
    "estratto": ""
-  },
-  {
-   "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
-   "link": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
-   "data": "2026-12-08T07:28:35+00:00",
-   "estratto": "Gadi Eisenkot's move towards forming a government has raised more questions than answers about Israel's future."
   },
   {
    "area": "mena",
@@ -10357,7 +10037,7 @@
   {
    "area": "mena",
    "testata": "Al Jazeera",
-   "titolo": "Hegseth v the facts: US Navy confirms 14 suicides, 124 attempts by sailors",
+   "titolo": "US Navy deaths by suicide challenge Hegseth account of health on warships",
    "link": "https://www.aljazeera.com/news/2026/12/8/hegseth-v-the-facts-us-navy-confirms-14-suicides-124-attempts-by-sailors?traffic_source=rss",
    "data": "2026-12-08T11:56:23+00:00",
    "estratto": "Acting US Navy Secretary Hung Cao shared the figures with a Senator after a Senate Armed Services Committee hearing."
@@ -10508,11 +10188,27 @@
   },
   {
    "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Chess: Racist commentary allegations overshadow Gukesh’s Game 11 win",
+   "link": "https://www.aljazeera.com/sports/2026/12/8/chess-racist-commentary-allegations-overshadow-gukeshs-game-11-win?traffic_source=rss",
+   "data": "2026-12-08T13:04:43+00:00",
+   "estratto": "Chess.com's Spanish commentators accused of racism after using an exaggerated Indian accent while making remarks."
+  },
+  {
+   "area": "mena",
    "testata": "The New Arab",
    "titolo": "Two years after Assad's fall, what challenges remain for Syria?",
    "link": "https://www.newarab.com/analysis/two-years-after-assads-fall-what-challenges-remain-syria",
    "data": "2026-12-08T13:09:10+00:00",
    "estratto": "Two years after Assad's fall, Syrians have greater freedom and there are signs of economic growth but there are issues around poverty, democracy, and justice"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Israeli government rushes through settlement changes to entrench occupation",
+   "link": "https://www.aljazeera.com/news/2026/12/8/israeli-government-rushes-through-settlement-changes-to-entrench-occupation?traffic_source=rss",
+   "data": "2026-12-08T13:13:31+00:00",
+   "estratto": "Israel approves 10 West Bank settlement jurisdictions in a push to lock in annexation beyond political shifts."
   },
   {
    "area": "mena",
@@ -10541,10 +10237,50 @@
   {
    "area": "mena",
    "testata": "The New Arab",
-   "titolo": "Women's Perceptions of Harassment Across MENA",
+   "titolo": "Women's perceptions of harassment across MENA",
    "link": "https://www.newarab.com/opinion/womens-perceptions-harassment-across-mena",
    "data": "2026-12-08T13:22:20+00:00",
    "estratto": "Harassment remains a fact of daily life for many women across MENA, with majorities in several countries saying it is prevalent in public spaces and workplaces."
+  },
+  {
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Belgian prison break: How did a murderer escape dressed as her daughter?",
+   "link": "https://www.aljazeera.com/news/2026/12/8/belgian-prison-break-how-did-a-murderer-escape-dressed-as-her-daughter?traffic_source=rss",
+   "data": "2026-12-08T13:23:37+00:00",
+   "estratto": "Jessica Lancini, serving 30 years for killing her ex-husband, swapped places with her daughter during a prison visit."
+  },
+  {
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Hezbollah standoff with Lebanese government escalates, as protests spread",
+   "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread?traffic_source=rss",
+   "data": "2026-12-08T13:26:57+00:00",
+   "estratto": "Analysts said Hezbollah's protests have had little impact but the group may be waiting for a regional agreement."
+  },
+  {
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Gaza’s people with disabilities fight Israel’s genocide through art",
+   "link": "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art?traffic_source=rss",
+   "data": "2026-12-08T13:28:26+00:00",
+   "estratto": "Gaza's people with disabilities have survived a genocide and looking to express their experiences through art."
+  },
+  {
+   "area": "mena",
+   "testata": "Al-Monitor",
+   "titolo": "Rare protest at Tehran university over government official's visit: reports",
+   "link": "https://www.al-monitor.com/originals/2026/12/rare-protest-tehran-university-over-government-officials-visit-reports",
+   "data": "2026-12-08T13:30:25+00:00",
+   "estratto": "A rare protest erupted at one of Tehran's most prestigious universities over a campus visit by the government spokeswoman, who also faced angry questions over Iran's response to the US-Israeli war, reports said on Tuesday. The protest Monday took place at the Amir Kabir University of Technology over the presence of Fatemeh Mohajerani to address students and mark students' day in the Islamic republic, said news sites and monitors based outside Iran including IranWire and Tavaana."
+  },
+  {
+   "area": "mena",
+   "testata": "The National (Abu Dhabi, filogovernativo)",
+   "titolo": "Can Eisenkot oust Netanyahu? Three hurdles before Knesset test",
+   "link": "https://www.thenationalnews.com/news/mena/2026/12/08/can-eisenkot-oust-netanyahu-three-hurdles-before-knesset-test/",
+   "data": "2026-12-08T13:30:39+00:00",
+   "estratto": ""
   },
   {
    "area": "nordamerica",
@@ -10629,6 +10365,14 @@
   {
    "area": "nordamerica",
    "testata": "The Hill",
+   "titolo": "Democrats vow to break up Supreme Court’s ‘MAGA majority’",
+   "link": "https://thehill.com/homenews/senate/6260672-democrats-target-maga-majority/",
+   "data": "2026-12-07T11:00:00+00:00",
+   "estratto": "Senate Democrats, feeling emboldened by what they say is a political mandate for big changes in Washington, are turning their sights on the Supreme Court and vowing to break what they say is an unacceptable “MAGA majority” on the high court. Senate Democrats will control 56 Senate seats next year and plan to start laying…"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "The Hill",
    "titolo": "MAHA gains momentum as GOP reels from election losses",
    "link": "https://thehill.com/policy/healthcare/6261183-maha-movement-gains-momentum/",
    "data": "2026-12-07T11:00:00+00:00",
@@ -10641,14 +10385,6 @@
    "link": "https://thehill.com/policy/defense/6261524-feinberg-negotiating-trump-defense-request-congress/",
    "data": "2026-12-07T11:00:00+00:00",
    "estratto": "Pentagon Deputy Secretary Steve Feinberg is quietly seeking to salvage President Trump’s defense agenda, leading the Pentagon’s push for a $350 billion reconciliation request and hashing out priorities in the annual defense policy bill on Capitol Hill. Feinberg, a private equity billionaire who actively avoids the spotlight, has been a regular presence on Capitol Hill…"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "Democrats vow to break up Supreme Court’s ‘MAGA majority’",
-   "link": "https://thehill.com/homenews/senate/6260672-democrats-target-maga-majority/",
-   "data": "2026-12-07T11:00:00+00:00",
-   "estratto": "Senate Democrats, feeling emboldened by what they say is a political mandate for big changes in Washington, are turning their sights on the Supreme Court and vowing to break what they say is an unacceptable “MAGA majority” on the high court. Senate Democrats will control 56 Senate seats next year and plan to start laying…"
   },
   {
    "area": "nordamerica",
@@ -10749,18 +10485,18 @@
   {
    "area": "nordamerica",
    "testata": "The Hill",
-   "titolo": "Prosecutors are seeking the death penalty — juries are saying no",
-   "link": "https://thehill.com/opinion/criminal-justice/6260189-us-death-penalty-decline/",
-   "data": "2026-12-07T14:00:00+00:00",
-   "estratto": "Whatever the Supreme Court may do with capital cases that appear on its docket, the death penalty in America is withering case by case, jury verdict by jury verdict."
-  },
-  {
-   "area": "nordamerica",
-   "testata": "The Hill",
    "titolo": "Listen: Supreme Court weighs parental rights dispute tied to gender-affirming care for minors",
    "link": "https://thehill.com/regulation/court-battles/6262933-listen-live-supreme-court-weighs-parental-rights-dispute-tied-to-gender-affirming-care-for-minors/",
    "data": "2026-12-07T14:00:00+00:00",
    "estratto": "The Supreme Court on Monday will hear oral arguments in a case involving parental rights and access to gender-affirming care for minors. The justices are weighing whether parents have legal standing to challenge Washington state laws that allow youth shelters to notify state child welfare officials rather than parents directly when runaway minors seek certain…"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "The Hill",
+   "titolo": "Prosecutors are seeking the death penalty — juries are saying no",
+   "link": "https://thehill.com/opinion/criminal-justice/6260189-us-death-penalty-decline/",
+   "data": "2026-12-07T14:00:00+00:00",
+   "estratto": "Whatever the Supreme Court may do with capital cases that appear on its docket, the death penalty in America is withering case by case, jury verdict by jury verdict."
   },
   {
    "area": "nordamerica",
@@ -11501,7 +11237,7 @@
   {
    "area": "nordamerica",
    "testata": "Responsible Statecraft (Quincy)",
-   "titolo": "Commander in failed US wars offers more bad advice on Gaza",
+   "titolo": "Peace in Gaza will take a lot more than IDF-controlled housing",
    "link": "https://responsiblestatecraft.org/rebuilding-gaza-board-of-peace/",
    "data": "2026-12-08T05:05:02+00:00",
    "estratto": "An all-too-frequent tendency in American discourse about foreign adversaries is to attribute any violent or destructive behavior to the foreigner’s innate qualities rather than to surrounding circumstances. An example is a recent opinion piece by retired Gen. David Petraeus, which defines the problem of violence and misery in the Gaza Strip as entirely a Hamas problem, while saying nothing about the circumstances to which Hamas has been reacting. The message of the piece is that if Hamas can somehow be defeated, disarmed, deprived of its support, or otherwise neutralized, then Gaza will see ha"
@@ -11669,10 +11405,34 @@
   {
    "area": "nordamerica",
    "testata": "The Hill",
-   "titolo": "Ocasio-Cortez announces NY Senate bid, forgoing presidential run",
+   "titolo": "Ocasio-Cortez announces New York Senate bid, forgoing presidential run",
    "link": "https://thehill.com/homenews/campaign/6265230-alexandria-ocasio-cortez-announces-ny-senate-run/",
    "data": "2026-12-08T13:20:44+00:00",
-   "estratto": "Rep. Alexandria Ocasio-Cortez (D-N.Y.), widely seen as a potential 2028 contender, announced on Tuesday that she would be seeking the New York Senate seat left open by Senate Majority Leader Chuck Schumer (D-N.Y.), closing the door on speculation about a presidential bid. “This past weekend, many of you were, as I was, surprised by Senator…"
+   "estratto": "Rep. Alexandria Ocasio-Cortez (D-N.Y.), widely seen as a potential 2028 contender, announced Tuesday that she would be seeking the New York Senate seat left open by Senate Majority Leader Chuck Schumer (D-N.Y.), closing the door on speculation about a presidential bid. “This past weekend, many of you were, as I was, surprised by Senator Schumer’s…"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Breaking Defense",
+   "titolo": "Building space power together",
+   "link": "https://breakingdefense.com/2026/12/building-space-power-together/",
+   "data": "2026-12-08T13:25:00+00:00",
+   "estratto": "[Sponsored] Space power is a shared undertaking, and the decisive edge belongs to the team that builds it together."
+  },
+  {
+   "area": "nordamerica",
+   "testata": "The Hill",
+   "titolo": "Murkowski: ‘Wrong’ for Trump administration to use TikTok settlement money to fund DC projects",
+   "link": "https://thehill.com/homenews/senate/6265171-murkowski-trump-tiktok-settlement-funds/",
+   "data": "2026-12-08T13:26:32+00:00",
+   "estratto": "Sen. Lisa Murkowski (R-Alaska) on Monday said it is “wrong” for the Trump administration to use $300 million from the Department of Justice’s (DOJ) settlement with TikTok to fund President Trump’s various construction projects across Washington. “To use the settlement funds from a lawsuit that effectively went after TikTok, went after social media, for the…"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "The Hill",
+   "titolo": "Barrett’s call to ‘regulate the heck out of’ AR-15s could break a constitutional stalemate",
+   "link": "https://thehill.com/opinion/judiciary/supreme-court/6263715-supreme-court-ar15-ban/",
+   "data": "2026-12-08T13:30:00+00:00",
+   "estratto": "That outcome may be the most that supporters of gun control can hope for from a court that has steadily expanded Second Amendment rights."
   },
   {
    "area": "trasversale",
@@ -12268,14 +12028,6 @@
   },
   {
    "area": "trasversale",
-   "testata": "The Guardian World",
-   "titolo": "UK canned cocktail sales leap as Christmas dinner cost up over 3%",
-   "link": "https://www.theguardian.com/business/2026/dec/08/uk-sales-canned-cocktails-cost-christmas-dinner-prices",
-   "data": "2026-12-08T09:08:05+00:00",
-   "estratto": "Prices rising fastest for household items such as batteries but falling most for butter, cheese and chocolates Business live – latest updates Sales of pre-mixed ready-to-drink alcohol have jumped as the festive season ramps up, while the cost of a traditional Christmas dinner has risen sharply. The cost of a traditional Christmas dinner for four has risen to £33.58, an increase of £1.09 on last year, or 3.3%, according to the retail analysts Worldpanel by Numerator. Continue reading..."
-  },
-  {
-   "area": "trasversale",
    "testata": "BBC World",
    "titolo": "Kenya court declares $2.5bn US health deal unconstitutional",
    "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
@@ -12589,14 +12341,6 @@
   {
    "area": "trasversale",
    "testata": "The Guardian World",
-   "titolo": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
-   "link": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-   "data": "2026-12-08T12:57:20+00:00",
-   "estratto": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, head of markets at AJ Bell , says European and Asian markets have a spring in their step: “This suggests investors are embracing the festive spirit and not dwelling on the multitude of concerns around AI that have dogged the tech sector in recent months. Whether this positivity is sustained remains an unknown, particularly as futures prices i"
-  },
-  {
-   "area": "trasversale",
-   "testata": "The Guardian World",
    "titolo": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
    "link": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
    "data": "2026-12-08T13:01:39+00:00",
@@ -12637,26 +12381,50 @@
   {
    "area": "trasversale",
    "testata": "The Guardian World",
+   "titolo": "UK parcel couriers don’t knock loudly enough on customers’ doors, Ofcom says",
+   "link": "https://www.theguardian.com/media/2026/dec/08/parcel-uk-couriers-deliveries-ofcom-regulator",
+   "data": "2026-12-08T13:32:37+00:00",
+   "estratto": "Regulator considers stricter rules to protect customers after concerns ‘too many still experience issues’ with deliveries Delivery drivers do not knock loudly enough, ring bells, or give customers long enough to answer the door, regulator Ofcom has found. Ofcom is considering more rules to protect customers facing problems with parcel deliveries amid concerns that “too many are still experiencing issues”, despite regulations on complaints handling being strengthened in 2023. Continue reading..."
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
    "titolo": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a women says no’ consent joke about Labour MPs – UK politics live",
    "link": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-   "data": "2026-12-08T13:19:57+00:00",
+   "data": "2026-12-08T13:33:34+00:00",
    "estratto": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales. Caroline Davies has the story. At her press conference, Kemi Badenoch also claimed that Andy Burnham had “something to hide” because he had not yet released full details of all the meetings he had with Manchester City when he was mayor of Greater Manchester. What is very suspicious about what’s happened with Manchester City is that the prime"
   },
   {
    "area": "trasversale",
    "testata": "The Guardian World",
-   "titolo": "Election of AfD as Germany’s first far-right state premier since second world war marks ‘profound turning point’, says Merz – Europe live",
-   "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-   "data": "2026-12-08T13:20:01+00:00",
-   "estratto": "Ulrich Siegmund elected state premier in Saxony-Anhalt after winning support from members of other parties in secret ballot Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading..."
+   "titolo": "FTSE 100 hits new all-time high; US trade deficit widens – business live",
+   "link": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+   "data": "2026-12-08T13:36:20+00:00",
+   "estratto": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, head of markets at AJ Bell , says European and Asian markets have a spring in their step: “This suggests investors are embracing the festive spirit and not dwelling on the multitude of concerns around AI that have dogged the tech sector in recent months. Whether this positivity is sustained remains an unknown, particularly as futures prices i"
   },
   {
    "area": "trasversale",
    "testata": "The Guardian World",
    "titolo": "Alexandria Ocasio-Cortez says she will run for Chuck Schumer’s Senate seat in 2028 – US politics live",
    "link": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-   "data": "2026-12-08T13:22:17+00:00",
-   "estratto": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email Alexandria Ocasio-Cortez, the Democratic congresswoman from New York and progressive firebrand, announced her plan to run for US Senate in 2028. It’s a seat that incoming majority leader Chuck Schumer said he would vacate in the next election cycle, paving the way for Ocasio-Cortez to take the next step in her political career. In a video message on social media, Ocasio-Cortez sai"
+   "data": "2026-12-08T13:39:24+00:00",
+   "estratto": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email Ocasio-Cortez’s much-anticipated announcement recalibrates the field for the Democrats’ presidential hopes in 2028. While it makes any primary marginally less crowded, it also raises questions about whether another voice from the party’s left-flank that can represent progressives in the presidential race. “In public life, my goal has always been so much more than just to hold offi"
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "Election of AfD as Germany’s first far-right state premier since second world war marks ‘profound turning point’, says Merz – Europe live",
+   "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+   "data": "2026-12-08T13:39:30+00:00",
+   "estratto": "Ulrich Siegmund elected state premier in Saxony-Anhalt after winning support from members of other parties in secret ballot Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading..."
+  },
+  {
+   "area": "trasversale",
+   "testata": "BBC World",
+   "titolo": "Alexandria Ocasio-Cortez announces run for Senate in 2028",
+   "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+   "data": "2026-12-08T13:39:51+00:00",
+   "estratto": "The announcement comes after Senate Minority Leader Chuck Schumer announced he would retire."
   }
  ]
 }

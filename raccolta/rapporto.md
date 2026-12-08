@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-08 13:26 UTC
+# Raccolta feed — 2026-12-08 13:42 UTC
 
-Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1582.
+Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1553.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1582.
 | africa | The East African | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | europa | Carnegie Politika | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | europa | ECFR | OK | 1 | 25 |  |
-| europa | Euractiv | OK | 68 | 100 |  |
+| europa | Euractiv | OK | 71 | 100 |  |
 | europa | Eurasianet | OK | 0 | 10 |  |
 | europa | JAMnews | OK | 8 | 10 |  |
 | europa | Kyiv Independent | OK | 14 | 15 | (feed scoperto: https://kyivindependent.com/news-archive/rss/) |
@@ -44,7 +44,7 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1582.
 | globale | AIEA (dichiarazioni del Direttore generale) | OK | 0 | 15 |  |
 | globale | AIEA (notizie) | OK | 0 | 15 |  |
 | globale | Arms Control Association | OK | 0 | 10 |  |
-| globale | Bruegel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
+| globale | Bruegel | OK | 0 | 10 |  |
 | globale | Carbon Brief | OK | 2 | 12 |  |
 | globale | Crisis Group | OK | 1 | 10 |  |
 | globale | IRIS | OK | 6 | 10 |  |
@@ -53,7 +53,7 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1582.
 | globale | UN News | OK | 11 | 30 |  |
 | indopacifico | Asia Pacific Report | OK | 7 | 50 |  |
 | indopacifico | CNA Singapore | OK | 20 | 20 |  |
-| indopacifico | Dawn | OK | 26 | 26 |  |
+| indopacifico | Dawn | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | indopacifico | East Asia Forum | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | indopacifico | Focus Taiwan (agenzia statale) | OK | 41 | 54 |  |
 | indopacifico | ISEAS Fulcrum | OK | 1 | 10 |  |
@@ -82,10 +82,10 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1582.
 | latam | Infobae América | OK | 100 | 100 |  |
 | latam | La Silla Vacía | OK | 10 | 10 |  |
 | latam | Latinoamérica21 | OK | 3 | 10 |  |
-| latam | MercoPress | OK | 9 | 10 |  |
+| latam | MercoPress | OK | 8 | 10 |  |
 | latam | Nueva Sociedad | ERRORE | 0 | 0 | HTTPError: HTTP Error 500: Internal Server Error |
 | latam | Ojo Público | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
-| latam | Razón Pública | OK | 9 | 10 |  |
+| latam | Razón Pública | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | +972 Magazine | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Al Jazeera | OK | 25 | 25 |  |
 | mena | Al-Monitor | OK | 20 | 20 |  |
@@ -102,7 +102,7 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1582.
 | mena | The New Arab | OK | 39 | 78 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
-| nordamerica | Breaking Defense | OK | 4 | 15 |  |
+| nordamerica | Breaking Defense | OK | 5 | 15 |  |
 | nordamerica | CBC Politics | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
 | nordamerica | CBC World | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
 | nordamerica | Defense One | OK | 2 | 23 |  |
@@ -111,9 +111,9 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1582.
 | nordamerica | PBS NewsHour Politics | OK | 10 | 20 |  |
 | nordamerica | Politico | OK | 3 | 30 |  |
 | nordamerica | Responsible Statecraft (Quincy) | OK | 6 | 30 |  |
-| nordamerica | The Hill | OK | 98 | 100 |  |
+| nordamerica | The Hill | OK | 100 | 100 |  |
 | nordamerica | War on the Rocks | OK | 4 | 100 |  |
-| trasversale | BBC World | OK | 20 | 25 |  |
+| trasversale | BBC World | OK | 21 | 26 |  |
 | trasversale | DW | OK | 7 | 11 |  |
 | trasversale | France 24 | OK | 24 | 24 |  |
 | trasversale | ISPI | OK | 0 | 2 |  |

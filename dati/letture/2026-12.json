@@ -33,6 +33,22 @@
  },
  {
   "data": "2026-12-08",
+  "area": "europa",
+  "titolo": "Gyumri, la base russa da garanzia simbolica a onere per Erevan",
+  "fonte": {
+   "nome": "Meduza – Stories",
+   "prospettiva": "Riga, testata russa indipendente in esilio",
+   "lingua": "russo",
+   "autore": "Roman Chernikov",
+   "qualifica": "esperto dello spazio post-sovietico",
+   "data": "2026-12-03",
+   "url": "https://meduza.io/en/feature/2026/12/03/pashinyan-says-armenia-no-longer-needs-russia-s-military-base-in-gyumri-why-is-it-there-at-all-and-why-is-it-now-more-trouble-than-it-s-worth"
+  },
+  "testo": "Il vertice Putin-Pashinyan del 2 dicembre, dedicato alla base russa di Gyumri e alla permanenza armena nell'Unione economica eurasiatica, è per Roman Chernikov l'occasione per smontare un'idea consolidata: la base, ritenuta garanzia della sicurezza armena, avrebbe avuto un valore soprattutto psicologico. Secondo gli esperti citati non poteva fermare un attacco serio, e i fallimenti della CSTO, con il declino dell'influenza russa, ne hanno consumato anche il peso simbolico. Resta un onere politico e giuridico: concessione gratuita fino al 2044, contenziosi di giurisdizione come il caso Permyakov, pattuglie della polizia militare russa a caccia di disertori, un'Armenia ferma a metà dell'uscita dalla CSTO. L'autore delinea un ritiro negoziato, in cui Erevan potrebbe usare la richiesta di un affitto come leva; da osservare le formule condizionali di Mosca e un'eventuale espulsione dalla CSTO.",
+  "id": "2026-12-08_europa"
+ },
+ {
+  "data": "2026-12-08",
   "area": "africa",
   "titolo": "Gambia, il terzo mandato di Barrow rovescia la promessa che lo legittimava",
   "fonte": {

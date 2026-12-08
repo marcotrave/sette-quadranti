@@ -49,7 +49,7 @@
    },
    {
     "titolo": "Gaza: il maltempo danneggia oltre 103.600 tende, più di mille campi di sfollati dichiarati zone disastrate",
-    "sintesi": "Il 7 dicembre le autorità locali di Gaza hanno dichiarato zone disastrate più di mille siti di sfollamento dopo l'ondata di maltempo più violenta dell'inverno: vento e piogge hanno allagato o danneggiato almeno 103.600 tende, con centinaia di migliaia di persone colpite. Il deterioramento avviene mentre l'ingresso di materiali per ripari resta limitato dal blocco israeliano, nonostante la tregua dell'ottobre 2025 preveda l'accesso degli aiuti.",
+    "sintesi": "Il 7 dicembre le autorità locali di Gaza hanno dichiarato zone disastrate più di mille siti di sfollamento dopo l'ondata di maltempo più violenta dell'inverno: vento e piogge hanno allagato o danneggiato almeno 103.600 tende, con centinaia di migliaia di persone colpite. Le testate arabe legano l'aggravarsi della crisi al blocco israeliano, che continua a limitare l'accesso degli sfollati a ripari adeguati.",
     "natura": "fatto",
     "fonti": [
      {
@@ -66,6 +66,84 @@
    }
   ],
   "id": "2026-12-08_mena"
+ },
+ {
+  "data": "2026-12-08",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Somalia: due giorni di combattimenti a Baidoa tra esercito federale e milizie dell'ex presidente del Sud-Ovest Laftagareen, almeno 40 morti; Laftagareen rivendica la città",
+    "sintesi": "Dall'alba del 6 dicembre le forze fedeli ad Abdiaziz Laftagareen, deposto a marzo quando le truppe di Mogadiscio entrarono a Baidoa dopo la sua rielezione contestata, hanno attaccato il capoluogo dello Stato del Sud-Ovest; un anziano e un residente contano almeno 40 morti nel solo 6 dicembre e un ospedale è stato colpito. Il 7 dicembre Laftagareen ha detto di aver ripreso il controllo della città, mentre l'amministrazione regionale e il governo federale, il cui mandato secondo la Corte suprema è scaduto, sostengono di aver respinto un attacco che attribuiscono anche ad al-Shabaab; la sera del 7 la situazione restava confusa.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Garowe Online (Somalia)",
+      "titolo": "Heavy fighting rocks Baidoa",
+      "url": "https://www.garoweonline.com/en/news/somalia/heavy-fighting-rocks-baidoa"
+     },
+     {
+      "nome": "The Star (Kenya)",
+      "titolo": "Baidoa on edge as Laftagareen loyalists clash with Somali army",
+      "url": "https://www.the-star.co.ke/news/africa/2026-12-07-baidoa-on-edge-as-laftagareen-loyalists-clash-with-somali-army"
+     },
+     {
+      "nome": "RFI Afrique (dal feed)",
+      "titolo": "Somalie: de violents combats dans le Sud-Ouest, l'ancien président déchu revendique le contrôle d'une grande ville",
+      "url": "https://www.rfi.fr/fr/afrique/20261207-somalie-de-violents-combats-dans-le-sud-ouest-l-ancien-pr%C3%A9sident-d%C3%A9chu-revendique-le-contr%C3%B4le-d-une-grande-ville"
+     },
+     {
+      "nome": "Daily Maverick (testo Reuters, dal feed)",
+      "titolo": "Fighting in southern Somali city of Baidoa kills at least 40, residents say",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-07-fighting-in-southern-somali-city-of-baidoa-kills-at-least-40-residents-say/"
+     }
+    ]
+   },
+   {
+    "titolo": "Sudan: un nuovo rapporto di Human Rights Watch documenta il ruolo diretto degli Emirati nell'addestrare combattenti colombiani e, a tratti, le RSF; pressione sulla candidatura Nusseibeh all'ONU",
+    "sintesi": "Il 7 dicembre Human Rights Watch ha diffuso un rapporto secondo cui le autorità emiratine hanno sostenuto e istruito direttamente combattenti colombiani impiegati nella guerra in Sudan e, in alcuni casi, membri delle Forze di supporto rapido. L'organizzazione accusa l'ex ambasciatrice all'ONU Lana Nusseibeh, candidata emiratina alla successione di Guterres, di aver contribuito al «diniego» del coinvolgimento del suo Paese, e il rapporto accresce la pressione sui membri del Consiglio di sicurezza perché ne respingano la candidatura.",
+    "natura": "valutazione",
+    "fonti": [
+     {
+      "nome": "The Africa Report (dal feed)",
+      "titolo": "Report presents evidence of 'deeper' Emirates involvement in Sudan as Nusseibeh's UN bid hangs in the balance",
+      "url": "https://www.theafricareport.com/438761/report-presents-evidence-of-deeper-emirates-involvement-in-sudan-as-nusseibehs-un-bid-hangs-in-the-balance/"
+     },
+     {
+      "nome": "Radio Tamazuj (dal feed)",
+      "titolo": "UAE trained Colombian fighters for Sudan war, report says",
+      "url": "https://www.radiotamazuj.org/en/news/article/uae-trained-colombian-fighters-for-sudan-war-report-says"
+     },
+     {
+      "nome": "RFI Afrique (dal feed)",
+      "titolo": "Soudan: la candidate émirienne pour diriger l'ONU a contribué au «déni sur l'implication de son pays», selon HRW",
+      "url": "https://www.rfi.fr/fr/afrique/20261207-soudan-la-candidate-%C3%A9mirienne-pour-diriger-l-onu-a-contribu%C3%A9-au-d%C3%A9ni-sur-l-implication-de-son-pays-selon-hrw"
+     },
+     {
+      "nome": "The New Arab (proprietà qatariota, dal feed)",
+      "titolo": "UAE trained Colombian mercenaries, RSF fighters in Sudan war, Human Rights Watch says",
+      "url": "https://www.newarab.com/news/uae-trained-colombian-mercenaries-rsf-fighters-sudan-war-human-rights-watch-says"
+     }
+    ]
+   },
+   {
+    "titolo": "Sud Sudan: Kiir concede l'amnistia incondizionata al generale d'opposizione Stephen Buay Rolnyang e ne ordina l'integrazione nell'esercito",
+    "sintesi": "Fonte unica (dal feed): il 6 dicembre il generale d'opposizione Stephen Buay Rolnyang è rientrato a Juba con suoi rappresentanti dopo un accordo, e il 7 dicembre il presidente Salva Kiir gli ha concesso un'amnistia incondizionata ordinandone l'integrazione nelle forze armate (SSPDF). Il rientro avviene mentre si chiude la registrazione degli elettori in vista del voto.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Radio Tamazuj (dal feed)",
+      "titolo": "Kiir orders Gen. Buay's integration into SSPDF after amnesty",
+      "url": "https://www.radiotamazuj.org/en/news/article/kiir-orders-gen-buays-integration-into-sspdf-after-amnesty"
+     },
+     {
+      "nome": "Radio Tamazuj (dal feed)",
+      "titolo": "Top opposition general returns to Juba after deal",
+      "url": "https://www.radiotamazuj.org/en/news/article/south-sudan-opposition-general-returns-to-juba-after-deal"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-08_africa"
  },
  {
   "data": "2026-12-07",

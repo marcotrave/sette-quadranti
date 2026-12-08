@@ -161,6 +161,79 @@
  },
  {
   "data": "2026-12-08",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Regno Unito-Ucraina: Burnham annuncia un nuovo pacchetto «significativo» di missili Storm Shadow con consegne da gennaio; Zelensky apre all'estensione del deterrente nucleare britannico",
+    "sintesi": "Il 7 dicembre, ricevendo Zelensky a Downing Street, il premier britannico Andy Burnham ha annunciato un nuovo pacchetto di missili a lungo raggio Storm Shadow per l'Ucraina, con consegne dal mese prossimo, senza indicarne il numero. Nella stessa giornata Zelensky si è detto favorevole a estendere all'Ucraina il deterrente nucleare britannico come garanzia per il dopoguerra, mentre i Paesi Bassi hanno stanziato altri 380 milioni di dollari di aiuti militari.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent (dal feed)",
+      "titolo": "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
+      "url": "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/"
+     },
+     {
+      "nome": "Ukrainska Pravda (dal feed)",
+      "titolo": "UK to deliver \"significant\" package of Storm Shadow missiles to Ukraine",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066482/"
+     },
+     {
+      "nome": "MercoPress (dal feed)",
+      "titolo": "UK to send more Storm Shadow missiles to Ukraine as Zelensky visits London",
+      "url": "https://en.mercopress.com/2026/12/07/uk-to-send-more-storm-shadow-missiles-to-ukraine-as-zelensky-visits-london?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     },
+     {
+      "nome": "Kyiv Independent (dal feed)",
+      "titolo": "'We will not leave Ukrainians out in the cold' — Netherlands to provide $380 million in military aid to Ukraine",
+      "url": "https://kyivindependent.com/we-will-not-leave-ukrainians-out-in-the-cold-netherlands-to-provide-380-million-in-military-aid-to-ukraine/"
+     }
+    ]
+   },
+   {
+    "titolo": "Russia: dopo Gazprom Neft anche Tatneft razionala la benzina in tutta la rete, limiti all'acquisto in almeno otto regioni mentre riprendono gli attacchi alle raffinerie",
+    "sintesi": "Il 7 dicembre Tatneft ha imposto limiti alla vendita di benzina in tutti i suoi distributori del Paese, una settimana dopo che Gazprom Neft aveva fissato un tetto di 60 litri (40 nei distributori automatici) in tutta la sua rete; restrizioni pubbliche sono in vigore in almeno otto regioni, come la Khakassia con 40 litri di benzina e 60 di gasolio per auto a rifornimento. Secondo il conteggio di Astra citato da iStories, a novembre i droni ucraini hanno colpito almeno 12 raffinerie, che rappresentano circa il 46% della capacità di raffinazione russa.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Meduza (dal feed)",
+      "titolo": "First Gazprom Neft, now Tatneft: Another major Russian gas station chain starts rationing fuel again",
+      "url": "https://meduza.io/en/news/2026/12/07/first-gazprom-neft-now-tatneft-another-major-russian-gas-station-chain-starts-rationing-fuel-again"
+     },
+     {
+      "nome": "Meduza (dal feed)",
+      "titolo": "Fuel purchase limits spread to at least eight Russian regions",
+      "url": "https://meduza.io/en/news/2026/12/07/fuel-purchase-limits-spread-to-at-least-eight-russian-regions"
+     },
+     {
+      "nome": "iStories – Важные истории (russa indipendente, in esilio)",
+      "titolo": "«Газпромнефть» ограничила отпуск бензина по всей России",
+      "url": "https://istories.media/news/2026/12/01/gazpromneft-ogranichila-otpusk-benzina-po-vsei-rossii"
+     }
+    ]
+   },
+   {
+    "titolo": "Negoziato sull'Ucraina: secondo il Kyiv Independent gli inviati Witkoff e Kushner hanno sollevato con europei e ucraini la falsa trascrizione Macron-Burnham diffusa da Mosca",
+    "sintesi": "Fonte unica: secondo fonti del Kyiv Independent, nella riunione del 4 dicembre con funzionari europei e ucraini gli inviati statunitensi Steve Witkoff e Jared Kushner hanno tirato in ballo la presunta trascrizione di una telefonata tra Macron e Burnham, lasciando i presenti «sotto shock». Il testo, comparso il 1° dicembre su un account anonimo di Medium e rilanciato da Lavrov e dalla TV di Stato russa, attribuiva ai due leader un piano su Kaliningrad; Londra e Parigi lo hanno smentito con una dichiarazione congiunta, mentre il Cremlino lo usa per contestare la partecipazione europea ai negoziati.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent (dal feed)",
+      "titolo": "Exclusive: 'Everyone was in shock' — Trump envoys raised fake Macron-Burnham call in Ukraine peace talks",
+      "url": "https://kyivindependent.com/exclusive-everyone-was-in-shock-trump-envoys-raised-fake-macron-burnham-call-in-ukraine-peace-talks/"
+     },
+     {
+      "nome": "RFE/RL (finanziata dal governo USA)",
+      "titolo": "UK, France call Macron-Burnham transcript fake; Moscow calls it 'highly problematic'",
+      "url": "https://www.rferl.org/a/uk-france-call-macron-burnham-transcript-fake-moscow-calls-it-highly-problematic/33913311.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-08_europa"
+ },
+ {
+  "data": "2026-12-08",
   "area": "africa",
   "voci": [
    {

@@ -1,5 +1,73 @@
 [
  {
+  "data": "2026-12-08",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Iran: il capo del nucleare Eslami dice che Mojtaba Khamenei non ha autorizzato negoziati sul nucleare; nuovi incidenti a petroliere e a una metaniera a Hormuz",
+    "sintesi": "Il 7 dicembre il capo dell'Organizzazione per l'energia atomica iraniana, Mohammad Eslami, ha detto alla televisione di Stato che la Guida suprema Mojtaba Khamenei finora non ha dato alcun permesso a negoziati sul nucleare con gli Stati Uniti. Lo stesso giorno l'UKMTO ha segnalato una metaniera colpita da un proiettile non identificato e incendiata al largo dell'Oman durante il transito nello Stretto, senza vittime; la marina iraniana e poi i Pasdaran, attraverso Fars, hanno sostenuto che tre petroliere hanno preso fuoco urtando mine dopo aver usato un passaggio meridionale «non autorizzato» sotto copertura aerea americana.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Gulf News (Dubai, vicino al governo emiratino)",
+      "titolo": "Middle East conflict: Iran supreme leader yet to approve nuclear talks as two tankers report incidents in Strait of Hormuz",
+      "url": "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622"
+     },
+     {
+      "nome": "The New Arab (proprietà qatariota, dal feed)",
+      "titolo": "Iran nuclear chief says Khamenei has not allowed nuclear talks",
+      "url": "https://www.newarab.com/news/iran-nuclear-chief-says-khamenei-has-not-allowed-nuclear-talks"
+     },
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "titolo": "UKMTO: LNG tanker hit by 'unknown projectile' in Hormuz",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-lng-tanker-hit-unknown-projectile-hormuz"
+     }
+    ]
+   },
+   {
+    "titolo": "Guerra Houthi-Arabia Saudita: raid sauditi su Sanaa e altre tre province, gli Houthi contano nove morti; la coalizione intercetta un missile balistico diretto a Riad",
+    "sintesi": "Il 7 dicembre, all'indomani del drone sulla Faisaliah Tower, gli Houthi hanno denunciato raid sauditi che hanno ucciso nove persone: due lavoratori in un mercato di Sanaa all'alba e altre sette nelle province di Taiz, Dhaleh e Ibb (dati dei media del movimento). In serata la coalizione a guida saudita ha detto di aver intercettato e distrutto un missile balistico houthi lanciato contro Riad, mentre gli Houthi hanno rivendicato l'abbattimento di cinque droni sauditi su Sanaa e Amran.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (testo d'agenzia, dal feed)",
+      "titolo": "Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit"
+     },
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "titolo": "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh"
+     },
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "titolo": "Houthis say they intercepted five Saudi drones targeting civilians",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-intercepted-five-saudi-drones-targeting-civilians"
+     }
+    ]
+   },
+   {
+    "titolo": "Gaza: il maltempo danneggia oltre 103.600 tende, più di mille campi di sfollati dichiarati zone disastrate",
+    "sintesi": "Il 7 dicembre le autorità locali di Gaza hanno dichiarato zone disastrate più di mille siti di sfollamento dopo l'ondata di maltempo più violenta dell'inverno: vento e piogge hanno allagato o danneggiato almeno 103.600 tende, con centinaia di migliaia di persone colpite. Il deterioramento avviene mentre l'ingresso di materiali per ripari resta limitato dal blocco israeliano, nonostante la tregua dell'ottobre 2025 preveda l'accesso degli aiuti.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Guardian (dal feed)",
+      "titolo": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
+      "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
+     },
+     {
+      "nome": "The New Arab (proprietà qatariota, dal feed)",
+      "titolo": "Israeli siege compounds Gaza misery as 100,000 tents flood",
+      "url": "https://www.newarab.com/news/israeli-siege-compounds-gaza-misery-100000-tents-flood"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-08_mena"
+ },
+ {
   "data": "2026-12-07",
   "area": "nordamerica",
   "voci": [

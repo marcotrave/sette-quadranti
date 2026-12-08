@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-08",
+  "area": "mena",
+  "titolo": "Israele, il voto arabo decide i governi ma resta fuori dalle coalizioni",
+  "fonte": {
+   "nome": "Al-Shabaka – Roundtable",
+   "prospettiva": "rete politica palestinese indipendente, con ricercatori in Palestina e nella diaspora (orientamento da dichiarare: prospettiva palestinese)",
+   "lingua": "inglese",
+   "autore": "Nijmeh Ali e Himmat Zoubi",
+   "qualifica": "politologa, membro di Al-Shabaka; sociologa urbana, ricercatrice associata di Mada al-Carmel (Haifa) e dell'Institute for Palestine Studies",
+   "data": "2026-12-03",
+   "url": "https://al-shabaka.org/roundtables/palestinian-citizens-of-israel-and-the-2026-knesset-elections/"
+  },
+  "testo": "Né Netanyahu né Eisenkot possono formare un governo senza i partiti arabi, e per Nijmeh Ali le accuse di voti comprati dal Qatar mirano proprio a delegittimare quella partecipazione e a preparare un nuovo voto. Ali respinge sia l'idea che le elezioni cambino tutto sia quella che non cambino nulla: una norma non scritta esclude i palestinesi da coalizioni e decisioni, ma i governi differiscono nell'intensità con cui applicano quella che le autrici chiamano politica coloniale, come mostrano polizia e carceri sotto Ben-Gvir. Himmat Zoubi giudica inservibili le categorie di destra e sinistra e rimprovera alla Lista comune di aver mobilitato l'affluenza senza dibattito politico. Segnali indicati: il ruolo arabo nelle trattative di coalizione, l'uso del peso parlamentare, la capacità del voto di produrre organizzazione politica stabile.",
+  "id": "2026-12-08_mena"
+ },
+ {
+  "data": "2026-12-08",
   "area": "africa",
   "titolo": "Gambia, il terzo mandato di Barrow rovescia la promessa che lo legittimava",
   "fonte": {

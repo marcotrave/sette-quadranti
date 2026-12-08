@@ -17,6 +17,22 @@
  },
  {
   "data": "2026-12-08",
+  "area": "indopacifico",
+  "titolo": "Papua, lo sviluppo senza fiducia politica non produce pace",
+  "fonte": {
+   "nome": "SINDOnews – Opini (via RCTI+)",
+   "prospettiva": "Giacarta, quotidiano online del gruppo MNC di Hary Tanoesoedibjo, fondatore del partito Perindo; firma accademica indonesiana",
+   "lingua": "indonesiano",
+   "autore": "Ridwan al-Makassary",
+   "qualifica": "docente di scienze politiche (studi su conflitto e pace in Papua), Universitas Islam Internasional Indonesia",
+   "data": "2026-12-04",
+   "url": "https://www.rctiplus.com/news/detail/sindonews/5531066/memahami-kerusuhan-papua-1-desember-2026"
+  },
+  "testo": "Le violenze del 1° dicembre in Papua, data che il nazionalismo papuano lega alla dichiarazione d'indipendenza del 1961, sono per Ridwan al-Makassary una questione di giustizia, identità e rapporto tra Stato e cittadini prima che di ordine pubblico. La domanda utile, sostiene, non è chi abbia cominciato, ma perché il conflitto ritorni dopo decenni di integrazione, sviluppo e presenza militare: le infrastrutture senza fiducia politica rendono lo Stato più visibile ma non più accettato, la marginalità economica persiste e le notizie false alimentano la violenza in un clima di sfiducia. Richiamando Galtung e la sicurezza umana dell'UNDP, l'autore chiede di distinguere espressione politica pacifica, reati e violenza armata, e di privilegiare il dialogo. Il rischio indicato è che la risposta solo securitaria allarghi la distanza tra Papua e Giacarta; il metro proposto è se i papuani si sentano ascoltati e abbiano accesso alla giustizia.",
+  "id": "2026-12-08_indopacifico"
+ },
+ {
+  "data": "2026-12-08",
   "area": "africa",
   "titolo": "Gambia, il terzo mandato di Barrow rovescia la promessa che lo legittimava",
   "fonte": {

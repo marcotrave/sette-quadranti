@@ -83,5 +83,26 @@
    "Cyprus Mail, editoriale dell'8/11 [9] non trovato dalla ricerca: non verificati la riduzione delle misure di fiducia da sette a due e il giudizio su Christodoulides"
   ],
   "note": "Primo giro: fonti 4, completezza 4, prospettiva 5, struttura 3, regole 3. Verificati: 12punto [3] (CTP 40,18% e 25 seggi, TDP 3, affluenza 71% +14 punti sul 2022, İncirli sui legami vitali con la Turchia e i progetti strategici; coalizione uscente UBP-YDP-DP); Who Governs Europe [13] (ELAM da 4 a 8; DIKO, EDEK e DIPA 17 seggi nel 2021, restano gli 8 del DIKO); Cyprus Mail [8] (trilaterale a New York il 10/12, mandato di Guterres a fine dicembre, riunione allargata dopo progressi su misure di fiducia, metodo e sostanza, valichi subordinati alla strada Karavostasi-Kambos); data del 9/11 per i valichi confermata da Al Jazeera. Difetti minori non corretti: «da luglio» non risulta in [8] (che riporta la formula di Crans-Montana senza data); nella coalizione uscente il DP non è nominato (testo: «con il YDP tra i partner»); restano lievi personificazioni in chiusura («l'avvio dei lavori… dirà», «il cambio al vertice dell'ONU non azzera»). 12 ricerche web."
+ },
+ {
+  "data": "2026-12-08",
+  "voti": {
+   "fonti": 4,
+   "completezza": 5,
+   "prospettiva": 4,
+   "struttura": 4,
+   "regole": 4
+  },
+  "media": 4.2,
+  "giri": 2,
+  "correzioni": [
+   "Struttura: §2 eliminata la frase d'apertura «Il calendario è stretto.»; §5 eliminata «Di qui il peso di UTJ.»; §4 «Il precedente che tutti richiamano è Yitzhak Rabin. Assaf Shapira… ricorda che il suo governo» → «Assaf Shapira… ricorda che il governo di Yitzhak Rabin» (attacco che ricalcava §5 del 7/12 «Il precedente è…» e generalizzazione non attribuita)",
+   "Lessico: §3 «pesa più delle cautele di Hadash» → «pesa più del rifiuto di Hadash» (termine improprio: Hadash ha negato l'appoggio); sommario «rischia di pagare con le esenzioni dalla leva la promessa che lo ha portato all'incarico» → «rischia di pagarne l'appoggio con le esenzioni dalla leva, rinunciando alla promessa su cui ha costruito la candidatura»"
+  ],
+  "non_verificabili": [
+   "Times of Israel [2] non trovato dalla ricerca: non verificati il conteggio di 55 contrari, le dimissioni di Yashar efficaci dopo 48 ore, la divisione Lando/Hirsch e il veto respinto (il 1/12 [8] dava entrambi i rabbini orientati all'astensione)",
+   "Times of Israel [1] non trovato dalla ricerca: non verificati l'annuncio a meno di tre ore dalla scadenza e l'avvertimento di Asher; Ynet del 4/12 conferma 47 deputati e la frase di Eisenkot sul ritorno alle urne"
+  ],
+  "note": "Primo giro: fonti 4, completezza 5, prospettiva 4, struttura 3, regole 3. Verificati: IDI/Shapira [10] (56 deputati dopo l'uscita di Shas nell'estate 1993, 59 dal gennaio 1995 con appoggio esterno delle liste arabe); JNS [11] (blocco Netanyahu 53 seggi, Oslo I 61-50, Hadash e Partito democratico arabo per il negoziato); ToI/Channel 12 [5] (piena disciplina di coalizione, sicurezza e Cisgiordania, posti per Abbas e Segalovitz, piano anticrimine, piano quinquennale da decine di miliardi; Ra'am fuori dal governo iniziale); JFeed [6] (cinque condizioni di Tibi, Ghattas a Makan, canale arabo di Kan; Abbas su Hamas); ToI [8] (100.000 renitenti, cancellazione retroattiva, promessa elettorale sulla leva); Ynet [13] («stabile» è formula del giornalista, non di Trump: accettabile). Conteggi interni coerenti (53+8=61; 47+8=55 contro 55 senza UTJ). Difetti minori non corretti: il Libano è in carta e didascalia ma non nel testo; orientamento di Al Jazeera (proprietà statale qatariota) indicato solo come «(Qatar)»; restano lievi astratti agenti («il rinvio lascia tempo… alle dimissioni», «che la trattativa con UTJ smentisce»). 16 ricerche web."
  }
 ]

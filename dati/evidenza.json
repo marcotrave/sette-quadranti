@@ -127,6 +127,20 @@
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthis-attacked-farasan-power-plant"
      }
     ]
+   },
+   {
+    "data": "2026-12-07",
+    "testo": "Dopo il drone sulla Faisaliah Tower, raid sauditi su Sanaa, Taiz, Dhaleh e Ibb uccidono nove persone secondo i media houthi, tra cui due lavoratori in un mercato della capitale; in serata la coalizione dice di aver intercettato un missile balistico diretto a Riad.",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (testo d'agenzia, dal feed)",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit"
+     },
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh"
+     }
+    ]
    }
   ],
   "id": "yemen-arabia-saudita"
@@ -386,6 +400,20 @@
       "url": "https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/"
      }
     ]
+   },
+   {
+    "data": "2026-12-07",
+    "testo": "L'ondata di maltempo più violenta dell'inverno allaga o danneggia almeno 103.600 tende; le autorità locali dichiarano zone disastrate oltre mille siti di sfollamento.",
+    "fonti": [
+     {
+      "nome": "The Guardian (dal feed)",
+      "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
+     },
+     {
+      "nome": "The New Arab (proprietà qatariota, dal feed)",
+      "url": "https://www.newarab.com/news/israeli-siege-compounds-gaza-misery-100000-tents-flood"
+     }
+    ]
    }
   ],
   "id": "gaza"
@@ -604,6 +632,20 @@
      {
       "nome": "Ukrainska Pravda (dal feed)",
       "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066337/"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-07",
+    "testo": "Trump minaccia, se i democratici forzeranno lo shutdown alla scadenza dell'11 dicembre, il ritiro di truppe da Europa, Asia e Africa e lo stop agli aiuti a Kyiv; Hegseth prepara un memo che sospende ogni attività del Pentagono a sostegno dell'Ucraina. Lo stesso giorno il Kyiv Independent rivela che Witkoff e Kushner hanno sollevato con europei e ucraini la falsa trascrizione Macron-Burnham diffusa da Mosca, mentre Londra annuncia nuovi Storm Shadow da gennaio.",
+    "fonti": [
+     {
+      "nome": "The Hill (dal feed)",
+      "url": "https://thehill.com/policy/defense/6264787-hegseth-memo-suspends-ukraine-aid/"
+     },
+     {
+      "nome": "Kyiv Independent (dal feed)",
+      "url": "https://kyivindependent.com/exclusive-everyone-was-in-shock-trump-envoys-raised-fake-macron-burnham-call-in-ukraine-peace-talks/"
      }
     ]
    }
@@ -891,6 +933,20 @@
      {
       "nome": "Middle East Eye (dal feed)",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-commercial-tanker-violating-naval-blockade-disabled-gulf"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-07",
+    "testo": "Il capo dell'Organizzazione atomica iraniana Eslami dice che la Guida suprema Mojtaba Khamenei non ha autorizzato negoziati sul nucleare con gli Stati Uniti; nello Stretto l'UKMTO segnala una metaniera colpita e incendiata al largo dell'Oman, mentre i Pasdaran sostengono che tre petroliere hanno preso fuoco urtando mine dopo aver usato un passaggio «non autorizzato».",
+    "fonti": [
+     {
+      "nome": "Gulf News (Dubai, vicino al governo emiratino)",
+      "url": "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622"
+     },
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-lng-tanker-hit-unknown-projectile-hormuz"
      }
     ]
    }

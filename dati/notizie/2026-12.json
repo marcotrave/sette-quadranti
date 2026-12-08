@@ -1,6 +1,72 @@
 [
  {
   "data": "2026-12-08",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti: Trump minaccia, in caso di shutdown, il ritiro di truppe da Asia, Europa e Africa e lo stop agli aiuti all'Ucraina; Hegseth prepara il memo che sospende ogni sostegno del Pentagono a Kyiv",
+    "sintesi": "Il 7 dicembre, a pochi giorni dalla scadenza dei fondi dell'11 dicembre, Trump ha scritto che se i democratici «forzeranno uno shutdown» gli Stati Uniti sposteranno le truppe da Asia, Europa («Ucraina e NATO compresi») e Africa e taglieranno gli aiuti esteri, accusando il Congresso di finanziare Kyiv più della guerra contro l'Iran. In serata The Hill ha pubblicato un memo di una pagina in cui Hegseth sospende tutte le attività del Pentagono a sostegno dell'Ucraina in caso di shutdown; intanto i repubblicani della Camera spingono un finanziamento ristretto, in contrasto con il pacchetto più ampio voluto dal Senato.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Hill (dal feed)",
+      "titolo": "Trump warns shutdown would force troop withdrawals, cuts to foreign aid",
+      "url": "https://thehill.com/homenews/6263993-trump-warns-troop-foreign-aid-withdrawals-shutdown/"
+     },
+     {
+      "nome": "The Hill (dal feed)",
+      "titolo": "Hegseth readies memo to suspend all Ukraine support if government shuts down",
+      "url": "https://thehill.com/policy/defense/6264787-hegseth-memo-suspends-ukraine-aid/"
+     },
+     {
+      "nome": "The Hill (dal feed)",
+      "titolo": "House, Senate GOP clash over rival bids to prevent shutdown",
+      "url": "https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/"
+     },
+     {
+      "nome": "Meduza (dal feed)",
+      "titolo": "Trump threatens to cut off aid to Ukraine if the U.S. government shuts down, which could start December 12",
+      "url": "https://meduza.io/en/news/2026/12/08/trump-threatens-to-cut-off-aid-to-ukraine-if-the-u-s-government-shuts-down-which-could-start-december-12"
+     },
+     {
+      "nome": "Kyiv Independent (dal feed)",
+      "titolo": "Hegseth weighs halting Ukraine aid, intelligence sharing amid US shutdown threat, WSJ reports",
+      "url": "https://kyivindependent.com/hegseth-weighs-halting-ukraine-aid-intelligence-sharing-amid-us-shutdown-threat-wsj-reports/"
+     }
+    ]
+   },
+   {
+    "titolo": "Caso Nvidia: la Camera pubblica la deposizione del capo dell'ufficio legale Teter, Nvidia accettò condizioni cinesi non dichiarate per ottenere il via libera a un'acquisizione",
+    "sintesi": "Il 7 dicembre la commissione Esteri della Camera e la commissione speciale sul Partito comunista cinese hanno diffuso le 183 pagine della deposizione a porte chiuse di Tim Teter, general counsel di Nvidia: ne risulta che l'azienda accettò condizioni non rese pubbliche poste dai regolatori cinesi per ottenere l'approvazione di un'operazione chiave, e i deputati dicono di avere «più domande» di prima. Il senatore Van Hollen, probabile presidente della sottocommissione stanziamenti competente, si è detto pronto a trattenere fondi al dipartimento del Commercio per la gestione del caso.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Hill (dal feed)",
+      "titolo": "House lawmakers release closed-door testimony from Nvidia's general counsel",
+      "url": "https://thehill.com/policy/technology/6264729-house-lawmakers-release-closed-door-testimony-from-nvidias-general-counsel/"
+     },
+     {
+      "nome": "France 24 (dal feed)",
+      "titolo": "Nvidia agreed to undisclosed Chinese conditions to secure key technology",
+      "url": "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology"
+     },
+     {
+      "nome": "Al Jazeera (dal feed)",
+      "titolo": "US lawmakers release transcript of talk with Nvidia's top lawyer Tim Teter",
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss"
+     },
+     {
+      "nome": "The Hill (dal feed)",
+      "titolo": "Van Hollen 'absolutely' prepared to withhold Commerce funding over Nvidia",
+      "url": "https://thehill.com/homenews/senate/6263482-van-hollen-commerce-funding-nvidia/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-08_nordamerica"
+ },
+ {
+  "data": "2026-12-08",
   "area": "mena",
   "voci": [
    {
@@ -184,7 +250,6 @@
      },
      {
       "nome": "CICR",
-      "titolo": "Joint statement on the Global Initiative to galvanize political commitment to international humanitarian law",
       "url": "https://www.icrc.org/en/statement/joint-statement-global-initiative-galvanize-political-commitment-international-humanitarian-law"
      }
     ]
@@ -219,7 +284,7 @@
      {
       "nome": "Enab Baladi (dal feed)",
       "titolo": "UN Seeks $5.6 Billion for Syria Response in 2027",
-      "url": "https://english.enabbaladi.net/archives/2026/12/un-seeks-56-billion-for-syria-response-in-2027/"
+      "url": "https://english.enabbaladi.net/archives/2026/12/un-seeks-5-6-billion-for-syria-response-in-2027/"
      }
     ]
    }

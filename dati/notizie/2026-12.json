@@ -106,12 +106,58 @@
      {
       "nome": "MercoPress (dal feed)",
       "titolo": "De la Espriella steps up migrant expulsions and sets sights on undocumented Venezuelans",
-      "url": "https://en.mercopress.com/2026/12/07/de-la-espriella-steps-up-migrant-expulsions-and-sets-sights-on-undocumented-venezuelans"
+      "url": "https://en.mercopress.com/2026/12/07/de-la-espriella-steps-up-migrant-expulsions-and-sets-sights-on-undocumented-venezuelans?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
      }
     ]
    }
   ],
   "id": "2026-12-08_latam"
+ },
+ {
+  "data": "2026-12-08",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Australia: arrestato a Sydney un contabile accusato di raccogliere informazioni per il ministero cinese della Sicurezza di Stato su attivisti di Hong Kong e cariche dello Stato",
+    "sintesi": "L'8 dicembre la polizia federale australiana ha arrestato nel centro di Sydney un cittadino australiano di 40 anni, contabile, che dovrebbe essere incriminato per ingerenza straniera. Secondo l'accusa avrebbe compilato per il ministero cinese della Sicurezza di Stato dossier su alti esponenti religiosi, titolari di alte cariche e funzionari australiani e attivisti democratici di Hong Kong, e avrebbe ingaggiato un investigatore privato per raccogliere informazioni su un attivista residente in Australia.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "South China Morning Post (Hong Kong, proprietà Alibaba, dal feed)",
+      "titolo": "Police arrest Australian man in Sydney accused of spying for China",
+      "url": "https://www.scmp.com/news/asia/australasia/article/3377213/police-arrest-australian-man-sydney-accused-spying-china"
+     },
+     {
+      "nome": "The Guardian (dal feed)",
+      "titolo": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb"
+     },
+     {
+      "nome": "CNA Singapore (dal feed)",
+      "titolo": "Australia charges man over allegedly helping Chinese spy agency",
+      "url": "https://www.channelnewsasia.com/asia/man-arrested-australia-accused-spying-china-6618846"
+     }
+    ]
+   },
+   {
+    "titolo": "Filippine-Cina: la Guardia costiera cinese usa il cannone ad acqua contro la BRP Teresa Magbanua a nord-ovest dell'Ilocos Norte per proteggere una nave di ricerca",
+    "sintesi": "Il 5 dicembre, a oltre 100 miglia nautiche a nord-ovest dell'Ilocos Norte, dentro la zona economica esclusiva rivendicata da Manila, la nave 4304 della Guardia costiera cinese ha tagliato più volte la rotta della BRP Teresa Magbanua e l'ha respinta con il cannone ad acqua per allontanarla dalla nave di ricerca Tan Suo Er Hao. Pechino colloca l'episodio a est delle Dongsha e lo definisce un'azione legittima di controllo; Manila ribadisce che la nave cinese opera senza autorizzazione per ricerca scientifica dal 26 novembre. Lo spostamento delle frizioni dalle Spratly verso Luzon e lo Stretto di Taiwan è la tendenza dei mesi recenti.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Defense Post",
+      "titolo": "China fires water cannon at Philippine coast guard ship",
+      "url": "https://thedefensepost.com/2026/12/05/china-fires-water-cannon-at-philippine-coast-guard-ship/"
+     },
+     {
+      "nome": "The Diplomat (dal feed)",
+      "titolo": "Philippines Claims Chinese Vessel Fired Water Cannons During Confrontation Off Luzon",
+      "url": "https://thediplomat.com/2026/12/philippines-claims-chinese-vessel-fired-water-cannons-during-confrontation-off-luzon/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-08_indopacifico"
  },
  {
   "data": "2026-12-08",

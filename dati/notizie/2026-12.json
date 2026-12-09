@@ -1,6 +1,62 @@
 [
  {
   "data": "2026-12-09",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Guerra Houthi-Arabia Saudita: dopo un avviso di evacuazione, un proiettile houthi colpisce la Kingdom Tower di Riad, 13 feriti",
+    "sintesi": "Nelle prime ore del 9 dicembre un proiettile lanciato dagli Houthi ha colpito un grattacielo di Riad, che le agenzie identificano nella Kingdom Tower, ferendo 13 persone secondo la Protezione civile saudita, che non ha nominato l'edificio. La sera dell'8 gli Houthi avevano diffuso un avviso di evacuazione definendo la torre un «obiettivo legittimo», dopo che la coalizione a guida saudita aveva annunciato di aver distrutto a Saada una piattaforma di lancio di missili balistici usata contro la regione di Jazan; nella stessa giornata un drone aveva colpito una stazione di servizio a Khamis Mushait, nel sud del regno, con quattro feriti. È il terzo attacco in due settimane contro edifici simbolo della capitale saudita.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (da dispaccio Reuters) (dal feed)",
+      "titolo": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+      "url": "https://www.al-monitor.com/originals/2026/12/saudi-kingdom-tower-damaged-13-injured-latest-houthi-attack-riyadh-landmark"
+     },
+     {
+      "nome": "Al Jazeera (Qatar) (dal feed)",
+      "titolo": "Houthi strike on Riyadh's Kingdom Tower injures 13, damages site",
+      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
+     },
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "titolo": "Yemen's Houthis issue evacuation warning for Saudi Arabia's Kingdom Tower",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-issue-evacuation-warning-saudi-arabias-kingdom-tower"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato) (dal feed)",
+      "titolo": "Four Injured in Houthi Drone Attack on Gas Station in Saudi Arabia's Khamis Mushait",
+      "url": "https://english.aawsat.com/node/5350585"
+     }
+    ]
+   },
+   {
+    "titolo": "Siria-Stati Uniti: nel secondo anniversario della caduta di Assad, Washington toglie Damasco dalle liste dei Paesi sostenitori del terrorismo e dell'embargo sulle armi per l'export",
+    "sintesi": "L'8 dicembre il Bureau of Industry and Security del Dipartimento del Commercio ha emanato una regola finale che sposta la Siria nel Country Group B, la categoria commerciale ordinaria, togliendola dal gruppo E:1 dei Paesi che sostengono il terrorismo (con Iran e Corea del Nord) e da quello delle destinazioni sotto embargo sulle armi: gli articoli militari saranno esaminati caso per caso. Restano i controlli dei gruppi D:3 e D:4 su tecnologie chimiche, biologiche e missilistiche e le licenze per utilizzatori finali sotto sanzione; la regola esce sul Federal Register giovedì 10. L'inviato Tom Barrack parla di un passo verso la normalizzazione che apre la ricostruzione alle imprese americane. Secondo l'Al Jazeera Centre for Studies (Doha), a due anni dalla svolta gli investimenti annunciati restano in gran parte sulla carta e la Banca mondiale stima in 216 miliardi di dollari il fabbisogno di ricostruzione.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Anadolu (agenzia statale turca)",
+      "titolo": "US removes Syria from strict export, arms embargo lists",
+      "url": "https://www.aa.com.tr/en/americas/us-removes-syria-from-strict-export-arms-embargo-lists/4152440"
+     },
+     {
+      "nome": "Al-Monitor",
+      "titolo": "US eases Syria export controls on anniversary of Assad's fall",
+      "url": "https://www.al-monitor.com/originals/2026/12/us-eases-syria-export-controls-anniversary-assads-fall"
+     },
+     {
+      "nome": "Al Jazeera Centre for Studies (Doha, centro dell'emittente qatariota)",
+      "titolo": "Two Years Since the Birth of the New Syria: Challenges of Security, Sovereignty and the Economy",
+      "url": "https://studies.aljazeera.net/en/policy-briefs/two-years-birth-new-syria-challenges-security-sovereignty-and-economy"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-09_mena"
+ },
+ {
+  "data": "2026-12-09",
   "area": "latam",
   "voci": [
    {

@@ -2,22 +2,22 @@
 
 Si aggiorna ogni mattina. Prima di cambiare una regola si guarda la media della settimana; dopo, si confronta con la settimana successiva. Una sola mattina non dice niente.
 
-| giorno | voci | aree ≤1 voce | % voci con 2 fonti | % fonti regionali (aree fragili) | % agenzie/trasversali | % fuori elenco | ricerche notizie | fonti ed. | voto ed. | letture | letture non in inglese |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | 16 | 1 | 100 | 88 | 7 | 23 | 8 | 9 | 4.6 | 4 | 0 |
-| 2026-12-08 | 18 | 0 | 100 | 82 | 13 | 10 | 74 | 15 | 4.2 | 6 | 2 |
-| 2026-12-07 | 18 | 1 | 89 | 94 | 13 | 14 |  | 16 | 4.2 | 7 | 2 |
-| 2026-12-06 | 17 | 0 | 94 | 76 | 24 | 18 | 79 | 10 | 4.2 | 7 | 4 |
-| 2026-12-05 | 9 | 4 | 56 | 85 | 14 | 43 | 91 | 10 | 4.4 | 6 | 1 |
-| 2026-12-04 | 13 | 3 | 100 | 100 | 7 | 44 | 78 | 14 | 4.4 | 7 | 4 |
-| 2026-12-03 | 12 | 2 | 83 | 100 | 15 | 48 | 52 | 13 |  | 6 | 2 |
-| 2026-12-02 | 15 | 3 | 73 | 80 | 11 | 35 |  | 14 |  | 7 | 1 |
-| 2026-12-01 | 19 | 1 | 95 | 69 | 11 | 46 |  | 10 |  | 7 | 1 |
-| 2026-11-30 | 17 | 2 | 100 | 89 | 11 | 51 |  | 14 |  | 7 | 2 |
-| 2026-11-29 | 18 | 1 | 44 | 85 | 10 | 14 |  | 10 |  | 0 | 0 |
-| 2026-11-28 | 15 | 3 | 53 | 69 | 43 | 26 |  | 13 |  | 0 | 0 |
-| 2026-11-27 | 27 | 0 | 52 | 72 | 16 | 18 |  | 15 |  | 0 | 0 |
-| 2026-11-26 | 23 | 0 | 61 | 90 | 7 | 24 |  | 13 |  | 0 | 0 |
+| giorno | voci | aree ≤1 voce | % voci con 2 fonti | % fonti regionali (aree fragili) | % agenzie/trasversali | % fuori elenco | % fonti dal feed | % voci solo dal feed | ricerche notizie | fonti ed. | voto ed. | letture | letture non in inglese |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-09 | 16 | 1 | 100 | 88 | 7 | 23 | 60 | 25 | 8 | 9 | 4.6 | 4 | 0 |
+| 2026-12-08 | 18 | 0 | 100 | 82 | 13 | 10 | 80 | 56 | 74 | 15 | 4.2 | 6 | 2 |
+| 2026-12-07 | 18 | 1 | 89 | 94 | 13 | 14 | 82 | 61 |  | 16 | 4.2 | 7 | 2 |
+| 2026-12-06 | 17 | 0 | 94 | 76 | 24 | 18 | 64 | 29 | 79 | 10 | 4.2 | 7 | 4 |
+| 2026-12-05 | 9 | 4 | 56 | 85 | 14 | 43 | 0 | 0 | 91 | 10 | 4.4 | 6 | 1 |
+| 2026-12-04 | 13 | 3 | 100 | 100 | 7 | 44 | 0 | 0 | 78 | 14 | 4.4 | 7 | 4 |
+| 2026-12-03 | 12 | 2 | 83 | 100 | 15 | 48 | 0 | 0 | 52 | 13 |  | 6 | 2 |
+| 2026-12-02 | 15 | 3 | 73 | 80 | 11 | 35 | 0 | 0 |  | 14 |  | 7 | 1 |
+| 2026-12-01 | 19 | 1 | 95 | 69 | 11 | 46 | 0 | 0 |  | 10 |  | 7 | 1 |
+| 2026-11-30 | 17 | 2 | 100 | 89 | 11 | 51 | 0 | 0 |  | 14 |  | 7 | 2 |
+| 2026-11-29 | 18 | 1 | 44 | 85 | 10 | 14 | 0 | 0 |  | 10 |  | 0 | 0 |
+| 2026-11-28 | 15 | 3 | 53 | 69 | 43 | 26 | 0 | 0 |  | 13 |  | 0 | 0 |
+| 2026-11-27 | 27 | 0 | 52 | 72 | 16 | 18 | 0 | 0 |  | 15 |  | 0 | 0 |
+| 2026-11-26 | 23 | 0 | 61 | 90 | 7 | 24 | 0 | 0 |  | 13 |  | 0 | 0 |
 
 ## Ultimi 7 giorni rispetto ai 7 precedenti
 
@@ -29,6 +29,8 @@ Si aggiorna ogni mattina. Prima di cambiare una regola si guarda la media della 
 | % fonti regionali (aree fragili) | 79.1 | 89.3 |
 | % agenzie/trasversali | 15.6 | 13.3 |
 | % fuori elenco | 30.6 | 28.6 |
+| % fonti dal feed | 0.0 | 40.9 |
+| % voci solo dal feed | 0.0 | 24.4 |
 | ricerche notizie | None | 63.7 |
 | fonti ed. | 12.7 | 12.4 |
 | voto ed. | None | 4.3 |

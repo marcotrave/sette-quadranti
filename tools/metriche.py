@@ -56,6 +56,9 @@ def giorno(d, notizie, editoriali, letture):
     r['voci_per_area'] = {a: sum(1 for b, _ in voci if b == a) for a in AREE}
     r['aree_una_voce'] = sum(1 for a in AREE if r['voci_per_area'][a] <= 1)
     r['voci_2_fonti_pct'] = pct(sum(1 for _, v in voci if len(v.get('fonti', [])) >= 2), len(voci))
+    feed = lambda f: 'dal feed' in str(f.get('nome', '')).lower()
+    r['fonti_feed_pct'] = pct(sum(1 for _, f in fonti if feed(f)), len(fonti))
+    r['voci_solo_feed_pct'] = pct(sum(1 for _, v in voci if v.get('fonti') and all(feed(f) for f in v['fonti'])), len(voci))
     tipi = [tipo(f) for _, f in fonti]
     r['fonti'] = len(fonti)
     for t in ('primaria', 'trasversale', 'regionale'):
@@ -109,7 +112,8 @@ def main():
 
     col = [('data', 'giorno'), ('voci', 'voci'), ('aree_una_voce', 'aree ≤1 voce'), ('voci_2_fonti_pct', '% voci con 2 fonti'),
            ('fragili_regionali_pct', '% fonti regionali (aree fragili)'), ('fonti_trasversale_pct', '% agenzie/trasversali'),
-           ('fonti_fuori_elenco_pct', '% fuori elenco'), ('ricerche_notizie', 'ricerche notizie'),
+           ('fonti_fuori_elenco_pct', '% fuori elenco'), ('fonti_feed_pct', '% fonti dal feed'),
+           ('voci_solo_feed_pct', '% voci solo dal feed'), ('ricerche_notizie', 'ricerche notizie'),
            ('ed_fonti', 'fonti ed.'), ('ed_voto', 'voto ed.'), ('letture', 'letture'), ('letture_non_inglese', 'letture non in inglese')]
     righe = ['# Cruscotto di Sette quadranti', '',
              'Si aggiorna ogni mattina. Prima di cambiare una regola si guarda la media della settimana; dopo, si confronta '

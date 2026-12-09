@@ -16,14 +16,14 @@ Con mcp__claude-code-remote__list_triggers controlla last_run delle sessioni il 
    codici della carta coerenti con le etichette. Le formule vietate le blocca già lo script: guarda gli AVVISI di
    python3 tools/salva.py --controlla.
 3. Letture: tre di quadranti diversi. Apri l'originale e controlla che il riassunto dica ciò che l'autore sostiene,
-   che autore, data, lingua e prospettiva siano giusti, che l'originale sia gratuito e entro 10 giorni, nessuna
+   che autore, data, lingua e prospettiva siano giusti, che l'originale sia gratuito e entro 10 giorni (14 per latam), nessuna
    citazione oltre 15 parole. Varietà: stessa istituzione non ripetuta nello stesso quadrante entro 14 giorni; conta
    quante letture vengono da istituzioni del quadrante e quante da centri europei o statunitensi.
 4. Notizie: a campione 5-6 voci di aree diverse. Date (niente oltre 7 giorni, niente doppioni), voci africane senza
    fonte africana o primaria, etichetta di natura. Le citazioni "Testata (via AllAfrica)" sono ammesse se la testata
    d'origine è nell'elenco e l'articolo ripubblicato porta l'attribuzione: verificalo.
 5. Raccolta dei feed: python3 tools/raccolta.py --stato; segnala i feed in ERRORE da una settimana e se la raccolta
-   del mattino è arrivata (lo dice la nota delle notizie).
+   del mattino è arrivata (lo dice la nota delle notizie). Nel cruscotto guarda "% fonti dal feed" e "% voci solo dal feed".
 6. Fonti: python3 tools/conta_fonti.py per la regola del terzo; elenca le "fonti nuove" segnalate nelle note, le fonti
    "non raggiungibili" e "non trovate dalla ricerca" ricorrenti. Per le fonti dell'elenco date più volte per non
    raggiungibili, prova a raggiungerle tu passando dalla ricerca (due tentativi) e di' se il blocco è reale.

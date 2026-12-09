@@ -27,7 +27,12 @@ si può citare SENZA aprirlo, a queste condizioni:
 - nella fonte scrivi "Testata (dal feed)", per esempio "Radio Okapi (dal feed)", con il link esatto della raccolta;
 - vale come fonte della testata (anche regionale), ma cerca comunque una seconda fonte; se resta l'unica, la sintesi
   comincia con "Fonte unica (dal feed): …";
+- al massimo UNA fonte "dal feed" per voce (decisione di Marco del 9/12: nella settimana 6-9/12 le fonti dal feed erano
+  il 61-82% e fino a 11 voci al giorno poggiavano solo sul feed). Le altre fonti vanno cercate e aperte; una voce che
+  resta con la sola fonte dal feed comincia con "Fonte unica (dal feed): …". Lo script lo controlla dal 10/12;
 - resta vietato aprire i link della raccolta con WebFetch. Le citazioni "dal feed" vanno contate nella nota di stato.
+- Rapporteur (ex Euractiv) non si cita "dal feed": dal 28/9/2026 punta sugli abbonati, quindi solo articoli aperti e
+  letti per intero.
 Non vale per le voci senza data né per i sommari vuoti o che ripetono solo il titolo senza il fatto.
 
 ## Quantità (decisione di Marco)

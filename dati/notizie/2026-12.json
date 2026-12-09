@@ -1,6 +1,79 @@
 [
  {
   "data": "2026-12-09",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti: il Senato respinge per un voto la risoluzione che avrebbe bloccato l'accordo nucleare civile con l'Arabia Saudita",
+    "sintesi": "L'8 dicembre il Senato ha bocciato con 49 voti contro 50, quasi del tutto lungo le linee di partito, la mozione per procedere sulla risoluzione congiunta di disapprovazione dell'accordo di cooperazione nucleare civile con l'Arabia Saudita; con i democratici hanno votato i repubblicani Susan Collins, Rand Paul e John Kennedy. Il voto, a ridosso della fine dei 90 giorni di revisione, lascia via libera all'accordo, che i critici ritengono privo di salvaguardie adeguate, a partire dalle ispezioni rafforzate, e capace di alimentare una corsa al nucleare in Medio Oriente nel pieno della guerra con l'Iran.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "PBS NewsHour (TV pubblica statunitense) (dal feed)",
+      "titolo": "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia",
+      "url": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia"
+     },
+     {
+      "nome": "Responsible Statecraft (Quincy Institute) (dal feed)",
+      "titolo": "Senate fails to block Trump's Saudi nuclear deal",
+      "url": "https://responsiblestatecraft.org/saudi-arabia-nuclear-deal-senate/"
+     },
+     {
+      "nome": "Arms Control Association (dal feed)",
+      "titolo": "Statement on the Senate Effort to Disapprove of the Flawed U.S.-Saudi Nuclear Cooperation Agreement",
+      "url": "https://www.armscontrol.org/pressroom/2026-12/statement-senate-effort-disapprove-flawed-us-saudi-nuclear-cooperation-agreement"
+     }
+    ]
+   },
+   {
+    "titolo": "Caso Nvidia: il Dipartimento di Giustizia incrimina un imprenditore cinese per aver dirottato in Cina, per conto di Megaspeed, server con chip Nvidia",
+    "sintesi": "L'8 dicembre è stato reso pubblico un atto d'accusa aggiornato contro Shuwei «Sam» Shao, amministratore delegato di una società cinese di elettronica, accusato di aver cospirato con un cittadino sino-americano e un imprenditore taiwanese per aggirare i controlli all'export, finanziando e coordinando per conto di Megaspeed, società di cloud con sede a Singapore, la spedizione in Cina di server con chip IA di Nvidia, in un caso che il South China Morning Post valuta 2,5 miliardi di dollari. È il primo caso di dirottamento legato a Nvidia dopo che il fondatore Jensen Huang ha ammesso sotto giuramento il contrabbando dei chip; l'indagine penale su Megaspeed prosegue.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "ABC News (Australia, emittente pubblica)",
+      "titolo": "US Justice Department indicts Chinese CEO over alleged Nvidia chip-smuggling conspiracy",
+      "url": "https://www.abc.net.au/news/2026-12-09/us-megaspeed-indictment-chip-smuggling/107477716"
+     },
+     {
+      "nome": "South China Morning Post (Hong Kong, proprietà Alibaba) (dal feed)",
+      "titolo": "US indicts Megaspeed-linked executive in US$2.5 billion Nvidia chip-smuggling case",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377346/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-indictment-alleges"
+     },
+     {
+      "nome": "PBS NewsHour (TV pubblica statunitense) (dal feed)",
+      "titolo": "DOJ says Chinese CEO helped Megaspeed smuggle Nvidia chips into China",
+      "url": "https://www.pbs.org/newshour/show/doj-accuses-chinese-ceo-of-smuggling-nvidia-chips-into-china"
+     }
+    ]
+   },
+   {
+    "titolo": "Shutdown: a tre giorni dalla scadenza la Camera presenta una legge ponte fino a metà marzo, il Senato tratta un pacchetto più ampio con i vincoli sulla guerra all'Iran",
+    "sintesi": "L'8 dicembre i repubblicani della Camera hanno presentato una legge ponte «snella» che finanzierebbe quasi tutto il governo federale fino a metà marzo, con 2 miliardi in più per cyber e IA del Pentagono, cercando di forzare la mano al Senato, dove si negozia un accordo più ampio su cui pesa la richiesta democratica di vincolare i fondi per la guerra all'Iran; i finanziamenti scadono l'11 dicembre. Sullo sfondo, la minaccia di Trump di tagliare gli aiuti all'Ucraina in caso di shutdown e il memorandum di Hegseth che li sospenderebbe, criticato da senatori di entrambi i partiti.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "PBS NewsHour (TV pubblica statunitense) (dal feed)",
+      "titolo": "House and Senate Republicans at odds over how to avoid government shutdown",
+      "url": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown"
+     },
+     {
+      "nome": "Breaking Defense (dal feed)",
+      "titolo": "House appropriators propose funding stopgap with $2B boost for DoD cyber, AI",
+      "url": "https://breakingdefense.com/2026/12/house-appropriators-propose-funding-stopgap-with-2b-boost-for-dod-cyber-ai/"
+     },
+     {
+      "nome": "Responsible Statecraft (Quincy Institute) (dal feed)",
+      "titolo": "Democrats will own war if they cave on defunding, ending blockade",
+      "url": "https://responsiblestatecraft.org/iran-funding-continuing-resolution/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-09_nordamerica"
+ },
+ {
+  "data": "2026-12-09",
   "area": "mena",
   "voci": [
    {

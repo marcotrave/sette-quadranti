@@ -48,7 +48,7 @@ annotandolo nella nota.
   (a) il fatto o l'analisi è centrale per la giornata: l'area dell'editoriale, una crisi in evidenza o un'area fragile
       (africa, latam, mena, indopacifico) che altrimenti resterebbe vuota, senza fonte regionale o senza lettura;
   (b) almeno 3 ricerche standard, di cui una nella lingua della regione, hanno dato solo risultati vecchi o fuori tema;
-  (c) non hai già usato il numero massimo di ricerche extended della sessione: 3 per le notizie, 2 per l'editoriale,
+  (c) non hai già usato il numero massimo di ricerche extended della sessione: 1 per le notizie, 1 per l'editoriale,
       2 per le letture, 0 per le altre sessioni.
   Ogni ricerca extended conta nel budget come una ricerca. Nella nota di stato scrivi quante ne hai usate, per che cosa
   e se hanno trovato qualcosa ("extended: 1, Radio Okapi su Uvira, trovato").

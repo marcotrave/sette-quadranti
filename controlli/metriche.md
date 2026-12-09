@@ -4,6 +4,7 @@ Si aggiorna ogni mattina. Prima di cambiare una regola si guarda la media della 
 
 | giorno | voci | aree ≤1 voce | % voci con 2 fonti | % fonti regionali (aree fragili) | % agenzie/trasversali | % fuori elenco | ricerche notizie | fonti ed. | voto ed. | letture | letture non in inglese |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-09 | 16 | 1 | 100 | 88 | 7 | 23 | 8 | 9 | 4.6 | 4 | 0 |
 | 2026-12-08 | 18 | 0 | 100 | 82 | 13 | 10 | 74 | 15 | 4.2 | 6 | 2 |
 | 2026-12-07 | 18 | 1 | 89 | 94 | 13 | 14 |  | 16 | 4.2 | 7 | 2 |
 | 2026-12-06 | 17 | 0 | 94 | 76 | 24 | 18 | 79 | 10 | 4.2 | 7 | 4 |
@@ -17,20 +18,19 @@ Si aggiorna ogni mattina. Prima di cambiare una regola si guarda la media della 
 | 2026-11-28 | 15 | 3 | 53 | 69 | 43 | 26 |  | 13 |  | 0 | 0 |
 | 2026-11-27 | 27 | 0 | 52 | 72 | 16 | 18 |  | 15 |  | 0 | 0 |
 | 2026-11-26 | 23 | 0 | 61 | 90 | 7 | 24 |  | 13 |  | 0 | 0 |
-| 2026-11-25 | 23 | 1 | 43 | 79 | 17 | 34 |  | 11 |  | 0 | 0 |
 
 ## Ultimi 7 giorni rispetto ai 7 precedenti
 
 | misura | 7 precedenti | ultimi 7 |
 |---|---|---|
-| voci | 20.3 | 14.6 |
-| aree ≤1 voce | 1.1 | 1.9 |
-| % voci con 2 fonti | 64.0 | 85.0 |
-| % fonti regionali (aree fragili) | 79.0 | 88.1 |
-| % agenzie/trasversali | 16.4 | 13.9 |
-| % fuori elenco | 30.4 | 30.3 |
-| ricerche notizie | None | 74.8 |
-| fonti ed. | 12.3 | 13.1 |
+| voci | 19.1 | 14.7 |
+| aree ≤1 voce | 1.4 | 1.6 |
+| % voci con 2 fonti | 68.3 | 88.9 |
+| % fonti regionali (aree fragili) | 79.1 | 89.3 |
+| % agenzie/trasversali | 15.6 | 13.3 |
+| % fuori elenco | 30.6 | 28.6 |
+| ricerche notizie | None | 63.7 |
+| fonti ed. | 12.7 | 12.4 |
 | voto ed. | None | 4.3 |
-| letture | 2.0 | 6.6 |
-| letture non in inglese | 0.4 | 2.3 |
+| letture | 3.0 | 6.1 |
+| letture non in inglese | 0.6 | 2.1 |

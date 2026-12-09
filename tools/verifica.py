@@ -47,7 +47,7 @@ def main(a):
         ok.append(f'Editoriale di oggi: «{ed[0].get("titolo", "")}»')
 
     le = [x for x in carica('letture') if x.get('data') == oggi]
-    (gravi if len(le) < 4 else avvisi if len(le) < 7 else ok).append(f'Letture di oggi: {len(le)} su 7')
+    (gravi if len(le) < 2 else avvisi if len(le) != 4 else ok).append(f'Letture di oggi: {len(le)} su 4')
 
     st = carica('stato')
     ua = str(st.get('ultimoAggiornamento', ''))

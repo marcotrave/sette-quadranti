@@ -15,7 +15,7 @@ Uso:
 Oltre allo schema, lo script applica le regole meccaniche: niente fonti a pagamento, siti bloccati o aggregatori
 (AllAfrica solo come "Testata (via AllAfrica)" nelle notizie e nelle crisi), niente formule vietate sull'Ucraina,
 negli editoriali niente formule metadiscorsive, "!" o "?", nelle letture analisi di al massimo 10 giorni prima
-(14 per latam, decisione di Marco del 9/12); nelle notizie dal 10/12 al massimo una fonte "dal feed" per voce, e una
+(14 per latam, decisione di Marco del 9/12) e al massimo quattro letture al giorno; nelle notizie dal 10/12 al massimo una fonte "dal feed" per voce, e una
 voce che poggia solo sul feed comincia con "Fonte unica (dal feed)".
 Il file del documento può essere "-" per leggere da stdin.
 """
@@ -381,6 +381,10 @@ def main(a):
     e = controlla_doc(c, doc) + regole_doc(c, doc)
     if c == 'editoriali':
         e += regole_serie(doc, dati)
+    if c == 'letture':  # decisione di Marco del 9/12: quattro letture al giorno, da quadranti diversi
+        stesse = [d for d in dati if d.get('data') == doc.get('data') and d.get('id') != ident]
+        if len(stesse) >= 4:
+            e.append(f'{ident}: ci sono già {len(stesse)} letture del {doc.get("data")} (massimo 4 al giorno)')
     if e:
         sys.exit('Documento NON salvato:\n' + '\n'.join(e))
     dati = [d for d in dati if d.get('id') != ident] + [doc]

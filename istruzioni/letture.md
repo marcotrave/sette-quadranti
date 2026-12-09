@@ -16,7 +16,8 @@ letture, id "AAAA-MM-GG_area" = {data (oggi), area, titolo, fonte:{nome, prospet
   quella corrente), lo scenario (implicazioni di medio periodo e segnali da osservare secondo l'autore).
 
 ## Scelta della lettura
-1. Pubblicata negli ultimi 10 giorni (lo script rifiuta le più vecchie) e leggibile gratis per intero.
+1. Pubblicata negli ultimi 10 giorni, 14 per latam (decisione di Marco del 9/12, dopo tre latam saltate in una settimana;
+   lo script rifiuta le più vecchie), e leggibile gratis per intero.
 2. Un'analisi con un argomento: articolo di centro studi, rivista di analisi, commento firmato di testata seria;
    non una cronaca né un comunicato.
 3. Preferisci autori o istituzioni del quadrante. La stessa istituzione non si ripete nello stesso quadrante entro 14
@@ -41,7 +42,7 @@ letture, id "AAAA-MM-GG_area" = {data (oggi), area, titolo, fonte:{nome, prospet
 2. Per ogni quadrante guarda prima python3 tools/raccolta.py <area>: la raccolta del mattino comprende anche i feed di
    diversi istituti di analisi (OSW, ECFR, Arab Reform Initiative, Lowy, ISEAS Fulcrum, Nueva Sociedad, Amani Africa,
    African Arguments…), ma solo delle ultime 36 ore. È un elenco di titoli: non aprire i suoi link (vengono rifiutati),
-   cerca il titolo con WebSearch e apri il link dei risultati. Per le analisi fino a 10 giorni serve comunque la ricerca.
+   cerca il titolo con WebSearch e apri il link dei risultati. Per le analisi fino a 10 giorni (14 per latam) serve comunque la ricerca.
    Minimo: almeno 8 ricerche per quadrante prima di saltarlo, di cui 2 nella lingua della regione. Per nordamerica, se
    gli istituti usati negli ultimi 14 giorni sono esclusi, cerca per nome gli altri dell'elenco (Brookings, CFR, CSIS,
    AEI, Heritage, Cato, Quincy/Responsible Statecraft, War on the Rocks, CIPS) e i centri canadesi.

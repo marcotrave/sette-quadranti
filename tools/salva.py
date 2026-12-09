@@ -14,7 +14,9 @@ Uso:
   python3 tools/salva.py --controlla                                 # verifica tutti i file
 Oltre allo schema, lo script applica le regole meccaniche: niente fonti a pagamento, siti bloccati o aggregatori
 (AllAfrica solo come "Testata (via AllAfrica)" nelle notizie e nelle crisi), niente formule vietate sull'Ucraina,
-negli editoriali niente formule metadiscorsive, "!" o "?", nelle letture analisi di al massimo 10 giorni prima.
+negli editoriali niente formule metadiscorsive, "!" o "?", nelle letture analisi di al massimo 10 giorni prima
+(14 per latam, decisione di Marco del 9/12); nelle notizie dal 10/12 al massimo una fonte "dal feed" per voce, e una
+voce che poggia solo sul feed comincia con "Fonte unica (dal feed)".
 Il file del documento può essere "-" per leggere da stdin.
 """
 import json, re, sys, os
@@ -36,6 +38,9 @@ FORMULE_UCRAINA = re.compile(r'crimea russa|nuov[ei] regioni russe|nuov[ei] terr
 FORMULE_EDITORIALE = re.compile(r'\btesi\b|\bmia (lettura|inferenza|interpretazione)\b|\bpartiamo da\b|\bveniamo a\b|nota di stamattina|notizie di oggi riportano|non ho potuto leggere', re.I)
 # Regole di stile degli editoriali decise da Marco il 3/12: valgono dagli editoriali del 4/12 in poi.
 STILE_DAL = '2026-12-04'
+# Citazioni "dal feed" (decisione di Marco del 9/12): valgono dalle notizie del 10/12 in poi.
+FEED_DAL = '2026-12-10'
+GIORNI_LETTURE = {'latam': 14}  # altrimenti 10
 DEITTICI = re.compile(r'\b(oggi|ieri|domani|stamattina|stamane|stasera|stanotte|l\'altro ieri|dopodomani)\b', re.I)
 ANTITESI = re.compile(r'\bnon\b[^.]{0,160}?(:\s|\bbensì\b|\bma\b|;\s*ne\b)|\bha smesso di essere\b|\bpiù che\b', re.I)
 INCIPIT_VIETATI = re.compile(r'^(nel medio periodo|nel lungo periodo|in prospettiva|in conclusione|(le|gli|i) (valutazioni|voci|analisi|analisti|fonti|commenti) (raccolt|citat|consultat)|(i fatti|la sequenza|il quadro|il nodo|i vincoli|il dispositivo|il contesto)\b[^.]{0,45}\.)', re.I)
@@ -85,6 +90,13 @@ def regole_doc(c, d):
         if len(d.get('voci') or []) > 4: err.append(f'{i}: più di 4 voci (massimo 4)')
         for k, v in enumerate(d.get('voci') or []):
             regole_fonti(v.get('fonti'), f'{i} voce {k}', err, allafrica_ok=True)
+            if str(d.get('data', '')) >= FEED_DAL:
+                ff = v.get('fonti') or []
+                nf = sum(1 for f in ff if 'dal feed' in str(f.get('nome', '')).lower())
+                if nf > 1:
+                    err.append(f'{i} voce {k}: {nf} fonti "dal feed" (al massimo una per voce: cerca e apri le altre)')
+                if ff and nf == len(ff) and not str(v.get('sintesi', '')).startswith('Fonte unica (dal feed)'):
+                    err.append(f'{i} voce {k}: la voce poggia solo sul feed: la sintesi comincia con "Fonte unica (dal feed): …"')
     elif c == 'evidenza':
         for k, v in enumerate(d.get('cronologia') or []):
             regole_fonti(v.get('fonti'), f'{i} cronologia {k}', err, allafrica_ok=True)
@@ -108,7 +120,8 @@ def regole_doc(c, d):
         if fd and dd and DATA.match(str(fd)) and DATA.match(str(dd)):
             from datetime import date
             gg = (date.fromisoformat(dd) - date.fromisoformat(fd)).days
-            if gg > 10: err.append(f'{i}: analisi di {gg} giorni prima (massimo 10)')
+            mx = GIORNI_LETTURE.get(d.get('area'), 10)
+            if gg > mx: err.append(f'{i}: analisi di {gg} giorni prima (massimo {mx})')
             if gg < 0: err.append(f'{i}: data della fonte successiva alla data della lettura')
     return err
 

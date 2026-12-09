@@ -10,7 +10,7 @@ IAI/AffarInternazionali, Il Post; il Guardian per la stampa internazionale apert
 Analisi trasversali: Crisis Group, Carnegie, CSIS, Chatham House, ECFR.
 
 ## Europa (con Turchia, Caucaso e Asia centrale)
-- Cronaca: Kyiv Independent, Ukrainska Pravda, Meduza, The Moscow Times e Novaya Gazeta Europe (russe indipendenti), RFE/RL (finanziata dal governo USA, da dichiarare; anche il servizio balcanico), Eurasianet, OC Media (Caucaso, finanziata da donatori e lettori), JAMnews (Caucaso, in più lingue; progetto di Go Group, fondato con fondi del governo britannico e oggi sostenuto soprattutto dallo European Endowment for Democracy, da dichiarare), The Times of Central Asia (proprietà non dichiarata, da segnalare), Notes from Poland, Euractiv, Le Grand Continent, Politico Europe (parti aperte).
+- Cronaca: Kyiv Independent, Ukrainska Pravda, Meduza, The Moscow Times e Novaya Gazeta Europe (russe indipendenti), RFE/RL (finanziata dal governo USA, da dichiarare; anche il servizio balcanico), Eurasianet, OC Media (Caucaso, finanziata da donatori e lettori), JAMnews (Caucaso, in più lingue; progetto di Go Group, fondato con fondi del governo britannico e oggi sostenuto soprattutto dallo European Endowment for Democracy, da dichiarare), The Times of Central Asia (proprietà non dichiarata, da segnalare), Notes from Poland, Rapporteur (ex Euractiv, gruppo Mediahuis; rilanciata il 28/9/2026 con un modello in abbonamento: solo articoli aperti e letti per intero, mai "dal feed"), Le Grand Continent, Politico Europe (parti aperte).
 - Analisi: OSW (Varsavia, istituto statale polacco), ECFR, Carnegie Russia Eurasia, SWP, IFRI, ISPI, Fondation Robert Schuman (Parigi, europeista, da dichiarare; questioni istituzionali UE), ISW (valutazione, lettura di parte occidentale).
 - Primarie: Consiglio UE, Commissione, NATO. Voci ufficiali: kremlin.ru, MID russo, TASS e RIA.
 
@@ -46,4 +46,7 @@ UN News e comunicati del Consiglio di sicurezza, UN Peace & Security Data Hub (p
 - Bloccati in modo permanente, non tentare: The Hindu, Indian Express, Balkan Insight; NBC News e France 24 (robots.txt vieta la lettura automatica, verificato il 5/12).
 - Pagine che non mostrano date o articoli recenti in homepage: Mada Masr, Rappler, Irrawaddy, The Diplomat, Sudan Tribune, Latinoamérica21, HumAngle, El Faro (rimanda a una versione beta). Arrivaci dagli articoli trovati con la ricerca e controlla la data nella pagina dell'articolo.
 - La homepage inglese di Ukrainska Pravda mostra contenuti del 2024: usa i link agli articoli dai risultati.
+- Verificato dal controllo del 9/12: Sudan Tribune si apre, ma la ricerca restituisce soprattutto articoli vecchi (cercala
+  con titolo e parole chiave precise); Nueva Sociedad dà errore del server (anche il feed); press.un.org chiede JavaScript
+  ("Client Challenge"): per il Consiglio di sicurezza usa UN News o il documento ufficiale.
 - Con errori di apertura ricorrenti il 2/12 (riprova una volta, poi passa oltre): Middle East Institute, Orient XXI, Crisis Group, alcune pagine di East Asia Forum. Il 5/12 (errore del sito, "client_error"): The Hill, CNBC, South China Morning Post.

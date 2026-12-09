@@ -6,7 +6,7 @@ Con mcp__claude-code-remote__list_triggers controlla last_run delle sessioni il 
 "Sette quadranti – 1.", "– 2.", "– 3." e "– sveglia".
 
 ## Che cosa controlli (ultimi 7 giorni)
-1. Regolarità: ogni giorno notizie delle sette aree, editoriale dell'area di turno, letture dei sette quadranti?
+1. Regolarità: ogni giorno notizie delle sette aree, editoriale dell'area di turno, quattro letture di quadranti diversi?
    Segnala giorni mancanti o sessioni fallite. Pubblicazione progressiva: con
    git log --format='%ad %s' --date=iso controlla se le sessioni pubblicano un'unità alla volta (commit distanziati)
    o tutto insieme nello stesso minuto, come non dovrebbero.

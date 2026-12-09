@@ -256,7 +256,7 @@ function vOggi(){const w=caricando('ed')||'';const ult=S.ed[0];const lastDay=S.n
  return `<div class="wrap"><div class="duo"><div><h2 class="sez">Editoriale del giorno</h2>${w||(ult?editoriale(ult,true):vuoto('Nessun editoriale ancora. La rotazione parte lunedì con l\'Europa.'))}</div>
  <aside><h2 class="sez">In evidenza</h2>${caricando('ev')||(att.length?att.map(c=>evdBox(c,false)).join('')+'<p><a href="#evidenza">Cronologie complete</a></p>':vuoto('Nessuna crisi seguita in questo momento.'))}</aside></div>
  <h2 class="sez" style="margin-top:48px">Notizie ${lastDay?`<small>${esc(fmt(lastDay))}</small>`:''}</h2>${caricando('nw')||(giorno.length?`<div class="grid">${giorno.map(d=>blocco(d,false)).join('')}</div>`:vuoto('Nessuna notizia ancora.'))}
- ${(()=>{const d=S.le[0]?.data;const l=d?S.le.filter(x=>x.data===d).sort((x,y)=>AREE.findIndex(a=>a.id===x.area)-AREE.findIndex(a=>a.id===y.area)):[];return l.length?`<h2 class="sez" style="margin-top:48px">Letture dal quadrante <small>${esc(fmt(d))}</small></h2><p class="note">Un'analisi al giorno per ogni quadrante, scelta tra centri studi, riviste e testate, con il punto di vista di chi scrive.</p><div class="grid">${l.map(x=>lettura(x,true)).join('')}</div>`:''})()}</div>`}
+ ${(()=>{const d=S.le[0]?.data;const l=d?S.le.filter(x=>x.data===d).sort((x,y)=>AREE.findIndex(a=>a.id===x.area)-AREE.findIndex(a=>a.id===y.area)):[];return l.length?`<h2 class="sez" style="margin-top:48px">Letture dal quadrante <small>${esc(fmt(d))}</small></h2><p class="note">Quattro analisi al giorno da quadranti diversi, scelte tra centri studi, riviste e testate, con il punto di vista di chi scrive.</p><div class="grid">${l.map(x=>lettura(x,true)).join('')}</div>`:''})()}</div>`}
 
 function vArea(id){const a=A[id];if(!a)return vOggi();const eds=S.ed.filter(e=>e.area===id),nw=S.nw.filter(d=>d.area===id).slice(0,21),so=S.so.filter(s=>s.area===id).slice(0,12),ev=S.ev.filter(c=>c.area===id&&c.attiva!==false);
  return `<div class="wrap" style="--ac:${a.c}"><div class="areahead" style="padding-top:16px"><p class="kick"><span class="dot"></span>Editoriale ogni ${['domenica','lunedì','martedì','mercoledì','giovedì','venerdì','sabato'][a.g]}</p><h2 class="sez" style="font-size:30px">${esc(a.nome)}</h2></div>
@@ -272,7 +272,7 @@ function vEditoriali(){return `<div class="wrap"><h2 class="sez">Archivio editor
  <div id="elist">${caricando('ed')||listaEd()}</div></div>`}
 
 function vLetture(){const r=S.le.filter(x=>!S.fa||x.area===S.fa).slice(0,140);
- return `<div class="wrap"><h2 class="sez">Letture dal quadrante <small>${totale('le')} in totale</small></h2><p class="note">Ogni giorno, per ciascun quadrante, un'analisi altrui riassunta in poche righe, con autore, prospettiva e lingua originale. Il riassunto non sostituisce il testo: per le argomentazioni complete vale l'originale.</p>
+ return `<div class="wrap"><h2 class="sez">Letture dal quadrante <small>${totale('le')} in totale</small></h2><p class="note">Ogni giorno quattro analisi altrui, da quadranti diversi, riassunte in poche righe, con autore, prospettiva e lingua originale. Il riassunto non sostituisce il testo: per le argomentazioni complete vale l'originale.</p>
  <div class="chips" id="lchips">${[['','Tutte'],...AREE.map(a=>[a.id,a.breve])].map(([i,t])=>`<button data-fl="${i}" class="${S.fa===i?'on':''}">${esc(t)}</button>`).join('')}</div>
  ${caricando('le')||(r.length?`<div class="grid">${r.map(x=>lettura(x,true)).join('')}</div>`:vuoto('Nessuna lettura ancora.'))}</div>`}
 

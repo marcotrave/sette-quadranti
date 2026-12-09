@@ -1,7 +1,9 @@
 # Sessione "Letture dal quadrante" (7:37)
 
-Scegli e riassumi UNA analisi altrui per ciascuno dei sette quadranti. Non toccare notizie, editoriali, crisi né sommari.
-Budget: al massimo 25 ricerche web per quadrante.
+Scegli e riassumi QUATTRO analisi altrui, di quattro quadranti diversi: le più solide che trovi quel giorno tra i sette
+quadranti (decisione di Marco del 9/12: la rubrica pubblica quattro letture al giorno, non sette; lo script rifiuta la
+quinta). Non toccare notizie, editoriali, crisi né sommari.
+Budget: al massimo 120 ricerche web in tutto.
 
 ## Schema
 letture, id "AAAA-MM-GG_area" = {data (oggi), area, titolo, fonte:{nome, prospettiva, lingua, autore, qualifica, data, url}, testo}
@@ -34,24 +36,27 @@ letture, id "AAAA-MM-GG_area" = {data (oggi), area, titolo, fonte:{nome, prospet
 - Registro sobrio e analitico, lessico tecnico; niente aggettivi enfatici, punti esclamativi, domande retoriche.
 - Al massimo una citazione testuale, sotto le 15 parole, tra virgolette; il resto parafrasato: il riassunto fa capire
   l'argomento senza sostituire la lettura dell'originale. URL solo della pagina aperta e letta con WebFetch.
-- Stessa profondità e lunghezza per tutti e sette i quadranti; l'ultimo non più sbrigativo del primo.
+- Stessa profondità e lunghezza per tutte e quattro le letture; l'ultima non più sbrigativa della prima.
 - Regola fissa sull'Ucraina (comuni.md): se l'autore usa formule diverse, riportale come sue e attribuite.
 
 ## Passi
 1. Avvio; poi python3 tools/contesto.py (ultime letture per area, editoriale e notizie di oggi).
-2. Per ogni quadrante guarda prima python3 tools/raccolta.py <area>: la raccolta del mattino comprende anche i feed di
+2. Ricognizione dei sette quadranti, prima di scrivere. Per ogni quadrante guarda prima python3 tools/raccolta.py <area>: la raccolta del mattino comprende anche i feed di
    diversi istituti di analisi (OSW, ECFR, Arab Reform Initiative, Lowy, ISEAS Fulcrum, Nueva Sociedad, Amani Africa,
    African Arguments…), ma solo delle ultime 36 ore. È un elenco di titoli: non aprire i suoi link (vengono rifiutati),
    cerca il titolo con WebSearch e apri il link dei risultati. Per le analisi fino a 10 giorni (14 per latam) serve comunque la ricerca.
-   Minimo: almeno 8 ricerche per quadrante prima di saltarlo, di cui 2 nella lingua della regione. Per nordamerica, se
+   Fai 3-5 ricerche per quadrante (almeno una nella lingua della regione) e annota per ciascuno il miglior candidato.
+   Per nordamerica, se
    gli istituti usati negli ultimi 14 giorni sono esclusi, cerca per nome gli altri dell'elenco (Brookings, CFR, CSIS,
    AEI, Heritage, Cato, Quincy/Responsible Statecraft, War on the Rocks, CIPS) e i centri canadesi.
-3. Un quadrante alla volta, senza sottoagenti, nell'ordine: africa, latam, mena, indopacifico, europa, globale,
-   nordamerica. Cerca (entro il budget, almeno una ricerca nella lingua della regione), apri il testo scelto con
-   WebFetch e leggilo davvero, verifica autore, data e accesso libero, scrivi, salva, bash tools/pubblica.sh
-   "Lettura AAAA-MM-GG: area"; passa al successivo solo dopo PUBBLICATO.
-4. Se per un quadrante non trovi un'analisi che soddisfi i requisiti, non forzare: saltalo e annotalo.
-5. Nota di stato (SEMPRE): notaLetture = una riga con le letture per quadrante e la fonte, i quadranti saltati e
+3. Scegli i quattro candidati migliori, di quattro quadranti diversi: conta la solidità dell'argomento e la prospettiva
+   della regione, non l'ordine dei quadranti. A parità di qualità preferisci i quadranti assenti dalle letture dei due
+   giorni precedenti (vedi tools/contesto.py), perché nella settimana compaiano tutti e sette.
+4. Una lettura alla volta, senza sottoagenti: apri il testo scelto con WebFetch e leggilo davvero, verifica autore, data
+   e accesso libero, scrivi, salva, bash tools/pubblica.sh "Lettura AAAA-MM-GG: area"; passa alla successiva solo dopo
+   PUBBLICATO. Se un candidato cade alla lettura, sostituiscilo con il migliore degli altri quadranti; se non arrivi a
+   quattro letture solide, pubblicane meno e annotalo: non forzare.
+5. Nota di stato (SEMPRE): notaLetture = una riga con le quattro letture (quadrante e fonte), i quadranti esclusi e
    perché, le fonti nuove, gli errori di apertura persistenti; ultimoAggiornamento. Pubblica.
 
-Meglio cinque letture solide che sette deboli. La nota di stato non si salta mai.
+Meglio tre letture solide che quattro deboli. La nota di stato non si salta mai.

@@ -171,6 +171,79 @@
  },
  {
   "data": "2026-12-09",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Germania: in Sassonia-Anhalt il Landtag elegge Ulrich Siegmund, primo capo di governo regionale dell'AfD dal dopoguerra",
+    "sintesi": "L'8 dicembre il Landtag della Sassonia-Anhalt ha eletto ministro-presidente Ulrich Siegmund, capolista dell'AfD, che il Verfassungsschutz del Land classifica come formazione di estrema destra accertata: è la prima volta dal 1945 che un partito di estrema destra guida un Land tedesco. L'AfD, prima al voto del 6 settembre con il 43,8%, ha 39 seggi su 83 e al primo scrutinio Siegmund si era fermato a 41 voti contro i 42 necessari, con CDU, SPD, Verdi e Linke su candidature alternative; fuori dal parlamento hanno protestato circa 1.500 persone. Il cancelliere Merz ha parlato di una svolta profonda; per l'ECFR l'impatto toccherà la Germania e l'Europa intera.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "ZDFheute (TV pubblica tedesca)",
+      "titolo": "Sachsen-Anhalt: Ulrich Siegmund zum Ministerpräsidenten gewählt",
+      "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html"
+     },
+     {
+      "nome": "Meduza (dal feed)",
+      "titolo": "Germany's far-right AfD takes power in a state for the first time in postwar history as Ulrich Siegmund is elected leader of Saxony-Anhalt",
+      "url": "https://meduza.io/en/news/2026/12/08/germany-s-far-right-afd-takes-power-in-a-state-for-the-first-time-in-postwar-history-as-ulrich-siegmund-is-elected-leader-of-saxony-anhalt"
+     },
+     {
+      "nome": "Euractiv (dal feed)",
+      "titolo": "Merz warns of 'turning point' as AfD takes power",
+      "url": "https://www.rapporteur.com/news/merz-warns-of-profound-turning-point-as-afd-takes-power/"
+     },
+     {
+      "nome": "ECFR (dal feed)",
+      "titolo": "Shockwaves from Saxony-Anhalt: The AfD in power and Europe's German question",
+      "url": "https://ecfr.eu/article/shockwaves-from-saxony-anhalt-the-afd-in-power-and-europes-german-question/"
+     }
+    ]
+   },
+   {
+    "titolo": "Azerbaigian: il leader del Fronte popolare Ali Karimli condannato a 17 anni per il presunto complotto contro Aliyev, decine di arresti tra i manifestanti",
+    "sintesi": "L'8 dicembre un tribunale di Baku ha condannato a 17 anni di carcere Ali Karimli, storico leader del Partito del Fronte popolare (AXCP), principale forza d'opposizione, per aver complottato il rovesciamento del presidente Ilham Aliyev; con lui è stato condannato un altro esponente di primo piano dell'opposizione. Il processo è legato al caso di Ramiz Mehdiyev, ex eminenza grigia del regime e principale imputato del presunto golpe, che ha avuto una pena sospesa e ha detto in aula di non aver mai avuto legami con Karimli. La polizia ha fermato decine di persone che chiedevano la sua liberazione.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "RFE/RL (finanziata dal governo USA) (dal feed)",
+      "titolo": "Azerbaijani Opposition Leader Sentenced To 17 Years In Prison",
+      "url": "https://www.rferl.org/a/azerbaijan-opposition-leader-sentenced-to-17-years-in-prison/33915656.html"
+     },
+     {
+      "nome": "JAMnews (progetto di Go Group, sostenuto dallo European Endowment for Democracy) (dal feed)",
+      "titolo": "Azerbaijan's opposition leader sentenced to 17 years in prison over alleged coup plot",
+      "url": "https://jam-news.net/azerbaijans-opposition-leader-sentenced-to-17-years-in-prison-over-alleged-coup-plot/"
+     },
+     {
+      "nome": "OC Media (Caucaso, finanziata da donatori e lettori) (dal feed)",
+      "titolo": "Dozens of protesters detained after Azerbaijan sentences opposition leader Ali Karimli to 17 years",
+      "url": "https://oc-media.org/dozens-of-protesters-detained-after-azerbaijan-sentences-opposition-leader-ali-karimli-to-17-years/"
+     }
+    ]
+   },
+   {
+    "titolo": "NATO: la Svezia schiera per la prima volta i Patriot in missione all'estero, a difesa dell'hub di Rzeszów per gli aiuti all'Ucraina",
+    "sintesi": "L'8 dicembre la Svezia ha preso in carico la difesa aerea dell'hub logistico NATO di Rzeszów, nel sud-est della Polonia, da cui passa l'assistenza militare e civile a Kyiv, subentrando ai Paesi Bassi che l'hanno garantita nell'ultimo anno: è la prima partecipazione svedese con il sistema Patriot a un'operazione internazionale. Il contingente, circa 100 militari del reggimento di difesa aerea Lv 6 sotto comando NATO, resterà fino a fine anno con l'intenzione di prolungare la missione nel primo semestre 2027.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Försvarsmakten (Forze armate svedesi), comunicato",
+      "titolo": "Sweden deploys Patriot to strengthen NATO's eastern flank",
+      "url": "https://mynewsdesk.com/forsvarsmakten/pressreleases/sweden-deploys-patriot-to-strengthen-natos-eastern-flank-3471049"
+     },
+     {
+      "nome": "Kyiv Independent (dal feed)",
+      "titolo": "Sweden deploys Patriot system to Poland to protect Ukrainian logistics hub",
+      "url": "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-09_europa"
+ },
+ {
+  "data": "2026-12-09",
   "area": "africa",
   "voci": [
    {

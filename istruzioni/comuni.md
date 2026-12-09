@@ -43,6 +43,15 @@ annotandolo nella nota.
 - NON usare sottoagenti: lavora un'unità alla volta. I sottoagenti consumano lo stesso tetto senza controllo e
   spingono a pubblicare tutto insieme alla fine.
 - Prima di cercare, guarda con tools/contesto.py che cosa è già uscito, per non spendere ricerche su fatti già coperti.
+- Modalità di WebSearch (decisione di Marco del 9/12): usa SEMPRE mode "standard". Il mode "extended" (più aggiornato
+  ma molto più costoso e lento) è riservato ai casi più difficili, quando valgono tutte e tre le condizioni:
+  (a) il fatto o l'analisi è centrale per la giornata: l'area dell'editoriale, una crisi in evidenza o un'area fragile
+      (africa, latam, mena, indopacifico) che altrimenti resterebbe vuota, senza fonte regionale o senza lettura;
+  (b) almeno 3 ricerche standard, di cui una nella lingua della regione, hanno dato solo risultati vecchi o fuori tema;
+  (c) non hai già usato il numero massimo di ricerche extended della sessione: 3 per le notizie, 2 per l'editoriale,
+      2 per le letture, 0 per le altre sessioni.
+  Ogni ricerca extended conta nel budget come una ricerca. Nella nota di stato scrivi quante ne hai usate, per che cosa
+  e se hanno trovato qualcosa ("extended: 1, Radio Okapi su Uvira, trovato").
 
 ## Accesso alle pagine (verificato il 1/12 e il 2/12)
 - Apri con WebFetch SOLO indirizzi comparsi nei risultati di WebSearch di questa sessione. Tutti gli altri (link della

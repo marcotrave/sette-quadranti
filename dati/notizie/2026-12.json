@@ -1,5 +1,73 @@
 [
  {
+  "data": "2026-12-09",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Pakistan-Afghanistan: dopo Reko Diq raid pakistano a Nimroz, i talebani rispondono colpendo un sito dell'ISI a Nushki, in Balochistan",
+    "sintesi": "Nella notte tra il 7 e l'8 dicembre il Pakistan ha colpito nella provincia afghana di Nimroz quello che il ministro dell'Informazione Attaullah Tarar chiama un complesso di pianificazione terroristica, rivendicando oltre trentasei uccisi tra cui Sudais Baloch, presentato come tramite tra l'intelligence indiana e i talebani nell'assalto alla miniera di Reko Diq; l'India respinge le accuse. La sera dell'8 dicembre (22:30 ora di Kabul) il ministero della Difesa afghano ha rivendicato raid aerei su una struttura legata all'Inter-Services Intelligence nell'area di Nushki, in Balochistan, con 24 tra ufficiali e militari pakistani uccisi o feriti secondo stime preliminari; Reuters non ha potuto verificare e l'esercito pakistano non aveva commentato. È il primo scambio diretto di colpi tra i due Stati legato all'attacco di Reko Diq.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Dawn (Pakistan)",
+      "titolo": "Over three dozen terrorists, including high-value targets, killed in Pakistan airstrike in Afghanistan's Nimroz",
+      "url": "https://www.dawn.com/news/2049862/over-three-dozen-terrorists-including-high-value-targets-killed-in-pakistan-airstrike-in-afghanistans-nimroz"
+     },
+     {
+      "nome": "Arab News Pakistan (gruppo saudita SRMG, da dispaccio Reuters)",
+      "titolo": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24",
+      "url": "https://www.arabnews.pk/world/afghanistan-says-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-3009405"
+     },
+     {
+      "nome": "South China Morning Post (Hong Kong, proprietà Alibaba) (dal feed)",
+      "titolo": "Afghanistan says it hit targets in Pakistan's Balochistan, as row over mine attack deepens",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3377356/afghanistan-says-it-hit-targets-pakistans-balochistan-row-over-mine-attack-deepens"
+     }
+    ]
+   },
+   {
+    "titolo": "Corea del Sud: i cinque partiti dell'area di governo depositano la mozione d'impeachment contro il presidente della Corte suprema Jo Hee-de",
+    "sintesi": "La mattina del 9 dicembre il Partito democratico e quattro partiti minori (Ricostruzione della Corea di Cho Kuk, Progressista, Reddito di base, Socialdemocratico) hanno depositato all'Assemblea nazionale, con 180 firme, la mozione di messa in stato d'accusa contro il presidente della Corte suprema Jo Hee-de, la seconda nella storia costituzionale del Paese. Il testo di circa 260 pagine contesta la mancata tutela della magistratura durante la legge marziale del 3 dicembre 2024, la gestione del processo elettorale contro l'allora candidato Lee Jae-myung e il blocco delle nomine alla Corte; il voto segreto è atteso tra il 10 e il 12 dicembre e, con la maggioranza assoluta del Partito democratico, l'approvazione è data per certa: Jo sarebbe sospeso e la Corte costituzionale avrebbe 180 giorni per decidere, con almeno sei voti su nove per la rimozione. Secondo Yonhap, un esperto delle Nazioni Unite ha espresso preoccupazione per l'indipendenza della magistratura.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Asia Kyungje (아시아경제, quotidiano economico sudcoreano)",
+      "titolo": "민주당 등 범여권, 조희대 탄핵소추안 국회 제출…이르면 내일 표결",
+      "url": "https://view.asiae.co.kr/article/2026120911461012064"
+     },
+     {
+      "nome": "Yonhap (agenzia sudcoreana) (dal feed)",
+      "titolo": "(LEAD) DP, minor liberal parties propose impeachment motion against Supreme Court chief",
+      "url": "https://en.yna.co.kr/view/AEN20261209001651315"
+     },
+     {
+      "nome": "Yonhap (agenzia sudcoreana) (dal feed)",
+      "titolo": "U.N. expert voices concerns impeachment push against S. Korean chief justice threatens judicial independence",
+      "url": "https://en.yna.co.kr/view/AEN20261209000300315"
+     }
+    ]
+   },
+   {
+    "titolo": "Pakistan: il Parlamento in seduta congiunta proroga il governo del governatore nel Khyber Pakhtunkhwa tra le proteste dell'opposizione",
+    "sintesi": "L'8 dicembre la seduta congiunta del Parlamento ha approvato la risoluzione che proroga il governo del governatore nel Khyber Pakhtunkhwa, imposto l'11 ottobre insieme allo stato d'emergenza con l'accusa al governo provinciale del PTI di essersi sottratto alla lotta al terrorismo; l'opposizione ha protestato, il presidente del PPP Bilawal Bhutto-Zardari ha parlato a favore. La Costituzione consente proroghe di due mesi alla volta fino a un massimo di sei; la misura in vigore scadeva l'11 dicembre.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Dawn (Pakistan) (dal feed)",
+      "titolo": "Joint sitting of Parliament approves resolution for extension of governor's rule in KP amid opposition outcry",
+      "url": "https://www.dawn.com/news/2049855/joint-sitting-of-parliament-approves-resolution-for-extension-of-governors-rule-in-kp-amid-opposition-outcry"
+     },
+     {
+      "nome": "Daily Pakistan",
+      "titolo": "KP Governor's Rule, New Provinces Debate in Focus as Parliament Session summoned for Dec. 8",
+      "url": "https://en.dailypakistan.com.pk/05-Dec-2026/kp-governors-rule-new-provinces-debate-in-focus-as-parliament-session-summoned-for-dec-8"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-09_indopacifico"
+ },
+ {
   "data": "2026-12-08",
   "area": "nordamerica",
   "voci": [

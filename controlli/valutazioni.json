@@ -104,5 +104,26 @@
    "Times of Israel [1] non trovato dalla ricerca: non verificati l'annuncio a meno di tre ore dalla scadenza e l'avvertimento di Asher; Ynet del 4/12 conferma 47 deputati e la frase di Eisenkot sul ritorno alle urne"
   ],
   "note": "Primo giro: fonti 4, completezza 5, prospettiva 4, struttura 3, regole 3. Verificati: IDI/Shapira [10] (56 deputati dopo l'uscita di Shas nell'estate 1993, 59 dal gennaio 1995 con appoggio esterno delle liste arabe); JNS [11] (blocco Netanyahu 53 seggi, Oslo I 61-50, Hadash e Partito democratico arabo per il negoziato); ToI/Channel 12 [5] (piena disciplina di coalizione, sicurezza e Cisgiordania, posti per Abbas e Segalovitz, piano anticrimine, piano quinquennale da decine di miliardi; Ra'am fuori dal governo iniziale); JFeed [6] (cinque condizioni di Tibi, Ghattas a Makan, canale arabo di Kan; Abbas su Hamas); ToI [8] (100.000 renitenti, cancellazione retroattiva, promessa elettorale sulla leva); Ynet [13] («stabile» è formula del giornalista, non di Trump: accettabile). Conteggi interni coerenti (53+8=61; 47+8=55 contro 55 senza UTJ). Difetti minori non corretti: il Libano è in carta e didascalia ma non nel testo; orientamento di Al Jazeera (proprietà statale qatariota) indicato solo come «(Qatar)»; restano lievi astratti agenti («il rinvio lascia tempo… alle dimissioni», «che la trattativa con UTJ smentisce»). 16 ricerche web."
+ },
+ {
+  "data": "2026-12-09",
+  "voti": {
+   "fonti": 5,
+   "completezza": 5,
+   "prospettiva": 5,
+   "struttura": 4,
+   "regole": 4
+  },
+  "media": 4.6,
+  "giri": 2,
+  "correzioni": [
+   "Struttura: §2 eliminata la frase d'apertura «La posta si misura in cifre.»; §4 eliminata «Il calendario spiega la fretta.» (frasi che annunciano il contenuto)",
+   "Lessico: §1 «Con quel nome Islamabad ha trasformato in bersaglio militare un'accusa» → «Facendo quel nome, Islamabad ha sostenuto con un'azione militare un'accusa» (metafora incoerente); §5 «Applicata al Belucistan, quella normalità lega la sicurezza della miniera all'andamento della guerra» → «Se Islamabad applica quella linea al Belucistan, la sicurezza della miniera dipende dall'andamento della guerra» (astratto che agisce)"
+  ],
+  "non_verificabili": [
+   "Al Jazeera [1] non trovata dalla ricerca: non verificati i 36 morti dichiarati da Islamabad, il ruolo attribuito da Tarar a Sudais Baloch e i tre soldati afghani",
+   "Arab News Pakistan/Reuters [2] non trovata dalla ricerca: non verificati ora (22:30), bersaglio ISI a Nushki e cifra di 24 tra morti e feriti"
+  ],
+  "note": "Primo giro: fonti 5, completezza 5, prospettiva 5, struttura 3, regole 3. Verificati: Al Jazeera [3] (9 mld $, quote 50/25/25, ADB 300 mln agosto 2025, EXIM 1,25 mld, rapporto Barrick febbraio 2025 rischio alto, proroga di 12 mesi della revisione, ACLED/Sharma oltre 50 attacchi e Saindak/Reko Diq, Zaki Khalid su BLF/BLA); Asia Times [4] (Afzal, Giessen; 8 morti con due sudafricani e un australiano; sospensione Barrick; BLA designato ad agosto 2025, BLF no); Diplomatic Insight [7] (Hooker e Asim Iftikhar Ahmad, Islamabad 10 dicembre, quasi un decennio, Reko Diq in primo piano); citazione MEA [8] confermata da più testate («poorly orchestrated gimmicks… point fingers»). Carta coerente (586, 004, 356). Difetti minori non corretti: Al Jazeera [3] e [9] indicata solo come «(Qatar)» senza proprietà statale (dichiarata in [1]); lieve metonimia «la guerra di confine… è arrivata». 8 ricerche web."
  }
 ]

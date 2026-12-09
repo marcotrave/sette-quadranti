@@ -68,6 +68,52 @@
   "id": "2026-12-09_indopacifico"
  },
  {
+  "data": "2026-12-09",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Kenya: l'Alta Corte annulla l'accordo sanitario e di condivisione dei dati con gli Stati Uniti, primo stop giudiziario alla strategia «America First» per la salute globale",
+    "sintesi": "L'8 dicembre la giudice Patricia Nyaundi dell'Alta Corte di Milimani (Nairobi) ha dichiarato incostituzionali e annullato con effetto immediato il quadro di cooperazione sanitaria Kenya-Stati Uniti e l'accordo sulla condivisione dei dati sanitari firmati il 4 dicembre 2025 (circa 208 miliardi di scellini): la firma è avvenuta senza la partecipazione pubblica richiesta dall'articolo 10 della Costituzione e l'accordo sui dati manca della valutazione d'impatto prevista dalla legge sulla protezione dei dati, pur toccando persone con HIV e minori. La giudice ha respinto la sospensione chiesta dal governo, che temeva per il sostegno di bilancio alla sanità; i ricorsi erano di Okiya Omtatah, della Law Society of Kenya e della Consumers Federation. Premium Times ricorda che accordi analoghi sono stati firmati da Nigeria, Rwanda e Uganda; secondo l'ISS di Pretoria i memorandum, una ventina in Africa, tagliano in media del 40% i fondi e chiedono accesso a dati sanitari e biologici.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Standard (Kenya)",
+      "titolo": "Court nullifies Sh208b Kenya-US health deal over constitutional breaches",
+      "url": "https://www.standardmedia.co.ke/health-science/article/2001563858/court-nullifies-sh208b-kenya-us-health-deal-over-constitutional-breaches"
+     },
+     {
+      "nome": "Premium Times (Nigeria) (dal feed)",
+      "titolo": "Kenyan court voids $2.45 billion US health deal okayed by Nigeria, Rwanda, Uganda",
+      "url": "https://www.premiumtimesng.com/health/health-news/931150-kenyan-court-voids-2-45-billion-us-health-deal-okayed-by-nigeria-rwanda-uganda.html"
+     },
+     {
+      "nome": "ISS Africa – African Futures (Pretoria)",
+      "titolo": "Trump's African health strategy falters",
+      "url": "https://futures.issafrica.org/blog/2026/Trumps-African-health-strategy-falters"
+     }
+    ]
+   },
+   {
+    "titolo": "UE-Africa occidentale: Kallas ad Abidjan stanzia 35 milioni per le forze ivoriane e difende un approccio «su misura» verso i Paesi dell'AES",
+    "sintesi": "L'8 dicembre l'Alta rappresentante UE Kaja Kallas, ricevuta dal presidente Alassane Ouattara, ha annunciato per la Costa d'Avorio 35 milioni di euro di aiuto militare attraverso lo Strumento europeo per la pace, 14 milioni per l'Accademia internazionale di lotta al terrorismo di Jacqueville e 143,5 milioni per la filiera del cacao, citando il deterioramento della sicurezza nel Sahel. Sul dossier dell'Alleanza degli Stati del Sahel, che divide l'Unione dopo la richiesta di nove Stati membri di riprendere la cooperazione con Mali, Burkina Faso e Niger, Kallas ha difeso relazioni «su misura».",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Nord-Sud Quotidien (Abidjan)",
+      "titolo": "Cacao, défense, terrorisme… : l'Union européenne renforce son soutien à la Côte d'Ivoire",
+      "url": "https://www.nordsud.info/cacao-defense-terrorisme-lunion-europeenne-renforce-son-soutien-a-la-cote-divoire/"
+     },
+     {
+      "nome": "RFI Afrique (dal feed)",
+      "titolo": "En Côte d'Ivoire, la cheffe de la diplomatie européenne défend des relations «sur mesure» avec les pays de l'AES",
+      "url": "https://www.rfi.fr/fr/afrique/20261208-en-c%C3%B4te-d-ivoire-la-cheffe-de-la-diplomatie-europ%C3%A9enne-d%C3%A9fend-des-relations-sur-mesure-avec-les-pays-de-l-aes"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-09_africa"
+ },
+ {
   "data": "2026-12-08",
   "area": "nordamerica",
   "voci": [

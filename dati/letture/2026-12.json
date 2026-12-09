@@ -1,5 +1,21 @@
 [
  {
+  "data": "2026-12-09",
+  "area": "africa",
+  "titolo": "Etiopia-Eritrea, guerra di confine senza invasione: il rischio è l'errore di calcolo",
+  "fonte": {
+   "nome": "Critical Threats Project (American Enterprise Institute) – Africa File",
+   "prospettiva": "Washington, progetto del think tank conservatore AEI; valutazione militare di parte statunitense, esterna al quadrante",
+   "lingua": "inglese",
+   "autore": "Michael DeAngelo e Liam Karr",
+   "qualifica": "analisti del Critical Threats Project",
+   "data": "2026-12-03",
+   "url": "https://www.criticalthreats.org/analysis/ukraine-russia-libya-frn-drc-burundi-rwanda-ethiopia-eritrea-tplf-sudan-uae-rsf-saf"
+  },
+  "testo": "Da novembre Etiopia ed Eritrea combattono di fatto una guerra di confine: l'offensiva federale contro le forze tigrine ripiegate verso la frontiera, fermata attorno a Badme, ha messo i due eserciti a contatto diretto, mentre Abiy minaccia Asmara di «distruzione» e rilancia l'accesso al Mar Rosso. Secondo DeAngelo e Karr nessuna delle due parti può invadere a breve-medio termine: Addis Abeba deve ancora piegare il TPLF nel Tigray rurale e la ribellione Fano in Amhara, l'Eritrea ha un esercito più piccolo e mezzi sovietici contro i droni etiopici, ed entrambe temono di apparire aggressori. Asmara punta piuttosto a fare del Tigray una zona cuscinetto sostenendo il TPLF. Il pericolo, per gli autori, è un'escalation per errore di calcolo man mano che gli scontri si avvicinano al confine, da Badme a Bure.",
+  "id": "2026-12-09_africa"
+ },
+ {
   "data": "2026-12-08",
   "area": "nordamerica",
   "titolo": "Chip a Pechino, il caso Nvidia smonta il controllo delegato alle imprese",

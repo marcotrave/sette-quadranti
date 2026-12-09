@@ -171,6 +171,30 @@
  },
  {
   "data": "2026-12-09",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "Consiglio di sicurezza: la risoluzione 2840 aggiorna la tutela delle cure mediche in guerra a droni, IA e attacchi digitali; astenuti Stati Uniti e Russia",
+    "sintesi": "Il 7 dicembre il Consiglio di sicurezza ha adottato con 13 voti favorevoli e le astensioni di Stati Uniti e Russia la risoluzione 2840, promossa dalla Danimarca dopo quasi quattro mesi di negoziato, dieci anni dopo la 2286 del 2016 votata all'unanimità. Il testo condanna gli attacchi «double tap» contro feriti e soccorritori, vieta le interferenze digitali su ospedali e dati dei pazienti, chiede che IA e sistemi autonomi rafforzino e non indeboliscano la protezione, richiamando il controllo umano sulle armi letali autonome, e stabilisce che le strutture sanitarie sono presunte protette: la perdita della tutela richiede informazioni credibili, un avvertimento e un tempo ragionevole. Il segretario generale dovrà riferire sugli attacchi alla sanità nei rapporti Paese per Paese e il Consiglio si dice pronto a valutare sanzioni.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "UN News",
+      "titolo": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+      "url": "https://news.un.org/en/story/2026/12/1168955"
+     },
+     {
+      "nome": "Arab News (saudita, allineato)",
+      "titolo": "UN Security Council adopts its first resolution about AI, drone and cyber attacks on hospitals",
+      "url": "https://www.arabnews.com/world/un-security-council-adopts-its-first-resolution-about-ai-drone-and-cyber-attacks-on-hospitals-3015588"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-09_globale"
+ },
+ {
+  "data": "2026-12-09",
   "area": "europa",
   "voci": [
    {

@@ -27,7 +27,8 @@ Con mcp__claude-code-remote__list_triggers controlla last_run delle sessioni il 
 6. Fonti: python3 tools/conta_fonti.py per la regola del terzo; elenca le "fonti nuove" segnalate nelle note, le fonti
    "non raggiungibili" e "non trovate dalla ricerca" ricorrenti. Per le fonti dell'elenco date più volte per non
    raggiungibili, prova a raggiungerle tu passando dalla ricerca (due tentativi) e di' se il blocco è reale.
-   Proponi a Marco quali fonti nuove ricorrenti aggiungere all'elenco.
+   Proponi a Marco quali fonti nuove ricorrenti aggiungere all'elenco. Conta dalle note le ricerche "extended" della
+   settimana e quante hanno trovato qualcosa: di' se il limite (3/2/2 per sessione) va tenuto, allargato o tolto.
 7. Crisi in evidenza (criterio in notizie.md): le crisi aperte soddisfano ancora il criterio? Ne manca qualcuna
    evidente? Ce n'è qualcuna aperta per riempire o che mescola conflitti diversi? Le cronologie registrano sviluppi
    reali? Se una decisione è chiaramente sbagliata correggila; se è discutibile proponila a Marco.

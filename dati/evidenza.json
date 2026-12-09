@@ -1,5 +1,76 @@
 [
  {
+  "titolo": "Guerra nel Sahel (Mali, Burkina Faso, Niger)",
+  "area": "africa",
+  "attiva": true,
+  "aperta": "2026-12-09",
+  "cronologia": [
+   {
+    "data": "2026-05-01",
+    "testo": "Fine aprile: l'offensiva coordinata del JNIM, affiliato ad al-Qaeda, e dei separatisti tuareg del Fronte di liberazione dell'Azawad (FLA) costa la vita al ministro della Difesa maliano Sadio Camara; il 30 aprile il JNIM rivendica due posti di blocco alle porte di Bamako e i ribelli entrano nella base di Tessalit, mentre l'Africa Corps russo smentisce la caduta di Hombori.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/2026/5/1/rebel-checkpoints-reported-mali-capital-town-seized"
+     }
+    ]
+   },
+   {
+    "data": "2026-11-13",
+    "testo": "Nel nord del Burkina Faso, lungo il confine con il Mali, gli scontri tra JNIM e Stato islamico nel Sahel si intensificano da settembre; secondo ACLED la violenza politica ha fatto oltre 10.000 morti in Burkina Faso, Mali e Niger tra il 1° gennaio e il 28 novembre 2025, e la rivalità si estende al Niger (Tillabéri, Dosso) e allo Stato nigeriano di Kebbi. In Burkina Faso 4,5 milioni di persone hanno bisogno di aiuti nel 2026 secondo i piani ONU.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-01",
+    "testo": "Il JNIM impone da circa cinque giorni il blocco di Tonka, nella regione di Timbuctù, in risposta al dispiegamento di un distaccamento dell'esercito maliano con l'Africa Corps russo: raccolti bruciati alla vigilia della stagione del raccolto, strade minate, famiglie in fuga verso Timbuctù e Goundam (fonti locali e di sicurezza citate dall'AFP).",
+    "fonti": [
+     {
+      "nome": "Koaci (Abidjan, da AFP)",
+      "url": "https://www.koaci.com/article/2026/12/01/mali/politique/mali-les-jihadistes-du-jnim-imposent-un-blocus-a-la-ville-strategique-de-tonka_203220.html"
+     },
+     {
+      "nome": "Dakaractu (Dakar, da AFP)",
+      "url": "https://www.dakaractu.com/Mali-les-jihadistes-du-Jnim-amorcent-le-blocus-de-Tonka-pres-de-Tombouctou_a278717.html"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-05",
+    "testo": "Nove Stati dell'UE (Germania, Austria, Belgio, Spagna, Italia, Irlanda, Malta, Portogallo, Slovenia) chiedono alla Commissione di riprendere con Mali, Burkina Faso e Niger i programmi finanziati dall'Unione, sbloccando 195 milioni di euro non spesi; la Francia non aderisce.",
+    "fonti": [
+     {
+      "nome": "Burkina24 (Ouagadougou)",
+      "url": "https://burkina24.com/?p=463342"
+     },
+     {
+      "nome": "Koaci (Abidjan)",
+      "url": "https://www.koaci.com/article/2026/12/01/mali/politique/sahel-lallemagne-litalie-et-lespagne-poussent-lue-a-reprendre-la-cooperation-avec-laes_203236.html"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-08",
+    "testo": "Ad Abidjan l'Alta rappresentante UE Kaja Kallas annuncia 35 milioni di euro di aiuto militare alla Costa d'Avorio attraverso lo Strumento europeo per la pace, citando il deterioramento della sicurezza nel Sahel, e difende relazioni «su misura» con i Paesi dell'Alleanza degli Stati del Sahel.",
+    "fonti": [
+     {
+      "nome": "Nord-Sud Quotidien (Abidjan)",
+      "url": "https://www.nordsud.info/cacao-defense-terrorisme-lunion-europeenne-renforce-son-soutien-a-la-cote-divoire/"
+     },
+     {
+      "nome": "RFI Afrique (dal feed)",
+      "url": "https://www.rfi.fr/fr/afrique/20261208-en-c%C3%B4te-d-ivoire-la-cheffe-de-la-diplomatie-europ%C3%A9enne-d%C3%A9fend-des-relations-sur-mesure-avec-les-pays-de-l-aes"
+     }
+    ]
+   }
+  ],
+  "id": "sahel"
+ },
+ {
   "titolo": "Conflitto Pakistan-Afghanistan",
   "area": "indopacifico",
   "attiva": true,

@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-09",
+  "area": "mena",
+  "titolo": "Siria, la politica dei «nessun nemico» vale solo se paga in patria",
+  "fonte": {
+   "nome": "The New Arab – Analysis",
+   "prospettiva": "Londra, testata panaraba di proprietà qatariota; autore residente a Damasco",
+   "lingua": "inglese",
+   "autore": "Cian Ward",
+   "qualifica": "giornalista con base a Damasco, si occupa di conflitti, migrazioni e crisi umanitarie",
+   "data": "2026-12-07",
+   "url": "https://www.newarab.com/analysis/two-years-after-assad-how-syria-rewriting-its-foreign-policy"
+  },
+  "testo": "A due anni dalla caduta di Assad, il governo di al-Sharaa ha sostituito l'allineamento a un solo campo con un reingaggio verso quasi tutti: Casa Bianca e coalizione anti-IS, che hanno aperto la via alla fine delle sanzioni, due visite a Putin, aiuto militare ai sauditi contro gli Houthi, il ruolo di corridoio per il petrolio iracheno con Hormuz chiuso. Secondo Cian Ward la linea è coerente: evitare di tornare terreno di scontro tra potenze, senza scivolare nell'orbita turca e senza ricucire con Teheran, a cui Damasco non pagherà i debiti dell'era Assad. Il rischio, per l'autore, è la fragilità interna più che l'isolamento: le riforme liberiste alimentano malcontento e gli investitori restano diffidenti. Gli analisti citati vedono per il 2027 al massimo un'intesa di sicurezza limitata con Israele.",
+  "id": "2026-12-09_mena"
+ },
+ {
+  "data": "2026-12-09",
   "area": "africa",
   "titolo": "Etiopia-Eritrea, guerra di confine senza invasione: il rischio è l'errore di calcolo",
   "fonte": {

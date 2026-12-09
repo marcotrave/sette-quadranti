@@ -1,5 +1,42 @@
 [
  {
+  "titolo": "Conflitto Pakistan-Afghanistan",
+  "area": "indopacifico",
+  "attiva": true,
+  "aperta": "2026-12-09",
+  "cronologia": [
+   {
+    "data": "2026-12-05",
+    "testo": "Nella notte tra il 4 e il 5 dicembre miliziani assaltano il campo del progetto rame-oro di Reko Diq (Barrick) nel distretto di Chagai, in Belucistan: otto le vittime, tra cui un australiano e due sudafricani. Islamabad attribuisce l'attacco ai gruppi beluci che chiama «Fitna al-Hindustan» e accusa l'intelligence indiana, che respinge le accuse.",
+    "fonti": [
+     {
+      "nome": "Dawn (dal feed)",
+      "url": "https://www.dawn.com/news/2049174/govt-says-8-including-3-foreigners-martyred-in-terrorist-attack-on-reko-diq-camp-as-rescue-operation-concludes"
+     },
+     {
+      "nome": "Arab News Pakistan (gruppo saudita SRMG)",
+      "url": "https://www.arabnews.pk/pakistan/militants-attack-barick-gold-mine-in-southwest-pakistan-take-foreign-hostages-3009054"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-08",
+    "testo": "Il Pakistan colpisce nella notte tra il 7 e l'8 dicembre un presunto complesso terroristico nella provincia afghana di Nimroz, rivendicando oltre trentasei uccisi tra cui Sudais Baloch, indicato come tramite tra l'intelligence indiana e i talebani nell'attacco di Reko Diq. La sera dell'8 il ministero della Difesa afghano rivendica raid su un sito dell'ISI a Nushki, in Belucistan, con 24 militari pakistani uccisi o feriti secondo stime preliminari non verificate: è uno scambio diretto di colpi tra i due Stati, dopo i cicli di raid di giugno e settembre.",
+    "fonti": [
+     {
+      "nome": "Dawn",
+      "url": "https://www.dawn.com/news/2049862/over-three-dozen-terrorists-including-high-value-targets-killed-in-pakistan-airstrike-in-afghanistans-nimroz"
+     },
+     {
+      "nome": "Arab News Pakistan (gruppo saudita SRMG, da dispaccio Reuters)",
+      "url": "https://www.arabnews.pk/world/afghanistan-says-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-3009405"
+     }
+    ]
+   }
+  ],
+  "id": "pakistan-afghanistan"
+ },
+ {
   "titolo": "Guerra in Etiopia (Tigray, Amhara) e tensione con l'Eritrea",
   "area": "africa",
   "attiva": true,
@@ -139,6 +176,20 @@
      {
       "nome": "Middle East Eye (dal feed)",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-09",
+    "testo": "Dopo che la coalizione ha annunciato di aver distrutto a Saada una piattaforma di lancio usata contro Jazan, gli Houthi diffondono l'8 dicembre un avviso di evacuazione per la Kingdom Tower di Riad; nelle prime ore del 9 un proiettile colpisce il grattacielo, 13 feriti secondo la Protezione civile saudita. L'8 un drone aveva ferito quattro persone in una stazione di servizio a Khamis Mushait.",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (da dispaccio Reuters, dal feed)",
+      "url": "https://www.al-monitor.com/originals/2026/12/saudi-kingdom-tower-damaged-13-injured-latest-houthi-attack-riyadh-landmark"
+     },
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-issue-evacuation-warning-saudi-arabias-kingdom-tower"
      }
     ]
    }
@@ -648,6 +699,24 @@
       "url": "https://kyivindependent.com/exclusive-everyone-was-in-shock-trump-envoys-raised-fake-macron-burnham-call-in-ukraine-peace-talks/"
      }
     ]
+   },
+   {
+    "data": "2026-12-08",
+    "testo": "L'inviato Jared Kushner annuncia che nei prossimi giorni rappresentanti militari di Stati Uniti, Ucraina, Regno Unito, Francia, Germania, Italia, Polonia, UE e NATO si riuniranno a Bruxelles per pianificare gli assetti di sicurezza postbellici; con Witkoff ha discusso con il consigliere del Cremlino Ushakov uno scambio di prigionieri su larga scala prima di Natale.",
+    "fonti": [
+     {
+      "nome": "South China Morning Post (Hong Kong, proprietà Alibaba) (dal feed)",
+      "url": "https://www.scmp.com/news/world/europe/article/3377354/kushner-says-us-and-europe-hold-military-talks-ukraine-coming-days"
+     },
+     {
+      "nome": "Ukrainska Pravda (dal feed)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066769/"
+     },
+     {
+      "nome": "Meduza (dal feed)",
+      "url": "https://meduza.io/en/news/2026/12/08/trump-envoy-jared-kushner-says-big-russia-ukraine-prisoner-swap-is-planned-before-christmas"
+     }
+    ]
    }
   ],
   "titolo": "Negoziato sulla guerra in Ucraina",
@@ -947,6 +1016,20 @@
      {
       "nome": "Middle East Eye (dal feed)",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-lng-tanker-hit-unknown-projectile-hormuz"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-08",
+    "testo": "A cento giorni dall'avvio della campagna «Economic Outcast», il Tesoro USA sanziona una nuova rete di trasporto del petrolio iraniano guidata dall'ex deputato ucraino Viktor Baranskyi, con individui e società in Europa, Medio Oriente e Asia e due petroliere; Bessent sostiene che Teheran abbia perso il controllo delle proprie finanze, prevede una contrazione del PIL iraniano del 25% tra marzo 2026 e marzo 2027 e annuncia per i prossimi cento giorni una stretta sui beni all'estero dei funzionari iraniani.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions"
+     },
+     {
+      "nome": "Iran International (opposizione, finanziamenti contestati)",
+      "url": "https://www.iranintl.com/en/202612091119"
      }
     ]
    }

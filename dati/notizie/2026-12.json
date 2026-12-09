@@ -1,6 +1,52 @@
 [
  {
   "data": "2026-12-09",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Ecuador: il Comitato ONU per i diritti umani dà ragione a Correa sul caso Sobornos e chiede di restituirgli i diritti politici",
+    "sintesi": "Con un parere adottato il 2 novembre e reso noto l'8 dicembre, il Comitato dei diritti umani delle Nazioni Unite ha concluso che l'Ecuador ha violato gli articoli 14.1, 15 e 25 del Patto sui diritti civili e politici nel processo Sobornos contro l'ex presidente Rafael Correa, mettendo in dubbio l'indipendenza dei giudici e giudicando retroattiva la revoca della sua pensione vitalicia. Il Comitato chiede la revisione del processo, la restituzione dei diritti politici, il ripristino della pensione con gli arretrati e un indennizzo, con 180 giorni per riferire; non ordina l'annullamento della condanna e non ha riscontrato violazioni della presunzione d'innocenza. Il parere arriva il giorno dopo la proroga fino a marzo 2028 della sospensione di Revolución Ciudadana; il presidente colombiano Petro lo ha salutato attaccando Noboa.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "El Comercio (Quito)",
+      "titolo": "Rafael Correa y el caso Sobornos, ¿qué concluyó el Comité de Derechos Humanos de la ONU?",
+      "url": "https://www.elcomercio.com/actualidad/politica/rafael-correa-caso-sobornos-conclusiones-comite-derechos-humanos-onu/"
+     },
+     {
+      "nome": "El País América (dal feed)",
+      "titolo": "La ONU falla a favor de Rafael Correa y pide la restitución de sus derechos políticos en Ecuador",
+      "url": "https://elpais.com/america/2026-12-08/la-onu-falla-a-favor-de-rafael-correa-y-pide-la-restitucion-de-sus-derechos-politicos-en-ecuador.html"
+     },
+     {
+      "nome": "Infobae (da agenzie)",
+      "titolo": "Petro celebra fallo de la ONU a favor de Rafael Correa y cuestiona a Noboa y Marco Rubio",
+      "url": "https://infobae.com/america/agencias/2026/12/08/petro-celebra-fallo-de-la-onu-a-favor-de-rafael-correa-y-cuestiona-a-noboa-y-marco-rubio"
+     }
+    ]
+   },
+   {
+    "titolo": "Cuba-Stati Uniti: L'Avana protesta con Washington e Ottawa per il sorvolo dell'ultraleggero, dopo che il capo della CIA ha evocato la sorte di Maduro",
+    "sintesi": "L'8 dicembre il ministero degli Esteri cubano ha presentato note di protesta a Stati Uniti e Canada e chiesto misure contro operazioni partite dal territorio statunitense, quattro giorni dopo che un ultraleggero era entrato nello spazio aereo dell'isola senza essere intercettato; il regime avverte che impedirà nuove incursioni. Il 5 dicembre, al Reagan National Defense Forum, il direttore della CIA John Ratcliffe aveva detto di aver avvertito i dirigenti cubani di non fare la fine di Maduro, catturato dalle forze americane il 3 gennaio, e che Cina, Iran e Russia operano a Cuba impunemente.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Infobae (dal feed)",
+      "titolo": "El régimen cubano advierte que impedirá nuevas incursiones tras el sobrevuelo no autorizado sobre La Habana",
+      "url": "https://www.infobae.com/cuba/2026/12/08/el-regimen-cubano-advierte-que-impedira-nuevas-incursiones-tras-el-sobrevuelo-no-autorizado-sobre-la-habana/"
+     },
+     {
+      "nome": "Perfil (Buenos Aires, da Clarín)",
+      "titolo": "El director de la CIA reveló la advertencia que le hizo al gobierno cubano",
+      "url": "https://perfil.com/actualidad/el-director-de-la-cia-revelo-la-advertencia-que-le-hizo-al-gobierno-cubano-podrian-enfrentarse-a-una-operacion-similar-a-la-de-venezuela-adxLB0R5gi83"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-09_latam"
+ },
+ {
+  "data": "2026-12-09",
   "area": "indopacifico",
   "voci": [
    {

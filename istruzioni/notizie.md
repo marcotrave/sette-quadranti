@@ -35,6 +35,21 @@ si può citare SENZA aprirlo, a queste condizioni:
   letti per intero.
 Non vale per le voci senza data né per i sommari vuoti o che ripetono solo il titolo senza il fatto.
 
+## Prova Parallel Search (decisione di Marco, dal 10/12 al 16/12)
+Se tra i tuoi strumenti c'è mcp__Parallel_Search__web_fetch (cercalo con ToolSearch "parallel web_fetch"), usalo per
+leggere le pagine che WebFetch non apre: i link della raccolta dei feed e le pagine "non raggiungibili". Verificato il
+9/12: apre i link della raccolta (Radio Tamazuj, Rapporteur) che WebFetch rifiuta.
+- Passa gli indirizzi esatti, più URL con lo stesso scopo in una sola chiamata, con un "objective" breve (data, fatti,
+  autore); lascia full_content spento salvo bisogno reale. Controlla la data nella pagina.
+- Una pagina letta così vale come aperta e letta: si cita con il nome della testata, senza "(dal feed)". Le citazioni
+  "dal feed" restano solo per ciò che non sei riuscito a leggere nemmeno così.
+- Non usarlo per i siti che vietano la lettura automatica (elenco in fonti.md: The Hindu, Indian Express, Balkan
+  Insight, NBC News, France 24, ISPI) né per testi a pagamento.
+- mcp__Parallel_Search__web_search si può usare come seconda ricerca quando WebSearch non trova nulla; conta nel budget
+  come una ricerca.
+- Nella nota di stato: "Parallel: N pagine lette (di cui N link della raccolta), N errori". Se lo strumento non c'è o non
+  risponde, scrivilo e lavora come prima.
+
 ## Quantità (decisione di Marco)
 Per ogni area 2-3 voci; al massimo 4 solo nei giorni davvero movimentati (lo script rifiuta la quinta). Se nulla soddisfa
 i criteri, una sola voce o nessuna (in quel caso non salvare il documento e annotalo nella nota): non riempire mai.

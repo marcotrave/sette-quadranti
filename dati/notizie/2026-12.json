@@ -200,6 +200,74 @@
  },
  {
   "data": "2026-12-10",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Corea del Nord: missili balistici a corto raggio fino a 870 km, primo lancio da 39 giorni subito dopo il vertice nucleare Seul-Washington",
+    "sintesi": "Il 9 dicembre intorno alle 16.30 la Corea del Nord ha lanciato dall'area di Pyongyang più missili balistici a corto raggio verso il Mar del Giappone: per lo Stato maggiore sudcoreano hanno volato oltre 800 km e potrebbe trattarsi di un KN-23 a gittata estesa, per il ministero della Difesa giapponese i missili erano almeno due, di 530 e oltre 870 km, il secondo forse su traiettoria irregolare, entrambi caduti fuori dalla zona economica esclusiva. Il lancio, che Tokyo e Seul giudicano una violazione delle risoluzioni del Consiglio di sicurezza, arriva dopo la settima riunione del Gruppo consultivo nucleare tra Corea del Sud e Stati Uniti, a una settimana dalla visita di Stato di Kim a Pechino e prima del G20 di Miami; il 10 dicembre i tre alleati si sono consultati per telefono.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Yonhap",
+      "titolo": "(2nd LD) N. Korea fires short-range ballistic missiles after Seoul-Washington's nuclear deterrence talks",
+      "url": "https://en.yna.co.kr/view/AEN20261209009252315"
+     },
+     {
+      "nome": "Ministero della Difesa giapponese (comunicato)",
+      "titolo": "北朝鮮弾道ミサイル発射に関する情報（令和8年12月9日）",
+      "url": "https://www.mod.go.jp/j/press/news/2026/12/09e.pdf"
+     },
+     {
+      "nome": "Nippon.com (Jiji Press)",
+      "titolo": "(Update) N. Korea Fires Several Short-Range Ballistic Missiles",
+      "url": "https://www.nippon.com/en/articles/-/58648"
+     }
+    ]
+   },
+   {
+    "titolo": "India-Bangladesh: a tre giorni dalla scadenza del trattato sul Gange, Dacca chiede un nuovo accordo con la clausola di garanzia del 1977",
+    "sintesi": "Il ministro bangladese delle Risorse idriche Shahiduddin Chowdhury Anee ha detto il 9 dicembre al Daily Star che il governo di Tarique Rahman non rinnoverà il trattato trentennale del 1996, che scade il 12 dicembre, ma propone un nuovo accordo con una clausola che garantisca al Bangladesh, come nel 1977, almeno l'80% della quota assegnata nei mesi secchi, con revisione ogni cinque anni; l'invito formale è già stato inviato a Nuova Delhi. Il governo indiano rimanda alla Commissione congiunta dei fiumi e, secondo fonti citate dalla stampa indiana, considera la garanzia irrealizzabile; sulla trattativa pesa la presenza in India dell'ex premier Sheikh Hasina, di cui Dacca chiede l'estradizione.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Daily Star",
+      "titolo": "Dhaka seeks new Ganges treaty with 1977-style guarantee clause",
+      "url": "https://www.thedailystar.net/news/news/dhaka-seeks-new-ganges-treaty-1977-style-guarantee-clause-4356411"
+     },
+     {
+      "nome": "Scroll",
+      "titolo": "Bangladesh proposes new Ganga water agreement with guarantee clause from 1977 pact",
+      "url": "https://scroll.in/latest/1097654/bangladesh-proposes-new-ganga-water-agreement-with-guarantee-clause-from-1977-pact?utm_source=rss&utm_medium=public"
+     }
+    ]
+   },
+   {
+    "titolo": "Taiwan-Cina: Taipei vieta per la prima volta l'ingresso ai vertici dell'ufficio per Taiwan di Shanghai prima del Forum delle due città",
+    "sintesi": "L'8 dicembre la commissione interministeriale taiwanese ha autorizzato la delegazione guidata dal vicesindaco di Shanghai Lu Shan per il Forum Taipei-Shanghai del 16 dicembre, ma ha negato l'ingresso alla direttrice e al vicedirettore dell'Ufficio per gli affari di Taiwan di Shanghai, Jin Mei e Li Xiaodong: è la prima volta nella storia del forum, uno dei pochi canali ufficiali rimasti dopo la sospensione del dialogo nel 2016. Il Consiglio per gli affari continentali richiama il divieto di principio in vigore dalle linee guida di Pechino del 2024 contro i «separatisti»; il 9 dicembre la portavoce dell'Ufficio per Taiwan del Consiglio di Stato Zhu Fenglian ha accusato il governo del DPP di essere l'unico ostacolo agli scambi.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Focus Taiwan/CNA (agenzia statale taiwanese)",
+      "titolo": "Taiwan rejects Beijing's accusations of obstructing Twin-City Forum",
+      "url": "https://focustaiwan.tw/politics/202612090022"
+     },
+     {
+      "nome": "Lianhe Zaobao (Singapore)",
+      "titolo": "台湾首禁上海台办主任赴台参加双城论坛",
+      "url": "https://www.zaobao.com.sg/news/china/story20261209-10130339"
+     },
+     {
+      "nome": "Global Times (voce ufficiale cinese)",
+      "titolo": "DPP authorities' one-sided obstruction the only obstacle to cross-Straits city exchanges",
+      "url": "https://www.globaltimes.cn/page/202612/1375934.shtml"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-10_indopacifico"
+ },
+ {
+  "data": "2026-12-10",
   "area": "africa",
   "voci": [
    {

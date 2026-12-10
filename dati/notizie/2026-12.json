@@ -1,5 +1,73 @@
 [
  {
+  "data": "2026-12-10",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Shutdown: la Camera approva la legge ponte fino al 19 marzo, al Senato i democratici bocciano il pacchetto di Thune in attesa dei limiti alla guerra all'Iran",
+    "sintesi": "Il 9 dicembre la Camera ha approvato con 344 voti contro 74 una legge ponte ridotta che finanzia la maggior parte delle agenzie federali ai livelli attuali fino al 19 marzo 2027 e dà copertura annuale a ramo legislativo, edilizia militare e veterani. Poche ore dopo il Senato ha respinto con 45 voti contro 50 la mozione per procedere sul veicolo legislativo del pacchetto più ampio voluto dal leader Thune, che vorrebbe unire legge ponte, bilancio della difesa, legge agricola e fondi supplementari al Pentagono; i democratici, determinanti per i 60 voti, chiedono in cambio il divieto di finanziare operazioni offensive contro l'Iran. I fondi scadono a mezzanotte di venerdì 11 dicembre.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Guardian",
+      "titolo": "US House approves stopgap funding measure to avert government shutdown",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "US Senate fails to advance government funding bill to avert Dec. 11 shutdown",
+      "url": "http://www.aa.com.tr/en/americas/us-senate-fails-to-advance-government-funding-bill-to-avert-dec-11-shutdown/4153785"
+     },
+     {
+      "nome": "The Hill",
+      "titolo": "Senate zeroes in on deal to prevent shutdown, limit Iran war",
+      "url": "https://thehill.com/homenews/senate/6267375-defense-spending-iran-strike-debate"
+     }
+    ]
+   },
+   {
+    "titolo": "Canada: il governo Carney vara «North Star», la prima politica estera in vent'anni, per ridurre la dipendenza dagli Stati Uniti",
+    "sintesi": "Il 9 dicembre la ministra degli Esteri Anita Anand ha presentato a Ottawa «North Star: Canada's Foreign Policy», primo documento del genere da oltre vent'anni, che orienta la politica estera verso «autonomia strategica» e «resilienza nazionale» con tre pilastri: diversificare i rapporti internazionali, costruire capacità strategiche con partner fidati in otto settori (dalla difesa ai minerali critici) e guidare coalizioni di medie potenze. Il testo afferma che il Canada non può più dare per scontata la partnership economica con gli Stati Uniti nella forma passata, indica l'India tra i partner fidati e prevede una «ricalibratura» con la Cina; non fissa però scadenze né nuovi stanziamenti.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Global Affairs Canada (comunicato)",
+      "titolo": "Minister Anand launches North Star: Canada's Foreign Policy to strengthen Canadian strategic autonomy and national resilience",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-launches-north-star-canadas-foreign-policy-to-strengthen-canadian-strategic-autonomy-and-national-resilience.html"
+     },
+     {
+      "nome": "The Guardian",
+      "titolo": "Canada unveils new 'North Star' foreign policy plan to reduce reliance on US",
+      "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us"
+     },
+     {
+      "nome": "Global News (Canadian Press)",
+      "titolo": "Carney government releases new foreign policy documents focused on economy",
+      "url": "https://globalnews.ca/news/12185775/carney-government-new-foreign-policy/"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-Russia: il direttore dell'FBI Patel a Mosca, prima visita di un capo del Bureau dal 2013, incontra il capo dell'FSB Bortnikov",
+    "sintesi": "Secondo Axios, ripreso dal Guardian e confermato dall'AP, il direttore dell'FBI Kash Patel è arrivato a Mosca domenica 6 dicembre con un aereo del governo ed è ripartito martedì 8, dopo aver incontrato il direttore del Servizio federale di sicurezza russo Aleksandr Bortnikov; la visita non era stata annunciata. Il procuratore generale Todd Blanche ha detto il 9 dicembre che l'obiettivo era discutere la cooperazione su sicurezza informatica e terrorismo, mentre il negoziato sull'Ucraina resta aperto.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Guardian",
+      "titolo": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow"
+     },
+     {
+      "nome": "The Hill",
+      "titolo": "FBI chief Patel made undisclosed trip to Russia: Report",
+      "url": "https://thehill.com/homenews/administration/6270300-patel-russia-trip-confirmed/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-10_nordamerica"
+ },
+ {
   "data": "2026-12-09",
   "area": "nordamerica",
   "voci": [

@@ -69,6 +69,69 @@
  },
  {
   "data": "2026-12-10",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Colombia: drone con esplosivo contro l'elicottero di De la Espriella a Pasto, muore una civile; il presidente militarizza la città",
+    "sintesi": "Il 9 dicembre, all'arrivo del presidente Abelardo de la Espriella a Pasto per un consiglio di sicurezza, un drone carico di esplosivo diretto all'eliporto è finito su una casa del quartiere El Bosque, uccidendo una donna di 62 anni e ferendo gravemente il fratello. Il presidente ha attribuito l'attacco al blocco Jacobo Arenas della dissidenza di «Iván Mordisco» e il ministero della Difesa indica come principale sospettato un capo del Fronte Franco Benavides; da oggi arrivano in città 300 uomini della polizia militare. Secondo la Fundación Ideas para la Paz, fino a metà novembre gli attacchi con droni nel Paese erano stati 390 nel 2026, contro due nel 2023.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "La Silla Vacía",
+      "titolo": "Minuto a minuto: atentado contra el presidente en Pasto",
+      "url": "https://www.lasillavacia.com/en-vivo/atentado-en-pasto-con-dron-contra-abelardo-dejo-una-persona-muerta/"
+     },
+     {
+      "nome": "El País América",
+      "titolo": "Abelardo de la Espriella denuncia un fallido atentado en su contra",
+      "url": "https://elpais.com/america-colombia/2026-12-09/abelardo-de-la-espriella-denuncia-un-fallido-atentado-en-su-contra.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Colombia-Stati Uniti: da Washington il ministro Mora esclude basi e affiancamento operativo delle truppe americane, la cooperazione resta assistenza e consulenza",
+    "sintesi": "Nella prima missione congiunta a Washington dei vertici della sicurezza colombiana, il 9 dicembre il ministro della Difesa Jorge Mora ha escluso basi militari statunitensi e ha spiegato che l'«accompagnamento» operativo delle forze americane non è possibile senza autorizzazione del Congresso e per vincoli costituzionali: la cooperazione resta limitata ad assistenza e consulenza. Il Pentagono ha annunciato un tavolo tecnico comune che dal 2027 lavorerà su frontiere, cybersicurezza, difesa antidroni e mobilità aerea; la precisazione arriva dopo le voci di novembre su un rifiuto colombiano di operazioni congiunte e dopo la vittoria democratica alle elezioni di medio termine.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "La Silla Vacía",
+      "titolo": "Colombia confirma que no tendrá bases ni acompañamiento militar gringo",
+      "url": "https://www.lasillavacia.com/en-vivo/colombia-confirma-que-no-tendra-bases-ni-acompanamiento-militar-gringo/"
+     },
+     {
+      "nome": "Caracol Radio",
+      "titolo": "MinDefensa descartó bases militares de EE.UU. en Colombia: “tenemos una Constitución que lo impide”",
+      "url": "https://caracol.com.co/2026/12/09/el-ministro-de-defensa-en-su-visita-a-washington-descarto-bases-militares-de-eeuu-en-colombia"
+     },
+     {
+      "nome": "Radio Mitre",
+      "titolo": "Colombia y Estados Unidos crean una mesa técnica para reforzar las capacidades militares colombianas",
+      "url": "https://radiomitre.cienradios.com/internacionales/colombia-y-estados-unidos-crean-una-mesa-tecnica-para-reforzar-las-capacidades-militares-colombianas"
+     }
+    ]
+   },
+   {
+    "titolo": "Venezuela: Rubio ribadisce la tabella di marcia americana, nuovo CNE, vacanza della presidenza ed elezioni entro sei mesi, e avverte Machado sui contratti petroliferi",
+    "sintesi": "Nella conferenza stampa di fine anno del 9 dicembre il segretario di Stato Marco Rubio ha detto che in Venezuela si vedono «semi» di democrazia e ha descritto la sequenza auspicata da Washington: rinnovo delle istituzioni elettorali e giudiziarie, dichiarazione della vacanza della presidenza e un periodo di sei mesi per votare in una data fissata dalle istituzioni venezuelane. Rispondendo al consigliere energetico di María Corina Machado, che aveva annunciato una revisione degli accordi firmati quest'anno con il governo di Delcy Rodríguez, ha avvertito che annullarli sarebbe «molto distruttivo» e che chi tocca gli interessi statunitensi «avrebbe un problema» con Washington.",
+    "natura": "voce-ufficiale",
+    "fonti": [
+     {
+      "nome": "Efecto Cocuyo",
+      "titolo": "Rubio: En Venezuela comienzan a verse \"semillas\" de democracia y respalda plan de transición con elecciones en 6 meses",
+      "url": "https://efectococuyo.com/internacionales/marco-rubio-afirmo-que-en-venezuela-comienzan-a-verse-semillas-de-democracia-y-respalda-plan-de-transicion-con-elecciones-en-6-meses/"
+     },
+     {
+      "nome": "El País",
+      "titolo": "Marco Rubio: “Sería muy destructivo para Venezuela” no respetar los acuerdos petroleros pactados con EE UU",
+      "url": "https://elpais.com/us/2026-12-09/marco-rubio-seria-muy-destructivo-para-venezuela-no-respetar-los-acuerdos-petroleros-pactados-con-ee-uu.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-10_latam"
+ },
+ {
+  "data": "2026-12-10",
   "area": "africa",
   "voci": [
    {

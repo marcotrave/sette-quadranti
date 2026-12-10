@@ -268,6 +268,47 @@
  },
  {
   "data": "2026-12-10",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "ONU, successione a Guterres: Rubio dice che un membro permanente ha un'opposizione «quasi insormontabile» al principale candidato latinoamericano",
+    "sintesi": "Nella conferenza di fine anno del 9 dicembre il segretario di Stato Marco Rubio ha detto che Washington non si oppone a un segretario generale latinoamericano, ma che un candidato di primo piano della regione incontra l'opposizione «quasi insormontabile» di un altro membro permanente, senza nominare né il candidato né il Paese; ha aggiunto che, senza accordo entro il 31 dicembre, l'ONU entrerebbe in una sorta di gestione provvisoria senza precedenti. Dopo dieci sondaggi informali senza consenso, la costaricana Rebeca Grynspan resta in testa ma con due «scoraggiamenti» di membri permanenti, mentre l'emiratina Lana Nusseibeh ne ha uno; l'undicesimo sondaggio è previsto per venerdì 11 dicembre.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (Reuters)",
+      "titolo": "Rubio says Latin American UN candidate faces 'almost intractable opposition'",
+      "url": "https://www.al-monitor.com/originals/2026/12/rubio-says-latin-american-un-candidate-faces-almost-intractable-opposition"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo; gli Emirati esprimono una candidata)",
+      "titolo": "Headless UN: Who will lead if major powers can't agree on next secretary general?",
+      "url": "https://www.thenationalnews.com/news/2026/12/09/un-secretary-general-race/"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina, rapporto ONU: tra giugno e novembre il danno ai civili tocca il livello più alto dal 2022, +76% sull'anno precedente",
+    "sintesi": "Il rapporto semestrale dell'Ufficio ONU per i diritti umani pubblicato il 9 dicembre conta, tra il 1° giugno e il 30 novembre, almeno 2.087 civili uccisi e 12.390 feriti nel territorio controllato dal governo ucraino, il 76% in più dello stesso periodo del 2025, con un bilancio mensile sempre superiore a quello degli stessi mesi di ogni anno precedente; le bombe plananti hanno ucciso almeno 446 civili, il 152% in più. Nei territori occupati dalla Russia l'ONU ha verificato 108 civili uccisi, con un bilancio reale probabilmente molto più alto; il rapporto documenta anche maltrattamenti di prigionieri di guerra da entrambe le parti e almeno 491 processi russi contro civili ucraini per tradimento o spionaggio dal 2022.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "UN News",
+      "titolo": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168969"
+     },
+     {
+      "nome": "OHCHR – Missione di monitoraggio in Ucraina (rapporto)",
+      "titolo": "Report on the human rights situation in Ukraine, 1 June 2026 to 30 November 2026",
+      "url": "https://ukraine.ohchr.org/en/Report-on-the-human-rights-situation-in-Ukraine-1-June-2026-to-30-November-2026"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-10_globale"
+ },
+ {
+  "data": "2026-12-10",
   "area": "europa",
   "voci": [
    {

@@ -125,5 +125,24 @@
    "Arab News Pakistan/Reuters [2] non trovata dalla ricerca: non verificati ora (22:30), bersaglio ISI a Nushki e cifra di 24 tra morti e feriti"
   ],
   "note": "Primo giro: fonti 5, completezza 5, prospettiva 5, struttura 3, regole 3. Verificati: Al Jazeera [3] (9 mld $, quote 50/25/25, ADB 300 mln agosto 2025, EXIM 1,25 mld, rapporto Barrick febbraio 2025 rischio alto, proroga di 12 mesi della revisione, ACLED/Sharma oltre 50 attacchi e Saindak/Reko Diq, Zaki Khalid su BLF/BLA); Asia Times [4] (Afzal, Giessen; 8 morti con due sudafricani e un australiano; sospensione Barrick; BLA designato ad agosto 2025, BLF no); Diplomatic Insight [7] (Hooker e Asim Iftikhar Ahmad, Islamabad 10 dicembre, quasi un decennio, Reko Diq in primo piano); citazione MEA [8] confermata da più testate («poorly orchestrated gimmicks… point fingers»). Carta coerente (586, 004, 356). Difetti minori non corretti: Al Jazeera [3] e [9] indicata solo come «(Qatar)» senza proprietà statale (dichiarata in [1]); lieve metonimia «la guerra di confine… è arrivata». 8 ricerche web."
+ },
+ {
+  "data": "2026-12-10",
+  "voti": {
+   "fonti": 4,
+   "completezza": 5,
+   "prospettiva": 5,
+   "struttura": 4,
+   "regole": 4
+  },
+  "media": 4.4,
+  "giri": 2,
+  "correzioni": [
+   "Struttura: §2 «L'impianto è quello annunciato: tre pilastri (…) e una cornice dichiarata» → «North Star poggia su tre pilastri (…) e su una cornice dichiarata» (frase d'apertura che annunciava il contenuto)"
+  ],
+  "non_verificabili": [
+   "Comunicato Global Affairs Canada [1] e discorso di Anand [2] non trovati dalla ricerca (4 tentativi): non verificati il silenzio sugli Stati Uniti, i 33 miliardi, i 52 Paesi, gli otto settori e le gerarchie del discorso (USA, Cina, India, UE membro associato)"
+  ],
+  "note": "Primo giro: fonti 4, completezza 5, prospettiva 5, struttura 3, regole 4. Verificati: CIPS/Meyer [8] (Terza opzione 1972 dopo gli shock di Nixon e il dazio del 10%; quota USA mai sotto il 65% e di nuovo intorno al 70% a fine decennio; Mulroney torna all'integrazione con FTA e NAFTA); Canadian Encyclopedia [9] (FIRA, Petro-Canada, legame contrattuale con la CEE 1976); Deccan Herald/PTI [11] (Toronto 11 e Ottawa 12 dicembre, prima visita bilaterale dal 2015, CEPA, circa 30 mld USD nel 2025, obiettivo 70 mld entro il 2030); LeBlanc [5] (CUSMA in vigore fino al 2036, trattative sui dazi settoriali su acciaio, alluminio, auto e legname); CTV [6] (rifiuto del rinnovo e revisioni annuali dal 1° luglio 2026). Aritmetica del raddoppio coerente (75/125 = 60%). Difetti minori non corretti: il contrasto «collettiva/nazionale» è implicito in Meyer, che non lo formula (lo ricava il testo da «middle powers must act together» e dalla strategia industriale nazionale di Sharp); «dal luglio 2026» per le trattative sui dazi settoriali è più preciso come «almeno dal luglio»; Berlino citata tra i partner senza altro riscontro nel testo; CFR indicato «di Washington» nel testo e «New York» nelle fonti. 13 ricerche web."
  }
 ]

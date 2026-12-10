@@ -69,6 +69,74 @@
  },
  {
   "data": "2026-12-10",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Israele: Eisenkot firma l'intesa con United Torah Judaism e porta oggi il governo alla Knesset, Netanyahu verso l'uscita",
+    "sintesi": "Il 9 dicembre Gadi Eisenkot ha firmato gli accordi di coalizione con Yesh Atid, Yisrael Beiteinu, i Democratici e il partito ultraortodosso United Torah Judaism, che ottiene tra l'altro il ministero dell'Edilizia e un diritto di veto sulle questioni di religione e Stato; il voto di fiducia è fissato per il pomeriggio del 10 dicembre e, poiché basta superare i voti del blocco di Netanyahu (46), Eisenkot dovrebbe contare su 51-55 voti più l'appoggio esterno di Ra'am, mentre la Lista Unita si asterrà. L'intesa con gli haredim, legata all'esenzione dalla leva, ha provocato le dimissioni di un deputato del suo partito Yashar; Netanyahu promette di far cadere il governo dall'opposizione.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The New Arab (proprietà qatariota)",
+      "titolo": "Eisenkot signs coalition agreement, vote to oust Netanyahu nears",
+      "url": "https://www.newarab.com/news/eisenkot-signs-coalition-agreement-vote-oust-netanyahu-nears"
+     },
+     {
+      "nome": "Al-Monitor (AFP)",
+      "titolo": "Eisenkot on course to become Israel PM, ousting Netanyahu",
+      "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-course-become-israel-pm-ousting-netanyahu"
+     }
+    ]
+   },
+   {
+    "titolo": "Libano: al nono giorno di proteste Hezbollah isola per ore Beirut dalle periferie e porta i blocchi nei quartieri cristiani; Aoun: «minaccia alla pace civile»",
+    "sintesi": "Il 9 dicembre, dopo che il presidente Joseph Aoun ha firmato il decreto che rinvia al Consiglio giudiziario il caso degli esplosivi sequestrati il 5 ottobre a Dahr al-Baydar, i sostenitori di Hezbollah hanno bloccato dalle 6 alle 10 quasi tutti gli accessi a Beirut e, per la prima volta, strade dei quartieri a maggioranza cristiana del Metn, prima che esercito e polizia le riaprissero; in serata nuovi scontri vicino al Grand Serail. Aoun ha detto che le proteste hanno perso il carattere pacifico e che lo Stato non accetterà compromessi; i partiti cristiani e il Partito socialista progressista chiedono una risposta più dura, mentre le forze di sicurezza contano circa 120 feriti in una settimana.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "titolo": "Hezbollah Protests Temporarily Cut Off Lebanese Capital and Its Suburbs",
+      "url": "https://english.aawsat.com/node/5350940"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Hezbollah supporters to stage nationwide shutdown as Lebanon tensions soar",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/09/hezbollah-supporters-to-stage-nationwide-shutdown-as-lebanon-tensions-soar/"
+     },
+     {
+      "nome": "Al Jazeera (Qatar) (dal feed)",
+      "titolo": "Hezbollah supporters clash with riot police on ninth day of protests",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "titolo": "Iran: giornata di chiusura nazionale per risparmiare gas e frenare l'influenza, almeno 11 province rischiano tagli al riscaldamento",
+    "sintesi": "Il 9 dicembre il governo iraniano ha chiuso uffici pubblici e istituzioni in tutto il Paese, con scuole e università in didattica a distanza, citando l'epidemia di influenza, oltre la soglia d'allerta in tutte le 31 province, e la necessità di ridurre i consumi di gas, saliti a 557 milioni di metri cubi al giorno; secondo la portavoce Fatemeh Mohajerani almeno 11 province, Teheran compresa, rischiano interruzioni del gas per il riscaldamento. Teheran attribuisce la crisi anche ai danni di guerra al giacimento di South Pars, Washington al blocco navale dei porti iraniani.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "DW",
+      "titolo": "Iran shuts down public facilities over fuel shortages, flu",
+      "url": "https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Iran declares nationwide holiday to save energy as winter heating is at risk",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/iran-declares-nationwide-holiday-to-save-energy-as-winter-heating-is-at-risk"
+     },
+     {
+      "nome": "Xinhua (agenzia di Stato cinese)",
+      "titolo": "Iran to close gov't offices Wednesday to curb flu outbreak, conserve energy",
+      "url": "https://english.news.cn/20261208/8377219f7b704a16a1faf8e4be388ca8/c.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-10_mena"
+ },
+ {
+  "data": "2026-12-10",
   "area": "latam",
   "voci": [
    {

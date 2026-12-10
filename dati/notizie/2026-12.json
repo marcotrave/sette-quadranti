@@ -268,6 +268,69 @@
  },
  {
   "data": "2026-12-10",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "UE: la Commissione presenta DiversifyEU, strumenti per ridurre le dipendenze strategiche e un «interruttore» rapido contro la coercizione economica",
+    "sintesi": "Il 9 dicembre la Commissione ha adottato il pacchetto DiversifyEU: uno strumento di diversificazione che, quando l'Unione dipende da un solo fornitore per oltre il 50% di un bene o servizio, permette dazi, contingenti, restrizioni all'export, acquisti comuni e scorte, con magneti permanenti e inverter in cima alla lista; e un nuovo strumento di risposta rapida contro la coercizione che la Commissione potrà attivare salvo il veto di una maggioranza qualificata di Stati, soglia più bassa di quella dello strumento anticoercizione esistente. Šefčovič e Séjourné non hanno nominato alcun Paese, ma il bersaglio implicito è la Cina, che ha un avanzo commerciale con l'UE di circa un miliardo di euro al giorno; Pechino dice di seguire il dossier e che difenderà i propri interessi. Il pacchetto deve passare da Parlamento e Consiglio.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Commissione europea (comunicato)",
+      "titolo": "Commission proposes comprehensive package to make EU supply chains more resilient and strengthen its trade toolbox",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2720"
+     },
+     {
+      "nome": "Rapporteur (ex Euractiv)",
+      "titolo": "EU unveils plan to curb 'deadly' Chinese dependencies",
+      "url": "https://www.rapporteur.com/news/eu-unveils-plan-to-curb-deadly-chinese-dependencies/"
+     },
+     {
+      "nome": "ABC News (AP)",
+      "titolo": "EU rolls out economic defenses aimed at China in all but name",
+      "url": "https://abcnews.com/International/wireStory/eu-rolls-economic-defenses-aimed-china-138786101"
+     }
+    ]
+   },
+   {
+    "titolo": "NATO-Ucraina: la Grecia sospende i nuovi contributi al PURL, il fondo per comprare armi americane per Kyiv",
+    "sintesi": "Secondo Kathimerini, ripresa il 9 dicembre dalla stampa ucraina, il ministro degli Esteri Giorgos Gerapetritis ha comunicato alla riunione NATO del 2 dicembre che Atene per ora non verserà nuovi contributi al PURL, il meccanismo con cui gli alleati comprano armi statunitensi per l'Ucraina, nonostante le pressioni di Washington; l'anno scorso la Grecia aveva dato 23,5 milioni di dollari. La scelta viene attribuita alla politica interna, con il governo pressato da destra in vista delle elezioni, mentre nel nuovo giro di impegni Germania e Norvegia hanno promesso 300 milioni di euro ciascuna e Kyiv soffre la carenza di intercettori Patriot.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Greece to halt contribution to NATO initiative buying arms for Ukraine",
+      "url": "https://kyivindependent.com/greece-to-halt-contribution-to-nato-initiative-buying-arms-for-ukraine/"
+     },
+     {
+      "nome": "Ukrainska Pravda",
+      "titolo": "Greece halts funding for US weapons for Ukraine initiative",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066944/"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina: Putin promette di prendere il resto della regione di Zaporižžja, Gerasimov rivendica Orichiv; Kyiv smentisce",
+    "sintesi": "Nella riunione televisiva del 9 dicembre il capo di stato maggiore russo Valerij Gerasimov ha detto a Putin che le truppe controllano oltre l'85% della regione ucraina di Zaporižžja, che Mosca dichiara annessa dal 2022, hanno preso Orichiv e sono a meno di due chilometri dal capoluogo, da raggiungere entro dicembre; Putin ha promesso di conquistare il restante 15% e indicato come compito chiave l'8% della regione di Donec'k ancora ucraino. Lo Stato maggiore ucraino e l'amministrazione regionale hanno smentito la caduta di Orichiv, e anche blogger militari russi hanno contestato le cifre di Gerasimov; analisti indipendenti attribuiscono all'Ucraina una quota di territorio più ampia.",
+    "natura": "voce-ufficiale",
+    "fonti": [
+     {
+      "nome": "The Moscow Times",
+      "titolo": "Putin Vows Full Takeover of Ukraine's Zaporizhzhia Region",
+      "url": "https://www.themoscowtimes.com/2026/12/09/putin-vows-full-takeover-of-ukraines-zaporizhzhia-region-a812488"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff",
+      "url": "https://kyivindependent.com/russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-10_europa"
+ },
+ {
+  "data": "2026-12-10",
   "area": "africa",
   "voci": [
    {

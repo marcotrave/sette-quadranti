@@ -144,5 +144,26 @@
    "Comunicato Global Affairs Canada [1] e discorso di Anand [2] non trovati dalla ricerca (4 tentativi): non verificati il silenzio sugli Stati Uniti, i 33 miliardi, i 52 Paesi, gli otto settori e le gerarchie del discorso (USA, Cina, India, UE membro associato)"
   ],
   "note": "Primo giro: fonti 4, completezza 5, prospettiva 5, struttura 3, regole 4. Verificati: CIPS/Meyer [8] (Terza opzione 1972 dopo gli shock di Nixon e il dazio del 10%; quota USA mai sotto il 65% e di nuovo intorno al 70% a fine decennio; Mulroney torna all'integrazione con FTA e NAFTA); Canadian Encyclopedia [9] (FIRA, Petro-Canada, legame contrattuale con la CEE 1976); Deccan Herald/PTI [11] (Toronto 11 e Ottawa 12 dicembre, prima visita bilaterale dal 2015, CEPA, circa 30 mld USD nel 2025, obiettivo 70 mld entro il 2030); LeBlanc [5] (CUSMA in vigore fino al 2036, trattative sui dazi settoriali su acciaio, alluminio, auto e legname); CTV [6] (rifiuto del rinnovo e revisioni annuali dal 1° luglio 2026). Aritmetica del raddoppio coerente (75/125 = 60%). Difetti minori non corretti: il contrasto «collettiva/nazionale» è implicito in Meyer, che non lo formula (lo ricava il testo da «middle powers must act together» e dalla strategia industriale nazionale di Sharp); «dal luglio 2026» per le trattative sui dazi settoriali è più preciso come «almeno dal luglio»; Berlino citata tra i partner senza altro riscontro nel testo; CFR indicato «di Washington» nel testo e «New York» nelle fonti. 13 ricerche web."
+ },
+ {
+  "data": "2026-12-11",
+  "voti": {
+   "fonti": 4,
+   "completezza": 5,
+   "prospettiva": 5,
+   "struttura": 4,
+   "regole": 4
+  },
+  "media": 4.4,
+  "giri": 2,
+  "correzioni": [
+   "Struttura: §1 l'attacco con data («L'8 dicembre, tre settimane dopo…») ricalcava quello del 7/12 («La sera del 6 dicembre…»), con la stessa sequenza controparte → precedente storico → scadenze; riformulato con attacco sul numero («L'80% del blocco offshore Roraima passa a ExxonMobil…»), fatti e fonti invariati",
+   "Struttura: §6 «Il precedente del 1895 non manca d'ironia.» (frase d'apertura che annunciava il contenuto, eco di «Il precedente è il dicembre 2003» del 7/12) → apertura diretta sul fatto «Nel 1895 fu il segretario di Stato Richard Olney…», con l'ironia resa tra parentesi"
+  ],
+  "non_verificabili": [
+   "Contexto Internacional [12]: autori (Padula, Cecílio, Oliveira, Prado) e anno 2023 confermati, ma il testo integrale non si apre (scielo client_error, bohrium WAF): non verificato che l'articolo leghi la strategia di difesa guyanese agli interessi di Exxon",
+   "Efecto Cocuyo [2] non trovato dalla ricerca: non verificati l'episodio Anadarko dell'ottobre 2013 (fatto noto, coerente) e il «categorico rifiuto» del 9 dicembre"
+  ],
+  "note": "Primo giro: fonti 4, completezza 5, prospettiva 5, struttura 3, regole 4. Verificati: OilNOW [1] (annuncio di Bharrat l'8 dicembre, Exxon accanto a Occidental; l'80% confermato da Finanzas Digital); ambasciata USA via OilNOW [6] (19 novembre, lodo da rispettare finché un organo giuridico competente o il consenso di entrambe le parti non fissi un nuovo confine); Reuters via The Star (Lewin direttore della pianificazione politica da agosto a fine ottobre, incontro di settembre con Robert Persaud, controllo parziale dell'Esequibo); N+ [3] (accordo preliminare Exxon-governo Rodríguez, 10 novembre, 19 anni dopo il 2007); Rubio il 9 dicembre (CNN Chile: «sumamente destructivo»; El País titola «muy destructivo»); Office of the Historian [14] (Olney, Cleveland, Congresso, lodo 3 ottobre 1899 sulla linea Schomburgk del 1835, ratifica venezuelana delusa). Difetti minori non corretti: la richiesta di mediazione di Rodríguez a Trump poggia su una lettera dell'11 maggio fornita da Lewin, che Reuters non ha potuto verificare (il testo la attribuisce a Reuters senza la riserva); «la rivendicazione ... senza cambiare lessico» e «la seconda clausola è lo spiraglio che Lewin aveva aperto» al limite della proprietà lessicale; la sequenza dei paragrafi conserva il precedente storico in penultima posizione come il 7/12. 12 ricerche web."
  }
 ]

@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-11 18:24 UTC
+# Raccolta feed — 2026-12-11 18:43 UTC
 
-Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1703.
+Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1692.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -32,11 +32,11 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1703.
 | europa | Le Grand Continent | OK | 8 | 10 |  |
 | europa | Meduza | OK | 30 | 30 |  |
 | europa | Notes from Poland | OK | 6 | 12 |  |
-| europa | Novaya Gazeta Europe | OK | 33 | 100 |  |
+| europa | Novaya Gazeta Europe | OK | 32 | 100 |  |
 | europa | OC Media | OK | 16 | 16 |  |
 | europa | OSW | OK | 1 | 10 |  |
-| europa | RFE/RL | OK | 8 | 20 | (feed scoperto: https://www.rferl.org/api/) |
-| europa | Rapporteur (ex Euractiv) | OK | 81 | 100 |  |
+| europa | RFE/RL | OK | 9 | 20 | (feed scoperto: https://www.rferl.org/api/) |
+| europa | Rapporteur (ex Euractiv) | OK | 82 | 100 |  |
 | europa | SEAE (Servizio europeo per l'azione esterna) | ERRORE | 0 | 0 |  |
 | europa | The Moscow Times | OK | 17 | 50 |  |
 | europa | The Times of Central Asia | OK | 10 | 10 |  |
@@ -68,14 +68,14 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1703.
 | indopacifico | The Diplomat | OK | 23 | 96 |  |
 | indopacifico | The Irrawaddy | OK | 7 | 10 |  |
 | indopacifico | The Wire | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| indopacifico | Yonhap | OK | 94 | 94 |  |
+| indopacifico | Yonhap | OK | 92 | 94 |  |
 | latam | Agência Brasil | OK | 10 | 10 |  |
 | latam | Agência Pública | OK | 9 | 10 |  |
 | latam | Americas Quarterly | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | latam | Animal Político | ERRORE | 0 | 0 | HTTPError: HTTP Error 504: Gateway Timeout |
 | latam | CIPER | OK | 10 | 16 |  |
 | latam | Confidencial | OK | 18 | 60 |  |
-| latam | Efecto Cocuyo | OK | 10 | 10 |  |
+| latam | Efecto Cocuyo | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | latam | El Faro | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | latam | El País América | OK | 85 | 115 |  |
 | latam | InSight Crime | OK | 1 | 11 |  |
@@ -85,13 +85,13 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1703.
 | latam | MercoPress | OK | 5 | 10 |  |
 | latam | Nueva Sociedad | ERRORE | 0 | 0 | HTTPError: HTTP Error 500: Internal Server Error |
 | latam | Ojo Público | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
-| latam | Razón Pública | OK | 0 | 10 |  |
+| latam | Razón Pública | ERRORE | 0 | 0 | HTTPError: HTTP Error 502: Bad Gateway |
 | mena | +972 Magazine | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Al Jazeera | OK | 25 | 25 |  |
 | mena | Al-Monitor | OK | 20 | 20 |  |
-| mena | Amwaj.media | OK | 5 | 60 |  |
+| mena | Amwaj.media | OK | 6 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 102 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 101 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | Enab Baladi | OK | 5 | 20 |  |
 | mena | Mada Masr | OK | 2 | 10 |  |
@@ -118,7 +118,7 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1703.
 | trasversale | France 24 | OK | 24 | 24 |  |
 | trasversale | ISPI | OK | 0 | 2 |  |
 | trasversale | Il Post Esteri | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
-| trasversale | NPR World | OK | 8 | 10 |  |
+| trasversale | NPR World | OK | 9 | 10 |  |
 | trasversale | PBS NewsHour | OK | 20 | 20 |  |
-| trasversale | RFI (en) | OK | 15 | 22 |  |
+| trasversale | RFI (en) | OK | 14 | 22 |  |
 | trasversale | The Guardian World | OK | 39 | 45 |  |

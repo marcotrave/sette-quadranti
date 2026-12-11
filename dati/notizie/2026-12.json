@@ -173,6 +173,69 @@
  },
  {
   "data": "2026-12-11",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "UE: saltato il vertice del 17-18 dicembre sul bilancio 2028-2034 su richiesta di Sánchez, rinviato anche il prestito da 45 miliardi all'Ucraina",
+    "sintesi": "Il 10 dicembre il presidente del Consiglio europeo António Costa ha rinviato alla seconda metà di gennaio il vertice sul quadro finanziario pluriennale 2028-2034, dopo che il premier spagnolo uscente Pedro Sánchez, sconfitto alle elezioni di fine novembre, gli ha scritto di non poter impegnare legalmente il Paese prima dell'insediamento di un nuovo governo con pieni poteri. Con il bilancio slitta la decisione sul prestito aggiuntivo di 45 miliardi di euro all'Ucraina per il 2027, che Germania e Paesi Bassi legano all'intesa complessiva e a cui Slovacchia, Repubblica Ceca e Ungheria si oppongono. Merz ha definito il rinvio una scelta responsabile; diplomatici citati da Rapporteur temono invece che la vicinanza delle presidenziali francesi riduca le probabilità di un accordo.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Meduza",
+      "titolo": "EU postpones talks on its 2028–2034 budget, including money for Ukraine, until January",
+      "url": "https://meduza.io/en/news/2026/12/10/eu-postpones-talks-on-its-2028-2034-budget-including-money-for-ukraine-until-late-january-spain-s-prime-minister-requested-the-delay-after-losing-the-election"
+     },
+     {
+      "nome": "Ukrainska Pravda",
+      "titolo": "Decision on Ukraine's funding for 2027 postponed until January EU summit",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067129/"
+     },
+     {
+      "nome": "Rapporteur",
+      "titolo": "Brussels stunned as Sánchez blows up EU budget summit",
+      "url": "https://www.rapporteur.com/news/brussels-stunned-as-sanchez-blows-up-eu-budget-summit/"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina: si dimette il governatore della Banca nazionale Pyshnyi, denunciando la mancanza di fiducia con l'ufficio di Zelensky",
+    "sintesi": "Il 10 dicembre Andriy Pyshnyi, governatore della Banca nazionale ucraina dal 2022, ha annunciato le dimissioni con effetto dal 22 dicembre, scrivendo a Zelensky che senza fiducia reciproca e rispetto delle competenze lascia per tutelare l'indipendenza e la continuità dell'istituto, senza precisare le violazioni contestate. A ottobre l'Ufficio nazionale anticorruzione aveva perquisito la sua casa e la sede della banca, in un'indagine che Pyshnyi ha detto estranea al suo ruolo, e a inizio novembre il governatore aveva denunciato una campagna di pressioni politiche mentre nell'agenda della Rada compariva la sua revoca.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Ukraine National Bank governor resigns, citing strained relationship with Zelensky",
+      "url": "https://kyivindependent.com/ukraine-national-bank-governor-resigns-citing-strained-relationship-with-zelensky/"
+     },
+     {
+      "nome": "Interfax-Ukraine",
+      "titolo": "Pyshnyy says he has not resigned and will not leave post under political pressure",
+      "url": "https://en.interfax.com.ua/news/economic/1231175.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Armenia: Pashinyan propone due referendum nello stesso giorno del 2027, sull'Unione economica eurasiatica e sulla costituzione chiesta da Baku",
+    "sintesi": "Il 9 dicembre in Parlamento Nikol Pashinyan ha detto di aver comunicato ai partner dell'Unione economica eurasiatica, che lo attendevano quest'anno, che il referendum sulla permanenza nel blocco guidato da Mosca o sull'avvicinamento all'UE si terrà nel 2027, lo stesso giorno di quello sulla nuova costituzione; l'intesa era emersa dopo l'incontro con Putin del 2 dicembre. La nuova carta, che toglie dal preambolo il riferimento alla Dichiarazione d'indipendenza del 1990 come chiede l'Azerbaigian per firmare la pace, richiede 70 voti su 105: al Contratto civile, con 64 seggi, servono almeno sei deputati di un'opposizione che finora rifiuta.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "RFE/RL (finanziata dal governo USA)",
+      "titolo": "Pashinian Pushes For Referendums On EU Integration, Azerbaijan Peace Deal",
+      "url": "https://www.rferl.org/a/armenia-referendum-eu-russia-pashinyan/33917055.html"
+     },
+     {
+      "nome": "News.am (Erevan)",
+      "titolo": "What agreements reached at Armenia, Russia leaders' talks in Moscow? PM Pashinyan details",
+      "url": "https://news.am/en/news/1078816"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-11_europa"
+ },
+ {
+  "data": "2026-12-11",
   "area": "africa",
   "voci": [
    {

@@ -173,6 +173,47 @@
  },
  {
   "data": "2026-12-11",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "ONU, successione a Guterres: l'undicesimo sondaggio slitta a dopo il G20, Londra resta contraria all'emiratina Nusseibeh",
+    "sintesi": "L'undicesimo sondaggio informale del Consiglio di sicurezza sul prossimo segretario generale, previsto per l'11 dicembre, è stato rinviato al pomeriggio di mercoledì 16, dopo il G20 di Miami: secondo fonti diplomatiche citate da Reuters il Regno Unito mantiene il veto su Lana Nusseibeh per il presunto sostegno emiratino alle RSF in Sudan, e altri membri stanno riconsiderando l'appoggio che le era cresciuto, mentre la favorita Rebeca Grynspan resta bloccata da due membri permanenti. Il mandato di Guterres scade il 31 dicembre: se non ci sarà un successore, l'ONU resterà senza segretario generale per la seconda volta nella sua storia, dopo la morte di Hammarskjöld nel 1961.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (Reuters)",
+      "titolo": "Poll on next UN leader delayed as Britain holds firm against UAE, sources say",
+      "url": "https://www.al-monitor.com/originals/2026/12/poll-next-un-leader-delayed-britain-holds-firm-against-uae-sources-say"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "UN Security Council plans record 11th poll to agree on new UN chief",
+      "url": "https://aljazeera.com/news/2026/12/8/un-security-council-plans-record-11th-poll-to-agree-on-new-un-chief"
+     }
+    ]
+   },
+   {
+    "titolo": "Sudan, sanzioni ONU: sotto la minaccia di veto russo Washington ritira l'estensione a droni e a tutto il Paese, al voto solo una proroga di due mesi",
+    "sintesi": "Gli Stati Uniti, titolari del dossier, avevano messo ai voti per il 10 dicembre una bozza che rinnovava il regime 1591 includendo i droni armati e i mercenari nell'embargo e allargando a tutto il Sudan i criteri per le sanzioni individuali; dopo una lettera del governo sudanese che chiedeva di votare contro e la minaccia di veto della Russia, sostenuta nelle obiezioni da Cina, Pakistan e dai tre membri africani, l'hanno sostituita con una proroga tecnica fino al 12 febbraio 2027, al voto l'11 dicembre. È la terza proroga tecnica da settembre: il negoziato passerà al Consiglio rinnovato dal 1° gennaio.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Security Council Report",
+      "titolo": "Sudan: Vote on a Draft Resolution Extending the Sanctions Regime",
+      "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/sudan-vote-on-a-draft-resolution-extending-the-sanctions-regime-3.php"
+     },
+     {
+      "nome": "Sudan Tribune",
+      "titolo": "US drops push for nationwide Sudan arms embargo, targets drones in UN draft",
+      "url": "https://sudantribune.com/article/322151"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-11_globale"
+ },
+ {
+  "data": "2026-12-11",
   "area": "europa",
   "voci": [
    {

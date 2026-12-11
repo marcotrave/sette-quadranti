@@ -1,6 +1,74 @@
 [
  {
   "data": "2026-12-11",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Israele: la Knesset dà la fiducia al governo di minoranza di Eisenkot, Netanyahu passa all'opposizione",
+    "sintesi": "Il 10 dicembre la Knesset ha approvato con 58 voti contro 50 il governo di Gadi Eisenkot, leader di Yashar ed ex capo di stato maggiore, che ha giurato in serata come quindicesimo primo ministro di Israele: la coalizione mette insieme ultraortodossi, nazionalisti laici, centrosinistra e destra, non ha la maggioranza assoluta e passa grazie al voto esterno del partito arabo Ra'am, che aveva annunciato il sostegno. Prima del voto Eisenkot ha promesso di combattere Hamas a Gaza e l'Iran; Netanyahu ha definito il nuovo esecutivo un governo «di frode e inganno» dipendente dai partiti arabi. Dal campo palestinese il quotidiano al-Quds sostiene che la coalizione renderà l'occupazione meno brutale nei modi ma non ne cambierà la sostanza.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+      "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+     },
+     {
+      "nome": "Middle East Eye",
+      "titolo": "Israeli parliament approves Gadi Eisenkot's new government, ending Netanyahu premiership",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-parliament-approves-gadi-eisenkots-new-government-ending"
+     },
+     {
+      "nome": "Haaretz (diretta, parti aperte)",
+      "titolo": "Mansour Abbas Says His Party Will Vote in Favor of Eisenkot's Government",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-live/knesset-to-convene-thursday-for-confidence-vote-in-new-govt-headed-by-eisenkot/000001a2-5d87-d619-adb3-7d9f7dd60000?liveBlogItemId=288991137"
+     },
+     {
+      "nome": "al-Quds (Gerusalemme, quotidiano palestinese) – Said Arikat",
+      "titolo": "A softer face for the same iron fist: why Eisenkot's coalition will entrench the occupation",
+      "url": "https://alquds.com/en/posts/283567-a-softer-face-for-the-same-iron-fist-why-eisenkot-s-coalition-will-entrench-the"
+     }
+    ]
+   },
+   {
+    "titolo": "Egitto: secondo aumento dei carburanti nel 2026, fino al 19%, alla vigilia del voto dell'FMI sull'ultima tranche",
+    "sintesi": "Nella notte tra il 9 e il 10 dicembre il Comitato per la determinazione automatica dei prezzi ha alzato i carburanti tra il 9,1 e il 19,2%: il diesel passa da 20,50 a 22,50 sterline al litro, la benzina 95 da 24 a 26,50, la bombola di gas da cucina da 275 a 300, smentendo la decisione di ottobre di congelare i prezzi fino a fine anno. Il governo cita il Brent salito a circa 110 dollari in ottobre-novembre e la svalutazione della sterlina dopo la guerra all'Iran, e nega legami con il consiglio dell'FMI che l'11 dicembre deve votare l'ultima tranche da circa 2,3 miliardi; secondo Mada Masr una fonte parlamentare lega invece la misura agli impegni sui sussidi energetici presi con il Fondo.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Mada Masr",
+      "titolo": "Govt hikes fuel prices for 2nd time since start of US-Israel war on Iran",
+      "url": "https://www.madamasr.com/en/2026/12/10/news/u/govt-hikes-fuel-prices-for-2nd-time-since-start-of-us-israel-war-on-iran/"
+     },
+     {
+      "nome": "The New Arab (proprietà qatariota)",
+      "titolo": "Egypt hikes fuel prices by nearly 20%, sparking public anger",
+      "url": "https://www.newarab.com/news/egypt-hikes-fuel-prices-nearly-20-sparking-public-anger"
+     }
+    ]
+   },
+   {
+    "titolo": "Siria: al-Sharaa sostituisce Hind Kabawat, unica cristiana del governo, con la diplomatica Nada Aswad",
+    "sintesi": "Con il decreto 245 del 10 dicembre il presidente Ahmed al-Sharaa ha nominato ministra degli Affari sociali e del Lavoro Nada Aswad, finora a capo del dipartimento Afro-asiatico del ministero degli Esteri e già membro del Consiglio consultivo delle donne siriane dell'inviato ONU, al posto di Hind Kabawat, in carica dal marzo 2025. Kabawat, avvocata cristiana dell'opposizione in esilio, era una delle poche ministre non considerate vicine a Hayat Tahrir al-Sham: secondo The National nel governo di 23 membri resta un solo non sunnita, il ministro dei Trasporti alawita Yarub Badr.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Enab Baladi",
+      "titolo": "Nada Aswad Named Syria's Social Affairs and Labor Minister",
+      "url": "https://english.enabbaladi.net/archives/2026/12/nada-aswad-named-syrias-social-affairs-and-labor-minister/"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Ahmad Al Shara replaces Syria's only Christian minister",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/10/ahmad-al-shara-replaces-syrias-only-christian-minister/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-11_mena"
+ },
+ {
+  "data": "2026-12-11",
   "area": "latam",
   "voci": [
    {

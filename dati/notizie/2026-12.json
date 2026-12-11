@@ -1,5 +1,63 @@
 [
  {
+  "data": "2026-12-11",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Venezuela-Guyana: Exxon diventa operatore del blocco Roraima, Georgetown annuncia esplorazioni dopo la sentenza dell'Aia; Caracas respinge",
+    "sintesi": "L'8 dicembre il ministro guyanese delle Risorse naturali Vickram Bharrat ha annunciato che ExxonMobil ha rilevato l'80% del blocco offshore Roraima in partnership con Occidental, sulla vecchia licenza sospesa per forza maggiore dal 2013, quando la marina venezuelana scortò fuori dalla zona una nave di ricerca di Anadarko; Bharrat si aspetta di riprendere l'esplorazione lì e nel nord dello Stabroek se all'inizio del 2027 la Corte internazionale di giustizia darà ragione a Georgetown sul lodo del 1899. Il 9 dicembre il ministero degli Esteri del governo ad interim venezuelano ha espresso un «categorico rifiuto», definendo ogni attività unilaterale in acque non delimitate una violazione dei diritti di Caracas e riservandosi tutte le azioni previste dal diritto internazionale.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Efecto Cocuyo (con EFE)",
+      "titolo": "Interinato rechaza anuncio de Guyana de autorizar exploración de Exxon en frontera marítima",
+      "url": "https://efectococuyo.com/politica/interinato-rechaza-anuncio-de-guyana-de-autorizar-exploracion-de-exxon-en-frontera-maritima/"
+     },
+     {
+      "nome": "Kaieteur News (Guyana)",
+      "titolo": "Exxon acquires 80% stake in Guyana's second-largest oil block",
+      "url": "https://kaieteurnewsonline.com/2026/12/09/exxon-acquires-80-stake-in-guyanas-second-largest-oil-block/"
+     }
+    ]
+   },
+   {
+    "titolo": "Argentina: Milei promulga la riforma della Banca centrale, mandato unico sulla moneta e divieto di finanziare lo Stato",
+    "sintesi": "Il 9 dicembre, con una cerimonia davanti alla sede del BCRA a Buenos Aires, Javier Milei ha firmato la riforma della carta organica approvata dal Congresso il 26 novembre: la banca avrà come unico mandato la preservazione del valore della moneta e non potrà più prestare al governo nazionale, alle province, alla Città di Buenos Aires né ai comuni, né comprare titoli del Tesoro sul mercato primario. Il testo rafforza la stabilità dei vertici e cancella il mandato multiplo introdotto nel 2012 dal governo di Cristina Fernández de Kirchner; la promulgazione arriva mentre Milei entra nell'ultimo anno di mandato.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "MercoPress",
+      "titolo": "Milei signs Central Bank reform banning it from financing the state",
+      "url": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state"
+     },
+     {
+      "nome": "El País América",
+      "titolo": "Milei presenta su reforma del Banco Central al grito de “los kukas no paran de llorar”",
+      "url": "https://elpais.com/argentina/2026-12-10/milei-presenta-su-reforma-del-banco-central-al-grito-de-los-kukas-no-paran-de-llorar.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Brasile: la Camera approva l'imposta del 5% sui ricavi delle grandi piattaforme digitali e l'aumento del prelievo sulle banche",
+    "sintesi": "Nella notte del 9 dicembre la Camera dei deputati ha approvato con 361 voti contro 122 la parte delle entrate della nuova fase dell'aggiustamento fiscale del governo Lula: un contributo del 5% sui ricavi realizzati in Brasile dalle piattaforme digitali con fatturato globale oltre 3 miliardi di reais e l'aumento dal 20 al 25% del prelievo sugli utili delle banche, per circa 18 miliardi di reais attesi nel 2027. Il testo passa al Senato; la parte dei tagli alla spesa viaggia come emendamento costituzionale. L'imposta colpisce direttamente i grandi gruppi tecnologici statunitensi.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "MercoPress",
+      "titolo": "Brazil's lower house approves tax on big tech and higher levy on banks",
+      "url": "https://en.mercopress.com/2026/12/10/brazil-s-lower-house-approves-tax-on-big-tech-and-higher-levy-on-banks"
+     },
+     {
+      "nome": "SBT News",
+      "titolo": "Câmara acelera projeto do ajuste fiscal que taxa big techs e bancos",
+      "url": "https://sbtnews.sbt.com.br/noticia/politica/camara-acelera-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-bancos"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-11_latam"
+ },
+ {
   "data": "2026-12-10",
   "area": "nordamerica",
   "voci": [

@@ -127,6 +127,52 @@
  },
  {
   "data": "2026-12-11",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Corea del Sud-Stati Uniti: riprendono i negoziati su sottomarini a propulsione nucleare, arricchimento e ritrattamento; Pyongyang: la denuclearizzazione è «nostro nemico»",
+    "sintesi": "Fonte unica, Yonhap: il 10 dicembre a Washington il consigliere per la sicurezza nazionale Wi Sung-lac ha annunciato che Seul e Washington riprenderanno a breve le consultazioni previste dalla scheda congiunta su sottomarini a propulsione nucleare, arricchimento dell'uranio e ritrattamento del combustibile esaurito, ferme dal primo round di giugno a Seul; sul dialogo Stati Uniti-Corea del Nord non ci sono progressi concreti. L'11 dicembre il ministero degli Esteri nordcoreano, dopo Kim Yo-jong il giorno prima, ha definito il Gruppo consultivo nucleare bilaterale un «meccanismo di guerra nucleare» e la denuclearizzazione una violazione della propria costituzione, minacciando di applicare la dottrina d'impiego nucleare se lo status atomico del Paese verrà contestato.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Yonhap",
+      "titolo": "S. Korea, U.S. agree to resume nuclear-powered submarine talks; no tangible progress on U.S.-N. Korea dialogue: Seoul official",
+      "url": "https://en.yna.co.kr/view/AEN20261211000352315"
+     },
+     {
+      "nome": "Yonhap",
+      "titolo": "N. Korea denounces S. Korea-U.S. NCG meeting, calls 'denuclearization' its enemy",
+      "url": "https://en.yna.co.kr/view/AEN20261211000651315"
+     }
+    ]
+   },
+   {
+    "titolo": "Thailandia: Anutin supera la sfiducia con 346 voti su 499, respinte le accuse di un «regime blu» di Bhumjaithai",
+    "sintesi": "L'11 dicembre il premier Anutin Charnvirakul ha superato la mozione di sfiducia con 346 voti nella Camera di 499 membri, ben oltre i 293 seggi della coalizione, dopo quattro giorni di dibattito in cui il leader dell'opposizione Natthaphong Ruengpanyawut (Partito del Popolo) lo aveva accusato di corruzione, clientelismo e manipolazione della selezione del Senato del 2024 per costruire un «regime blu», dal colore di Bhumjaithai; sono in corso i voti sugli altri 17 ministri. Chiudendo il dibattito il 10 dicembre Anutin ha negato di voler cambiare la forma di governo. Già a giugno Duncan McCargo (ISEAS) descriveva un sistema a partito dominante che, attraverso l'alleanza con la maggioranza dei senatori, pesa su Corte costituzionale e Commissione elettorale.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "CNA Singapore",
+      "titolo": "Thailand's prime minister wins parliamentary no-confidence vote",
+      "url": "https://www.channelnewsasia.com/asia/thailand-prime-minister-anutin-wins-parliamentary-no-confidence-vote-6709446"
+     },
+     {
+      "nome": "The Nation Thailand",
+      "titolo": "Anutin closes censure debate, rejects 'blue regime' claim and vows to correct mistakes",
+      "url": "https://www.nationthailand.com/news/40074497"
+     },
+     {
+      "nome": "Fulcrum (ISEAS – Yusof Ishak Institute, legato al governo di Singapore)",
+      "titolo": "Thailand's 'Blue Regime' Giving No Quarter",
+      "url": "https://fulcrum.sg/article/commentaries/thailands-blue-regime-giving-no-quarter/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-11_indopacifico"
+ },
+ {
+  "data": "2026-12-11",
   "area": "africa",
   "voci": [
    {

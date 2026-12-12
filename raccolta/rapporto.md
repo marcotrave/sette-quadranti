@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-12 17:02 UTC
+# Raccolta feed — 2026-12-12 17:24 UTC
 
-Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1316.
+Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1309.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -13,9 +13,9 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1316.
 | africa | Daily Nation | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | africa | HumAngle | ERRORE | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
 | africa | ISS Africa | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| africa | Mail & Guardian | OK | 8 | 50 | (feed scoperto: https://mg.co.za/atom/) |
+| africa | Mail & Guardian | OK | 9 | 50 | (feed scoperto: https://mg.co.za/atom/) |
 | africa | Premium Times | OK | 15 | 15 |  |
-| africa | RFI Afrique | OK | 22 | 23 |  |
+| africa | RFI Afrique | OK | 21 | 23 |  |
 | africa | Radio Dabanga | OK | 1 | 12 |  |
 | africa | Radio Okapi (emittente della missione ONU) | OK | 0 | 30 |  |
 | africa | Radio Tamazuj | OK | 12 | 12 |  |
@@ -53,7 +53,7 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1316.
 | globale | UN News | OK | 7 | 30 |  |
 | indopacifico | Asia Pacific Report | OK | 6 | 50 |  |
 | indopacifico | CNA Singapore | OK | 20 | 20 |  |
-| indopacifico | Dawn | OK | 28 | 28 |  |
+| indopacifico | Dawn | OK | 27 | 27 |  |
 | indopacifico | East Asia Forum | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | indopacifico | Focus Taiwan (agenzia statale) | OK | 23 | 29 |  |
 | indopacifico | ISEAS Fulcrum | OK | 0 | 10 |  |
@@ -75,7 +75,7 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1316.
 | latam | Animal Político | ERRORE | 0 | 0 | HTTPError: HTTP Error 504: Gateway Timeout |
 | latam | CIPER | OK | 6 | 16 |  |
 | latam | Confidencial | OK | 15 | 60 |  |
-| latam | Efecto Cocuyo | OK | 10 | 10 |  |
+| latam | Efecto Cocuyo | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | latam | El Faro | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | latam | El País América | OK | 75 | 109 |  |
 | latam | InSight Crime | OK | 0 | 11 |  |
@@ -91,7 +91,7 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1316.
 | mena | Al-Monitor | OK | 20 | 20 |  |
 | mena | Amwaj.media | OK | 6 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 87 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 89 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | Enab Baladi | OK | 3 | 20 |  |
 | mena | Mada Masr | OK | 1 | 10 |  |
@@ -99,7 +99,7 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1316.
 | mena | Nawaat | OK | 2 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
 | mena | The National (Abu Dhabi, filogovernativo) | OK | 67 | 100 |  |
-| mena | The New Arab | OK | 43 | 75 |  |
+| mena | The New Arab | OK | 44 | 76 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 9 | 15 |  |
@@ -110,8 +110,8 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1316.
 | nordamerica | NPR Politics | OK | 7 | 10 |  |
 | nordamerica | PBS NewsHour Politics | OK | 15 | 20 |  |
 | nordamerica | Politico | OK | 2 | 30 |  |
-| nordamerica | Responsible Statecraft (Quincy) | OK | 4 | 30 |  |
-| nordamerica | The Hill | OK | 86 | 100 |  |
+| nordamerica | Responsible Statecraft (Quincy) | OK | 2 | 30 |  |
+| nordamerica | The Hill | OK | 89 | 100 |  |
 | nordamerica | War on the Rocks | OK | 1 | 100 |  |
 | trasversale | BBC World | OK | 25 | 29 |  |
 | trasversale | DW | OK | 9 | 13 |  |

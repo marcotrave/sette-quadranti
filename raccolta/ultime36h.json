@@ -1,15 +1,7 @@
 {
- "generato": "2026-12-12T17:02:22.489369+00:00",
+ "generato": "2026-12-12T17:24:57.289322+00:00",
  "ore": 36,
  "voci": [
-  {
-   "area": "africa",
-   "testata": "RFI Afrique",
-   "titolo": "Madagascar: l’Assemblée nationale vote la mise en accusation de l'ancien président Andry Rajoelina",
-   "link": "https://www.rfi.fr/fr/afrique/20261211-madagascar-l-assembl%C3%A9e-nationale-vote-la-mise-en-accusation-de-l-ancien-pr%C3%A9sident-andry-rajoelina",
-   "data": "2026-12-11T05:17:36+00:00",
-   "estratto": "À Madagascar, les députés ont voté jeudi à une écrasante majorité la mise en accusation de l’ex-chef d’État, Andry Rajoelina. Cette procédure, au point mort pendant plus d’un an, était un préalable indispensable à l’ouverture d’une instruction, et à terme d’un possible procès, au niveau de la Haute Cour de justice (HCJ). La juridiction devra déterminer si l’ancien président a été coupable de haute trahison dans l’exercice de ses fonctions à la tête de l’État au cours de la période 2019-2025."
-  },
   {
    "area": "africa",
    "testata": "The Africa Report",
@@ -793,6 +785,14 @@
    "link": "https://actualite.cd/2026/12/12/rdc-avant-les-elections-de-2028-la-designation-de-la-prochaine-ceni-en-debat",
    "data": "2026-12-12T16:04:20+00:00",
    "estratto": "RDC : avant les élections de 2028, la désignation de la prochaine CENI en débat Image media Patient sam 12/12/2026 - 17:04 Politique Qui choisira les prochains membres de la Commission électorale nationale indépendante (CENI) ? En savoir plus sur RDC : avant les élections de 2028, la désignation de la prochaine CENI en débat"
+  },
+  {
+   "area": "africa",
+   "testata": "Mail & Guardian",
+   "titolo": "Government clears way for IDC stake in Tongaat Hulett",
+   "link": "https://mg.co.za/business/2026-12-12-government-clears-way-for-idc-stake-in-tongaat-hulett/",
+   "data": "2026-12-12T17:00:49+00:00",
+   "estratto": "The government has conditionally approved the Industrial Development Corporation becoming an equity partner in the rescue of Tongaat Hulett, alongside approving a R350 million increase in its financing facility."
   },
   {
    "area": "europa",
@@ -1892,14 +1892,6 @@
   },
   {
    "area": "europa",
-   "testata": "Ukrainska Pravda",
-   "titolo": "Owner of car used in bombing that killed General Sirchenko visited Russia and Crimea after 2022 – Slidstvo.Info",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/12/8067419/",
-   "data": "2026-12-12T07:48:00+00:00",
-   "estratto": "Slidstvo.Info has identified the owner of the car in which Brigadier General Serhii Sirchenko and three others were killed as a 66-year-old man with Ukrainian and Russian citizenship who left Ukraine for Poland on 11 December."
-  },
-  {
-   "area": "europa",
    "testata": "Novaya Gazeta Europe",
    "titolo": "Корреспондента «Первого канала» Михаила Акинченко депортируют из США",
    "link": "https://novayagazeta.eu/articles/2026/12/12/korrespondenta-pervogo-kanala-mikhaila-akinchenko-deportiruiut-iz-ssha-news",
@@ -1921,14 +1913,6 @@
    "link": "https://kyivindependent.com/your-support-brought-power-and-warmth-to-sumy/",
    "data": "2026-12-12T08:21:25+00:00",
    "estratto": "Dear Kyiv Independent supporters, Two months ago, at the Kyiv Independent’s live storytelling event in London, you helped us raise £9,855 for Kordon.Media, an independent newsroom reporting from Sumy Oblast, a region bordering Russia and facing daily attacks. Today, we are happy to report that"
-  },
-  {
-   "area": "europa",
-   "testata": "Ukrainska Pravda",
-   "titolo": "Ukraine begins developing nuclear fuel plant project",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/12/8067421/",
-   "data": "2026-12-12T08:36:00+00:00",
-   "estratto": "Ukraine is drawing up plans for the construction of a plant to produce fuel for its nuclear power stations."
   },
   {
    "area": "europa",
@@ -2308,6 +2292,22 @@
   },
   {
    "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "Zelenskyy: Attacks on Kherson have risen by 30% since Oleshky mission",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/12/8067470/",
+   "data": "2026-12-12T16:13:00+00:00",
+   "estratto": "President Volodymyr Zelenskyy says Russian attacks on Kherson rose by 25-30% after Moscow moved weapons during the Oleshky humanitarian ceasefire."
+  },
+  {
+   "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "Zelenskyy speaks with Polish PM about his trip to China and EU accession clusters",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/12/8067472/",
+   "data": "2026-12-12T16:29:00+00:00",
+   "estratto": "President Volodymyr Zelenskyy spoke with Polish PM Donald Tusk about his visit to China and the opening of all six EU accession negotiating clusters."
+  },
+  {
+   "area": "europa",
    "testata": "Kyiv Independent",
    "titolo": "Ukraine makes record EU progress but anti-corruption reforms still lag",
    "link": "https://kyivindependent.com/ukraine-makes-record-eu-progress-but-anti-corruption-reforms-still-lag/",
@@ -2505,14 +2505,6 @@
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168987",
    "data": "2026-12-12T12:00:00+00:00",
    "estratto": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war."
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Scroll",
-   "titolo": "‘You’re next, guys’: Rahul Gandhi to corporates on ‘forced’ listing of Tata Sons",
-   "link": "https://scroll.in/latest/1097690/youre-next-guys-rahul-gandhi-to-corporates-on-forced-listing-of-tata-sons?utm_source=rss&utm_medium=public",
-   "data": "2026-12-11T05:09:00+00:00",
-   "estratto": "The remark came after the Tata Group’s holding company told the central bank that it was committed to meeting the public trading mandate within 180 days."
   },
   {
    "area": "indopacifico",
@@ -3740,14 +3732,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "CNA Singapore",
-   "titolo": "Meet three conservationists protecting our oceans with support from Rolex",
-   "link": "https://www.channelnewsasia.com/luxury/people/rolex-perpetual-planet-ocean-conservation-6711866",
-   "data": "2026-12-12T08:58:10+00:00",
-   "estratto": "From restoring coral reefs in French Polynesia to educating coastal communities in Indonesia and exploring the deep waters of the Seychelles, their work puts local people at the heart of marine conservation."
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "Diver helmets, owls and retro teapots: factory sale draws heritage hunters",
    "link": "https://www.scmp.com/news/hong-kong/society/article/3377830/diver-helmets-owls-and-retro-teapots-factory-sale-draws-heritage-hunters",
@@ -4300,19 +4284,19 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
-   "link": "https://www.dawn.com/news/2050781/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say",
-   "data": "2026-12-12T15:19:08+00:00",
-   "estratto": "An infant was delivered by emergency caesarean at a Gaza hospital overnight after the child’s parents were killed in an Israeli air strike, according to a doctor at the hospital. Nabil Abu Gharara, a neonatologist at Nasser Hospital in southern Gaza, where the infant was born, said on Saturday that the mother had been in her ninth month of pregnancy when she was killed. He said medical staff detected vital signs of the infant after the mother’s body was brought to the hospital. The emergency caesarean was carried out in “great haste”, he said. “There were some vital signs present, so the baby "
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "Trump to host Xi for dinner at Miami G20 but no major announcements expected: White House",
    "link": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says",
    "data": "2026-12-12T16:24:59+00:00",
    "estratto": "US President Donald Trump will host a bilateral dinner with Chinese counterpart Xi Jinping on the sidelines of the Group of 20 (G20) summit in Miami next week, but no major announcements are likely to emerge from the talks, the White House said on Saturday. “Just like at Shenzhen, we are not expecting any announcements from this event,” said Anna Kelly, principal deputy press secretary at the White House, referencing the leaders’ meeting in the southern Chinese city last month. She added that..."
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Scroll",
+   "titolo": "Being out of sync with our body clock can disrupt well-being",
+   "link": "https://scroll.in/article/1096854/being-out-of-sync-with-our-body-clock-can-disrupt-well-being?utm_source=rss&utm_medium=public",
+   "data": "2026-12-12T16:30:00+00:00",
+   "estratto": "Research suggests circadian disruption may contribute to mental health challenges."
   },
   {
    "area": "indopacifico",
@@ -4337,6 +4321,14 @@
    "link": "https://www.dawn.com/news/2050786/iranian-supreme-leader-mojtaba-khamenei-rejects-calls-to-act-as-top-shia-authority",
    "data": "2026-12-12T16:59:29+00:00",
    "estratto": "ranian Supreme Leader Ayatollah Mojtaba Khamenei on Saturday rejected calls by some clerics to act as a “marja” or top Shia Muslim authority, Iranian state media reported. “While grateful … I do not consider it appropriate to raise the issue while several elderly and highly respected scholars with full competence are carrying this title sincerely and with enlightenment,” Khamenei said in a statement carried by state media. Dozens of clerics from Iran and the region had in the past few weeks called on Khamenei, 57, to agree to act as a “marja-e-taqlid” (source of emulation), one of the highest-"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "CNA Singapore",
+   "titolo": "Yemeni authorities say four killed in Houthi strike on Aden coast guards",
+   "link": "https://www.channelnewsasia.com/world/yemen-aden-strike-houthi-four-killed-6712241",
+   "data": "2026-12-12T17:00:49+00:00",
+   "estratto": "Aden local authority says the attack \"took place only two days after the success of the coast guards in intercepting a vessel suspected of smuggling Iranian arms to the militia\"."
   },
   {
    "area": "latam",
@@ -4508,14 +4500,6 @@
   },
   {
    "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "EEUU presiona a líderes cubanos con un exilio en Turquía bajo amenaza militar, según NYT",
-   "link": "https://efectococuyo.com/internacionales/eeuu-presiona-a-lideres-cubanos-con-un-exilio-en-turquia-bajo-amenaza-militar-segun-nyte/",
-   "data": "2026-12-11T15:03:14+00:00",
-   "estratto": "El diario agrega que Washington habría recibido comunicación de las autoridades cubanas que sugiere que al menos un funcionario estaría dispuesto a marcharse"
-  },
-  {
-   "area": "latam",
    "testata": "El País América",
    "titolo": "La comunidad científica reclama a Feijóo que mantenga el Ministerio de Ciencia",
    "link": "https://elpais.com/ciencia/2026-12-11/la-comunidad-cientifica-reclama-a-feijoo-que-mantenga-el-ministerio-de-ciencia.html",
@@ -4532,38 +4516,6 @@
   },
   {
    "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Las autoridades cubanas mantienen detenidos a cuatro miembros de Salvar a Cuba en Santiago de Cuba",
-   "link": "https://www.infobae.com/cuba/2026/12/11/las-autoridades-cubanas-mantienen-detenidos-a-cuatro-miembros-de-salvar-a-cuba-en-santiago-de-cuba/",
-   "data": "2026-12-11T15:59:37+00:00",
-   "estratto": "Los arrestos por distribuir alimentos a ancianos y enfermos dejaron sin raciones diarias a cerca de 2.000 personas vulnerables, mientras dos encarcelados permanecen en Aguadores y un matrimonio sigue recluido en Versalles"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Los rebeldes hutíes extienden su campaña de terror en Arabia: amenazaron con atacar más torres en Riad",
-   "link": "https://www.infobae.com/america/mundo/2026/12/11/los-rebeldes-huties-extienden-su-campana-de-terror-en-arabia-amenazaron-con-atacar-mas-torres-en-riad/",
-   "data": "2026-12-11T16:04:10+00:00",
-   "estratto": "La milicia proiraní del Yemen también pidió la “evacuación inmediata” del puerto saudí de Yeda, en el mar Rojo, al advertir de que se ha convertido en un “objetivo legítimo”"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Cayetana Álvarez viaja a Venezuela para reunirse con María Corina Machado",
-   "link": "https://efectococuyo.com/internacionales/cayetana-alvarez-viaja-a-venezuela-para-reunirse-con-maria-corina-machado/",
-   "data": "2026-12-11T16:11:13+00:00",
-   "estratto": "Diputada española del PP viene a comunicar el respaldo del próximo gobierno ibérico a la líder venezolana y la transición"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "El FBI ofrece USD 20.000 por información que permita capturar a un hombre buscado por un doble homicidio",
-   "link": "https://www.infobae.com/estados-unidos/2026/12/11/el-fbi-ofrece-usd-20000-por-informacion-que-permita-capturar-a-un-hombre-buscado-por-un-doble-homicidio/",
-   "data": "2026-12-11T16:41:17+00:00",
-   "estratto": "El sospechoso cerró su Facebook días después del ataque, que dejó otros tres heridos, y las autoridades creen que cruzó a México"
-  },
-  {
-   "area": "latam",
    "testata": "Confidencial",
    "titolo": "EE. UU. a líderes cubanos: Exilio en Turquía o invasión militar",
    "link": "https://confidencial.digital/mundo/ee-uu-presiona-a-lideres-cubanos-con-un-exilio-en-turquia-bajo-amenaza-militar/",
@@ -4577,30 +4529,6 @@
    "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html",
    "data": "2026-12-11T16:47:52+00:00",
    "estratto": "Los temores sobre el endeudamiento de los proveedores de la nube castigan a las tecnológicas, mientras la caída del ‘brent’ a mínimos desde agosto no basta para calmar a los inversores"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "De Australia a Egipto, con escala en Panamá: incautan 755 kilos de presunta cocaína en un contenedor",
-   "link": "https://www.infobae.com/panama/2026/12/11/de-australia-a-egipto-con-escala-en-panama-incautan-755-kilos-de-presunta-cocaina-en-un-contenedor/",
-   "data": "2026-12-11T17:20:15+00:00",
-   "estratto": "Las autoridades localizaron la sustancia distribuida en 18 maletines negros durante una diligencia de allanamiento en una terminal portuaria del Pacífico."
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "El payaso que convirtió una pérdida familiar en la magia del Grinch de la Villa Navideña de San Salvador",
-   "link": "https://www.infobae.com/el-salvador/2026/12/11/el-payaso-que-convirtio-una-perdida-familiar-en-la-magia-del-grinch-de-la-villa-navidena-de-san-salvador/",
-   "data": "2026-12-11T17:20:29+00:00",
-   "estratto": "Juan Amaya, el artista detrás del exitoso personaje del Grinch en la Villa Navideña del Centro Histórico de San Salvador, inició su carrera hace 20 años motivado por una pérdida familiar en el Hospital Bloom"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Honduras inaugura centro tecnológico NAZA para vigilar sus costas y combatir el crimen organizado transnacional",
-   "link": "https://www.infobae.com/honduras/2026/12/11/honduras-inaugura-centro-tecnologico-naza-para-vigilar-sus-costas-y-combatir-el-crimen-organizado-transnacional/",
-   "data": "2026-12-11T17:20:41+00:00",
-   "estratto": "El presidente Nasry Asfura encabezó la puesta en funcionamiento de una plataforma que operará las 24 horas y permitirá monitorear los dos litorales del país mediante radares, satélites y sistemas de identificación de embarcaciones."
   },
   {
    "area": "latam",
@@ -4681,22 +4609,6 @@
    "link": "https://elpais.com/argentina/2026-12-11/el-gobierno-de-milei-deporta-a-un-diputado-espanol-tras-impedirle-entrar-a-argentina.html",
    "data": "2026-12-11T17:39:37+00:00",
    "estratto": "Enrique Santiago, secretario general del Partido Comunista de España, iba a participar de la cumbre del Grupo de Puebla y denuncia que fue expulsado por razones políticas"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Senado de EEUU bloquea resolución que exigía a Trump informar sobre violaciones de DDHH en Venezuela",
-   "link": "https://efectococuyo.com/internacionales/senado-de-eeuu-bloquea-resolucion-que-exigia-a-trump-informar-sobre-violaciones-de-ddhh-en-venezuela/",
-   "data": "2026-12-11T17:44:15+00:00",
-   "estratto": "Demócratas Adam Schiff y Tim Kaine piden información disponible sobre detenciones arbitrarias, desapariciones forzadas, condiciones crueles e inhumanas de reclusión"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Pedro Sánchez pide a UE posponer decisión sobre Delcy Rodríguez hasta que asuma nuevo Gobierno español",
-   "link": "https://efectococuyo.com/internacionales/pedro-sanchez-pide-a-ue-posponer-decision-sobre-delcy-rodriguez-hasta-que-asuma-nuevo-gobierno-espanol/",
-   "data": "2026-12-11T18:10:16+00:00",
-   "estratto": "Actual Ejecutivo no quiere votar en decisión sobre levantar sanciones a la interina venezolana"
   },
   {
    "area": "latam",
@@ -4788,22 +4700,6 @@
   },
   {
    "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "EEUU facilita a Venezuela el pago de casi 3.000 millones de dólares de deuda con el BID, según Bloomberg",
-   "link": "https://efectococuyo.com/economia/eeuu-facilita-a-venezuela-el-pago-de-casi-3-000-millones-de-dolares-de-deuda-con-el-bid-segun-bloomberg/",
-   "data": "2026-12-11T18:55:15+00:00",
-   "estratto": "Tesoro pagó directamente al BID en lugar de transferir los fondos a Caracas. Utilizó para ello su Fondo de Estabilización Cambiaria"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Cancillería argentina activa mecanismos para poder repatriar al abogado Germán Giuliani",
-   "link": "https://efectococuyo.com/internacionales/cancilleria-argentina-activa-mecanismos-para-poder-repatriar-al-abogado-german-giuliani/",
-   "data": "2026-12-11T19:18:09+00:00",
-   "estratto": "Gobierno de Milei emitió comunicado tras la condena del preso político en Venezuela"
-  },
-  {
-   "area": "latam",
    "testata": "Infobae América",
    "titolo": "De ‘Girls’ al Booker Prize: Lena Dunham, voz de una generación de mujeres millennials, será jurado del prestigioso galardón literario",
    "link": "https://www.infobae.com/cultura/2026/12/11/de-girls-al-booker-prize-lena-dunham-voz-de-una-generacion-de-mujeres-millennials-sera-jurado-del-prestigioso-galardon-literario/",
@@ -4865,14 +4761,6 @@
    "link": "https://www.infobae.com/republica-dominicana/2026/12/11/interceptan-una-embarcacion-con-16-migrantes-dominicanos-y-presuntas-drogas-en-la-costa-de-puerto-rico/",
    "data": "2026-12-11T19:49:26+00:00",
    "estratto": "El hallazgo no es la norma en los decomisos recientes de la zona. La Guardia Costera también advirtió sobre un fenómeno creciente que involucra embarcaciones endebles y nuevas nacionalidades en la ruta caribeña"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "María Corina Machado acompaña a Alianza Bravo Pueblo en la celebración de su 27.º aniversario",
-   "link": "https://efectococuyo.com/politica/maria-corina-machado-acompana-a-alianza-bravo-pueblo-en-la-celebracion-de-su-27-o-aniversario/",
-   "data": "2026-12-11T20:01:40+00:00",
-   "estratto": "La líder opositora y Premio Nobel de la Paz 2025, María Corina Machado, participó este viernes en el acto conmemorativo del 27.º aniversario de Alianza Bravo Pueblo (ABP), celebrado en el parque La Paz de la parroquia El Paraíso. La dirigente se sumó a la dirigencia y a la militancia del partido fundado por Antonio […]"
   },
   {
    "area": "latam",
@@ -5060,14 +4948,6 @@
   },
   {
    "area": "latam",
-   "testata": "El País América",
-   "titolo": "El músico Gotye demanda a Doechii por 10 millones de dólares por usar su ‘Somebody That I Used to Know’ para crear ‘Anxiety’ sin pagarle",
-   "link": "https://elpais.com/us/entretenimiento/2026-12-12/el-musico-gotye-demanda-a-doechii-por-10-millones-de-dolares-por-usar-su-somebody-that-i-used-to-know-para-crear-anxiety-sin-pagarle.html",
-   "data": "2026-12-12T01:09:49+00:00",
-   "estratto": "El artista belga asegura que lleva años reclamándole a la rapera y a sus discográficas sus derechos por la famosa canción, sin obtener respuesta. Ella nunca ha ocultado el origen de la misma"
-  },
-  {
-   "area": "latam",
    "testata": "Infobae América",
    "titolo": "Diputados de Costa Rica votarán el 14 de diciembre la convocatoria a un referéndum sobre la minería a cielo abierto en Crucitas",
    "link": "https://www.infobae.com/costa-rica/2026/12/12/diputados-de-costa-rica-votaran-el-14-de-diciembre-la-convocatoria-a-un-referendum-sobre-la-mineria-a-cielo-abierto-en-crucitas/",
@@ -5121,14 +5001,6 @@
    "link": "https://en.mercopress.com/2026/12/12/argentine-court-blocks-investors-bid-to-challenge-dismissal-of-libra-case-against-milei?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
    "data": "2026-12-12T01:48:00+00:00",
    "estratto": "Argentina's Federal Criminal Cassation Court on Friday declared inadmissible the appeals of three investors in the $LIBRA cryptocurrency who were seeking to regain their status as plaintiffs in the case. That status would have allowed them to challenge the dismissal of charges against President Javier Milei, his sister and Secretary General of the Presidency Karina Milei, and the other defendants."
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "El Senado aprueba una ley de financiación provisional para evitar un cierre parcial del Gobierno de EE UU",
-   "link": "https://elpais.com/us/2026-12-12/el-senado-aprueba-un-financiamiento-de-corto-plazo-y-evita-un-cierre-parcial-del-gobierno-de-ee-uu.html",
-   "data": "2026-12-12T01:59:42+00:00",
-   "estratto": "Los senadores dan luz verde al mismo plan aprobado hace unos días en la Cámara de Representantes"
   },
   {
    "area": "latam",
@@ -5733,18 +5605,18 @@
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "La Iglesia católica se planta frente a Milei en la guerra por los datos de pobreza",
-   "link": "https://elpais.com/argentina/2026-12-12/la-iglesia-catolica-se-planta-frente-a-milei-en-la-guerra-por-los-datos-de-pobreza.html",
-   "data": "2026-12-12T09:30:00+00:00",
-   "estratto": "La Universidad Católica Argentina respalda al sociólogo Agustín Salvia por sus mediciones, que dan una cifra más alta que las oficiales. Los obispos recuerdan que el rol de la Iglesia es acompañar “a los más necesitan”"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
    "titolo": "Dos años para liberar Valle de Bravo de La Nueva Familia Michoacana",
    "link": "https://elpais.com/mexico/2026-12-12/dos-anos-para-liberar-valle-de-bravo-de-la-nueva-familia-michoacana.html",
    "data": "2026-12-12T09:30:00+00:00",
    "estratto": "EL PAÍS reconstruye la investigación que ha acabado con la alcaldesa del rico municipio mexiquense, Michelle Núñez, en prisión, como parte de la Operación Enjambre que ya suma 88 detenidos"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "La Iglesia católica se planta frente a Milei en la guerra por los datos de pobreza",
+   "link": "https://elpais.com/argentina/2026-12-12/la-iglesia-catolica-se-planta-frente-a-milei-en-la-guerra-por-los-datos-de-pobreza.html",
+   "data": "2026-12-12T09:30:00+00:00",
+   "estratto": "La Universidad Católica Argentina respalda al sociólogo Agustín Salvia por sus mediciones, que dan una cifra más alta que las oficiales. Los obispos recuerdan que el rol de la Iglesia es acompañar “a los más necesitan”"
   },
   {
    "area": "latam",
@@ -5876,27 +5748,11 @@
   },
   {
    "area": "latam",
-   "testata": "Agência Brasil",
-   "titolo": "Prefeitura do Rio inicia neste domingo Operação Tolerância Zero",
-   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeitura-do-rio-inicia-neste-domingo-operacao-tolerancia-zero",
-   "data": "2026-12-12T13:14:00+00:00",
-   "estratto": "A prefeitura do Rio inicia neste domingo (13) a Operação Tolerância Zero, com a finalidade de orientar, organizar e dar segurança a todos os cidadãos que compareçam às praias da cidade nos finais de semana. O planejamento reúne 14 órgãos e estruturas municipais e prevê a mobilização de 2 mil agentes por fim de semana. A Força Municipal atuará em pontos estratégicos de entrada e saída das praias, além das 14 áreas em que já está presente na cidade. O esquema abrange praias das zonas sul, sudoeste e oeste, do Flamengo à Barra de Guaratiba, e a Ilha do Governador. Notícias relacionadas: Praias do"
-  },
-  {
-   "area": "latam",
    "testata": "El País América",
    "titolo": "El desgaste de la derecha latinoamericana alcanza a Keiko Fujimori",
    "link": "https://elpais.com/america/2026-12-12/el-desgaste-de-la-derecha-latinoamericana-alcanza-a-keiko-fujimori.html",
    "data": "2026-12-12T13:16:33+00:00",
    "estratto": "La mandataria peruana pasa del 57% al 33% de respaldo desde agosto, una caída similar a la de otros Gobiernos conservadores de la región"
-  },
-  {
-   "area": "latam",
-   "testata": "Agência Brasil",
-   "titolo": "TV Brasil transmite final da Copinha F entre Fluminense e Ferroviária",
-   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-final-da-copinha-f-entre-fluminense-e-ferroviaria",
-   "data": "2026-12-12T13:17:00+00:00",
-   "estratto": "A TV Brasil transmite ao vivo, neste sábado (12), a grande final da Copinha F Petrobras 2026 entre Fluminense e Ferroviária. A cobertura da emissora pública para a partida no Estádio Dr. Oswaldo Teixeira Duarte (Canindé), em São Paulo (SP), começa às 16h50. O Tricolor carioca carimbou o passaporte para a decisão na última quarta-feira (9), ao vencer o Internacional de virada por 2 a 1, no CERET. Já as Guerreirinhas Grenás avançaram após empatarem sem gols com o Flamengo no tempo normal e vencerem nos pênaltis, no próprio Canindé. Notícias relacionadas: TV Brasil transmite a abertura da Copinha"
   },
   {
    "area": "latam",
@@ -5929,14 +5785,6 @@
    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/premio-de-direitos-humanos-destaca-agencia-brasil-e-radio-nacional",
    "data": "2026-12-12T13:48:00+00:00",
    "estratto": "Dois fotógrafos da Agência Brasil e uma jornalista da Rádio Nacional, dois veículos da Empresa Brasil de Comunicação (EBC), receberam o Prêmio Direitos Humanos de Jornalismo, entregue ontem (10) em Porto Alegre. O reconhecimento, promovido pela Ordem dos Advogados do Brasil Seccional Rio Grande do Sul (OAB-RS) e pela ONG Movimento de Justiça e Direitos Humanos, foi destinado a cerca de 80 trabalhos entre 263 inscritos. Notícias relacionadas: Agência Brasil e Rádio Nacional ganham prêmio de direitos humanos. Ministra defende direitos humanos como base de sociedade justa. A iniciativa busca reco"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Guía para evitar robos y estafas en temporada decembrina, según fuentes policiales",
-   "link": "https://efectococuyo.com/sucesos/guia-para-evitar-robos-y-estafas-en-temporada-decembrina-segun-fuentes-policiales/",
-   "data": "2026-12-12T14:00:00+00:00",
-   "estratto": "El exfuncionario de la PNB, Jhuvert Hernández, recomendó usar pago móvil, dividir el efectivo y rechazar ofertas irreales o presiones para transferir."
   },
   {
    "area": "latam",
@@ -6025,14 +5873,6 @@
    "link": "https://www.infobae.com/america/mundo/2026/12/12/el-gobierno-de-serbia-no-descarta-que-un-sabotaje-haya-provocado-la-devastadora-explosion-en-un-complejo-industrial/",
    "data": "2026-12-12T14:26:14+00:00",
    "estratto": "El ministro de Defensa, Bratislav Gasic, no brindó mayores detalles, y afirmó que “aún está en curso el registro de las instalaciones en Baric”"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Cayetana Álvarez en Maiquetía: La libertad se abre paso en Venezuela",
-   "link": "https://efectococuyo.com/politica/cayetana-alvarez-en-maiquetia-la-libertad-se-abre-paso-en-venezuela/",
-   "data": "2026-12-12T14:30:29+00:00",
-   "estratto": "La diputada del PP llegó la noche del viernes a Venezuela y se espera que este sábado mantenga una reunión con María Corina Machado"
   },
   {
    "area": "latam",
@@ -6148,14 +5988,6 @@
   },
   {
    "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Denuncian muerte de preso español bajo custodia del Estado venezolano hace más de un año",
-   "link": "https://efectococuyo.com/la-humanidad/denuncian-muerte-de-preso-espanol-bajo-custodia-del-estado-venezolano-hace-mas-de-un-ano/",
-   "data": "2026-12-12T15:57:05+00:00",
-   "estratto": "El periodista y ex preso político, Ramón Centeno, denunció la muerte de David Sánchez, quien era procesado por la misma causa que el argentino Germán Giuliani"
-  },
-  {
-   "area": "latam",
    "testata": "La Silla Vacía",
    "titolo": "En la Ley de Rescate, el ajuste lo pagan los chicos y no los grandes",
    "link": "https://www.lasillavacia.com/red-de-expertos/red-social/en-la-ley-de-rescate-el-ajuste-lo-pagan-los-chicos-y-no-los-grandes/",
@@ -6228,6 +6060,14 @@
   },
   {
    "area": "latam",
+   "testata": "Agência Brasil",
+   "titolo": "Lula contesta pedidos de adiamento da escala 5x2",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2",
+   "data": "2026-12-12T16:26:00+00:00",
+   "estratto": "O presidente Luiz Inácio Lula da Silva criticou, neste sábado (12), os pedidos de adiamento para a entrada em vigor da jornada de trabalho 5x2 (cinco dias trabalhados com dois dias de descanso), que substitui a escala 6x1. A legislação está prevista na Emenda Constitucional nº 141/2026 , regulamentada pelo Decreto nº 13.173/2026 . Lula, que fez live no youtube com o deputado federal André Janones no Palácio da Alvorada, rebateu as iniciativas de entidades representativas do comércio e da indústria que recorreram à Justiça com o objetivo de postergar a implementação da nova regra. Notícias rela"
+  },
+  {
+   "area": "latam",
    "testata": "Infobae América",
    "titolo": "Una devastadora explosión en un complejo industrial de Serbia dejó al menos 11 muertos y 1.772 heridos",
    "link": "https://www.infobae.com/america/mundo/2026/12/12/una-enorme-explosion-cerca-de-una-fabrica-de-explosivos-genero-panico-en-serbia-evacuan-a-los-civiles-de-la-zona/",
@@ -6257,6 +6097,78 @@
    "link": "https://www.infobae.com/estados-unidos/2026/12/12/estados-unidos-cambia-las-reglas-para-los-productos-derivados-del-canamo-con-thc-que-establece-la-nueva-ley/",
    "data": "2026-12-12T16:41:40+00:00",
    "estratto": "La modificación introduce criterios más estrictos para determinar qué artículos pueden acogerse a la categoría legal de cáñamo y cuáles quedan sujetos a otras disposiciones federales"
+  },
+  {
+   "area": "latam",
+   "testata": "Agência Brasil",
+   "titolo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
+   "data": "2026-12-12T16:46:00+00:00",
+   "estratto": "A Advocacia-Geral da União (AGU) enviou, neste sábado (12), ao Supremo Tribunal Federal (STF) manifestações do presidente Luiz Inácio Lula da Silva sobre a ação de inconstitucionalidade (nº 8.051) proposta pela Confederação Nacional da Indústria (CNI) contra as regras da nova jornada de trabalho 5x2. Segundo a AGU, o governo pede a rejeição da ação e defende a manutenção das normas do governo federal que regulamentam as mudanças aprovadas em relação ao assunto. Notícias relacionadas: Lula defende aprovação de ajuste fiscal e nega redução de benefícios. Lula contesta pedidos de adiamento da esc"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Cuba, entre el escepticismo y la urgencia ante el plan de Estados Unidos: “Si esa es la vía, adelante”",
+   "link": "https://elpais.com/us/2026-12-12/cuba-entre-el-escepticismo-y-la-urgencia-ante-el-plan-de-estados-unidos-si-esa-es-la-via-adelante.html",
+   "data": "2026-12-12T16:56:19+00:00",
+   "estratto": "Incertidumbre, miedo a un ataque militar y deseos de que Washington intervenga confluyen en una ciudadanía a la expectativa por el destino de la isla"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Estados Unidos aleja la posibilidad de un acuerdo comercial con México y Canadá durante la cumbre del G-20",
+   "link": "https://elpais.com/internacional/2026-12-12/estados-unidos-aleja-la-posibilidad-de-un-acuerdo-comercial-con-mexico-y-canada-durante-la-cumbre-del-g-20.html",
+   "data": "2026-12-12T16:59:45+00:00",
+   "estratto": "La Casa Blanca deja en el aire el encuentro bilateral entre Trump y Sheibaum en la cumbre internacional de Doral (Miami)"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Donaciones para presos políticos cubanos que terminan en tiendas del Estado: el activista detenido que lo denunció",
+   "link": "https://www.infobae.com/cuba/2026/12/12/donaciones-para-presos-politicos-cubanos-que-terminan-en-tiendas-del-estado-el-activista-detenido-que-lo-denuncio/",
+   "data": "2026-12-12T17:01:43+00:00",
+   "estratto": "Jair Ortiz viajó a Cuba en febrero para repartir alimentos y ropa entre familias de detenidos. Fue multado al salir del pueblo y encontró en comercios estatales productos etiquetados como prohibidos para la venta."
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "La guerra en Ucrania y el futuro de la IA, entre los principales ejes de la cumbre del G20 en Miami",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/12/la-guerra-en-ucrania-y-el-futuro-de-la-ia-entre-los-principales-ejes-de-la-cumbre-del-g20-en-miami/",
+   "data": "2026-12-12T17:05:42+00:00",
+   "estratto": "Los mandatarios, encabezados por Donald Trump, se reunirán el lunes y martes en Estados Unidos, en un contexto de rivalidad tecnológica con China y demandas de supervisión mundial sobre los sistemas más avanzados"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "República Dominicana registra casi ocho muertes diarias por siniestros viales en 2026",
+   "link": "https://www.infobae.com/republica-dominicana/2026/12/12/republica-dominicana-registra-casi-ocho-muertes-diarias-por-siniestros-viales-en-2026/",
+   "data": "2026-12-12T17:10:56+00:00",
+   "estratto": "Las estadísticas oficiales constatan más de tres mil personas lesionadas durante el año y ratifican una problemática histórica que golpea a todas las demarcaciones provinciales del territorio nacional"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "El tribunal de San Miguel condena a 53 miembros del Barrio 18 Sureños por agrupaciones ilícitas en El Salvador",
+   "link": "https://www.infobae.com/el-salvador/2026/12/12/el-tribunal-de-san-miguel-condena-a-53-miembros-del-barrio-18-surenos-por-agrupaciones-ilicitas-en-el-salvador/",
+   "data": "2026-12-12T17:11:04+00:00",
+   "estratto": "Un tribunal especializado en crimen organizado dictó las sentencias tras el Régimen de Excepción. Los procesados operaban en varias localidades de Usulután y enfrentan investigaciones adicionales que podrían sumar más años de cárcel"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Guatemala sumó 540 patrullas para una Policía Nacional Civil que solo tenía 4.643 vehículos en circulación",
+   "link": "https://www.infobae.com/guatemala/2026/12/12/guatemala-sumo-540-patrullas-para-una-policia-nacional-civil-que-solo-tenia-4643-vehiculos-en-circulacion/",
+   "data": "2026-12-12T17:11:35+00:00",
+   "estratto": "El Gobierno asignará las nuevas unidades a fronteras y municipios metropolitanos afectados por extorsiones. La distribución abarcará comunidades de Petén, Alta Verapaz, Baja Verapaz y Quiché, además de la costa sur, según criterios de criminalidad, extensión territorial, distancias, conectividad y necesidades de movilidad regional"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Honduras: Defensa de Iván Velásquez solicitará sobreseimiento definitivo por lavado de activos en caso Koriun",
+   "link": "https://www.infobae.com/honduras/2026/12/12/honduras-defensa-de-ivan-velasquez-solicitara-sobreseimiento-definitivo-por-lavado-de-activos-en-caso-koriun/",
+   "data": "2026-12-12T17:12:04+00:00",
+   "estratto": "El abogado Carlos Chajtur sostiene que el levantamiento de las medidas cautelares sobre cuentas bancarias y la devolución del dinero incautado a los aportantes respaldan su petición. La solicitud deberá ser evaluada por el juez que conoce la causa."
   },
   {
    "area": "mena",
@@ -7948,14 +7860,6 @@
   },
   {
    "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "‘Why have they cut aid?’ Hungry Yemenis struggle to feed families amid war",
-   "link": "https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war?traffic_source=rss",
-   "data": "2026-12-12T11:57:49+00:00",
-   "estratto": "Renewed fighting, rising food prices, and dwindling humanitarian aid push Yemeni families deeper into hunger."
-  },
-  {
-   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Iraq denies plans to buy Russian S-400 air defence systems after Trump remarks",
    "link": "https://www.thenationalnews.com/news/mena/2026/12/12/iraq-denies-plans-to-buy-russian-s-400-air-defence-systems-after-trump-remarks/",
@@ -8451,20 +8355,36 @@
    "estratto": "Marc Lamont Hill speaks to actor Ben McKenzie about cryptocurrency, prediction markets and political influence."
   },
   {
-   "area": "nordamerica",
-   "testata": "Responsible Statecraft (Quincy)",
-   "titolo": "Think Eisenkot will end Israel's wars abroad? Not quite.",
-   "link": "https://responsiblestatecraft.org/eisenkot-iran-war/",
-   "data": "2026-12-11T05:05:02+00:00",
-   "estratto": "Global perceptions of Israel have become dramatically more negative since the Hamas-led October 7, 2023, attacks and the country’s subsequent assault on Gaza, which numerous human rights groups have deemed a genocide. Even in the United States, the global superpower whose support has been instrumental in buttressing Israel’s outsized regional position, public opinion has meaningfully soured . This trend has led some Israeli security elites to ring alarm bells, even as they acknowledge Israel is set on continuing the aggressive policies that are turning it into an international pariah. The like"
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Iran shuts down schools, offices as energy shortage bites",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+   "data": "2026-12-12T17:02:40+00:00",
+   "estratto": "Authorities in Iran closed schools and government offices for the second time in a week."
   },
   {
-   "area": "nordamerica",
-   "testata": "Responsible Statecraft (Quincy)",
-   "titolo": "How the US military is poisoning you",
-   "link": "https://responsiblestatecraft.org/how-the-us-military-is-poisoning-you/",
-   "data": "2026-12-11T05:05:02+00:00",
-   "estratto": "This year, the day before Thanksgiving, all eyes were on the skies of Iowa. The U.S. Army announced it would be detonating some 10,000 pounds of lead azide , an unstable explosive material, at a local ammunition plant after neglecting to safely dispose of the material for decades. Days later, scientists announced the planet’s temperatures had crossed 2 degrees Celsius over pre-industrial levels. The relationship between these two stories seems obvious: from our ozone to the soil beneath our feet, we are poisoning our planet at an unprecedented pace. But the other connection between the two sto"
+   "area": "mena",
+   "testata": "The New Arab",
+   "titolo": "Milwaukee gunman's 'manifesto' cites debunked UK rape gang study",
+   "link": "https://www.newarab.com/news/milwaukee-gunmans-manifesto-cites-debunked-uk-rape-gang-study",
+   "data": "2026-12-12T17:06:28+00:00",
+   "estratto": "A manifesto attributed to the Milwaukee mosque gunman cites Lowe's controversial inquiry, whose disputed findings were amplified internationally."
+  },
+  {
+   "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "US Plays Down Expectations for Trump and Xi’s G20 Dinner",
+   "link": "https://english.aawsat.com/node/5352001",
+   "data": "2026-12-12T17:11:22+00:00",
+   "estratto": ""
+  },
+  {
+   "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "Hezbollah Supporters Hold Fresh Anti-Govt Rally in Central Beirut",
+   "link": "https://english.aawsat.com/node/5352002",
+   "data": "2026-12-12T17:18:03+00:00",
+   "estratto": ""
   },
   {
    "area": "nordamerica",
@@ -8853,18 +8773,18 @@
   {
    "area": "nordamerica",
    "testata": "The Hill",
-   "titolo": "An independent voter finds no home in the road to 2028",
-   "link": "https://thehill.com/opinion/campaign/6272670-2028-presidential-race-outlook/",
-   "data": "2026-12-11T17:30:00+00:00",
-   "estratto": "Journalist Bernard Goldberg discusses his disillusionment with both the Democratic and Republican parties ahead of the 2028 presidential election cycle."
-  },
-  {
-   "area": "nordamerica",
-   "testata": "The Hill",
    "titolo": "Higher rates do pose a threat to US fiscal sustainability",
    "link": "https://thehill.com/opinion/finance/6273637-fed-rate-hike-inflation/",
    "data": "2026-12-11T17:30:00+00:00",
    "estratto": "The Federal Reserve raised interest rates to combat persistent inflation while the United States faces mounting fiscal challenges due to a $40 trillion gross federal debt and rising borrowing costs."
+  },
+  {
+   "area": "nordamerica",
+   "testata": "The Hill",
+   "titolo": "An independent voter finds no home in the road to 2028",
+   "link": "https://thehill.com/opinion/campaign/6272670-2028-presidential-race-outlook/",
+   "data": "2026-12-11T17:30:00+00:00",
+   "estratto": "Journalist Bernard Goldberg discusses his disillusionment with both the Democratic and Republican parties ahead of the 2028 presidential election cycle."
   },
   {
    "area": "nordamerica",
@@ -9475,6 +9395,30 @@
    "estratto": "Health care insurance marketplace websites were taken offline in multiple states across the country after a cybersecurity issue on Friday. About nine states’ health insurance websites showed errors or warnings due to “emergency” maintenance on Friday night, according to a report from NBC News. This includes New Jersey, Oregon, Illinois, Minnesota, Georgia and Virginia. The…"
   },
   {
+   "area": "nordamerica",
+   "testata": "The Hill",
+   "titolo": "The making of a president, 2028: JD Vance is reclaiming JFK’s working-class mantle",
+   "link": "https://thehill.com/opinion/campaign/6275338-vance-samford-speech-jfk/",
+   "data": "2026-12-12T17:00:00+00:00",
+   "estratto": "Note to the neocons — addressing “wealth inequality” is about as conservative, pro-American and faith-based as one can get."
+  },
+  {
+   "area": "nordamerica",
+   "testata": "The Hill",
+   "titolo": "US snub of Canadian military throws cold water on decades old defense alliance",
+   "link": "https://thehill.com/policy/defense/6273681-pentagon-canadian-military-wargames-alliance/",
+   "data": "2026-12-12T17:00:00+00:00",
+   "estratto": "The Pentagon’s drafted plans to sideline Canadian Armed Forces from some unspecified U.S.-led war games marks the latest in a string of cuts chipping away at the long-held defense partnership amid trade acrimony between Washington and Ottawa. Accusing Canada of underspending on defense, the Defense Department, in a Dec. 3 email first reported by The…"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "The Hill",
+   "titolo": "Shutdown bill gives Trump control of U.S. Copyright Office",
+   "link": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
+   "data": "2026-12-12T17:04:45+00:00",
+   "estratto": "A bipartisan bill to avert a government shutdown passed late Friday handed over control of the U.S. Copyright Office to the executive branch, putting the agency in the hands of President Trump as opposed to the Library of Congress. A Republican-backed resolution to allow the president to appoint the register of copyright was tucked into…"
+  },
+  {
    "area": "trasversale",
    "testata": "The Guardian World",
    "titolo": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
@@ -9804,14 +9748,6 @@
   },
   {
    "area": "trasversale",
-   "testata": "PBS NewsHour",
-   "titolo": "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies",
-   "link": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
-   "data": "2026-12-11T21:34:25+00:00",
-   "estratto": "Maryland's unemployment insurance portal was taken down in response to the attacks, which are believed to have been assisted by artificial intelligence tools."
-  },
-  {
-   "area": "trasversale",
    "testata": "France 24",
    "titolo": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
    "link": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace",
@@ -9997,14 +9933,6 @@
   {
    "area": "trasversale",
    "testata": "The Guardian World",
-   "titolo": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
-   "link": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
-   "data": "2026-12-12T05:00:25+00:00",
-   "estratto": "The rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the French far-right leader Marine Le Pen. David Lisnard, the conservative mayor of Cannes, will hold his first big presidential election rally on Sunday as he tries to build on a sudden rise in the polls and his belief that the “French welfare state is dead”. Continue reading..."
-  },
-  {
-   "area": "trasversale",
-   "testata": "The Guardian World",
    "titolo": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
    "link": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
    "data": "2026-12-12T05:41:26+00:00",
@@ -10109,10 +10037,10 @@
   {
    "area": "trasversale",
    "testata": "NPR World",
-   "titolo": "At least 7 dead and more than 1,300 injured in blasts at Serbian explosives factory",
+   "titolo": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
    "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
    "data": "2026-12-12T09:18:01+00:00",
-   "estratto": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,300, damaged houses and forced evacuations."
+   "estratto": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,700, damaged houses and forced evacuations."
   },
   {
    "area": "trasversale",
@@ -10204,14 +10132,6 @@
   },
   {
    "area": "trasversale",
-   "testata": "The Guardian World",
-   "titolo": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-   "link": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
-   "data": "2026-12-12T11:22:22+00:00",
-   "estratto": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks. The development comes hours after Ryanair said private customer data had been compromised on a third-party platform, while there have been a string of similar breaches in the UK and across the world. Experts have warned that AI is making these attacks more numerous. Continue reading..."
-  },
-  {
-   "area": "trasversale",
    "testata": "BBC World",
    "titolo": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
    "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
@@ -10225,14 +10145,6 @@
    "link": "https://www.france24.com/en/africa/20261212-africatech-prize-a-new-era-for-african-innovation",
    "data": "2026-12-12T11:42:45+00:00",
    "estratto": "For ten years, the Africa App Challenge, launched by RFI and FRANCE 24, has played a key role in Africa’s digital ecosystem. By supporting entrepreneurs, developers and startups, the competition has spotlighted high-impact projects and helped foster a new generation of innovators."
-  },
-  {
-   "area": "trasversale",
-   "testata": "The Guardian World",
-   "titolo": "Zarah Sultana quits Your Party after accusing its leaders of ‘bullying’",
-   "link": "https://www.theguardian.com/politics/2026/dec/12/zarah-sultana-quits-your-party-after-accusing-its-leaders-of-bullying",
-   "data": "2026-12-12T11:43:26+00:00",
-   "estratto": "Coventry South MP claims she has been the victim of ‘vindictive and harassing treatment’ by party Zarah Sultana has quit Your Party after accusing its leaders of “bullying, intimidating and silencing” her, as well as sending her legal correspondence on the first day of her maternity leave. The Coventry South MP resigned from the Labour party in 2025 after a whip suspension over voting against the government to scrap the two-child benefit cap, and announced her plans to help form a new leftwing party alongside the former Labour leader Jeremy Corbyn. Continue reading..."
   },
   {
    "area": "trasversale",
@@ -10265,14 +10177,6 @@
    "link": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany",
    "data": "2026-12-12T13:00:34+00:00",
    "estratto": "The AfD in Saxony-Anhalt says it ‘rejects globalist climate ideology’, but it may not be able to go as far as it wishes For over a century, the stacks at the Leuna works have belched putrid fumes as engineers forged synthetic fuels from lignite and refined crude oil into chemicals. Now, the coal depot stores wood sourced sustainably from local forests, and a world-first biorefinery makes plastic building blocks from trees instead of fossils. Opened in October, the €1.3bn (£1.1bn) investment by a Finnish papermaker in Saxony-Anhalt, an eastern German state led since Tuesday by climate deniers, "
-  },
-  {
-   "area": "trasversale",
-   "testata": "The Guardian World",
-   "titolo": "US’s Haitian churches fall quiet for Christmas as families flee Trump crackdown",
-   "link": "https://www.theguardian.com/us-news/2026/dec/12/haitian-churches-christmas-trump-crackdown",
-   "data": "2026-12-12T13:00:36+00:00",
-   "estratto": "Immigrants helped to turn Springfield around – but ICE arrests have been ‘devastating’ for Haitian community It took years for Pastor Reginald Silencieux to build from the ground up a church for Haitian immigrants in Springfield. At first in 2022, service at the First Haitian Evangelical Church of Springfield was held in the basement of a two-bedroom home. Then for a time, it operated out of a garage, where on Sundays, parked cars would line residential streets. Continue reading..."
   },
   {
    "area": "trasversale",
@@ -10496,15 +10400,7 @@
    "titolo": "Gaza baby saved by C-section after Israeli airstrike kills mother",
    "link": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
    "data": "2026-12-12T16:35:24+00:00",
-   "estratto": "Doctors perform emergency surgery after detecting vital signs from baby when mother’s body brought to hospital Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight. Staff performed an emergency surgery to save the baby, who was not yet given a name, after 37-year-old Rawya Abu Musa succumbed to her injuries from the Israeli strike. Her husband, Tawfiq Abu Musa, was also killed in the attack. Continue reading..."
-  },
-  {
-   "area": "trasversale",
-   "testata": "BBC World",
-   "titolo": "Belgium's prime minister resigns after failed budget negotiations",
-   "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-   "data": "2026-12-12T16:41:05+00:00",
-   "estratto": "Bart De Wever quits after months of failed negotiations over the country's budget."
+   "estratto": "Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight. Staff performed an emergency surgery to save the baby, who was not yet given a name, after 37-year-old Rawya Abu Musa succumbed to her injuries from the Israeli strike. Her husband, Tawfiq Abu Musa, was also killed in the attack. Continue reading..."
   },
   {
    "area": "trasversale",
@@ -10525,10 +10421,58 @@
   {
    "area": "trasversale",
    "testata": "The Guardian World",
+   "titolo": "UK seeks Trump backing for major debt deal for poorer countries",
+   "link": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries",
+   "data": "2026-12-12T17:00:39+00:00",
+   "estratto": "Exclusive: Treasury officials visit Washington to discuss proposals Gordon Brown is helping to develop for Britain’s G20 presidency next year Senior Treasury officials travelled to Washington DC this week in an attempt to persuade Donald Trump’s administration to sign up to a major debt deal for poorer countries. The deal is being worked on by former prime minister Gordon Brown as part of his role as special envoy to Andy Burnham on global finance. A team from the Treasury visited the US capital to try to garner support for the UK’s plans. Continue reading..."
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+   "link": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+   "data": "2026-12-12T17:00:40+00:00",
+   "estratto": "The summit may be taking place at a Trump golf course, but the PM is likely to find it anything but relaxing When the prime minister travels to Miami on Sunday, his three days of winter sun at Donald Trump’s golf resort are likely to be anything but relaxing. Andy Burnham joked this week he was practising his golf swing in preparation for the G20 summit, which begins next week. For that – and for much during the trip – he can take tips from the national security adviser, Jonathan Powell, who is a keen golfer. Continue reading..."
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "Belgian government resigns after failure to agree cost-cutting budget",
+   "link": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+   "data": "2026-12-12T17:09:40+00:00",
+   "estratto": "Political crisis deepens as Bart De Wever’s five-party coalition fails to reach a €13bn savings deal The Belgian prime minister, Bart De Wever, has pulled the plug on his governing coalition after failing to agree a cost-cutting budget after months of wrangling. Despite earlier setting an end-of-year deadline for a deal, the Flemish conservative threw in the towel on Saturday and handed in his government’s resignation to King Philippe of Belgium in an audience at the royal palace in Brussels. Continue reading..."
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "Court denies request of Boston Marathon bomber to retroactively remove two jurors from case",
+   "link": "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors",
+   "data": "2026-12-12T17:09:59+00:00",
+   "estratto": "Defense claimed potential bias of jurors, which could have led to death sentence being overturned A federal court has denied a request by the Boston Marathon bombing ’s surviving perpetrator, Dzhokhar Tsarnaev , to retroactively remove two jurors from his case, accusing them of bias – a move that would have led to his death sentence being overturned. An appeals court sent the case back in 2024 to the US district judge George O’Toole Jr to investigate potential bias of two of the jurors, identified as Juror 138 and Juror 286, over discrepancies between their answers during jury selection and th"
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Prosecutors seek life sentence for Luigi Mangione, liken healthcare CEO killing to terrorism",
+   "link": "https://www.pbs.org/newshour/nation/prosecutors-seek-life-sentence-for-luigi-mangione-liken-healthcare-ceo-killing-to-terrorism",
+   "data": "2026-12-12T17:15:12+00:00",
+   "estratto": "Prosecutors wrote in a presentence submission that Mangione through the murder \"advanced a profoundly dangerous proposition: that an individual who believes strongly enough in the righteousness of a cause is justified in resorting to violence to compel others to acknowledge his belief.\""
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
    "titolo": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – live",
    "link": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-   "data": "2026-12-12T16:54:00+00:00",
+   "data": "2026-12-12T17:15:15+00:00",
    "estratto": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia In pictures: scenes of devastation after the blasts ‘We lost everything’: survivors recount explosions This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,000 people have been injured in the blasts at an explosives factory in Barič. Continue reading..."
+  },
+  {
+   "area": "trasversale",
+   "testata": "BBC World",
+   "titolo": "Belgium's prime minister resigns after failed budget negotiations",
+   "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+   "data": "2026-12-12T17:15:24+00:00",
+   "estratto": "Bart De Wever quits after months of failed negotiations over the country's budget."
   }
  ]
 }

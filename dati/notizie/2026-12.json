@@ -122,6 +122,58 @@
  },
  {
   "data": "2026-12-12",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Pakistan: il board dell'FMI sblocca 1,2 miliardi di dollari e avverte che i rischi restano alti",
+    "sintesi": "L'11 dicembre il Consiglio esecutivo dell'FMI completa la quarta revisione del programma EFF da 7 miliardi e la terza della linea climatica RSF: Islamabad può prelevare circa 1 miliardo e 205 milioni, per un totale erogato di circa 6 miliardi, con una deroga sul criterio delle nuove dichiarazioni fiscali mancato a giugno. Il Fondo lega la stabilità all'avanzo primario del 2% del PIL e segnala come rischi la guerra in Medio Oriente, i prezzi dell'energia e le tensioni geopolitiche.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "FMI, comunicato 26/405",
+      "url": "https://www.imf.org/en/news/articles/2026/12/11/pr-26405-board-concludes-2026-article-iv-consultation-pakistan-and-completes-eff-and-rsf-reviews"
+     },
+     {
+      "nome": "Dawn (Karachi)",
+      "titolo": "IMF approves $1.2bn disbursement for Pakistan, urges reform momentum amid high economic risks",
+      "url": "https://www.dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks"
+     }
+    ]
+   },
+   {
+    "titolo": "Malaysia-Myanmar: arrivati a Thanlyin altri 1.500 migranti rimpatriati via mare, nonostante la sentenza sul genocidio rohingya",
+    "sintesi": "Il 12 dicembre sbarcano nella base navale di Thanlyin, vicino a Yangon, quasi 1.500 cittadini birmani partiti il 7 dicembre da Lumut su una nave della marina birmana, tra cui 33 minorenni: è il secondo rimpatrio di massa dopo quello di settembre. Kuala Lumpur procede a meno di tre settimane dalla sentenza con cui la Corte internazionale di giustizia ha riconosciuto il genocidio contro i rohingya, la comunità di rifugiati più numerosa in Malaysia, e nonostante i timori delle organizzazioni per i diritti umani.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "CNA Singapore (da AFP)",
+      "titolo": "1,500 migrants sent back by Malaysia arrive in Myanmar: Navy officer",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-repatriate-myanmar-migrants-rohingya-concerns-6711626"
+     },
+     {
+      "nome": "South China Morning Post (Hong Kong, proprietà Alibaba)",
+      "titolo": "Malaysia's latest deportation of Myanmar nationals spurs rights concerns",
+      "url": "https://scmp.com/week-asia/politics/article/3377145/malaysias-latest-deportation-myanmar-nationals-spurs-rights-concerns"
+     }
+    ]
+   },
+   {
+    "titolo": "Myanmar: la resistenza distrugge un avamposto che proteggeva gli oleodotti cinesi nella regione di Mandalay",
+    "sintesi": "Fonte unica: The Irrawaddy (in esilio). Il 10 dicembre la Forza di difesa popolare del distretto di Myingyan conquista e distrugge vicino a Taungtha un posto di guardia della giunta a protezione di una stazione di prelievo degli oleodotti e gasdotti cinesi, mettendo in fuga una ventina di soldati; dal 6 dicembre si combatte attorno a Natogyi, dove la giunta risponde con rinforzi e raid aerei sui villaggi lungo il corridoio energetico che Pechino considera prioritario.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Irrawaddy (in esilio)",
+      "titolo": "Myanmar Regime Outpost Falls as Battle Rages Around Chinese Pipelines",
+      "url": "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-regime-outpost-falls-as-battle-rages-around-chinese-pipelines.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-12_indopacifico"
+ },
+ {
+  "data": "2026-12-12",
   "area": "africa",
   "voci": [
    {

@@ -1,14 +1,7 @@
 {
- "generato": "2026-12-12T17:02:22.489369+00:00",
+ "generato": "2026-12-12T17:24:57.289322+00:00",
  "ore": 36,
  "voci": [
-  {
-   "area": "africa",
-   "testata": "RFI Afrique",
-   "titolo": "Madagascar: l’Assemblée nationale vote la mise en accusation de l'ancien président Andry Rajoelina",
-   "link": "https://www.rfi.fr/fr/afrique/20261211-madagascar-l-assembl%C3%A9e-nationale-vote-la-mise-en-accusation-de-l-ancien-pr%C3%A9sident-andry-rajoelina",
-   "data": "2026-12-11T05:17:36+00:00"
-  },
   {
    "area": "africa",
    "testata": "The Africa Report",
@@ -694,6 +687,13 @@
    "titolo": "RDC : avant les élections de 2028, la désignation de la prochaine CENI en débat",
    "link": "https://actualite.cd/2026/12/12/rdc-avant-les-elections-de-2028-la-designation-de-la-prochaine-ceni-en-debat",
    "data": "2026-12-12T16:04:20+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Mail & Guardian",
+   "titolo": "Government clears way for IDC stake in Tongaat Hulett",
+   "link": "https://mg.co.za/business/2026-12-12-government-clears-way-for-idc-stake-in-tongaat-hulett/",
+   "data": "2026-12-12T17:00:49+00:00"
   },
   {
    "area": "europa",
@@ -1656,13 +1656,6 @@
   },
   {
    "area": "europa",
-   "testata": "Ukrainska Pravda",
-   "titolo": "Owner of car used in bombing that killed General Sirchenko visited Russia and Crimea after 2022 – Slidstvo.Info",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/12/8067419/",
-   "data": "2026-12-12T07:48:00+00:00"
-  },
-  {
-   "area": "europa",
    "testata": "Novaya Gazeta Europe",
    "titolo": "Корреспондента «Первого канала» Михаила Акинченко депортируют из США",
    "link": "https://novayagazeta.eu/articles/2026/12/12/korrespondenta-pervogo-kanala-mikhaila-akinchenko-deportiruiut-iz-ssha-news",
@@ -1681,13 +1674,6 @@
    "titolo": "Your support brought power and warmth to Sumy",
    "link": "https://kyivindependent.com/your-support-brought-power-and-warmth-to-sumy/",
    "data": "2026-12-12T08:21:25+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "Ukrainska Pravda",
-   "titolo": "Ukraine begins developing nuclear fuel plant project",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/12/8067421/",
-   "data": "2026-12-12T08:36:00+00:00"
   },
   {
    "area": "europa",
@@ -2020,6 +2006,20 @@
   },
   {
    "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "Zelenskyy: Attacks on Kherson have risen by 30% since Oleshky mission",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/12/8067470/",
+   "data": "2026-12-12T16:13:00+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "Zelenskyy speaks with Polish PM about his trip to China and EU accession clusters",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/12/8067472/",
+   "data": "2026-12-12T16:29:00+00:00"
+  },
+  {
+   "area": "europa",
    "testata": "Kyiv Independent",
    "titolo": "Ukraine makes record EU progress but anti-corruption reforms still lag",
    "link": "https://kyivindependent.com/ukraine-makes-record-eu-progress-but-anti-corruption-reforms-still-lag/",
@@ -2192,13 +2192,6 @@
    "titolo": "Bringing war-torn Gaza’s historic Firas Market back to life",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168987",
    "data": "2026-12-12T12:00:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Scroll",
-   "titolo": "‘You’re next, guys’: Rahul Gandhi to corporates on ‘forced’ listing of Tata Sons",
-   "link": "https://scroll.in/latest/1097690/youre-next-guys-rahul-gandhi-to-corporates-on-forced-listing-of-tata-sons?utm_source=rss&utm_medium=public",
-   "data": "2026-12-11T05:09:00+00:00"
   },
   {
    "area": "indopacifico",
@@ -3273,13 +3266,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "CNA Singapore",
-   "titolo": "Meet three conservationists protecting our oceans with support from Rolex",
-   "link": "https://www.channelnewsasia.com/luxury/people/rolex-perpetual-planet-ocean-conservation-6711866",
-   "data": "2026-12-12T08:58:10+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "Diver helmets, owls and retro teapots: factory sale draws heritage hunters",
    "link": "https://www.scmp.com/news/hong-kong/society/article/3377830/diver-helmets-owls-and-retro-teapots-factory-sale-draws-heritage-hunters",
@@ -3763,17 +3749,17 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
-   "link": "https://www.dawn.com/news/2050781/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say",
-   "data": "2026-12-12T15:19:08+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "Trump to host Xi for dinner at Miami G20 but no major announcements expected: White House",
    "link": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says",
    "data": "2026-12-12T16:24:59+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Scroll",
+   "titolo": "Being out of sync with our body clock can disrupt well-being",
+   "link": "https://scroll.in/article/1096854/being-out-of-sync-with-our-body-clock-can-disrupt-well-being?utm_source=rss&utm_medium=public",
+   "data": "2026-12-12T16:30:00+00:00"
   },
   {
    "area": "indopacifico",
@@ -3795,6 +3781,13 @@
    "titolo": "Iranian Supreme Leader Mojtaba Khamenei rejects calls to act as top Shia authority",
    "link": "https://www.dawn.com/news/2050786/iranian-supreme-leader-mojtaba-khamenei-rejects-calls-to-act-as-top-shia-authority",
    "data": "2026-12-12T16:59:29+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "CNA Singapore",
+   "titolo": "Yemeni authorities say four killed in Houthi strike on Aden coast guards",
+   "link": "https://www.channelnewsasia.com/world/yemen-aden-strike-houthi-four-killed-6712241",
+   "data": "2026-12-12T17:00:49+00:00"
   },
   {
    "area": "latam",
@@ -3945,13 +3938,6 @@
   },
   {
    "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "EEUU presiona a líderes cubanos con un exilio en Turquía bajo amenaza militar, según NYT",
-   "link": "https://efectococuyo.com/internacionales/eeuu-presiona-a-lideres-cubanos-con-un-exilio-en-turquia-bajo-amenaza-militar-segun-nyte/",
-   "data": "2026-12-11T15:03:14+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "El País América",
    "titolo": "La comunidad científica reclama a Feijóo que mantenga el Ministerio de Ciencia",
    "link": "https://elpais.com/ciencia/2026-12-11/la-comunidad-cientifica-reclama-a-feijoo-que-mantenga-el-ministerio-de-ciencia.html",
@@ -3966,34 +3952,6 @@
   },
   {
    "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Las autoridades cubanas mantienen detenidos a cuatro miembros de Salvar a Cuba en Santiago de Cuba",
-   "link": "https://www.infobae.com/cuba/2026/12/11/las-autoridades-cubanas-mantienen-detenidos-a-cuatro-miembros-de-salvar-a-cuba-en-santiago-de-cuba/",
-   "data": "2026-12-11T15:59:37+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Los rebeldes hutíes extienden su campaña de terror en Arabia: amenazaron con atacar más torres en Riad",
-   "link": "https://www.infobae.com/america/mundo/2026/12/11/los-rebeldes-huties-extienden-su-campana-de-terror-en-arabia-amenazaron-con-atacar-mas-torres-en-riad/",
-   "data": "2026-12-11T16:04:10+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Cayetana Álvarez viaja a Venezuela para reunirse con María Corina Machado",
-   "link": "https://efectococuyo.com/internacionales/cayetana-alvarez-viaja-a-venezuela-para-reunirse-con-maria-corina-machado/",
-   "data": "2026-12-11T16:11:13+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "El FBI ofrece USD 20.000 por información que permita capturar a un hombre buscado por un doble homicidio",
-   "link": "https://www.infobae.com/estados-unidos/2026/12/11/el-fbi-ofrece-usd-20000-por-informacion-que-permita-capturar-a-un-hombre-buscado-por-un-doble-homicidio/",
-   "data": "2026-12-11T16:41:17+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Confidencial",
    "titolo": "EE. UU. a líderes cubanos: Exilio en Turquía o invasión militar",
    "link": "https://confidencial.digital/mundo/ee-uu-presiona-a-lideres-cubanos-con-un-exilio-en-turquia-bajo-amenaza-militar/",
@@ -4005,27 +3963,6 @@
    "titolo": "El Ibex resiste los 19.000 puntos en una semana de nervios marcada por la Fed y las dudas sobre la IA",
    "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html",
    "data": "2026-12-11T16:47:52+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "De Australia a Egipto, con escala en Panamá: incautan 755 kilos de presunta cocaína en un contenedor",
-   "link": "https://www.infobae.com/panama/2026/12/11/de-australia-a-egipto-con-escala-en-panama-incautan-755-kilos-de-presunta-cocaina-en-un-contenedor/",
-   "data": "2026-12-11T17:20:15+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "El payaso que convirtió una pérdida familiar en la magia del Grinch de la Villa Navideña de San Salvador",
-   "link": "https://www.infobae.com/el-salvador/2026/12/11/el-payaso-que-convirtio-una-perdida-familiar-en-la-magia-del-grinch-de-la-villa-navidena-de-san-salvador/",
-   "data": "2026-12-11T17:20:29+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Honduras inaugura centro tecnológico NAZA para vigilar sus costas y combatir el crimen organizado transnacional",
-   "link": "https://www.infobae.com/honduras/2026/12/11/honduras-inaugura-centro-tecnologico-naza-para-vigilar-sus-costas-y-combatir-el-crimen-organizado-transnacional/",
-   "data": "2026-12-11T17:20:41+00:00"
   },
   {
    "area": "latam",
@@ -4096,20 +4033,6 @@
    "titolo": "El Gobierno de Milei deporta a un diputado español tras impedirle entrar a Argentina",
    "link": "https://elpais.com/argentina/2026-12-11/el-gobierno-de-milei-deporta-a-un-diputado-espanol-tras-impedirle-entrar-a-argentina.html",
    "data": "2026-12-11T17:39:37+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Senado de EEUU bloquea resolución que exigía a Trump informar sobre violaciones de DDHH en Venezuela",
-   "link": "https://efectococuyo.com/internacionales/senado-de-eeuu-bloquea-resolucion-que-exigia-a-trump-informar-sobre-violaciones-de-ddhh-en-venezuela/",
-   "data": "2026-12-11T17:44:15+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Pedro Sánchez pide a UE posponer decisión sobre Delcy Rodríguez hasta que asuma nuevo Gobierno español",
-   "link": "https://efectococuyo.com/internacionales/pedro-sanchez-pide-a-ue-posponer-decision-sobre-delcy-rodriguez-hasta-que-asuma-nuevo-gobierno-espanol/",
-   "data": "2026-12-11T18:10:16+00:00"
   },
   {
    "area": "latam",
@@ -4190,20 +4113,6 @@
   },
   {
    "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "EEUU facilita a Venezuela el pago de casi 3.000 millones de dólares de deuda con el BID, según Bloomberg",
-   "link": "https://efectococuyo.com/economia/eeuu-facilita-a-venezuela-el-pago-de-casi-3-000-millones-de-dolares-de-deuda-con-el-bid-segun-bloomberg/",
-   "data": "2026-12-11T18:55:15+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Cancillería argentina activa mecanismos para poder repatriar al abogado Germán Giuliani",
-   "link": "https://efectococuyo.com/internacionales/cancilleria-argentina-activa-mecanismos-para-poder-repatriar-al-abogado-german-giuliani/",
-   "data": "2026-12-11T19:18:09+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Infobae América",
    "titolo": "De ‘Girls’ al Booker Prize: Lena Dunham, voz de una generación de mujeres millennials, será jurado del prestigioso galardón literario",
    "link": "https://www.infobae.com/cultura/2026/12/11/de-girls-al-booker-prize-lena-dunham-voz-de-una-generacion-de-mujeres-millennials-sera-jurado-del-prestigioso-galardon-literario/",
@@ -4257,13 +4166,6 @@
    "titolo": "Interceptan una embarcación con 16 migrantes dominicanos y presuntas drogas en la costa de Puerto Rico",
    "link": "https://www.infobae.com/republica-dominicana/2026/12/11/interceptan-una-embarcacion-con-16-migrantes-dominicanos-y-presuntas-drogas-en-la-costa-de-puerto-rico/",
    "data": "2026-12-11T19:49:26+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "María Corina Machado acompaña a Alianza Bravo Pueblo en la celebración de su 27.º aniversario",
-   "link": "https://efectococuyo.com/politica/maria-corina-machado-acompana-a-alianza-bravo-pueblo-en-la-celebracion-de-su-27-o-aniversario/",
-   "data": "2026-12-11T20:01:40+00:00"
   },
   {
    "area": "latam",
@@ -4428,13 +4330,6 @@
   },
   {
    "area": "latam",
-   "testata": "El País América",
-   "titolo": "El músico Gotye demanda a Doechii por 10 millones de dólares por usar su ‘Somebody That I Used to Know’ para crear ‘Anxiety’ sin pagarle",
-   "link": "https://elpais.com/us/entretenimiento/2026-12-12/el-musico-gotye-demanda-a-doechii-por-10-millones-de-dolares-por-usar-su-somebody-that-i-used-to-know-para-crear-anxiety-sin-pagarle.html",
-   "data": "2026-12-12T01:09:49+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Infobae América",
    "titolo": "Diputados de Costa Rica votarán el 14 de diciembre la convocatoria a un referéndum sobre la minería a cielo abierto en Crucitas",
    "link": "https://www.infobae.com/costa-rica/2026/12/12/diputados-de-costa-rica-votaran-el-14-de-diciembre-la-convocatoria-a-un-referendum-sobre-la-mineria-a-cielo-abierto-en-crucitas/",
@@ -4481,13 +4376,6 @@
    "titolo": "Argentine court blocks investors' bid to challenge dismissal of $LIBRA case against Milei",
    "link": "https://en.mercopress.com/2026/12/12/argentine-court-blocks-investors-bid-to-challenge-dismissal-of-libra-case-against-milei?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
    "data": "2026-12-12T01:48:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "El Senado aprueba una ley de financiación provisional para evitar un cierre parcial del Gobierno de EE UU",
-   "link": "https://elpais.com/us/2026-12-12/el-senado-aprueba-un-financiamiento-de-corto-plazo-y-evita-un-cierre-parcial-del-gobierno-de-ee-uu.html",
-   "data": "2026-12-12T01:59:42+00:00"
   },
   {
    "area": "latam",
@@ -5017,15 +4905,15 @@
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "La Iglesia católica se planta frente a Milei en la guerra por los datos de pobreza",
-   "link": "https://elpais.com/argentina/2026-12-12/la-iglesia-catolica-se-planta-frente-a-milei-en-la-guerra-por-los-datos-de-pobreza.html",
+   "titolo": "Dos años para liberar Valle de Bravo de La Nueva Familia Michoacana",
+   "link": "https://elpais.com/mexico/2026-12-12/dos-anos-para-liberar-valle-de-bravo-de-la-nueva-familia-michoacana.html",
    "data": "2026-12-12T09:30:00+00:00"
   },
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "Dos años para liberar Valle de Bravo de La Nueva Familia Michoacana",
-   "link": "https://elpais.com/mexico/2026-12-12/dos-anos-para-liberar-valle-de-bravo-de-la-nueva-familia-michoacana.html",
+   "titolo": "La Iglesia católica se planta frente a Milei en la guerra por los datos de pobreza",
+   "link": "https://elpais.com/argentina/2026-12-12/la-iglesia-catolica-se-planta-frente-a-milei-en-la-guerra-por-los-datos-de-pobreza.html",
    "data": "2026-12-12T09:30:00+00:00"
   },
   {
@@ -5142,24 +5030,10 @@
   },
   {
    "area": "latam",
-   "testata": "Agência Brasil",
-   "titolo": "Prefeitura do Rio inicia neste domingo Operação Tolerância Zero",
-   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeitura-do-rio-inicia-neste-domingo-operacao-tolerancia-zero",
-   "data": "2026-12-12T13:14:00+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "El País América",
    "titolo": "El desgaste de la derecha latinoamericana alcanza a Keiko Fujimori",
    "link": "https://elpais.com/america/2026-12-12/el-desgaste-de-la-derecha-latinoamericana-alcanza-a-keiko-fujimori.html",
    "data": "2026-12-12T13:16:33+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Agência Brasil",
-   "titolo": "TV Brasil transmite final da Copinha F entre Fluminense e Ferroviária",
-   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-final-da-copinha-f-entre-fluminense-e-ferroviaria",
-   "data": "2026-12-12T13:17:00+00:00"
   },
   {
    "area": "latam",
@@ -5188,13 +5062,6 @@
    "titolo": "Prêmio de direitos humanos destaca Agência Brasil e Rádio Nacional",
    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/premio-de-direitos-humanos-destaca-agencia-brasil-e-radio-nacional",
    "data": "2026-12-12T13:48:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Guía para evitar robos y estafas en temporada decembrina, según fuentes policiales",
-   "link": "https://efectococuyo.com/sucesos/guia-para-evitar-robos-y-estafas-en-temporada-decembrina-segun-fuentes-policiales/",
-   "data": "2026-12-12T14:00:00+00:00"
   },
   {
    "area": "latam",
@@ -5272,13 +5139,6 @@
    "titolo": "El gobierno de Serbia no descarta que “un sabotaje” haya provocado la devastadora explosión en un complejo industrial",
    "link": "https://www.infobae.com/america/mundo/2026/12/12/el-gobierno-de-serbia-no-descarta-que-un-sabotaje-haya-provocado-la-devastadora-explosion-en-un-complejo-industrial/",
    "data": "2026-12-12T14:26:14+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Cayetana Álvarez en Maiquetía: La libertad se abre paso en Venezuela",
-   "link": "https://efectococuyo.com/politica/cayetana-alvarez-en-maiquetia-la-libertad-se-abre-paso-en-venezuela/",
-   "data": "2026-12-12T14:30:29+00:00"
   },
   {
    "area": "latam",
@@ -5380,13 +5240,6 @@
   },
   {
    "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Denuncian muerte de preso español bajo custodia del Estado venezolano hace más de un año",
-   "link": "https://efectococuyo.com/la-humanidad/denuncian-muerte-de-preso-espanol-bajo-custodia-del-estado-venezolano-hace-mas-de-un-ano/",
-   "data": "2026-12-12T15:57:05+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "La Silla Vacía",
    "titolo": "En la Ley de Rescate, el ajuste lo pagan los chicos y no los grandes",
    "link": "https://www.lasillavacia.com/red-de-expertos/red-social/en-la-ley-de-rescate-el-ajuste-lo-pagan-los-chicos-y-no-los-grandes/",
@@ -5450,6 +5303,13 @@
   },
   {
    "area": "latam",
+   "testata": "Agência Brasil",
+   "titolo": "Lula contesta pedidos de adiamento da escala 5x2",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2",
+   "data": "2026-12-12T16:26:00+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "Infobae América",
    "titolo": "Una devastadora explosión en un complejo industrial de Serbia dejó al menos 11 muertos y 1.772 heridos",
    "link": "https://www.infobae.com/america/mundo/2026/12/12/una-enorme-explosion-cerca-de-una-fabrica-de-explosivos-genero-panico-en-serbia-evacuan-a-los-civiles-de-la-zona/",
@@ -5475,6 +5335,69 @@
    "titolo": "Estados Unidos cambia las reglas para los productos derivados del cáñamo con THC: qué establece la nueva ley",
    "link": "https://www.infobae.com/estados-unidos/2026/12/12/estados-unidos-cambia-las-reglas-para-los-productos-derivados-del-canamo-con-thc-que-establece-la-nueva-ley/",
    "data": "2026-12-12T16:41:40+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Agência Brasil",
+   "titolo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
+   "data": "2026-12-12T16:46:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Cuba, entre el escepticismo y la urgencia ante el plan de Estados Unidos: “Si esa es la vía, adelante”",
+   "link": "https://elpais.com/us/2026-12-12/cuba-entre-el-escepticismo-y-la-urgencia-ante-el-plan-de-estados-unidos-si-esa-es-la-via-adelante.html",
+   "data": "2026-12-12T16:56:19+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Estados Unidos aleja la posibilidad de un acuerdo comercial con México y Canadá durante la cumbre del G-20",
+   "link": "https://elpais.com/internacional/2026-12-12/estados-unidos-aleja-la-posibilidad-de-un-acuerdo-comercial-con-mexico-y-canada-durante-la-cumbre-del-g-20.html",
+   "data": "2026-12-12T16:59:45+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Donaciones para presos políticos cubanos que terminan en tiendas del Estado: el activista detenido que lo denunció",
+   "link": "https://www.infobae.com/cuba/2026/12/12/donaciones-para-presos-politicos-cubanos-que-terminan-en-tiendas-del-estado-el-activista-detenido-que-lo-denuncio/",
+   "data": "2026-12-12T17:01:43+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "La guerra en Ucrania y el futuro de la IA, entre los principales ejes de la cumbre del G20 en Miami",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/12/la-guerra-en-ucrania-y-el-futuro-de-la-ia-entre-los-principales-ejes-de-la-cumbre-del-g20-en-miami/",
+   "data": "2026-12-12T17:05:42+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "República Dominicana registra casi ocho muertes diarias por siniestros viales en 2026",
+   "link": "https://www.infobae.com/republica-dominicana/2026/12/12/republica-dominicana-registra-casi-ocho-muertes-diarias-por-siniestros-viales-en-2026/",
+   "data": "2026-12-12T17:10:56+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "El tribunal de San Miguel condena a 53 miembros del Barrio 18 Sureños por agrupaciones ilícitas en El Salvador",
+   "link": "https://www.infobae.com/el-salvador/2026/12/12/el-tribunal-de-san-miguel-condena-a-53-miembros-del-barrio-18-surenos-por-agrupaciones-ilicitas-en-el-salvador/",
+   "data": "2026-12-12T17:11:04+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Guatemala sumó 540 patrullas para una Policía Nacional Civil que solo tenía 4.643 vehículos en circulación",
+   "link": "https://www.infobae.com/guatemala/2026/12/12/guatemala-sumo-540-patrullas-para-una-policia-nacional-civil-que-solo-tenia-4643-vehiculos-en-circulacion/",
+   "data": "2026-12-12T17:11:35+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Honduras: Defensa de Iván Velásquez solicitará sobreseimiento definitivo por lavado de activos en caso Koriun",
+   "link": "https://www.infobae.com/honduras/2026/12/12/honduras-defensa-de-ivan-velasquez-solicitara-sobreseimiento-definitivo-por-lavado-de-activos-en-caso-koriun/",
+   "data": "2026-12-12T17:12:04+00:00"
   },
   {
    "area": "mena",
@@ -6955,13 +6878,6 @@
   },
   {
    "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "‘Why have they cut aid?’ Hungry Yemenis struggle to feed families amid war",
-   "link": "https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war?traffic_source=rss",
-   "data": "2026-12-12T11:57:49+00:00"
-  },
-  {
-   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Iraq denies plans to buy Russian S-400 air defence systems after Trump remarks",
    "link": "https://www.thenationalnews.com/news/mena/2026/12/12/iraq-denies-plans-to-buy-russian-s-400-air-defence-systems-after-trump-remarks/",
@@ -7395,18 +7311,32 @@
    "data": "2026-12-12T17:00:00+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Responsible Statecraft (Quincy)",
-   "titolo": "Think Eisenkot will end Israel's wars abroad? Not quite.",
-   "link": "https://responsiblestatecraft.org/eisenkot-iran-war/",
-   "data": "2026-12-11T05:05:02+00:00"
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Iran shuts down schools, offices as energy shortage bites",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+   "data": "2026-12-12T17:02:40+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Responsible Statecraft (Quincy)",
-   "titolo": "How the US military is poisoning you",
-   "link": "https://responsiblestatecraft.org/how-the-us-military-is-poisoning-you/",
-   "data": "2026-12-11T05:05:02+00:00"
+   "area": "mena",
+   "testata": "The New Arab",
+   "titolo": "Milwaukee gunman's 'manifesto' cites debunked UK rape gang study",
+   "link": "https://www.newarab.com/news/milwaukee-gunmans-manifesto-cites-debunked-uk-rape-gang-study",
+   "data": "2026-12-12T17:06:28+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "US Plays Down Expectations for Trump and Xi’s G20 Dinner",
+   "link": "https://english.aawsat.com/node/5352001",
+   "data": "2026-12-12T17:11:22+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "Hezbollah Supporters Hold Fresh Anti-Govt Rally in Central Beirut",
+   "link": "https://english.aawsat.com/node/5352002",
+   "data": "2026-12-12T17:18:03+00:00"
   },
   {
    "area": "nordamerica",
@@ -7747,15 +7677,15 @@
   {
    "area": "nordamerica",
    "testata": "The Hill",
-   "titolo": "An independent voter finds no home in the road to 2028",
-   "link": "https://thehill.com/opinion/campaign/6272670-2028-presidential-race-outlook/",
+   "titolo": "Higher rates do pose a threat to US fiscal sustainability",
+   "link": "https://thehill.com/opinion/finance/6273637-fed-rate-hike-inflation/",
    "data": "2026-12-11T17:30:00+00:00"
   },
   {
    "area": "nordamerica",
    "testata": "The Hill",
-   "titolo": "Higher rates do pose a threat to US fiscal sustainability",
-   "link": "https://thehill.com/opinion/finance/6273637-fed-rate-hike-inflation/",
+   "titolo": "An independent voter finds no home in the road to 2028",
+   "link": "https://thehill.com/opinion/campaign/6272670-2028-presidential-race-outlook/",
    "data": "2026-12-11T17:30:00+00:00"
   },
   {
@@ -8291,6 +8221,27 @@
    "data": "2026-12-12T16:32:04+00:00"
   },
   {
+   "area": "nordamerica",
+   "testata": "The Hill",
+   "titolo": "The making of a president, 2028: JD Vance is reclaiming JFK’s working-class mantle",
+   "link": "https://thehill.com/opinion/campaign/6275338-vance-samford-speech-jfk/",
+   "data": "2026-12-12T17:00:00+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "The Hill",
+   "titolo": "US snub of Canadian military throws cold water on decades old defense alliance",
+   "link": "https://thehill.com/policy/defense/6273681-pentagon-canadian-military-wargames-alliance/",
+   "data": "2026-12-12T17:00:00+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "The Hill",
+   "titolo": "Shutdown bill gives Trump control of U.S. Copyright Office",
+   "link": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
+   "data": "2026-12-12T17:04:45+00:00"
+  },
+  {
    "area": "trasversale",
    "testata": "The Guardian World",
    "titolo": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
@@ -8579,13 +8530,6 @@
   },
   {
    "area": "trasversale",
-   "testata": "PBS NewsHour",
-   "titolo": "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies",
-   "link": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
-   "data": "2026-12-11T21:34:25+00:00"
-  },
-  {
-   "area": "trasversale",
    "testata": "France 24",
    "titolo": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
    "link": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace",
@@ -8748,13 +8692,6 @@
   {
    "area": "trasversale",
    "testata": "The Guardian World",
-   "titolo": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
-   "link": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
-   "data": "2026-12-12T05:00:25+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "The Guardian World",
    "titolo": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
    "link": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
    "data": "2026-12-12T05:41:26+00:00"
@@ -8846,7 +8783,7 @@
   {
    "area": "trasversale",
    "testata": "NPR World",
-   "titolo": "At least 7 dead and more than 1,300 injured in blasts at Serbian explosives factory",
+   "titolo": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
    "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
    "data": "2026-12-12T09:18:01+00:00"
   },
@@ -8929,13 +8866,6 @@
   },
   {
    "area": "trasversale",
-   "testata": "The Guardian World",
-   "titolo": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-   "link": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
-   "data": "2026-12-12T11:22:22+00:00"
-  },
-  {
-   "area": "trasversale",
    "testata": "BBC World",
    "titolo": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
    "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
@@ -8947,13 +8877,6 @@
    "titolo": "AfricaTech Prize: a new era for African innovation",
    "link": "https://www.france24.com/en/africa/20261212-africatech-prize-a-new-era-for-african-innovation",
    "data": "2026-12-12T11:42:45+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "The Guardian World",
-   "titolo": "Zarah Sultana quits Your Party after accusing its leaders of ‘bullying’",
-   "link": "https://www.theguardian.com/politics/2026/dec/12/zarah-sultana-quits-your-party-after-accusing-its-leaders-of-bullying",
-   "data": "2026-12-12T11:43:26+00:00"
   },
   {
    "area": "trasversale",
@@ -8982,13 +8905,6 @@
    "titolo": "‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond?",
    "link": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany",
    "data": "2026-12-12T13:00:34+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "The Guardian World",
-   "titolo": "US’s Haitian churches fall quiet for Christmas as families flee Trump crackdown",
-   "link": "https://www.theguardian.com/us-news/2026/dec/12/haitian-churches-christmas-trump-crackdown",
-   "data": "2026-12-12T13:00:36+00:00"
   },
   {
    "area": "trasversale",
@@ -9189,13 +9105,6 @@
   {
    "area": "trasversale",
    "testata": "BBC World",
-   "titolo": "Belgium's prime minister resigns after failed budget negotiations",
-   "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-   "data": "2026-12-12T16:41:05+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "BBC World",
    "titolo": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
    "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
    "data": "2026-12-12T16:46:40+00:00"
@@ -9210,9 +9119,51 @@
   {
    "area": "trasversale",
    "testata": "The Guardian World",
+   "titolo": "UK seeks Trump backing for major debt deal for poorer countries",
+   "link": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries",
+   "data": "2026-12-12T17:00:39+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+   "link": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+   "data": "2026-12-12T17:00:40+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "Belgian government resigns after failure to agree cost-cutting budget",
+   "link": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+   "data": "2026-12-12T17:09:40+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "Court denies request of Boston Marathon bomber to retroactively remove two jurors from case",
+   "link": "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors",
+   "data": "2026-12-12T17:09:59+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "PBS NewsHour",
+   "titolo": "Prosecutors seek life sentence for Luigi Mangione, liken healthcare CEO killing to terrorism",
+   "link": "https://www.pbs.org/newshour/nation/prosecutors-seek-life-sentence-for-luigi-mangione-liken-healthcare-ceo-killing-to-terrorism",
+   "data": "2026-12-12T17:15:12+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
    "titolo": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – live",
    "link": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-   "data": "2026-12-12T16:54:00+00:00"
+   "data": "2026-12-12T17:15:15+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "BBC World",
+   "titolo": "Belgium's prime minister resigns after failed budget negotiations",
+   "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+   "data": "2026-12-12T17:15:24+00:00"
   }
  ]
 }

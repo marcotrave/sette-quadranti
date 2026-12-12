@@ -1,6 +1,69 @@
 [
  {
   "data": "2026-12-12",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Israele: il nuovo ministro della Difesa Lieberman ripristina la detenzione amministrativa contro i coloni violenti",
+    "sintesi": "L'11 dicembre, primo giorno del governo Eisenkot, Avigdor Lieberman annuncia, secondo Haaretz, che tornerà a usare gli ordini di detenzione amministrativa, senza accusa né processo, contro i coloni violenti in Cisgiordania occupata, strumento che il predecessore Katz aveva sospeso per gli ebrei nel novembre 2024. Sulla Striscia lo stesso Lieberman indica invece una linea di continuità con l'era Netanyahu.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "El País",
+      "titolo": "Israel reinstaurará los arrestos administrativos de judíos para combatir la violencia de los colonos en Cisjordania",
+      "url": "https://elpais.com/internacional/2026-12-11/israel-reinstaurara-los-arrestos-administrativos-de-judios-para-combatir-la-violencia-de-los-colonos-en-cisjordania.html"
+     },
+     {
+      "nome": "Middle East Eye (da Haaretz)",
+      "titolo": "Israeli defence minister restores detention without trial for West Bank settlers",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-defence-minister-restores-detention-without-trial-west-bank"
+     }
+    ]
+   },
+   {
+    "titolo": "Guerra Houthi-Arabia Saudita: oltre cento morti attorno a Taiz assediata, gli Houthi dichiarano «obiettivo legittimo» il porto di Gedda",
+    "sintesi": "Fonti dei due campi riferiscono ad AFP l'11 dicembre di oltre cento morti, 31 governativi e 72 Houthi, negli scontri alla periferia di Taiz, ultima grande città sulla strada per Aden; per l'ONU oltre 3.600 feriti sono stati portati negli ospedali dall'inizio dell'offensiva. Lo stesso giorno il portavoce Saree ordina l'evacuazione del porto di Gedda e delle torri del distretto finanziario di Riad in risposta ai raid sauditi su Hodeida, e la coalizione intercetta due missili balistici su Riad. Secondo Amwaj, la stampa conservatrice iraniana esalta gli attacchi mentre Teheran si offre come mediatrice.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The New Arab (proprietà qatariota; da AFP)",
+      "titolo": "100 dead in clashes at besieged Yemen's Taiz: military sources",
+      "url": "https://www.newarab.com/news/100-dead-clashes-besieged-yemens-taiz-military-sources"
+     },
+     {
+      "nome": "Al-Monitor (da Reuters)",
+      "titolo": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port"
+     },
+     {
+      "nome": "Amwaj.media",
+      "titolo": "Iran girds to manage Iraq, Lebanon tensions while offering Yemen mediation",
+      "url": "https://amwaj.media/en/media-monitor/iran-girds-to-manage-iraq-lebanon-tensions-while-offering-yemen-mediation"
+     }
+    ]
+   },
+   {
+    "titolo": "Iraq: Washington avverte Baghdad che un dispiegamento di truppe nel Kurdistan costerebbe la cooperazione di sicurezza",
+    "sintesi": "Fonte unica: Al-Monitor (parti aperte). Secondo fonti informate, dall'inizio di dicembre alti funzionari americani hanno detto al premier al-Zaidi e al presidente della Corte suprema Zaidan che un invio unilaterale di forze federali nella regione autonoma curda porterebbe probabilmente il Congresso a sospendere ogni cooperazione di sicurezza; Washington chiede anche di cacciare Kataib Hezbollah da Jurf al-Sakhar, scadenza spostata dal 15 al 20 dicembre, e di trasformare in contratti le intese con Chevron e ConocoPhillips. Il 5 dicembre l'ufficio di al-Zaidi aveva negato ogni intenzione di colpire la regione.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al-Monitor",
+      "titolo": "US warns Iraq deployment to Kurdistan Region could trigger sanctions",
+      "url": "https://www.al-monitor.com/originals/2026/12/us-warns-iraq-deployment-kurdistan-region-could-trigger-sanctions"
+     },
+     {
+      "nome": "Rudaw (Erbil, emittente curda vicina al PDK)",
+      "titolo": "Baghdad denies plans to attack Kurdistan Region",
+      "url": "https://rudaw.net/english/categories/iraq/1080458"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-12_mena"
+ },
+ {
+  "data": "2026-12-12",
   "area": "latam",
   "voci": [
    {

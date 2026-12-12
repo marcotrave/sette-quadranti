@@ -174,6 +174,41 @@
  },
  {
   "data": "2026-12-12",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "G20 di Miami: Xi conferma la presenza, Mohammed bin Salman resta a casa per gli attacchi houthi, Washington apre con l'accusa di sovraccapacità",
+    "sintesi": "L'11 dicembre Pechino annuncia che Xi parteciperà al vertice del 14-15 dicembre al Trump National Doral con un «importante discorso», occasione per prorogare la tregua commerciale con Washington; lo stesso giorno l'Arabia Saudita fa sapere che il principe ereditario non andrà per seguire la difesa del Regno dagli attacchi houthi e manda il ministro degli Esteri Faisal bin Farhan. Alla vigilia il rappresentante per il commercio Greer accusa la Cina, e anche alleati degli Stati Uniti, di distorcere il commercio mondiale e difende i dazi.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Infobae (da AFP ed EFE)",
+      "titolo": "Cumbre del G20 en Miami: Xi Jinping confirmó su asistencia y Mohamed bin Salman no viajará",
+      "url": "https://www.infobae.com/america/mundo/2026/12/11/cumbre-del-g20-en-miami-xi-jinping-confirmo-su-asistencia-y-mohamed-bin-salman-no-viajara/"
+     },
+     {
+      "nome": "South China Morning Post (Hong Kong, proprietà Alibaba)",
+      "titolo": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit"
+     }
+    ]
+   },
+   {
+    "titolo": "AIEA: la centrale di Zaporižžja perde di nuovo l'alimentazione esterna, quattro giorni dopo la riparazione sotto tregua",
+    "sintesi": "Il 9 dicembre la centrale di Zaporižžja, occupata dalla Russia, resta per quasi due ore senza la sua unica linea esterna, la Ferosplavna-1, per attività militari attorno a una sottostazione a nord del Dnipro: è la 29ª perdita di alimentazione dall'inizio della guerra, a soli quattro giorni dal ricollegamento ottenuto con la nona tregua locale mediata dall'AIEA. Grossi chiede massimo autocontrollo e nuove consegne di gasolio per i generatori d'emergenza; dall'11 dicembre l'Agenzia ispeziona otto sottostazioni ucraine essenziali per la sicurezza nucleare.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "AIEA, Update 379",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-12_globale"
+ },
+ {
+  "data": "2026-12-12",
   "area": "europa",
   "voci": [
    {

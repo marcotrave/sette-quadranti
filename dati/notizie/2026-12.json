@@ -1,6 +1,47 @@
 [
  {
   "data": "2026-12-12",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti: il Senato approva la legge ponte fino al 19 marzo, evitato lo shutdown senza vincoli alla guerra all'Iran",
+    "sintesi": "L'11 dicembre, a poche ore dalla scadenza, il Senato approva 82 a 14 la legge di finanziamento provvisoria già votata dalla Camera il 9 dicembre, che contiene fondi del Pentagono per l'IA e la cantieristica e passa ora alla firma di Trump. I repubblicani negano il voto sull'emendamento Duckworth contro le operazioni offensive in Iran e i leader democratici rinunciano a usare la leva dello shutdown: fino a marzo Trump può porre il veto a ogni limite alla guerra senza rischiare la chiusura del governo, ma con il nuovo Congresso a maggioranza democratica da gennaio lo scontro si riapre.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Breaking Defense",
+      "titolo": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
+      "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/"
+     },
+     {
+      "nome": "Responsible Statecraft (Quincy Institute, contrario agli interventi militari)",
+      "titolo": "Defying voters, Congress fails to block Iran war funding",
+      "url": "https://responsiblestatecraft.org/senate-iran-war-funding/"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: la Corte suprema esaminerà l'escamotage con cui il Dipartimento di Giustizia tiene procuratori federali senza conferma del Senato",
+    "sintesi": "L'11 dicembre la Corte suprema accoglie la richiesta dell'amministrazione Trump di decidere sulla legittimità della procedura usata per lasciare alla guida di varie procure federali persone non confermate dal Senato, già respinta da più tribunali; il caso guida riguarda la procuratrice del Nevada Sigal Chattah, la cui nomina un giudice federale aveva giudicato illegittima nel settembre 2025. La sentenza fisserà fin dove arriva il potere presidenziale di aggirare il consenso del Senato sulle nomine.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Hill",
+      "titolo": "Supreme Court agrees to review legality of Justice Department's US attorney workaround",
+      "url": "https://thehill.com/regulation/court-battles/6275866-supreme-court-trump-administration-us-attorneys/"
+     },
+     {
+      "nome": "PBS NewsHour",
+      "titolo": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
+      "url": "https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-12_nordamerica"
+ },
+ {
+  "data": "2026-12-12",
   "area": "mena",
   "voci": [
    {

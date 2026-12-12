@@ -174,6 +174,74 @@
  },
  {
   "data": "2026-12-12",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Ucraina: Trump annuncia tregue russe per Capodanno e Natale ortodosso e lo scambio di 1.702 prigionieri per parte",
+    "sintesi": "Dopo una telefonata con Putin l'11 dicembre, Trump dice che Mosca ha accettato due cessate il fuoco, dal 31 dicembre al 2 gennaio e dal 6 all'8 gennaio, e che è definito lo scambio concordato ad Abu Dhabi: 3.404 prigionieri, 1.702 per parte. Il consigliere del Cremlino Ushakov propone di farlo il 15-16 dicembre, senza conferma di Kyiv; il portavoce Peskov ribadisce il no russo alla presenza europea nei colloqui a tre, che potrebbero riprendere solo all'inizio del 2027.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Putin agrees to 'Holiday Ceasefire' over New Year and Orthodox Christmas, Trump says, despite Russia's repeated truce violations",
+      "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+     },
+     {
+      "nome": "Ukrainska Pravda",
+      "titolo": "Trump says he and Putin have agreed on 1,702-for-1,702 prisoner swap: Kremlin names date",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067373/"
+     },
+     {
+      "nome": "Ukrainska Pravda",
+      "titolo": "Putin's spokesman says Russia still opposes European participation in trilateral talks",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067336/"
+     }
+    ]
+   },
+   {
+    "titolo": "UE: gli ambasciatori approvano il 22° pacchetto di sanzioni e prorogano per 36 mesi le misure settoriali contro la Russia",
+    "sintesi": "L'11 dicembre il Coreper chiude il pacchetto dopo il ritiro delle ultime obiezioni bulgare: divieto di visto per chi ha combattuto contro l'Ucraina, nella versione attenuata chiesta dalla Francia, nuove navi della flotta ombra, banche, cripto-attività e limiti agli atleti russi. Il dato strutturale è la proroga delle sanzioni settoriali per tre anni invece del rinnovo semestrale, allineata a quelle individuali: un veto isolato peserà meno. Il voto formale dei ministri degli Esteri è atteso il 14 dicembre.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "EU ambassadors agree on 22nd package of Russia sanctions",
+      "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/"
+     },
+     {
+      "nome": "Ukrainska Pravda",
+      "titolo": "Visa bans and shadow fleet: EU ambassadors agree on 22nd Russia sanctions package",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067340/"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina: oltre venti morti su autobus urbani a Zaporižžja, un'autobomba uccide un generale a Kyiv",
+    "sintesi": "Nelle stesse ore dell'annuncio delle tregue, l'11 dicembre un attacco russo colpisce autobus pubblici a Zaporižžja uccidendo almeno 20 persone secondo il capo dell'amministrazione regionale Semikin, mentre nel centro di Kyiv l'esplosione di un'auto uccide quattro militari, tra cui il generale di brigata Serhij Sirčenko, vicecomandante del Comando operativo Nord; la polizia indaga e il sindaco Klitschko esclude legami con i raid della notte. Due giorni prima un attacco ucraino sulle fabbriche della difesa di Taganrog, in Russia, aveva fatto 16 morti secondo le autorità locali.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Meduza (russa indipendente)",
+      "titolo": "Russian strike hits city bus in Ukraine's Zaporizhzhia, killing at least 20 people",
+      "url": "https://meduza.io/en/news/2026/12/11/at-least-20-killed-in-russian-strike-on-ukraine-s-zaporizhzhia"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Car explosion rocks central Kyiv, killing 4",
+      "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/"
+     },
+     {
+      "nome": "Meduza (russa indipendente)",
+      "titolo": "Residents of Russia's Taganrog describe the Ukrainian strike that killed 16 people",
+      "url": "https://meduza.io/en/feature/2026/12/11/we-heard-three-explosions-the-siren-only-went-off-later-residents-of-russia-s-taganrog-describe-the-ukrainian-strike-that-killed-16-people-and-injured-more-than-100"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-12_europa"
+ },
+ {
+  "data": "2026-12-12",
   "area": "africa",
   "voci": [
    {

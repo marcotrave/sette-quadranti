@@ -1,6 +1,64 @@
 [
  {
   "data": "2026-12-12",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Cuba-Stati Uniti: secondo il New York Times Washington offre ai vertici cubani l'esilio in Turchia sotto minaccia di un'azione militare",
+    "sintesi": "L'11 dicembre il New York Times (a pagamento, ripreso da EFE ed El País) riferisce che l'amministrazione Trump ha proposto a tre-sei dirigenti, tra cui Raúl Castro e Díaz-Canel, l'esilio in Turchia, la stessa offerta fatta a Maduro prima della cattura di gennaio; L'Avana non la considererebbe credibile, con Washington impantanata nella guerra all'Iran e il Congresso democratico da gennaio. Il viceministro degli Esteri Fernández de Cossío liquida la notizia come una «favola» e avverte che l'uso della forza sarebbe un crimine internazionale.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "El País América",
+      "titolo": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
+      "url": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html"
+     },
+     {
+      "nome": "Confidencial (Nicaragua, in esilio; testo EFE)",
+      "titolo": "EE. UU. a líderes cubanos: Exilio en Turquía o invasión militar",
+      "url": "https://confidencial.digital/mundo/ee-uu-presiona-a-lideres-cubanos-con-un-exilio-en-turquia-bajo-amenaza-militar/"
+     },
+     {
+      "nome": "Latinoamérica21 (via El Búho), Orestes E. Díaz Rodríguez",
+      "titolo": "¿Por qué no se ha producido el cambio de régimen en Cuba?",
+      "url": "https://elbuho.pe/2026/12/por-que-no-se-ha-producido-el-cambio-de-regimen-en-cuba/"
+     }
+    ]
+   },
+   {
+    "titolo": "Brasile: promulgata l'emenda costituzionale 143 sull'aggiustamento fiscale, torna il finanziamento delle imprese alle campagne",
+    "sintesi": "Fonte unica: Agência Brasil (agenzia pubblica). L'11 dicembre il Congresso promulga l'emenda 143/2026: tetto di crescita della spesa federale all'1,8% annuo, tagli del 30% al fondo elettorale e alle spese amministrative, del 20% ai benefici fiscali e del 10% agli emendamenti parlamentari, il prelievo Cide-Digital del 5% sui ricavi delle big tech; il relatore stima un impatto di mille miliardi di reais in dieci anni. Il testo riammette le donazioni delle imprese alle campagne, vietate dal Supremo tribunale federale nel 2015, rinviando le condizioni a una legge.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Agência Brasil",
+      "titolo": "Congresso promulga emenda constitucional do ajuste fiscal",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0"
+     }
+    ]
+   },
+   {
+    "titolo": "Venezuela-Argentina: condannato a 30 anni Germán Giuliani, l'ultimo detenuto argentino considerato prigioniero politico",
+    "sintesi": "Un tribunale dello Stato di Anzoátegui condanna alla pena massima per traffico di droga l'avvocato argentino Germán Giuliani, detenuto dal maggio 2025; la sentenza si apprende il 10 dicembre e la famiglia denuncia un processo senza prove. L'11 dicembre la Cancelleria di Buenos Aires annuncia contatti con Caracas per il rimpatrio, mentre la senatrice Bullrich parla di «ostaggio politico» del governo di Delcy Rodríguez.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "La Nación (Buenos Aires)",
+      "titolo": "El argentino Germán Giuliani, detenido en Venezuela, fue condenado a 30 años de prisión",
+      "url": "https://www.lanacion.com.ar/el-mundo/el-argentino-german-giuliani-detenido-en-venezuela-fue-condenado-a-30-anos-de-prision-nid11122026/"
+     },
+     {
+      "nome": "Efecto Cocuyo",
+      "titolo": "Cancillería argentina activa mecanismos para poder repatriar al abogado Germán Giuliani",
+      "url": "https://efectococuyo.com/internacionales/cancilleria-argentina-activa-mecanismos-para-poder-repatriar-al-abogado-german-giuliani/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-12_latam"
+ },
+ {
+  "data": "2026-12-12",
   "area": "africa",
   "voci": [
    {

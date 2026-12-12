@@ -263,6 +263,20 @@
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-issue-evacuation-warning-saudi-arabias-kingdom-tower"
      }
     ]
+   },
+   {
+    "data": "2026-12-11",
+    "testo": "Oltre cento morti, secondo fonti dei due campi, negli scontri alla periferia di Taiz, dove la coalizione dice di aver respinto con raid aerei l'offensiva houthi; gli Houthi ordinano l'evacuazione del porto di Gedda e delle torri del distretto finanziario di Riad come rappresaglia per i raid su Hodeida, e Mohammed bin Salman rinuncia al G20 di Miami per seguire la difesa del Regno.",
+    "fonti": [
+     {
+      "nome": "The New Arab (da AFP)",
+      "url": "https://www.newarab.com/news/100-dead-clashes-besieged-yemens-taiz-military-sources"
+     },
+     {
+      "nome": "Al-Monitor (da Reuters)",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port"
+     }
+    ]
    }
   ],
   "id": "yemen-arabia-saudita"
@@ -510,6 +524,16 @@
      {
       "nome": "Al-Monitor (Reuters)",
       "url": "https://www.al-monitor.com/originals/2026/12/poll-next-un-leader-delayed-britain-holds-firm-against-uae-sources-say"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-11",
+    "testo": "Il Consiglio di sicurezza proroga all'unanimità il regime di sanzioni 1591 fino al 12 febbraio 2027 e il Panel di esperti fino al 12 marzo, terzo rinnovo tecnico consecutivo: restano fuori l'embargo esteso a tutto il Paese e i limiti sui droni, per l'opposizione di Russia e Cina.",
+    "fonti": [
+     {
+      "nome": "Radio Tamazuj",
+      "url": "https://www.radiotamazuj.org/en/news/article/un-security-council-extends-sudan-sanctions-for-two-months"
      }
     ]
    }
@@ -876,6 +900,24 @@
       "url": "https://kyivindependent.com/ukraine-national-bank-governor-resigns-citing-strained-relationship-with-zelensky/"
      }
     ]
+   },
+   {
+    "data": "2026-12-11",
+    "testo": "Dopo una telefonata con Putin, Trump annuncia che Mosca accetta due tregue, dal 31 dicembre al 2 gennaio e dal 6 all'8 gennaio, e che è definito lo scambio di 1.702 prigionieri per parte concordato ad Abu Dhabi, che il Cremlino propone per il 15-16 dicembre. Lo stesso giorno gli ambasciatori UE approvano il 22° pacchetto di sanzioni con la proroga triennale di quelle settoriali, mentre Peskov ribadisce il no russo alla presenza europea nei colloqui a tre.",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+     },
+     {
+      "nome": "Ukrainska Pravda",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067373/"
+     },
+     {
+      "nome": "Ukrainska Pravda",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067340/"
+     }
+    ]
    }
   ],
   "titolo": "Guerra in Ucraina",
@@ -1217,6 +1259,20 @@
      {
       "nome": "Al-Monitor",
       "url": "https://www.al-monitor.com/originals/2026/12/irans-irgc-claims-it-captured-us-underwater-drone-what-know"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-11",
+    "testo": "Il Senato approva 82 a 14 la legge ponte fino al 19 marzo senza alcun vincolo ai fondi per la guerra all'Iran: i repubblicani negano il voto sull'emendamento Duckworth e i leader democratici rinunciano alla leva dello shutdown, rinviando lo scontro al nuovo Congresso di gennaio.",
+    "fonti": [
+     {
+      "nome": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/"
+     },
+     {
+      "nome": "Responsible Statecraft (Quincy Institute)",
+      "url": "https://responsiblestatecraft.org/senate-iran-war-funding/"
      }
     ]
    }

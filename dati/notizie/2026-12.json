@@ -1,5 +1,63 @@
 [
  {
+  "data": "2026-12-12",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Sudan: il Consiglio di sicurezza proroga di due mesi le sanzioni, niente embargo esteso oltre il Darfur",
+    "sintesi": "Fonte unica: Radio Tamazuj. L'11 dicembre il Consiglio di sicurezza vota all'unanimità la proroga del regime di sanzioni della risoluzione 1591 fino al 12 febbraio 2027 e del mandato del Panel di esperti fino al 12 marzo, terzo rinnovo tecnico consecutivo. Restano fuori l'estensione dell'embargo a tutto il Sudan e i limiti sui droni sostenuti da Stati Uniti e Danimarca: Russia e Cina chiedono un rinnovo solo tecnico, Khartoum avrebbe preferito un anno.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Radio Tamazuj (Sud Sudan)",
+      "titolo": "UN extends Sudan sanctions for two months",
+      "url": "https://www.radiotamazuj.org/en/news/article/un-security-council-extends-sudan-sanctions-for-two-months"
+     }
+    ]
+   },
+   {
+    "titolo": "Madagascar: l'Assemblea nazionale mette in stato d'accusa l'ex presidente Rajoelina davanti all'Alta corte di giustizia",
+    "sintesi": "Il 10 dicembre 116 dei 118 deputati presenti votano la messa in stato d'accusa di Andry Rajoelina, oltre la soglia dei due terzi: la procedura, ferma da più di un anno, apre l'istruttoria dell'Alta corte di giustizia sulla gestione dei progetti presidenziali tra il 2019 e il 2025. Sull'ex presidente, rovesciato nell'ottobre 2025, pesa già un mandato d'arresto internazionale del polo anticorruzione; Rajoelina parla di «persecuzioni».",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "RFI Afrique",
+      "titolo": "Madagascar: l'Assemblée nationale vote la mise en accusation de l'ancien président Andry Rajoelina",
+      "url": "https://www.rfi.fr/fr/afrique/20261211-madagascar-l-assembl%C3%A9e-nationale-vote-la-mise-en-accusation-de-l-ancien-pr%C3%A9sident-andry-rajoelina"
+     },
+     {
+      "nome": "L'Express de Madagascar",
+      "titolo": "Assemblée nationale - Une mise en accusation d'Andry Rajoelina à l'ordre du jour",
+      "url": "https://www.lexpress.mg/2026/12/assemblee-nationale-une-mise-en.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Somalia: dopo Baidoa l'opposizione accusa la Turchia di bombardare per Mogadiscio, Laftagareen chiede un'inchiesta all'Unione africana",
+    "sintesi": "Con Baidoa tornata a Laftagareen, i suoi sostenitori attribuiscono a F-16 e droni turchi i raid nel Sud-Ovest, compresa l'esplosione nel mercato; il governo federale parla di operazioni contro al-Shabaab e Ankara, tramite il suo centro contro la disinformazione, nega attacchi su Baidoa. Il 9 dicembre Laftagareen chiede alla Commissione dell'UA una missione d'inchiesta; le vittime sarebbero una quarantina, con un centinaio di feriti.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "RFI Afrique",
+      "titolo": "Somalie: la Turquie accusée de mener des frappes contre les opposants politiques du gouvernement",
+      "url": "https://www.rfi.fr/fr/afrique/20261211-somalie-la-turquie-accus%C3%A9e-de-mener-des-frappes-contre-les-opposants-politiques-du-gouvernement"
+     },
+     {
+      "nome": "Dawan Africa (Somalia)",
+      "titolo": "Former South West State president urges AU to send fact-finding mission to Baidoa",
+      "url": "https://www.dawan.africa/news/former-south-west-state-president-urges-au-to-send-fact-finding-mission-to-baidoa"
+     },
+     {
+      "nome": "The Defense Post",
+      "titolo": "Turkey denies F-16 strikes on Baidoa",
+      "url": "https://thedefensepost.com/2026/12/09/turkey-f16s-somalia-baidoa/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-12_africa"
+ },
+ {
   "data": "2026-12-11",
   "area": "nordamerica",
   "voci": [

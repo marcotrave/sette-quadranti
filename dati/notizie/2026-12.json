@@ -1,6 +1,52 @@
 [
  {
   "data": "2026-12-13",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti: ondata di attacchi informatici contro gli Stati, il Maryland dichiara l'emergenza e Trump ordina una revisione della sicurezza federale",
+    "sintesi": "Dal 4 dicembre attacchi non attribuiti hanno colpito i sistemi dei sussidi di disoccupazione di almeno 17 Stati, costringendone diversi, tra cui Texas, Maryland, New Jersey e Pennsylvania, a spegnere i portali per domande sospette, anche a nome di persone decedute; il dipartimento del Lavoro parla di un'indagine penale e la CISA aveva avvertito il 30 novembre dell'uso di strumenti offensivi basati sull'IA. L'11 dicembre il governatore Wes Moore fa del Maryland il primo Stato a dichiarare l'emergenza per quelli che chiama attacchi coordinati guidati dall'IA, mentre circa nove Stati chiudono i siti delle assicurazioni sanitarie; il 12 Trump ordina una revisione della cybersicurezza federale.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "KATV (Sinclair)",
+      "titolo": "Cyberattacks hit at least 17 state unemployment systems, forcing portals offline",
+      "url": "https://katv.com/news/nation-world/cyberattacks-hit-at-least-17-state-unemployment-systems-forcing-portals-offline"
+     },
+     {
+      "nome": "The Hill",
+      "titolo": "Maryland declares state of emergency over cyberattacks on government websites",
+      "url": "https://thehill.com/homenews/state-watch/6276641-maryland-declares-state-of-emergency-over-cyberattacks-on-government-websites/"
+     },
+     {
+      "nome": "PBS NewsHour",
+      "titolo": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
+      "url": "https://www.pbs.org/newshour/politics/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-Canada: il Pentagono esclude le forze canadesi da alcune esercitazioni americane, Ottawa minimizza",
+    "sintesi": "Secondo il New York Times (7 dicembre), una mail del Pentagono del 3 dicembre ordina a «selezionati» comandi statunitensi di eliminare la partecipazione canadese alle esercitazioni ospitate dagli Stati Uniti, accusando Ottawa di spendere troppo poco per la difesa e citando la revisione politica dell'acquisto degli F-35, ridotto per ora a 16 su 88; il Pentagono precisa che NORAD, NATO e cooperazione d'intelligence non sono toccati. L'8 dicembre il ministro della Difesa David McGuinty dice di non aver ricevuto alcuna comunicazione ufficiale e parla di normale collaborazione, mentre secondo The Hill la misura si somma a una serie di tagli che erodono l'alleanza in piena disputa commerciale.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "CP24 (The Canadian Press)",
+      "titolo": "Defence minister shrugs off report that Pentagon curbing work with Canadian military",
+      "url": "https://www.cp24.com/news/canada/2026/12/08/defence-minister-shrugs-off-report-that-pentagon-curbing-work-with-canadian-military/"
+     },
+     {
+      "nome": "The Hill",
+      "titolo": "US snub of Canadian military throws cold water on decades old defense alliance",
+      "url": "https://thehill.com/policy/defense/6273681-pentagon-canadian-military-wargames-alliance/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-13_nordamerica"
+ },
+ {
+  "data": "2026-12-13",
   "area": "mena",
   "voci": [
    {

@@ -40,15 +40,28 @@ Se tra i tuoi strumenti c'è mcp__Parallel_Search__web_fetch (cercalo con ToolSe
 leggere le pagine che WebFetch non apre: i link della raccolta dei feed e le pagine "non raggiungibili". Verificato il
 9/12: apre i link della raccolta (Radio Tamazuj, Rapporteur) che WebFetch rifiuta.
 - Passa gli indirizzi esatti, più URL con lo stesso scopo in una sola chiamata, con un "objective" breve (data, fatti,
-  autore); lascia full_content spento salvo bisogno reale. Controlla la data nella pagina.
+  autore); lascia full_content spento (il 13/12 con full_content il Guardian è tornato vuoto). Controlla la data nella
+  pagina.
+- Estratti poveri (aggiunto il 13/12): se l'estratto contiene solo titolo, menu o attacco, riprova UNA volta la stessa
+  pagina con un "objective" più preciso (i fatti, i numeri, le date che ti servono) e con "search_queries" di 3-6 parole;
+  se resta povero, non usarlo per dettagli che non vi compaiono e cerca un'altra fonte.
+- Fonti non indipendenti (aggiunto il 13/12): due testate che riprendono la stessa fonte (es. Ukrainska Pravda e Guardian
+  dal Financial Times) non sono due conferme indipendenti; dichiaralo nella sintesi e cerca una fonte che abbia
+  verificato da sé.
 - Una pagina letta così vale come aperta e letta: si cita con il nome della testata, senza "(dal feed)". Le citazioni
   "dal feed" restano solo per ciò che non sei riuscito a leggere nemmeno così.
 - Non usarlo per i siti che vietano la lettura automatica (elenco in fonti.md: The Hindu, Indian Express, Balkan
   Insight, NBC News, France 24, ISPI) né per testi a pagamento.
-- mcp__Parallel_Search__web_search si può usare come seconda ricerca quando WebSearch non trova nulla; conta nel budget
-  come una ricerca.
-- Nella nota di stato: "Parallel: N pagine lette (di cui N link della raccolta), N errori". Se lo strumento non c'è o non
-  risponde, scrivilo e lavora come prima.
+- mcp__Parallel_Search__web_search (confronto sistematico dal 14/12 al 16/12, decisione di Marco del 13/12): il 13/12 ha
+  trovato le cronache del giorno prima dove WebSearch standard dava solo articoli vecchi (Canada-India, delimitazione in
+  India). In questi tre giorni, per ogni area, usalo come PRIMA ricerca sui primi 2 candidati notizia delle ultime 24-36
+  ore, poi lancia la ricerca WebSearch equivalente e confronta: quale ha dato risultati più freschi e pertinenti, e quale
+  ha portato fonti regionali. Ogni ricerca Parallel conta nel budget come una ricerca; restano validi i minimi per area e
+  il tetto complessivo. Fuori da questo confronto si può usare come seconda ricerca quando WebSearch non trova nulla.
+- Nella nota di stato: "Parallel: N pagine lette (di cui N link della raccolta), N errori, N estratti poveri (N recuperati
+  al secondo tentativo)" e, dal 14/12, "Confronto ricerche: N casi, Parallel meglio N, WebSearch meglio N, pari N", con un
+  esempio per tipo. Il 16/12 aggiungi un bilancio della prova in due righe, così Marco decide se tenerlo. Se lo strumento
+  non c'è o non risponde, scrivilo e lavora come prima.
 
 ## Quantità (decisione di Marco)
 Per ogni area 2-3 voci; al massimo 4 solo nei giorni davvero movimentati (lo script rifiuta la quinta). Se nulla soddisfa

@@ -277,6 +277,20 @@
       "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port"
      }
     ]
+   },
+   {
+    "data": "2026-12-12",
+    "testo": "Secondo l'agenzia houthi Saba, raid sauditi dell'11 dicembre su un centro di detenzione a Saada uccidono almeno 55 persone, uno degli attacchi più letali dalla ripresa della guerra; il 12 un attacco houthi contro la guardia costiera di Aden fa quattro morti dopo il sequestro di una nave sospettata di trasportare armi iraniane, la coalizione intercetta missili e droni su Riad e gli Houthi rivendicano colpi contro il porto di Gedda e l'oleodotto Est-Ovest.",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (da Reuters)",
+      "url": "https://www.al-monitor.com/originals/2026/12/dozens-killed-saudi-strike-detention-facility-yemen-houthi-run-agency-says"
+     },
+     {
+      "nome": "Al-Monitor (da AFP)",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemeni-authorities-say-four-killed-houthi-strike-aden-coastguards-after-arms"
+     }
+    ]
    }
   ],
   "id": "yemen-arabia-saudita"
@@ -368,6 +382,20 @@
      {
       "nome": "Actualite.cd (Kinshasa)",
       "url": "https://actualite.cd/2026/12/10/le-frn-de-kabila-affirme-avoir-ete-recu-gitega-par-le-president-burundais-evariste"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-12",
+    "testo": "L'OCHA conta almeno 156.000 sfollati nella piana della Ruzizi dal 20 novembre, senza che al 10 dicembre alcun aiuto li abbia raggiunti; dal 9-10 dicembre i combattimenti tra esercito e Wazalendo da una parte e Twirwaneho alleati del FRN dall'altra, con bombardamenti di droni, si estendono ai quartieri periferici di Minembwe.",
+    "fonti": [
+     {
+      "nome": "RFI Afrique",
+      "url": "https://www.rfi.fr/fr/afrique/20261212-est-de-la-rdc-les-combats-r%C3%A9cents-ont-d%C3%A9plac%C3%A9-150-000-personnes-selon-ocha"
+     },
+     {
+      "nome": "Actualite.cd",
+      "url": "https://actualite.cd/2026/12/12/fizi-intensification-des-combats-entre-fardcwazalendo-contre-twirwahenofrn-pres-de"
      }
     ]
    }
@@ -918,6 +946,20 @@
       "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067340/"
      }
     ]
+   },
+   {
+    "data": "2026-12-12",
+    "testo": "Secondo il Financial Times, ripreso da Ukrainska Pravda e dal Guardian, nella telefonata dell'11 dicembre Trump ha alzato la voce con Zelensky, lo ha esortato ad andare a Mosca a trattare direttamente con Putin e gli ha fatto capire che non arriveranno altri intercettori Patriot; lo stesso giorno il presidente del Consiglio europeo Costa invita Zelensky a Bruxelles, mentre le dimissioni del premier belga De Wever aggiungono incertezza al prestito UE da 45 miliardi.",
+    "fonti": [
+     {
+      "nome": "Ukrainska Pravda (dal Financial Times)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067477/"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/"
+     }
+    ]
    }
   ],
   "titolo": "Guerra in Ucraina",
@@ -1273,6 +1315,24 @@
      {
       "nome": "Responsible Statecraft (Quincy Institute)",
       "url": "https://responsiblestatecraft.org/senate-iran-war-funding/"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-12",
+    "testo": "I Pasdaran rivendicano che una superpetroliera con oltre 2 milioni di barili ha urtato una mina ed è esplosa nella notte tra l'11 e il 12 dicembre nel sud dello Stretto mentre seguiva una rotta «non autorizzata», con l'equipaggio costretto ad abbandonarla, e di aver abbattuto sopra Bushehr un drone americano MQ-9, il 59° dall'inizio della guerra; il segretario al Tesoro Bessent sostiene che il blocco dei porti iraniani ha di fatto interrotto l'export di petrolio verso la Cina.",
+    "fonti": [
+     {
+      "nome": "Dawn (dall'IRGC via IRIB)",
+      "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz"
+     },
+     {
+      "nome": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-us-mq-9-drone-flying-over-bushehr-shot-down"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
      }
     ]
    }

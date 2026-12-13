@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-13 16:14 UTC
+# Raccolta feed — 2026-12-13 16:43 UTC
 
-Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1000.
+Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 999.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@ Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1000.
 | africa | Addis Standard | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | africa | Africa Is a Country | ERRORE | 0 | 0 | feed vuoto o non riconosciuto (feed scoperto: https://africasacountry.com/feed/) |
 | africa | African Arguments | OK | 0 | 10 |  |
-| africa | Amani Africa | ERRORE | 0 | 0 | HTTPError: HTTP Error 415: Unsupported Media Type |
+| africa | Amani Africa | OK | 0 | 10 |  |
 | africa | Daily Maverick | OK | 11 | 52 |  |
 | africa | Daily Nation | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | africa | HumAngle | ERRORE | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
@@ -55,14 +55,14 @@ Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1000.
 | indopacifico | CNA Singapore | OK | 20 | 20 |  |
 | indopacifico | Dawn | OK | 29 | 29 |  |
 | indopacifico | East Asia Forum | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
-| indopacifico | Focus Taiwan (agenzia statale) | OK | 23 | 41 |  |
+| indopacifico | Focus Taiwan (agenzia statale) | OK | 22 | 41 |  |
 | indopacifico | ISEAS Fulcrum | OK | 0 | 10 |  |
 | indopacifico | Islands Business | ERRORE | 0 | 0 | HTTPError: HTTP Error 502: Bad Gateway |
 | indopacifico | Kyodo | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | indopacifico | Lowy Interpreter | OK | 1 | 50 |  |
 | indopacifico | Observer Research Foundation | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | indopacifico | Rappler | OK | 10 | 10 |  |
-| indopacifico | Scroll | OK | 32 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
+| indopacifico | Scroll | OK | 31 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
 | indopacifico | South China Morning Post | OK | 50 | 50 |  |
 | indopacifico | The Daily Star | OK | 0 | 10 |  |
 | indopacifico | The Diplomat | OK | 0 | 96 |  |
@@ -77,7 +77,7 @@ Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1000.
 | latam | Confidencial | OK | 8 | 60 |  |
 | latam | Efecto Cocuyo | OK | 10 | 10 |  |
 | latam | El Faro | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| latam | El País América | OK | 78 | 106 |  |
+| latam | El País América | OK | 69 | 107 |  |
 | latam | InSight Crime | OK | 0 | 11 |  |
 | latam | Infobae América | OK | 100 | 100 |  |
 | latam | La Silla Vacía | OK | 10 | 10 |  |
@@ -85,21 +85,21 @@ Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1000.
 | latam | MercoPress | OK | 3 | 10 |  |
 | latam | Nueva Sociedad | ERRORE | 0 | 0 | HTTPError: HTTP Error 500: Internal Server Error |
 | latam | Ojo Público | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
-| latam | Razón Pública | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
+| latam | Razón Pública | OK | 1 | 10 |  |
 | mena | +972 Magazine | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Al Jazeera | OK | 25 | 25 |  |
 | mena | Al-Monitor | OK | 15 | 20 |  |
 | mena | Amwaj.media | OK | 2 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 73 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 74 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | Enab Baladi | OK | 9 | 20 |  |
-| mena | Mada Masr | OK | 1 | 10 |  |
+| mena | Mada Masr | OK | 2 | 10 |  |
 | mena | Middle East Eye | OK | 20 | 20 |  |
 | mena | Nawaat | OK | 2 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
 | mena | The National (Abu Dhabi, filogovernativo) | OK | 36 | 76 |  |
-| mena | The New Arab | OK | 35 | 77 |  |
+| mena | The New Arab | OK | 38 | 79 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 0 | 15 |  |
@@ -108,17 +108,17 @@ Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1000.
 | nordamerica | Defense One | OK | 0 | 23 |  |
 | nordamerica | Lawfare | OK | 1 | 1 |  |
 | nordamerica | NPR Politics | OK | 9 | 10 |  |
-| nordamerica | PBS NewsHour Politics | OK | 5 | 20 |  |
+| nordamerica | PBS NewsHour Politics | OK | 7 | 20 |  |
 | nordamerica | Politico | OK | 1 | 30 |  |
 | nordamerica | Responsible Statecraft (Quincy) | OK | 0 | 30 |  |
-| nordamerica | The Hill | OK | 50 | 100 |  |
+| nordamerica | The Hill | OK | 51 | 100 |  |
 | nordamerica | War on the Rocks | OK | 0 | 100 |  |
-| trasversale | BBC World | OK | 21 | 29 |  |
+| trasversale | BBC World | OK | 19 | 27 |  |
 | trasversale | DW | OK | 9 | 13 |  |
 | trasversale | France 24 | OK | 24 | 24 |  |
 | trasversale | ISPI | OK | 0 | 2 |  |
 | trasversale | Il Post Esteri | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | trasversale | NPR World | OK | 10 | 10 |  |
-| trasversale | PBS NewsHour | OK | 15 | 20 |  |
+| trasversale | PBS NewsHour | OK | 18 | 20 |  |
 | trasversale | RFI (en) | OK | 14 | 22 |  |
 | trasversale | The Guardian World | OK | 25 | 45 |  |

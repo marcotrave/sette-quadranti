@@ -126,6 +126,68 @@
  },
  {
   "data": "2026-12-13",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "India: la presidente Murmu firma la riforma della delimitazione, Lok Sabha e assemblee crescono del 50% con la quota del 33% per le donne",
+    "sintesi": "Il 12 dicembre Droupadi Murmu promulga il 107° emendamento costituzionale, il Delimitation Act e la legge sui Territori dell'Unione, approvati dal Parlamento tra l'1 e il 3 dicembre con la maggioranza dei due terzi grazie a voti incrociati e assenze nell'opposizione, dopo la bocciatura di aprile, e ratificati da almeno 19 dei 28 Stati; il Kerala li ha respinti. La riforma amplia della metà i seggi della Lok Sabha e delle assemblee statali, congela fino al 2051 la quota di ogni Stato e prepara la riserva di un terzo dei seggi alle donne dal voto del 2029; ora tocca alla commissione che ridisegnerà i collegi, mentre l'opposizione INDIA denuncia il rischio di gerrymandering a vantaggio del BJP.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Scroll",
+      "titolo": "Delimitation bill becomes law after president’s assent",
+      "url": "https://scroll.in/latest/1097718/delimitation-bill-becomes-law-after-presidents-assent?utm_source=rss&utm_medium=public"
+     },
+     {
+      "nome": "The New Indian Express",
+      "titolo": "President Murmu gives assent to three landmark laws enabling delimitation-linked women's quota",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/12/president-murmu-gives-assent-to-three-landmark-laws-enabling-delimitation-linked-womens-quota"
+     },
+     {
+      "nome": "ETV Bharat",
+      "titolo": "Delimitation Bills Linked To Women's Quota Become Law After President Droupadi Murmu Gives Assent",
+      "url": "https://www.etvbharat.com/en/bharat/president-droupadi-murmu-gives-assent-to-delimitation-bills-linked-to-womens-quota-enn26121204991"
+     }
+    ]
+   },
+   {
+    "titolo": "Giappone: missili ipersonici a Hokkaido, Pyongyang ne fa «obiettivi principali» dopo le proteste di Mosca e Pechino",
+    "sintesi": "Tokyo ha schierato a Camp Kamifurano, in Hokkaido, il sistema di proiettili plananti ipersonici Type 25 con una nuova unità di 90 uomini, secondo dispiegamento dopo Camp Fuji a marzo e prima di quello previsto a Ebino, nel Kyushu, entro marzo 2027; Mosca ha protestato formalmente per un'arma a circa 200 km da Kunashir, nelle Curili meridionali amministrate dalla Russia e rivendicate dal Giappone, e Pechino ha parlato di capacità offensive. Il 12 dicembre Kim Jong-sik, vicedirettore di dipartimento del Comitato centrale del Partito del lavoro, dichiara tramite KCNA che la Corea del Nord designerà come propri obiettivi principali i siti delle armi a lungo raggio giapponesi.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "USNI News",
+      "titolo": "Japan Deploys Long-range Hyper Velocity Weapon Near Russian Islands",
+      "url": "https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands"
+     },
+     {
+      "nome": "Yonhap",
+      "titolo": "N. Korea criticizes Japan's deployment of long-range missiles in Hokkaido",
+      "url": "https://en.yna.co.kr/view/AEN20261212002100320"
+     }
+    ]
+   },
+   {
+    "titolo": "Corea del Sud: per la prima volta l'Assemblea mette in stato d'accusa il presidente della Corte suprema, gli studenti delle grandi università protestano",
+    "sintesi": "Il 10 dicembre l'Assemblea nazionale approva con 169 voti su 180 presenti, senza il People Power Party che ha boicottato e cercato di bloccare la seduta, l'impeachment del presidente della Corte suprema Jo Hee-de, accusato tra l'altro di non aver difeso il potere giudiziario durante la legge marziale del dicembre 2024 e della gestione del caso elettorale contro l'allora candidato Lee Jae-myung; Jo è sospeso e la Corte costituzionale ha avviato il giudizio. Il 12 dicembre studenti della Korea University e della Seoul National University, alcuni dei quali avevano manifestato contro Yoon, diffondono appelli contro l'impeachment in nome dell'indipendenza dei giudici; il Partito democratico lo difende come controllo parlamentare previsto dall'articolo 65.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Law Times (Seul)",
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230935"
+     },
+     {
+      "nome": "Yonhap",
+      "titolo": "(LEAD) College students rise up against chief justice's impeachment",
+      "url": "https://en.yna.co.kr/view/AEN20261212001351315"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-13_indopacifico"
+ },
+ {
+  "data": "2026-12-13",
   "area": "globale",
   "voci": [
    {

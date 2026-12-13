@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-13 03:49 UTC
+# Raccolta feed — 2026-12-13 16:14 UTC
 
-Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1008.
+Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1000.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -8,38 +8,38 @@ Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1008.
 | africa | Addis Standard | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | africa | Africa Is a Country | ERRORE | 0 | 0 | feed vuoto o non riconosciuto (feed scoperto: https://africasacountry.com/feed/) |
 | africa | African Arguments | OK | 0 | 10 |  |
-| africa | Amani Africa | ERRORE | 0 | 0 | URLError: <urlopen error timed out> |
-| africa | Daily Maverick | OK | 4 | 52 |  |
+| africa | Amani Africa | ERRORE | 0 | 0 | HTTPError: HTTP Error 415: Unsupported Media Type |
+| africa | Daily Maverick | OK | 11 | 52 |  |
 | africa | Daily Nation | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | africa | HumAngle | ERRORE | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
 | africa | ISS Africa | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| africa | Mail & Guardian | OK | 3 | 50 | (feed scoperto: https://mg.co.za/atom/) |
+| africa | Mail & Guardian | OK | 2 | 50 | (feed scoperto: https://mg.co.za/atom/) |
 | africa | Premium Times | OK | 15 | 15 |  |
-| africa | RFI Afrique | OK | 19 | 23 |  |
-| africa | Radio Dabanga | OK | 0 | 12 |  |
+| africa | RFI Afrique | OK | 21 | 23 |  |
+| africa | Radio Dabanga | OK | 2 | 12 |  |
 | africa | Radio Okapi (emittente della missione ONU) | OK | 0 | 30 |  |
-| africa | Radio Tamazuj | OK | 4 | 12 |  |
-| africa | Sahelien | OK | 1 | 10 |  |
+| africa | Radio Tamazuj | OK | 8 | 12 |  |
+| africa | Sahelien | OK | 0 | 10 |  |
 | africa | Sudan Tribune | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
-| africa | The Africa Report | OK | 1 | 10 |  |
-| africa | The Conversation Africa | OK | 0 | 50 |  |
+| africa | The Africa Report | OK | 0 | 10 |  |
+| africa | The Conversation Africa | OK | 4 | 50 |  |
 | africa | The East African | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | europa | Carnegie Politika | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| europa | ECFR | OK | 1 | 25 |  |
+| europa | ECFR | OK | 0 | 25 |  |
 | europa | Eurasianet | OK | 0 | 10 |  |
-| europa | JAMnews | OK | 2 | 10 |  |
+| europa | JAMnews | OK | 1 | 10 |  |
 | europa | Kyiv Independent | OK | 15 | 15 | (feed scoperto: https://kyivindependent.com/news-archive/rss/) |
-| europa | Le Grand Continent | OK | 1 | 10 |  |
-| europa | Meduza | OK | 11 | 30 |  |
+| europa | Le Grand Continent | OK | 2 | 10 |  |
+| europa | Meduza | OK | 0 | 30 |  |
 | europa | Notes from Poland | OK | 1 | 12 |  |
-| europa | Novaya Gazeta Europe | OK | 24 | 100 |  |
+| europa | Novaya Gazeta Europe | OK | 34 | 100 |  |
 | europa | OC Media | OK | 0 | 16 |  |
 | europa | OSW | OK | 0 | 10 |  |
-| europa | RFE/RL | OK | 9 | 20 | (feed scoperto: https://www.rferl.org/api/) |
-| europa | Rapporteur (ex Euractiv) | OK | 10 | 100 |  |
+| europa | RFE/RL | OK | 7 | 20 | (feed scoperto: https://www.rferl.org/api/) |
+| europa | Rapporteur (ex Euractiv) | OK | 11 | 100 |  |
 | europa | SEAE (Servizio europeo per l'azione esterna) | ERRORE | 0 | 0 |  |
-| europa | The Moscow Times | OK | 4 | 50 |  |
-| europa | The Times of Central Asia | OK | 2 | 10 |  |
+| europa | The Moscow Times | OK | 3 | 50 |  |
+| europa | The Times of Central Asia | OK | 1 | 10 |  |
 | europa | Ukrainska Pravda | OK | 20 | 20 |  |
 | globale | AIEA (dichiarazioni del Direttore generale) | OK | 0 | 15 |  |
 | globale | AIEA (notizie) | OK | 0 | 15 |  |
@@ -47,78 +47,78 @@ Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1008.
 | globale | Bruegel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | globale | Carbon Brief | OK | 0 | 12 |  |
 | globale | Crisis Group | OK | 0 | 10 |  |
-| globale | IRIS | OK | 1 | 10 |  |
+| globale | IRIS | OK | 0 | 10 |  |
 | globale | SIPRI | OK | 0 | 10 |  |
-| globale | Security Council Report | OK | 1 | 10 |  |
+| globale | Security Council Report | OK | 0 | 10 |  |
 | globale | UN News | OK | 1 | 30 |  |
 | indopacifico | Asia Pacific Report | OK | 4 | 50 |  |
 | indopacifico | CNA Singapore | OK | 20 | 20 |  |
 | indopacifico | Dawn | OK | 29 | 29 |  |
 | indopacifico | East Asia Forum | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
-| indopacifico | Focus Taiwan (agenzia statale) | OK | 12 | 29 |  |
+| indopacifico | Focus Taiwan (agenzia statale) | OK | 23 | 41 |  |
 | indopacifico | ISEAS Fulcrum | OK | 0 | 10 |  |
-| indopacifico | Islands Business | OK | 0 | 12 |  |
+| indopacifico | Islands Business | ERRORE | 0 | 0 | HTTPError: HTTP Error 502: Bad Gateway |
 | indopacifico | Kyodo | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
-| indopacifico | Lowy Interpreter | OK | 0 | 50 |  |
+| indopacifico | Lowy Interpreter | OK | 1 | 50 |  |
 | indopacifico | Observer Research Foundation | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | indopacifico | Rappler | OK | 10 | 10 |  |
-| indopacifico | Scroll | OK | 28 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
+| indopacifico | Scroll | OK | 32 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
 | indopacifico | South China Morning Post | OK | 50 | 50 |  |
 | indopacifico | The Daily Star | OK | 0 | 10 |  |
-| indopacifico | The Diplomat | OK | 4 | 96 |  |
+| indopacifico | The Diplomat | OK | 0 | 96 |  |
 | indopacifico | The Irrawaddy | OK | 0 | 10 |  |
 | indopacifico | The Wire | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| indopacifico | Yonhap | OK | 17 | 98 |  |
+| indopacifico | Yonhap | OK | 19 | 97 |  |
 | latam | Agência Brasil | OK | 10 | 10 |  |
-| latam | Agência Pública | OK | 2 | 10 |  |
+| latam | Agência Pública | OK | 1 | 10 |  |
 | latam | Americas Quarterly | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | latam | Animal Político | ERRORE | 0 | 0 | HTTPError: HTTP Error 504: Gateway Timeout |
 | latam | CIPER | OK | 4 | 16 |  |
 | latam | Confidencial | OK | 8 | 60 |  |
-| latam | Efecto Cocuyo | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
+| latam | Efecto Cocuyo | OK | 10 | 10 |  |
 | latam | El Faro | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| latam | El País América | OK | 61 | 95 |  |
+| latam | El País América | OK | 78 | 106 |  |
 | latam | InSight Crime | OK | 0 | 11 |  |
 | latam | Infobae América | OK | 100 | 100 |  |
 | latam | La Silla Vacía | OK | 10 | 10 |  |
-| latam | Latinoamérica21 | OK | 1 | 10 |  |
-| latam | MercoPress | OK | 8 | 10 |  |
+| latam | Latinoamérica21 | OK | 2 | 10 |  |
+| latam | MercoPress | OK | 3 | 10 |  |
 | latam | Nueva Sociedad | ERRORE | 0 | 0 | HTTPError: HTTP Error 500: Internal Server Error |
 | latam | Ojo Público | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | latam | Razón Pública | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | +972 Magazine | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Al Jazeera | OK | 25 | 25 |  |
-| mena | Al-Monitor | OK | 20 | 20 |  |
-| mena | Amwaj.media | OK | 6 | 60 |  |
+| mena | Al-Monitor | OK | 15 | 20 |  |
+| mena | Amwaj.media | OK | 2 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 58 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 73 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | Enab Baladi | OK | 9 | 20 |  |
 | mena | Mada Masr | OK | 1 | 10 |  |
 | mena | Middle East Eye | OK | 20 | 20 |  |
-| mena | Nawaat | OK | 1 | 10 |  |
+| mena | Nawaat | OK | 2 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
-| mena | The National (Abu Dhabi, filogovernativo) | OK | 37 | 100 |  |
-| mena | The New Arab | OK | 38 | 85 |  |
+| mena | The National (Abu Dhabi, filogovernativo) | OK | 36 | 76 |  |
+| mena | The New Arab | OK | 35 | 77 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
-| nordamerica | Breaking Defense | OK | 7 | 15 |  |
+| nordamerica | Breaking Defense | OK | 0 | 15 |  |
 | nordamerica | CBC Politics | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
 | nordamerica | CBC World | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
-| nordamerica | Defense One | OK | 1 | 23 |  |
+| nordamerica | Defense One | OK | 0 | 23 |  |
 | nordamerica | Lawfare | OK | 1 | 1 |  |
-| nordamerica | NPR Politics | OK | 6 | 10 |  |
-| nordamerica | PBS NewsHour Politics | OK | 17 | 20 |  |
-| nordamerica | Politico | OK | 0 | 30 |  |
-| nordamerica | Responsible Statecraft (Quincy) | OK | 2 | 30 |  |
-| nordamerica | The Hill | OK | 90 | 100 |  |
+| nordamerica | NPR Politics | OK | 9 | 10 |  |
+| nordamerica | PBS NewsHour Politics | OK | 5 | 20 |  |
+| nordamerica | Politico | OK | 1 | 30 |  |
+| nordamerica | Responsible Statecraft (Quincy) | OK | 0 | 30 |  |
+| nordamerica | The Hill | OK | 50 | 100 |  |
 | nordamerica | War on the Rocks | OK | 0 | 100 |  |
-| trasversale | BBC World | OK | 24 | 31 |  |
-| trasversale | DW | OK | 7 | 13 |  |
+| trasversale | BBC World | OK | 21 | 29 |  |
+| trasversale | DW | OK | 9 | 13 |  |
 | trasversale | France 24 | OK | 24 | 24 |  |
 | trasversale | ISPI | OK | 0 | 2 |  |
 | trasversale | Il Post Esteri | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
-| trasversale | NPR World | OK | 8 | 10 |  |
-| trasversale | PBS NewsHour | OK | 20 | 20 |  |
-| trasversale | RFI (en) | OK | 10 | 22 |  |
-| trasversale | The Guardian World | OK | 23 | 45 |  |
+| trasversale | NPR World | OK | 10 | 10 |  |
+| trasversale | PBS NewsHour | OK | 15 | 20 |  |
+| trasversale | RFI (en) | OK | 14 | 22 |  |
+| trasversale | The Guardian World | OK | 25 | 45 |  |

@@ -183,5 +183,25 @@
   ],
   "non_verificabili": [],
   "note": "Primo giro: fonti 4, completezza 5, prospettiva 4, struttura 4, regole 3. Verificati: Al Jazeera [5] (emendamenti residui approvati a marzo 2026, mandati da 4 a 5 anni, rimozione del presidente della Corte Bashe Yusuf Ahmed il 4 novembre, sentenza di cinque giudici il giorno dopo, legislative 15 aprile e voto del presidente in Parlamento 15 maggio 2027, due Stati sospendono la cooperazione, cancellazione degli accordi con gli Emirati a gennaio); Türkiye Today [1] e Defense Post [2] (smentita del DMM dell'8 dicembre, «su richiesta ufficiale» e per sola lotta al terrorismo, «of any kind» nel Defense Post; seconda smentita dopo quella del 27 novembre); AFP/Arab News [3] (F-16 lunedì 28 settembre, tre aerei, base più grande all'estero, frasi del funzionario turco e del diplomatico occidentale); Horn Review [6] (6 dicembre, oltre cento miliziani annunciati prima del conteggio, quinto round da marzo, percezione che rende l'intervento partigiano); SCR [10] (scadenza 31 dicembre, opposizione USA al finanziamento 2719, Uganda fuori entro fine 2027); New Arab [11] (Gasco, Coşkun, visita di Erdoğan del 2011). Difetti minori non corretti: [1] attribuisce le accuse a «certi account social», non ai sostenitori di Laftagareen (attribuzione sostenuta però da [6] e [8]); AFP dice «esplora petrolio», non «in mare» (il rimando [15] non verificato); Al Jazeera e Türkiye Today senza orientamento dichiarato (Doha, Qatar; gruppo filogovernativo turco); «la presenza di un esercito straniero... offrì alla reazione nazionalista la sua causa» al limite della proprietà lessicale; il precedente storico resta in penultima posizione per il terzo editoriale su quattro (10, 11 e 12/12), con attacco però diverso. 9 ricerche web (tutte standard)."
+ },
+ {
+  "data": "2026-12-13",
+  "voti": {
+   "fonti": 5,
+   "completezza": 5,
+   "prospettiva": 4,
+   "struttura": 4,
+   "regole": 5
+  },
+  "media": 4.6,
+  "giri": 2,
+  "correzioni": [
+   "Struttura: §2 «L'ironia è nella storia del formato.» (frase che annuncia il contenuto) → «Il 15 novembre 2008, per ironia della storia, fu George W. Bush…»",
+   "Struttura: §3 «La lista degli invitati completa il disegno.» → «Accanto ai membri, a completare il disegno, siedono sedici Paesi…»",
+   "Struttura: §5 «Londra 1933 offre il paragone più ovvio.» → «Il paragone più ovvio porta a Londra, dove il 15 giugno 1933 si aprì…»",
+   "Struttura e regole (pronome senza antecedente): §6 «È questa la vera eredità di Miami, più del comunicato.» → «Più del comunicato, di Miami resterà l'appropriazione.»"
+  ],
+  "non_verificabili": [],
+  "note": "Primo giro: fonti 5, completezza 5, prospettiva 4, struttura 3, regole 4. Verificati: AFP/Arab News [1] (statua di 15 piedi/4,5 m dopo l'attentato del 2024, cena di lunedì a Mar-a-Lago, 70 miglia/112 km, Mazzocco del CSIS, «brutal defeat» ai midterm e Congresso democratico da gennaio); Al Jazeera [4] (16 invitati, elenco completo e coincidente; Putin invitato, rappresentato da Lavrov; Zelensky e Guterres non invitati; FMI e Banca Mondiale esclusi in rottura con la prassi); SAIIA/CFR [12] (Lindsay e Sidiropoulos, 19/12/2025, precedente per le presidenze future e dubbi sulla troika); PIIE [7] (Hufbauer, 9 marzo 2026, cinque temi respinti, dichiarazione di Johannesburg di 122 paragrafi approvata dai leader presenti). Difetti minori non corretti: Al Jazeera indicata solo come «(Qatar)», senza dire che è finanziata dallo Stato qatariota; il precedente storico resta in penultima posizione come negli editoriali del 10, 11 e 12/12; numerazione delle fonti non progressiva nel testo ([13] prima di [12]); «65 Paesi» a Londra 1933 (di solito si contano 66) non ricontrollato. 5 ricerche web (tutte standard)."
  }
 ]

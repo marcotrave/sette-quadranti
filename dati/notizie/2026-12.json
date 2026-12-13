@@ -234,6 +234,69 @@
  },
  {
   "data": "2026-12-13",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Belgio: il re accetta le dimissioni di De Wever dopo il fallimento del bilancio, a rischio anche le decisioni UE sull'Ucraina",
+    "sintesi": "Il 12 dicembre re Filippo accetta le dimissioni del premier Bart De Wever, che a novembre aveva respinto: la coalizione a cinque non ha trovato l'accordo su una manovra di austerità da 10 miliardi di euro, rifiutata dai socialisti fiamminghi di Vooruit, e il governo resta in carica per gli affari correnti in attesa di una nuova maggioranza o di elezioni anticipate. Secondo il Kyiv Independent la crisi si somma a quella spagnola e può far slittare ancora il bilancio UE 2028-2034, con il sostegno di lungo periodo all'Ucraina e il prestito da 45 miliardi, già rinviati a gennaio.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "BBC",
+      "titolo": "Belgium's prime minister resigns after failed budget negotiations",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Belgian Prime Minister resigns, adding to risk of EU budget paralysis, Ukraine support in 2027",
+      "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/"
+     }
+    ]
+   },
+   {
+    "titolo": "Serbia: esplosioni nella fabbrica di esplosivi Prva Iskra di Barič, 11 morti e oltre 1.700 feriti, il governo non esclude il sabotaggio",
+    "sintesi": "Alle 3:14 del 12 dicembre più di dieci detonazioni in un quarto d'ora devastano lo stabilimento Prva Iskra di Barič, alla periferia sud-occidentale di Belgrado, uccidendo almeno 11 persone e ferendone 1.772 nelle case attorno; è proclamato lo stato d'emergenza e dal 13 dicembre tre giorni di lutto nazionale. Il ministro della Difesa ad interim Bratislav Gašić dice che la pista del sabotaggio non è esclusa; lo stesso giorno un incendio colpisce il reparto verniciatura della Zastava Tervo di Kragujevac, altra azienda del comparto della difesa serbo.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "BBC",
+      "titolo": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o"
+     },
+     {
+      "nome": "RFE/RL (finanziata dal governo USA)",
+      "titolo": "'Thrown Like Rag Dolls': Fatal Blasts Hit Serbian Explosives Factory",
+      "url": "https://www.rferl.org/a/military-factory-serbia-explosion/33918502.html"
+     },
+     {
+      "nome": "Novaya Gazeta Europe (dal feed)",
+      "titolo": "В Сербии произошел пожар на еще одном оборонном предприятии",
+      "url": "https://novayagazeta.eu/articles/2026/12/12/v-serbii-proizoshel-pozhar-na-eshche-odnom-oboronnom-predpriiatii-news"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina: secondo il Financial Times Trump alza la voce con Zelensky, lo invita ad andare a Mosca e nega nuovi intercettori Patriot",
+    "sintesi": "Nella telefonata di circa 50 minuti dell'11 dicembre, seguita all'annuncio delle tregue di Capodanno e del Natale ortodosso concordate con Putin, Trump avrebbe più volte esortato Zelensky a chiudere in fretta un accordo andando a negoziare direttamente a Mosca, accusandolo di ostacolare la fine della guerra; alla richiesta di altri intercettori per i Patriot avrebbe risposto che Kyiv non deve aspettarsene. La ricostruzione viene da funzionari ucraini ed europei sentiti dal Financial Times (a pagamento) ed è ripresa da Ukrainska Pravda e dal Guardian; anche Axios aveva riferito toni accesi.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Ukrainska Pravda (dal Financial Times)",
+      "titolo": "Trump urged Zelenskyy to go to Moscow for direct talks with Putin – FT",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067477/"
+     },
+     {
+      "nome": "The Guardian (dal Financial Times)",
+      "titolo": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-13_europa"
+ },
+ {
+  "data": "2026-12-13",
   "area": "africa",
   "voci": [
    {

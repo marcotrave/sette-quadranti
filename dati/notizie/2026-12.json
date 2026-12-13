@@ -1,6 +1,52 @@
 [
  {
   "data": "2026-12-13",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Malvinas: Buenos Aires richiama l'ambasciatore in Cile per la nave Danstar, Londra prepara contromisure alle sanzioni petrolifere argentine",
+    "sintesi": "L'11 dicembre l'ex cancelliere Jorge Faurie conferma che il ministro degli Esteri Quirno gli ha ordinato di lasciare l'ambasciata a Santiago, mentre resta ferma a Punta Arenas la nave cilena Danstar, che vuole riaprire la rotta commerciale verso le isole senza l'autorizzazione che l'Argentina esige dal 2010; l'8 dicembre Quirno aveva escluso scorte militari e detto che la posizione cilena sulla sovranità non è cambiata. Secondo il Telegraph, ripreso da MercoPress, il governo britannico studia di vietare alle imprese del Regno Unito di rispettare le sanzioni di Milei contro le compagnie del giacimento Sea Lion, di consentire loro azioni di risarcimento e perfino il sequestro di beni argentini.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "MercoPress (Montevideo)",
+      "titolo": "Argentina replaces ambassador to Chile amid row over Falklands cargo ship",
+      "url": "https://en.mercopress.com/2026/12/13/argentina-replaces-ambassador-to-chile-amid-row-over-falklands-cargo-ship?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     },
+     {
+      "nome": "Emol (Santiago)",
+      "titolo": "Danstar a Malvinas: canciller argentino descarta escolta",
+      "url": "https://www.emol.com/noticias/Internacional/2026/12/08/1219412/danstar-malvinas-canciller-argentino-escolta.html"
+     },
+     {
+      "nome": "MercoPress (Montevideo)",
+      "titolo": "UK draws up retaliation plans against Argentina over Falklands oil sanctions",
+      "url": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titolo": "Cuba-Stati Uniti: Trump dice di non aver ancora deciso un'azione militare ma che «qualcosa accadrà», Díaz-Canel: Cuba non si arrenderà",
+    "sintesi": "Fonte unica: El País. Il 12 dicembre, il giorno dopo la rivelazione del New York Times sull'offerta di esilio in Turchia a tre-sei dirigenti cubani, tra cui Díaz-Canel e Raúl Castro, Trump esclude per ora un intervento imminente ma prevede un esito vicino per il collasso economico dell'isola. Díaz-Canel risponde che nessuna forza al mondo potrà vincere Cuba, che non si arrenderà a un intervento militare, e ribadisce di preferire la via del dialogo.",
+    "natura": "voce-ufficiale",
+    "fonti": [
+     {
+      "nome": "El País",
+      "titolo": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
+      "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html"
+     },
+     {
+      "nome": "El País",
+      "titolo": "Díaz-Canel ante el plan de intervención de Estados Unidos en Cuba: “Ninguna fuerza del mundo podrá ser capaz de vencernos”",
+      "url": "https://elpais.com/us/2026-12-13/diaz-canel-ante-el-plan-de-intervencion-de-estados-unidos-en-cuba-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-13_latam"
+ },
+ {
+  "data": "2026-12-13",
   "area": "globale",
   "voci": [
    {

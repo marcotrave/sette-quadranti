@@ -1,6 +1,86 @@
 [
  {
   "data": "2026-12-13",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Iran: la Guida suprema Mojtaba Khamenei rifiuta il rango di marja, la massima autorità religiosa sciita",
+    "sintesi": "Con una dichiarazione scritta diffusa il 12 dicembre dalla tv di Stato e dall'agenzia Mehr, Mojtaba Khamenei respinge gli appelli di alcuni religiosi e sostenitori ad assumere il ruolo di marja, la fonte di emulazione che emette pareri religiosi vincolanti per i fedeli e che il padre Ali Khamenei aveva rivendicato: dice che diversi anziani studiosi pienamente competenti già lo ricoprono e che per altre ragioni non lo accetterebbe nemmeno in futuro. Eletto dall'Assemblea degli esperti a marzo dopo l'uccisione del padre, la Guida non è mai apparsa in pubblico e comunica solo con messaggi scritti.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The New Arab (proprietà qatariota)",
+      "titolo": "Iran supreme leader declines leading religious rank",
+      "url": "https://www.newarab.com/news/iran-supreme-leader-declines-leading-religious-rank"
+     },
+     {
+      "nome": "Middle East Eye",
+      "titolo": "Iran's Supreme Leader turns down calls to act as top Shia authority",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-supreme-leader-turns-down-calls-act-top-shia-authority"
+     }
+    ]
+   },
+   {
+    "titolo": "Libano: Washington consegna a Beirut la «Lebanon Sovereignty Initiative» per il disarmo di Hezbollah, al dodicesimo giorno di proteste",
+    "sintesi": "Il 12 dicembre un alto funzionario libanese riferisce ad Al Jazeera che gli Stati Uniti hanno consegnato il documento di un'iniziativa internazionale per sostenere governo ed esercito nel monopolio statale delle armi e nella ricostruzione; i Paesi aderenti, tra gli invitati Francia, Germania, Regno Unito, Italia, Egitto, Arabia Saudita, Emirati e Qatar, dovrebbero designare come terroristica l'ala militare di Hezbollah, e la firma è attesa entro due settimane. Il piano non si innesta sul quadro tripartito di giugno per il ritiro israeliano e arriva mentre il mandato UNIFIL scade il 31 dicembre e Hezbollah protesta da dodici giorni contro il deferimento del caso esplosivi al Consiglio giudiziario.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Middle East Eye",
+      "titolo": "US hands Lebanon plan to disarm Hezbollah",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-hands-lebanon-plan-disarm-hezbollah"
+     },
+     {
+      "nome": "The New Arab (proprietà qatariota)",
+      "titolo": "What is the 'Lebanon Sovereignty Initiative' the US is leading?",
+      "url": "https://www.newarab.com/news/what-lebanon-sovereignty-initiative-us-leading"
+     }
+    ]
+   },
+   {
+    "titolo": "Guerra Houthi-Arabia Saudita: secondo gli Houthi 55 morti in un raid saudita su un carcere di Saada, uccisi quattro guardacoste ad Aden",
+    "sintesi": "L'agenzia Saba controllata dagli Houthi dice che i raid sauditi dell'11 dicembre su una struttura di detenzione a Saada hanno ucciso almeno 55 persone e ne hanno ferite 27 (57 morti per il ministero della Sanità houthi, 72 in 24 ore in più province); Riad non ha commentato e il dato non è verificato. Il 12 le autorità di Aden denunciano quattro morti in un attacco houthi alla sede della guardia costiera, due giorni dopo il sequestro di una nave sospettata di portare armi iraniane; la coalizione dice di aver intercettato missili e droni diretti a Riad, mentre gli Houthi rivendicano cinque operazioni, tra cui il porto di Gedda e una stazione di pompaggio dell'oleodotto Est-Ovest.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (da Reuters)",
+      "titolo": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+      "url": "https://www.al-monitor.com/originals/2026/12/dozens-killed-saudi-strike-detention-facility-yemen-houthi-run-agency-says"
+     },
+     {
+      "nome": "Al-Monitor (da AFP)",
+      "titolo": "Yemeni authorities say four killed in Houthi strike on Aden coastguards after arms seizure",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemeni-authorities-say-four-killed-houthi-strike-aden-coastguards-after-arms"
+     },
+     {
+      "nome": "Middle East Eye",
+      "titolo": "Yemen's Houthis claim attacks on Jeddah port and Saudi oil pipeline",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-claim-attacks-jeddah-port-and-saudi-oil-pipeline"
+     }
+    ]
+   },
+   {
+    "titolo": "Arabia Saudita-Stati Uniti: Washington lega il perfezionamento dell'accordo nucleare civile al riconoscimento di Israele, Riad: è un'intesa tecnica",
+    "sintesi": "L'11 dicembre un funzionario dell'amministrazione Trump dice che l'ultimo passo dell'accordo 123, lo scambio di note con Riad, non avverrà finché il Regno non aderirà agli Accordi di Abramo, condizione che non compare nel testo inviato al Congresso e che il Senato non ha bloccato l'8 dicembre. Il 12 una fonte saudita citata dall'AFP replica che la normalizzazione non fa parte dell'accordo firmato, un'intesa tecnica senza condizioni politiche, e non esclude che possa saltare; Riad chiede un percorso irreversibile verso uno Stato palestinese prima di riconoscere Israele.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (da Reuters)",
+      "titolo": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says",
+      "url": "https://www.al-monitor.com/originals/2026/12/no-final-saudi-nuclear-power-deal-until-riyadh-recognizes-israel-us-says"
+     },
+     {
+      "nome": "Middle East Eye",
+      "titolo": "Normalisation with Israel not part of US nuclear deal, Saudi source says",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/normalisation-israel-not-part-us-nuclear-deal-saudi-source-says"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-13_mena"
+ },
+ {
+  "data": "2026-12-13",
   "area": "latam",
   "voci": [
    {
@@ -15,7 +95,6 @@
      },
      {
       "nome": "Emol (Santiago)",
-      "titolo": "Danstar a Malvinas: canciller argentino descarta escolta",
       "url": "https://www.emol.com/noticias/Internacional/2026/12/08/1219412/danstar-malvinas-canciller-argentino-escolta.html"
      },
      {

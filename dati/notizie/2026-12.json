@@ -46,6 +46,47 @@
   "id": "2026-12-13_globale"
  },
  {
+  "data": "2026-12-13",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "RD Congo: per l'OCHA 156.000 sfollati nella piana della Ruzizi dal 20 novembre, i combattimenti si estendono attorno a Minembwe",
+    "sintesi": "In un rapporto del 10 dicembre l'Ufficio ONU per gli affari umanitari conta almeno 156.000 persone, oltre 26.000 famiglie, fuggite dal 20 novembre lungo la statale 5 tra Bukavu e Uvira, dove si combatte con artiglieria pesante e mezzi aerei; al 10 dicembre nessun aiuto aveva raggiunto i nuovi sfollati, diretti verso Uvira e in parte in Burundi. Più a sud, nel territorio di Fizi, dalla notte tra il 9 e il 10 dicembre l'esercito e le milizie Wazalendo si scontrano con i Twirwaneho alleati del FRN di Kabila, con bombardamenti di droni sui villaggi attorno a Minembwe; l'11 il fronte è arrivato a circa 5 chilometri dal centro.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "RFI Afrique",
+      "titolo": "Est de la RDC: les combats récents ont déplacé 150 000 personnes, selon Ocha",
+      "url": "https://www.rfi.fr/fr/afrique/20261212-est-de-la-rdc-les-combats-r%C3%A9cents-ont-d%C3%A9plac%C3%A9-150-000-personnes-selon-ocha"
+     },
+     {
+      "nome": "Actualite.cd",
+      "titolo": "Fizi : intensification des combats entre FARDC/Wazalendo contre Twirwaheno/FRN près de Minembwe",
+      "url": "https://actualite.cd/2026/12/12/fizi-intensification-des-combats-entre-fardcwazalendo-contre-twirwahenofrn-pres-de"
+     }
+    ]
+   },
+   {
+    "titolo": "Eritrea-Regno Unito: Londra sospende i visti turistici e d'affari a tutti gli eritrei, Asmara minaccia «misure reciproche»",
+    "sintesi": "Il 10 dicembre il ministero dell'Interno britannico sospende con effetto immediato i visti per turismo, visite familiari e affari ai cittadini eritrei, prima misura del genere contro un'intera nazionalità, perché Asmara rifiuta i rimpatri forzati dei migranti senza titolo; restano possibili i visti di lavoro, studio e ricongiungimento. L'11 dicembre l'ambasciata eritrea a Londra respinge l'accusa, rivendica il principio di non accettare rimpatri forzati, critica lo status di rifugiato riconosciuto ai giovani che fuggono dal servizio nazionale e annuncia che il governo non avrà altra scelta che misure reciproche.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The East African",
+      "titolo": "UK imposes visa ban on Eritreans over Asmara's refusal to accept deportees",
+      "url": "https://www.theeastafrican.co.ke/tea/news/east-africa/uk-imposes-visa-ban-on-eritreans-11245778"
+     },
+     {
+      "nome": "BBC",
+      "titolo": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-13_africa"
+ },
+ {
   "data": "2026-12-12",
   "area": "nordamerica",
   "voci": [

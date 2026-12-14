@@ -147,6 +147,74 @@
  },
  {
   "data": "2026-12-14",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Filippine: la Corte suprema lascia al Senato il quorum per condannare Sara Duterte, verdetto il 17 dicembre con soglia probabile a 14 voti",
+    "sintesi": "Con un voto di 9 a 5 reso pubblico l'11 dicembre, la Corte suprema respinge i ricorsi della vicepresidente Sara Duterte e dei senatori Padilla e Go contro la decisione del tribunale d'impeachment di calcolare i due terzi necessari per la condanna solo sui senatori in grado di partecipare, definendola una «questione politica» di esclusiva competenza del Senato. Con 20 senatori-giudici attivi su 24 la soglia scenderebbe da 16 a 14 voti sull'unico capo d'accusa rimasto, la ricchezza non dichiarata: arringhe finali il 16 dicembre e voto per appello nominale il 17; il portavoce di Duterte dice che lei probabilmente non sarà presente.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Corte suprema delle Filippine (comunicato)",
+      "titolo": "PRESS BRIEFER – December 11, 2026",
+      "url": "https://sc.judiciary.gov.ph/press-briefer-december-11-2026/"
+     },
+     {
+      "nome": "Philstar (Manila)",
+      "titolo": "SC voted 9-5; impeach trial rules exclusive domain of Senate",
+      "url": "https://www.philstar.com/headlines/2026/12/12/2576259/sc-voted-9-5-impeach-trial-rules-exclusive-domain-senate"
+     },
+     {
+      "nome": "Philippine News Agency (agenzia statale)",
+      "titolo": "EXPLAINER: The road to a verdict in VP Sara's impeachment trial",
+      "url": "https://www.pna.gov.ph/article/explainer-the-road-to-a-verdict-in-vp-saras-impeachment-trial"
+     }
+    ]
+   },
+   {
+    "titolo": "India-Bangladesh: scade senza rinnovo il trattato del 1996 sulle acque del Gange, nessun negoziato avviato prima della stagione secca",
+    "sintesi": "Alla mezzanotte tra l'11 e il 12 dicembre scade il trattato trentennale sulla ripartizione delle acque del Gange alla diga di Farakka, senza proroga né accordo ponte: Dacca chiede un comitato negoziale e un nuovo testo con una clausola di garanzia sul modello del 1977, mentre Nuova Delhi rimanda alla Commissione congiunta dei fiumi e considera il patto squilibrato rispetto ai bisogni degli Stati indiani. Fonti governative indiane citate dal New Indian Express sostengono che una proroga temporanea sia saltata perché Dacca l'avrebbe legata all'estradizione di Sheikh Hasina; senza regole vincolanti, dal 1° gennaio non scatteranno le misurazioni congiunte della stagione secca.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "The Daily Star (Dacca)",
+      "titolo": "Dhaka pursues talks as Ganges treaty expires",
+      "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/dhaka-pursues-talks-ganges-treaty-expires-4359246"
+     },
+     {
+      "nome": "Prothom Alo (Dacca)",
+      "titolo": "Uncertainty over Ganges water supply in upcoming dry season",
+      "url": "https://en.prothomalo.com/bangladesh/pxfe7wvng5"
+     },
+     {
+      "nome": "The New Indian Express (Chennai)",
+      "titolo": "Ganga water treaty talks stalled due to demand on Hasina",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/11/ganga-water-treaty-talks-stalled-due-to-demand-on-hasina"
+     }
+    ]
+   },
+   {
+    "titolo": "Corea del Sud: definitiva la condanna a 9 anni dell'ex ministro dell'Interno Lee Sang-min, prima sentenza passata in giudicato per l'insurrezione del 2024",
+    "sintesi": "Il 14 dicembre la Corte suprema conferma la condanna a nove anni per l'ex ministro dell'Interno Lee Sang-min, riconosciuto colpevole di aver avuto un ruolo chiave nell'insurrezione legata alla legge marziale di Yoon Suk Yeol del 3 dicembre 2024, trasmettendo al capo dei vigili del fuoco l'ordine di tagliare luce e acqua ai media critici, e di falsa testimonianza nel processo d'impeachment; resta l'assoluzione per abuso di potere. È la prima condanna definitiva per insurrezione nel caso della legge marziale; in primo grado la pena era di sette anni, aumentata in appello a maggio (fonte unica sull'esito: Yonhap).",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Yonhap",
+      "titolo": "(LEAD) Supreme Court finalizes 9-yr prison sentence for ex-interior minister over martial law involvement",
+      "url": "https://en.yna.co.kr/view/AEN20261214004751315"
+     },
+     {
+      "nome": "Law Times (Seul, in coreano)",
+      "titolo": "대법, 이상민 전 장관 내란 사건 12월 14일 선고… 전합→소부",
+      "url": "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=230899"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-14_indopacifico"
+ },
+ {
+  "data": "2026-12-14",
   "area": "europa",
   "voci": [
    {

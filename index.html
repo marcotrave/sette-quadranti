@@ -26,7 +26,8 @@ a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:2px}
 a:hover{text-decoration-color:var(--acc)}
 .band{padding:clamp(22px,3.5vw,48px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-p,.vs,.som p,.note,.ed .lead,.evd .ult,.tl div,footer p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+p,.vs,.som p,.note,.ed .lead,.evd .ult,.tl div,footer p{text-align:left;hyphens:auto;-webkit-hyphens:auto}
+.ed .body p{text-align:justify}
 .lab,.kick,.mtop,nav.menu a,.nat,.vf,.cella,.row time,.tl time,.ctl label,button{font-family:"Libre Franklin",system-ui,sans-serif}
 
 /* testata */
@@ -67,11 +68,11 @@ h2.sez small{font:400 14px "Libre Franklin",sans-serif;color:var(--mute)}
 .dot{width:9px;height:9px;background:var(--ac);flex:none}
 .ed h2{font:700 clamp(30px,4vw,46px)/1.08 "Playfair Display",Georgia,serif;margin:0 0 10px;text-wrap:balance}
 .ed .lead{font:italic 400 19px/1.5 "Source Serif 4",Georgia,serif;color:var(--mute);margin:0 0 18px;padding-bottom:14px;border-bottom:1px solid var(--rule)}
-.ed .body{columns:2 300px;column-gap:34px;column-rule:1px solid var(--rule)}
-.ed .body p{font-size:17.5px;line-height:1.62;margin:0 0 .9em}
+.ed .body{max-width:72ch}
+.ed .body p{font-size:18px;line-height:1.65;margin:0 0 .95em}
 .ed .body p:first-child::first-letter{float:left;font:700 3.7em/.78 "Playfair Display",Georgia,serif;padding:6px 8px 0 0;color:var(--acc)}
 .rif{font:600 12px "Libre Franklin",sans-serif;color:var(--acc);cursor:pointer;vertical-align:super;padding:0 1px}
-ol.fonti{font:13.5px/1.5 "Libre Franklin",sans-serif;color:var(--mute);padding-left:1.8em;border-top:1px solid var(--ink);padding-top:12px;margin-top:18px;columns:2 320px;column-gap:30px}
+ol.fonti{font:13.5px/1.5 "Libre Franklin",sans-serif;color:var(--mute);padding-left:1.8em;border-top:1px solid var(--ink);padding-top:12px;margin-top:18px;max-width:78ch}
 ol.fonti li{margin:0 0 5px;break-inside:avoid}ol.fonti li.hl{background:color-mix(in srgb,var(--acc) 20%,transparent)}
 ol.fonti a,.vf a{overflow-wrap:anywhere}
 .ed+.ed{border-top:1px solid var(--rule);padding-top:26px;margin-top:26px}
@@ -135,6 +136,16 @@ header.mast h1{display:flex;align-items:center;justify-content:center;gap:.22em}
 .carta path.hi2{fill:var(--ac);fill-opacity:.28;stroke:#fbf8f2;stroke-width:.7}
 .carta .lb{font:600 12px "Libre Franklin",sans-serif;fill:#1d1b18;text-anchor:middle;paint-order:stroke;stroke:#f4f0e8;stroke-width:3.2px;stroke-linejoin:round}
 .carta figcaption{font:italic 14px/1.4 "Source Serif 4",Georgia,serif;color:var(--mute);margin-top:6px;text-align:left}
+button.more.cont{margin:4px 0 0}
+.ed .fade{position:relative}.ed .fade::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3.2em;background:linear-gradient(to bottom,transparent,var(--bg));pointer-events:none}
+.evd.breve{margin-bottom:16px}a.evd.mini{display:block;text-decoration:none;margin-bottom:12px;border-left-width:3px}a.evd.mini .kick{margin:0 0 2px}a.evd.mini .t{font:700 16.5px/1.25 "Playfair Display",Georgia,serif}.evd.breve .ult{font-size:15px;color:var(--ink)}
+.carta circle.anello{fill:none;stroke:var(--ac);stroke-width:2}
+@media(max-width:760px){
+ .mtop{font-size:12px;gap:2px 12px}.mtop span:nth-child(2){order:3;flex-basis:100%}
+ .strip{display:flex;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory}.strip::-webkit-scrollbar{display:none}
+ .strip .cella{flex:0 0 31%;min-height:70px;border-top:0;scroll-snap-align:start}.strip .cella:nth-child(5){border-left:1px solid var(--rule)}
+ nav.menu .wrap{-webkit-mask-image:linear-gradient(to right,#000 85%,transparent);mask-image:linear-gradient(to right,#000 85%,transparent)}
+}
 .ia{font:italic 13px/1.4 "Libre Franklin",sans-serif;color:var(--mute);margin:10px 0 0;text-align:left}
 </style>
 </head>
@@ -198,7 +209,13 @@ async function disegnaCarte(){const figs=[...document.querySelectorAll('figure.c
   const path=d3.geoPath(proj);
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Carta: ${esc(Object.values(lab).join(', ')||(A[e.area]||A.globale).nome)}">`;
   s+=feats.map(ft=>{const d=path(ft);return d?`<path d="${d}" class="${isSel(ft)?'hi':isSec(ft)?'hi2':'ld'}"/>`:''}).join('');
-  for(const ft of hi.concat(hi2)){const name=lab[String(ft.id)]||lab[ft.properties.name];if(!name)continue;const p=proj(d3.geoCentroid(parteMaggiore(ft)));if(!p||!isFinite(p[0])||p[0]<20||p[0]>W-20||p[1]<12||p[1]>H-8)continue;s+=`<text x="${p[0].toFixed(1)}" y="${p[1].toFixed(1)}" class="lb">${esc(name)}</text>`}
+  // Paesi protagonisti troppo piccoli sulla carta: un anello li rende visibili
+  for(const ft of hi){const pm=parteMaggiore(ft);if(path.area(pm)<600){const p=proj(d3.geoCentroid(pm));if(p&&isFinite(p[0]))s+=`<circle class="anello" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="11"/>`}}
+  // etichette: prima i protagonisti, poi i secondari; se una tocca un'altra si sposta sopra o sotto, altrimenti si omette
+  const posti=[],tocca=(a,b)=>a.x0<b.x1&&b.x0<a.x1&&a.y0<b.y1&&b.y0<a.y1;
+  for(const ft of hi.concat(hi2)){const name=lab[String(ft.id)]||lab[ft.properties.name];if(!name)continue;const pm=parteMaggiore(ft),p=proj(d3.geoCentroid(pm));if(!p||!isFinite(p[0]))continue;
+   const w=name.length*6.6+8,h=15,piccolo=path.area(pm)<600;
+   for(const dy of (piccolo?[-20,22,0]:[0,-16,16,-30,30])){const y=p[1]+dy,b={x0:p[0]-w/2,x1:p[0]+w/2,y0:y-11,y1:y+4};if(b.x0<4||b.x1>W-4||b.y0<4||b.y1>H-4||posti.some(q=>tocca(b,q)))continue;posti.push(b);s+=`<text x="${p[0].toFixed(1)}" y="${y.toFixed(1)}" class="lb">${esc(name)}</text>`;break}}
   box.innerHTML=s+'</svg>'}}
 let rzT;addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(disegnaCarte,250)});
 const S={ed:[],nw:[],ev:[],so:[],le:[],meta:null,got:{},lost:false,open:null,fa:'',q:'',arch:null};
@@ -223,7 +240,9 @@ const totale=k=>S.ind?Object.values(S.ind[CO[k]]||{}).reduce((a,b)=>a+b,0):S[k].
 
 const fonte=f=>{const u=safeUrl(f&&f.url);const t=esc(f&&f.nome||'')+(f&&f.titolo?' — '+esc(f.titolo):'');return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${t||esc(u)}</a>`:t};
 const testo=(t,id)=>String(t||'').split(/\n\s*\n/).filter(p=>p.trim()).map(p=>'<p>'+esc(p.trim()).replace(/\[(\d{1,2})\]/g,(m,n)=>`<span class="rif" role="button" tabindex="0" data-f="${id}-f${n}">[${n}]</span>`)+'</p>').join('');
-const editoriale=(e,full)=>{const a=A[e.area]||A.globale,id='e'+e.data;
+const editoriale=(e,full,anteprima)=>{const a=A[e.area]||A.globale,id='e'+e.data;
+ if(anteprima&&S.intero!==e.data){const par=String(e.testo||'').split(/\n\s*\n/).filter(p=>p.trim());const breve=par.slice(0,2).join('\n\n');
+  return `<article class="ed" id="${id}" style="--ac:${a.c}"><p class="kick"><span class="dot"></span>${esc(a.nome)} · ${fmt(e.data)}${e.genere==='commento'?' · Commento d\'autore':''}</p><h2>${esc(e.titolo)}</h2>${e.sommario?`<p class="lead">${esc(e.sommario)}</p>`:''}${e.carta?figCarta(e):''}<div class="body fade">${testo(breve,id)}</div>${par.length>2?`<button class="more cont" data-intero="${esc(e.data)}">Continua a leggere</button>`:''}</article>`}
  return `<article class="ed" id="${id}" style="--ac:${a.c}">
 <p class="kick"><span class="dot"></span>${esc(a.nome)} · ${fmt(e.data)}${e.genere==='commento'?' · Commento d\'autore':''}</p>
 <h2>${esc(e.titolo)}</h2>${e.sommario?`<p class="lead">${esc(e.sommario)}</p>`:''}
@@ -246,15 +265,17 @@ function striscia(){const t=oggi(),dom=addDays(t,-dow(t)),hm=/^#area-([a-z]+)$/.
 function menu(v){const items=[['oggi','Oggi'],...AREE.map(a=>['area-'+a.id,a.breve]),['editoriali','Editoriali'],['letture','Letture'],['evidenza','In evidenza'],['archivio','Archivio']];
  $('#menu').innerHTML=items.map(([h,t])=>`<a href="#${h}" class="${v===h?'on':''}">${esc(t)}</a>`).join('')}
 
-function evdBox(c,full){const a=A[c.area]||A.globale,tl=[...(c.cronologia||[])].sort((x,y)=>y.data<x.data?-1:1);
+function evdBox(c,full,breve){const a=A[c.area]||A.globale,tl=[...(c.cronologia||[])].sort((x,y)=>y.data<x.data?-1:1);
  return `<div class="evd" style="--ac:${a.c}"><p class="kick"><span class="dot"></span>${esc(a.breve)} · ${c.attiva===false?'chiusa':'aperta'} dal ${esc(fmtB(c.aperta||tl.at(-1)?.data||oggi()))}</p><h3>${esc(c.titolo)}</h3>
- ${full?`<ul class="tl">${tl.map(x=>`<li><time>${esc(fmtB(x.data))}</time><div>${esc(x.testo)}${(x.fonti||[]).length?`<p class="vf">${x.fonti.map(fonte).join(' · ')}</p>`:''}</div></li>`).join('')}</ul>`:(tl[0]?`<p class="ult"><strong>${esc(fmtB(tl[0].data))}:</strong> ${esc(tl[0].testo)}</p>`:'')}</div>`}
+ ${full?`<ul class="tl">${tl.map(x=>`<li><time>${esc(fmtB(x.data))}</time><div>${esc(x.testo)}${(x.fonti||[]).length?`<p class="vf">${x.fonti.map(fonte).join(' · ')}</p>`:''}</div></li>`).join('')}</ul>`:(tl[0]?`<p class="ult"><strong>${esc(fmtB(tl[0].data))}:</strong> ${esc(breve?accorcia(tl[0].testo):tl[0].testo)}</p>`:'')}</div>`}
+const evdTitolo=c=>{const a=A[c.area]||A.globale,tl=[...(c.cronologia||[])].sort((x,y)=>y.data<x.data?-1:1);return `<a class="evd mini" href="#evidenza" style="--ac:${a.c}"><span class="kick"><span class="dot"></span>${esc(a.breve)}${tl[0]?' · '+esc(fmtB(tl[0].data)):''}</span><span class="t">${esc(c.titolo)}</span></a>`};
+const accorcia=t=>{t=String(t||'');if(t.length<=170)return t;const f=t.slice(0,170),i=Math.max(f.lastIndexOf('. '),f.lastIndexOf('; '));return (i>90?f.slice(0,i+1):f.slice(0,f.lastIndexOf(' '))+'…')};
 
 function vOggi(){const w=caricando('ed')||'';const ult=S.ed[0];const lastDay=S.nw[0]?.data;
  const giorno=lastDay?S.nw.filter(d=>d.data===lastDay).sort((x,y)=>AREE.findIndex(a=>a.id===x.area)-AREE.findIndex(a=>a.id===y.area)):[];
  const att=S.ev.filter(c=>c.attiva!==false);
- return `<div class="wrap"><div class="duo"><div><h2 class="sez">Editoriale del giorno</h2>${w||(ult?editoriale(ult,true):vuoto('Nessun editoriale ancora. La rotazione parte lunedì con l\'Europa.'))}</div>
- <aside><h2 class="sez">In evidenza</h2>${caricando('ev')||(att.length?att.map(c=>evdBox(c,false)).join('')+'<p><a href="#evidenza">Cronologie complete</a></p>':vuoto('Nessuna crisi seguita in questo momento.'))}</aside></div>
+ return `<div class="wrap"><div class="duo"><div><h2 class="sez">Editoriale del giorno</h2>${w||(ult?editoriale(ult,true,true):vuoto('Nessun editoriale ancora. La rotazione parte lunedì con l\'Europa.'))}</div>
+ <aside><h2 class="sez">In evidenza</h2>${caricando('ev')||(att.length?att.map((c,i)=>i<4?evdBox(c,false,true).replace('class="evd"','class="evd breve"'):evdTitolo(c)).join('')+'<p><a href="#evidenza">Cronologie complete</a></p>':vuoto('Nessuna crisi seguita in questo momento.'))}</aside></div>
  <h2 class="sez" style="margin-top:48px">Notizie ${lastDay?`<small>${esc(fmt(lastDay))}</small>`:''}</h2>${caricando('nw')||(giorno.length?`<div class="grid">${giorno.map(d=>blocco(d,false)).join('')}</div>`:vuoto('Nessuna notizia ancora.'))}
  ${(()=>{const d=S.le[0]?.data;const l=d?S.le.filter(x=>x.data===d).sort((x,y)=>AREE.findIndex(a=>a.id===x.area)-AREE.findIndex(a=>a.id===y.area)):[];return l.length?`<h2 class="sez" style="margin-top:48px">Letture dal quadrante <small>${esc(fmt(d))}</small></h2><p class="note">Quattro analisi al giorno da quadranti diversi, scelte tra centri studi, riviste e testate, con il punto di vista di chi scrive.</p><div class="grid">${l.map(x=>lettura(x,true)).join('')}</div>`:''})()}</div>`}
 
@@ -265,7 +286,7 @@ function vArea(id){const a=A[id];if(!a)return vOggi();const eds=S.ed.filter(e=>e
  ${so.length?`<h2 class="sez" style="margin-top:32px">Sommari settimanali</h2>${so.map(s=>`<div class="som"><p class="kick">${esc(fmtB(s.dal))} – ${esc(fmtB(s.al))}</p><p>${esc(s.testo)}</p>${(s.fonti||[]).length?`<p class="vf">${s.fonti.map(fonte).join(' · ')}</p>`:''}</div>`).join('')}`:''}</aside></div></div>`}
 
 function listaEd(){const q=S.q.trim().toLowerCase();const r=S.ed.filter(e=>(!S.fa||e.area===S.fa)&&(!q||(e.titolo+' '+(e.sommario||'')+' '+(e.testo||'')).toLowerCase().includes(q)));
- return r.length?r.map(e=>S.open===e.data?`<div style="padding:18px 0;border-top:1px solid var(--line)">${editoriale(e,true)}<button class="more" data-open="">Chiudi</button></div>`:`<div class="row" data-open="${esc(e.data)}"><div><p class="kick" style="--ac:${(A[e.area]||A.globale).c}"><span class="dot"></span>${esc((A[e.area]||A.globale).breve)}</p><h3>${esc(e.titolo)}</h3></div><time>${esc(fmtB(e.data))}</time></div>`).join(''):vuoto(S.ed.length?'Nessun editoriale corrisponde ai filtri.':'Nessun editoriale ancora.')}
+ return r.length?r.map(e=>S.open===e.data?`<div style="padding:18px 0;border-top:1px solid var(--rule)">${editoriale(e,true)}<button class="more" data-open="">Chiudi</button></div>`:`<div class="row" data-open="${esc(e.data)}"><div><p class="kick" style="--ac:${(A[e.area]||A.globale).c}"><span class="dot"></span>${esc((A[e.area]||A.globale).breve)}</p><h3>${esc(e.titolo)}</h3></div><time>${esc(fmtB(e.data))}</time></div>`).join(''):vuoto(S.ed.length?'Nessun editoriale corrisponde ai filtri.':'Nessun editoriale ancora.')}
 function vEditoriali(){return `<div class="wrap"><h2 class="sez">Archivio editoriali <small>${totale('ed')} in totale</small></h2>
  <div class="chips" id="chips">${[['','Tutte'],...AREE.map(a=>[a.id,a.breve])].map(([i,t])=>`<button data-fa="${i}" class="${S.fa===i?'on':''}">${esc(t)}</button>`).join('')}</div>
  <div class="ctl"><label>Cerca nel testo<input id="q" type="search" value="${esc(S.q)}" placeholder="es. Taiwan, dazi, Sahel"></label></div>
@@ -330,7 +351,8 @@ async function esporta(kind){const area=$('#xa').value,xs=$('#xs');xs.textConten
  catch(e){xs.textContent='Download non riuscito.'}}
 
 document.addEventListener('click',e=>{const t=e.target;
- const r=t.closest('[data-f]');if(r){const el=document.getElementById(r.dataset.f);if(el){el.scrollIntoView({block:'center',behavior:'smooth'});el.classList.add('hl');setTimeout(()=>el.classList.remove('hl'),1800)}return}
+ const ci=t.closest('[data-intero]');if(ci){S.intero=ci.dataset.intero;render();return}
+ const r=t.closest('[data-f]');if(r){let el=document.getElementById(r.dataset.f);if(!el&&/^e\d{4}-\d\d-\d\d-/.test(r.dataset.f)){S.intero=r.dataset.f.slice(1,11);render();el=document.getElementById(r.dataset.f)}if(el){el.scrollIntoView({block:'center',behavior:'smooth'});el.classList.add('hl');setTimeout(()=>el.classList.remove('hl'),1800)}return}
  const o=t.closest('[data-open]');if(o){S.open=o.dataset.open||null;if(o.dataset.go&&location.hash!=='#'+o.dataset.go){location.hash=o.dataset.go;return}render();if(S.open){const el=document.getElementById('e'+S.open);el&&el.scrollIntoView({block:'start'})}return}
  const c=t.closest('[data-fa]');if(c){S.fa=c.dataset.fa;document.querySelectorAll('#chips button').forEach(b=>b.classList.toggle('on',b.dataset.fa===S.fa));$('#elist').innerHTML=listaEd();disegnaCarte();return}
  const cl=t.closest('[data-fl]');if(cl){S.fa=cl.dataset.fl;render();return}

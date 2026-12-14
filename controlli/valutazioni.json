@@ -203,5 +203,25 @@
   ],
   "non_verificabili": [],
   "note": "Primo giro: fonti 5, completezza 5, prospettiva 4, struttura 3, regole 4. Verificati: AFP/Arab News [1] (statua di 15 piedi/4,5 m dopo l'attentato del 2024, cena di lunedì a Mar-a-Lago, 70 miglia/112 km, Mazzocco del CSIS, «brutal defeat» ai midterm e Congresso democratico da gennaio); Al Jazeera [4] (16 invitati, elenco completo e coincidente; Putin invitato, rappresentato da Lavrov; Zelensky e Guterres non invitati; FMI e Banca Mondiale esclusi in rottura con la prassi); SAIIA/CFR [12] (Lindsay e Sidiropoulos, 19/12/2025, precedente per le presidenze future e dubbi sulla troika); PIIE [7] (Hufbauer, 9 marzo 2026, cinque temi respinti, dichiarazione di Johannesburg di 122 paragrafi approvata dai leader presenti). Difetti minori non corretti: Al Jazeera indicata solo come «(Qatar)», senza dire che è finanziata dallo Stato qatariota; il precedente storico resta in penultima posizione come negli editoriali del 10, 11 e 12/12; numerazione delle fonti non progressiva nel testo ([13] prima di [12]); «65 Paesi» a Londra 1933 (di solito si contano 66) non ricontrollato. 5 ricerche web (tutte standard)."
+ },
+ {
+  "data": "2026-12-14",
+  "voti": {
+   "fonti": 5,
+   "completezza": 5,
+   "prospettiva": 5,
+   "struttura": 4,
+   "regole": 4
+  },
+  "media": 4.6,
+  "giri": 2,
+  "correzioni": [
+   "Struttura: §5 «Il ritiro del decreto kazako si spiega con i numeri.» (frase che annuncia il contenuto) → «Per Astana l'Armenia conta poco come mercato: nei primi nove mesi del 2026 ha pesato…»",
+   "Regole (participio senza soggetto coerente): §3 «Legata al quesito eurasiatico, ogni dilazione rinvia…» → «Ora che la costituzione è legata al quesito eurasiatico, ogni dilazione rinvia…»"
+  ],
+  "non_verificabili": [
+   "Data di trasmissione del rapporto (20 ottobre) e quota sul PDF della Commissione economica eurasiatica [3]: PDF non aperto; JAMnews conferma le cifre ma non la data"
+  ],
+  "note": "Primo giro: fonti 5, completezza 5, prospettiva 5, struttura 3, regole 4. Verificati: Armenpress [1] (ritiro alle 19:55 dell'8/12 su istruzione dell'amministrazione presidenziale, oggetto del decreto); JAMnews [4] (PIL -15,6%, gas 177,5→300, Convenzione di Vienna, sospensione fino al referendum, Papoyan -0,61%, Davtyan); PISM [6] (64/29/12 su 105, soglia 70); RFE/RL [2] (attese EAEU per il 2026, due voti nel 2027, «If the people say no, I will resign immediately»); Eurasianet [7] (Narek Karapetyan, preambolo, minaccia di scioglimento); Echo [8] (Peskov, Farmanyan, Khachatryan); IDEA [9] (art. 207); 1lurer [10] (51/13/32, 3-13 febbraio); RTVI [11] (0,3%, 72 mln, 0,01%, grano via Russia-Azerbaigian-Georgia); ARKA [14] e The Star (dichiarazione dei quattro, Astana 29 maggio, rapporto al Consiglio supremo di dicembre). Difetti minori non corretti: «il fronte dei quattro partner … esita» (collettivo che agisce, al limite); analogia storica di nuovo al §6 e chiusura su scadenze come negli editoriali dell'11, 12 e 13/12; Eurasianet senza orientamento dichiarato. 14 ricerche web (tutte standard)."
  }
 ]

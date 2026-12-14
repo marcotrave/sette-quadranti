@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-14 17:43 UTC
+# Raccolta feed — 2026-12-14 18:00 UTC
 
-Feed funzionanti: 89 su 118. Voci delle ultime 36 ore: 1274.
+Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1289.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@ Feed funzionanti: 89 su 118. Voci delle ultime 36 ore: 1274.
 | africa | Addis Standard | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | africa | Africa Is a Country | ERRORE | 0 | 0 | feed vuoto o non riconosciuto (feed scoperto: https://africasacountry.com/feed/) |
 | africa | African Arguments | OK | 0 | 10 |  |
-| africa | Amani Africa | ERRORE | 0 | 0 | URLError: <urlopen error timed out> |
+| africa | Amani Africa | OK | 1 | 10 |  |
 | africa | Daily Maverick | OK | 33 | 52 |  |
 | africa | Daily Nation | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | africa | HumAngle | ERRORE | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
@@ -19,7 +19,7 @@ Feed funzionanti: 89 su 118. Voci delle ultime 36 ore: 1274.
 | africa | Radio Dabanga | OK | 6 | 12 |  |
 | africa | Radio Okapi (emittente della missione ONU) | OK | 0 | 30 |  |
 | africa | Radio Tamazuj | OK | 12 | 12 |  |
-| africa | Sahelien | OK | 1 | 10 |  |
+| africa | Sahelien | OK | 2 | 10 |  |
 | africa | Sudan Tribune | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | africa | The Africa Report | OK | 8 | 10 |  |
 | africa | The Conversation Africa | OK | 6 | 50 |  |
@@ -27,10 +27,10 @@ Feed funzionanti: 89 su 118. Voci delle ultime 36 ore: 1274.
 | europa | Carnegie Politika | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | europa | ECFR | OK | 0 | 25 |  |
 | europa | Eurasianet | OK | 0 | 10 |  |
-| europa | JAMnews | OK | 9 | 10 |  |
+| europa | JAMnews | OK | 10 | 10 |  |
 | europa | Kyiv Independent | OK | 15 | 15 | (feed scoperto: https://kyivindependent.com/news-archive/rss/) |
-| europa | Le Grand Continent | OK | 5 | 10 |  |
-| europa | Meduza | OK | 21 | 30 |  |
+| europa | Le Grand Continent | OK | 6 | 10 |  |
+| europa | Meduza | OK | 23 | 30 |  |
 | europa | Notes from Poland | OK | 3 | 12 |  |
 | europa | Novaya Gazeta Europe | OK | 51 | 100 |  |
 | europa | OC Media | OK | 11 | 16 |  |
@@ -55,14 +55,14 @@ Feed funzionanti: 89 su 118. Voci delle ultime 36 ore: 1274.
 | indopacifico | CNA Singapore | OK | 20 | 20 |  |
 | indopacifico | Dawn | OK | 28 | 28 |  |
 | indopacifico | East Asia Forum | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
-| indopacifico | Focus Taiwan (agenzia statale) | OK | 34 | 34 |  |
+| indopacifico | Focus Taiwan (agenzia statale) | OK | 33 | 34 |  |
 | indopacifico | ISEAS Fulcrum | OK | 1 | 10 |  |
 | indopacifico | Islands Business | OK | 7 | 12 |  |
 | indopacifico | Kyodo | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | indopacifico | Lowy Interpreter | OK | 5 | 50 |  |
 | indopacifico | Observer Research Foundation | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | indopacifico | Rappler | OK | 10 | 10 |  |
-| indopacifico | Scroll | OK | 29 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
+| indopacifico | Scroll | OK | 28 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
 | indopacifico | South China Morning Post | OK | 50 | 50 |  |
 | indopacifico | The Daily Star | OK | 0 | 10 |  |
 | indopacifico | The Diplomat | OK | 6 | 96 |  |
@@ -77,7 +77,7 @@ Feed funzionanti: 89 su 118. Voci delle ultime 36 ore: 1274.
 | latam | Confidencial | OK | 5 | 60 |  |
 | latam | Efecto Cocuyo | OK | 10 | 10 |  |
 | latam | El Faro | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| latam | El País América | OK | 72 | 115 |  |
+| latam | El País América | OK | 73 | 114 |  |
 | latam | InSight Crime | OK | 1 | 11 |  |
 | latam | Infobae América | OK | 100 | 100 |  |
 | latam | La Silla Vacía | OK | 10 | 10 |  |
@@ -85,7 +85,7 @@ Feed funzionanti: 89 su 118. Voci delle ultime 36 ore: 1274.
 | latam | MercoPress | OK | 3 | 10 |  |
 | latam | Nueva Sociedad | ERRORE | 0 | 0 | HTTPError: HTTP Error 500: Internal Server Error |
 | latam | Ojo Público | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
-| latam | Razón Pública | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
+| latam | Razón Pública | OK | 10 | 10 |  |
 | mena | +972 Magazine | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Al Jazeera | OK | 25 | 25 |  |
 | mena | Al-Monitor | OK | 20 | 20 |  |
@@ -98,8 +98,8 @@ Feed funzionanti: 89 su 118. Voci delle ultime 36 ore: 1274.
 | mena | Middle East Eye | OK | 20 | 20 |  |
 | mena | Nawaat | OK | 1 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
-| mena | The National (Abu Dhabi, filogovernativo) | OK | 72 | 100 |  |
-| mena | The New Arab | OK | 48 | 78 |  |
+| mena | The National (Abu Dhabi, filogovernativo) | OK | 71 | 100 |  |
+| mena | The New Arab | OK | 48 | 74 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 4 | 15 |  |
@@ -111,11 +111,11 @@ Feed funzionanti: 89 su 118. Voci delle ultime 36 ore: 1274.
 | nordamerica | PBS NewsHour Politics | OK | 10 | 20 |  |
 | nordamerica | Politico | OK | 4 | 30 |  |
 | nordamerica | Responsible Statecraft (Quincy) | OK | 2 | 30 |  |
-| nordamerica | The Hill | OK | 72 | 100 |  |
+| nordamerica | The Hill | OK | 73 | 100 |  |
 | nordamerica | War on the Rocks | OK | 2 | 100 |  |
 | trasversale | BBC World | OK | 20 | 22 |  |
 | trasversale | DW | OK | 8 | 11 |  |
-| trasversale | France 24 | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
+| trasversale | France 24 | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | trasversale | ISPI | OK | 0 | 2 |  |
 | trasversale | Il Post Esteri | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | trasversale | NPR World | OK | 10 | 10 |  |

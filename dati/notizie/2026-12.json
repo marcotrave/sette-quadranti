@@ -215,6 +215,57 @@
  },
  {
   "data": "2026-12-14",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "Armi biologiche: per la prima volta in 51 anni gli Stati parte aprono la strada a un regime di verifica della Convenzione",
+    "sintesi": "Il 12 dicembre a Ginevra il gruppo di lavoro sul rafforzamento della Convenzione sulle armi biologiche (189 Stati parte, in vigore dal 1975 senza alcun meccanismo di verifica) adotta per consenso il rapporto finale dopo quattro anni di negoziato: raccomanda un gruppo di lavoro aperto su conformità e verifica, incaricato di proporre anche misure giuridicamente vincolanti, con 20 giorni di riunioni l'anno dal 2028 al 2031, oltre a meccanismi di cooperazione e di valutazione degli sviluppi scientifici. Le raccomandazioni passano ora alla decima Conferenza di riesame del 2027; aprendo i lavori Guterres aveva avvertito che l'intelligenza artificiale rende più accessibili le capacità distruttive della biologia.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "UNODA (bozza del rapporto finale)",
+      "titolo": "Revised draft final report of the Working Group on the Strengthening of the Convention — Tenth Session",
+      "url": "https://docs-library.unoda.org/Biological_Weapons_Convention_-Working_Group_on_the_strengthening_of_the_ConventionTenth_session_(2026)/20261208_BWC_WG_10_CRP1_Rev2.pdf"
+     },
+     {
+      "nome": "The Daily Star (Dacca, testo AFP)",
+      "titolo": "Countries open path towards biological weapons verification",
+      "url": "https://www.thedailystar.net/news/world/news/countries-open-path-towards-biological-weapons-verification-4360346"
+     },
+     {
+      "nome": "ONU (comunicato)",
+      "titolo": "Secretary-General Urges Review Mechanisms, International Cooperation in Address to Biological Weapons Convention Working Group",
+      "url": "https://press.un.org/en/2026/sgsm23405.doc.htm"
+     }
+    ]
+   },
+   {
+    "titolo": "G20 di Miami: alla vigilia Costa e von der Leyen chiedono a Xi risultati «tangibili» sul commercio, Xi avverte che diversificare non deve voler dire «de-sinizzare»",
+    "sintesi": "La sera del 13 dicembre, a margine del vertice G20 che si apre il 14 a Doral, i presidenti del Consiglio europeo e della Commissione incontrano Xi Jinping: il resoconto europeo saluta i progressi delle consultazioni su commercio e investimenti ma chiede risultati concreti su accesso al mercato, parità di condizioni e catene di approvvigionamento, e sollecita Pechino a sostenere un percorso credibile verso la pace in Ucraina. Il resoconto cinese insiste che la riduzione dei rischi non deve ridurre la cooperazione, definisce lo squilibrio commerciale «un problema dello sviluppo» da risolvere «verso l'alto» e cita l'Ucraina solo come tema di scambio di vedute; lo stesso giorno Xi vede anche il cancelliere Merz.",
+    "natura": "voce-ufficiale",
+    "fonti": [
+     {
+      "nome": "Commissione europea (resoconto congiunto)",
+      "titolo": "Joint read-out from President Ursula von der Leyen and President António Costa following their meeting with President Xi Jinping, Miami, 13 December 2026",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818"
+     },
+     {
+      "nome": "Xinhua via ambasciata cinese (voce ufficiale)",
+      "titolo": "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
+      "url": "https://ma.china-embassy.gov.cn/zgwj/202612/t20261214_12079019.htm"
+     },
+     {
+      "nome": "The Straits Times (Singapore, testo AFP)",
+      "titolo": "EU chiefs urge 'tangible' results on trade in Xi talks ahead of G20",
+      "url": "https://www.straitstimes.com/world/europe/eu-chiefs-urge-tangible-results-on-trade-in-xi-talks-ahead-of-g20"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-14_globale"
+ },
+ {
+  "data": "2026-12-14",
   "area": "europa",
   "voci": [
    {

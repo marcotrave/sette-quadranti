@@ -1,6 +1,79 @@
 [
  {
   "data": "2026-12-14",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Hormuz: i Pasdaran dicono che cinque petroliere hanno urtato mine in un giorno, il CENTCOM smentisce; rivendicati abbattimenti e la cattura di droni americani",
+    "sintesi": "Il 13 dicembre la marina dei Pasdaran afferma in due comunicati che cinque petroliere su rotte «non autorizzate» hanno urtato mine e preso fuoco nello Stretto di Hormuz (a nord delle isole di Ghanam e Qeshm e nel settore orientale), senza indicare nomi delle navi né equipaggi, e minaccia «azioni decisive» contro chi ignora le sue istruzioni. Il Comando centrale americano risponde che nessuna nave ha mai urtato mine nelle corsie riconosciute, sminate dagli Stati Uniti all'inizio dell'anno; Teheran rivendica inoltre l'abbattimento di un MQ-9 e la cattura di un drone MQM-170 su Qeshm, e nessuna delle due versioni è verificata in modo indipendente.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Middle East Eye",
+      "titolo": "IRGC says five oil tankers exploded after hitting Hormuz naval mines today",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-oil-tankers-exploded-after-hitting-hormuz-naval-mines?source=newscura"
+     },
+     {
+      "nome": "Al Arabiya (saudita, allineata al governo)",
+      "titolo": "Iran says three tankers struck mines, caught fire in Strait of Hormuz",
+      "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz"
+     },
+     {
+      "nome": "The Tribune (Chandigarh, testo ANI)",
+      "titolo": "CENTCOM, IRGC trade competing claims over five vessels hitting naval mines in Strait of Hormuz",
+      "url": "https://www.tribuneindia.com/news/usa-news/centcom-irgc-trade-competing-claims-over-five-vessels-hitting-naval-mines-in-strait-of-hormuz"
+     }
+    ]
+   },
+   {
+    "titolo": "Iran-Libia: Araghchi a Tripoli, prima visita di un ministro degli Esteri iraniano dal 2011, poi a Niamey con gli Stati del Sahel",
+    "sintesi": "Il 13 dicembre il ministro degli Esteri iraniano Abbas Araghchi incontra a Tripoli il premier del governo di unità nazionale Dbeibah, il presidente del Consiglio presidenziale al-Menfi e il ministro degli Esteri ad interim al-Baour, con una delegazione economica: le parti annunciano una commissione economica congiunta e la Libia si offre di ospitare mediazioni tra Washington e Teheran, sostenendo gli sforzi di Qatar e Pakistan. Araghchi parla di una nuova architettura di sicurezza regionale senza forze straniere; il giro prosegue a Niamey con la prima riunione ministeriale tra Iran e Alleanza degli Stati del Sahel, mentre il blocco navale americano stringe l'economia iraniana.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Libya Herald",
+      "titolo": "Iranian Foreign Minister Araghchi in Tripoli to develop relations with Libya in commercial, military, and security spheres",
+      "url": "https://libyaherald.com/2026/12/iranian-foreign-minister-araghchi-in-tripoli-to-develop-relations-with-libya-in-commercial-military-and-security-spheres"
+     },
+     {
+      "nome": "Arabi21 (Londra, area islamista vicina al Qatar)",
+      "titolo": "عراقجي في طرابلس.. أول زيارة لوزير خارجية إيراني منذ سقوط القذافي",
+      "url": "https://arabi21.com/story/1808178/%D8%B9%D8%B1%D8%A7%D9%82%D8%AC%D9%8A-%D9%81%D9%8A-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D8%A3%D9%88%D9%84-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%84%D9%88%D8%B2%D9%8A%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D9%85%D9%86%D8%B0-%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D9%84%D9%82%D8%B0%D8%A7%D9%81%D9%8A"
+     },
+     {
+      "nome": "Euronews (in arabo)",
+      "titolo": "إيران تتحرك لتعزيز نفوذها في ليبيا.. عراقجي يعلن استعداد طهران لتوسيع العلاقات مع طرابلس",
+      "url": "https://arabic.euronews.com/2026/12/13/araghchi-announces-tehrans-readiness-to-expand-relations-with-tripoli"
+     }
+    ]
+   },
+   {
+    "titolo": "Yemen: quarto giorno di battaglia a Taiz, gli Houthi chiudono l'ultimo accesso; CCG e Lega araba parlano di crimine umanitario",
+    "sintesi": "Dal 10 dicembre gli Houthi attaccano le linee governative attorno a Taiz e tengono chiuso l'ultimo accesso alla città con un blackout delle comunicazioni; il comitato d'emergenza locale dice che sono a rischio 1,6 milioni di civili e i bombardamenti sui quartieri uccidono civili, tra cui bambini. Il 13 dicembre il segretario generale del Consiglio di cooperazione del Golfo Albudaiwi definisce l'assedio un crimine umanitario e chiede misure internazionali, dopo un appello simile della Lega araba; nella notte gli Houthi lanciano quattro missili balistici su Marib, secondo l'esercito governativo.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Consiglio di cooperazione del Golfo (comunicato)",
+      "titolo": "HE GCCSG: The Continued Siege of Taiz by the Terrorist Houthi Militias Is a Humanitarian Crime",
+      "url": "https://www.gcc-sg.org/en/MediaCenter/News/Pages/news-2026-12-13-1.aspx"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "titolo": "Taiz Battles Wear Down Houthis for Third Straight Day Despite Siege",
+      "url": "https://english.aawsat.com/arab-world/5352118-taiz-battles-wear-down-houthis-third-straight-day-despite-siege"
+     },
+     {
+      "nome": "Yemen Monitor",
+      "titolo": "Arab League Warns of Humanitarian Catastrophe Due to Houthi Siege on Taiz",
+      "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/190802"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-14_mena"
+ },
+ {
+  "data": "2026-12-14",
   "area": "latam",
   "voci": [
    {

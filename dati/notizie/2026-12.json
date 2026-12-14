@@ -49,7 +49,7 @@
    },
    {
     "titolo": "Yemen: quarto giorno di battaglia a Taiz, gli Houthi chiudono l'ultimo accesso; CCG e Lega araba parlano di crimine umanitario",
-    "sintesi": "Dal 10 dicembre gli Houthi attaccano le linee governative attorno a Taiz e tengono chiuso l'ultimo accesso alla città con un blackout delle comunicazioni; il comitato d'emergenza locale dice che sono a rischio 1,6 milioni di civili e i bombardamenti sui quartieri uccidono civili, tra cui bambini. Il 13 dicembre il segretario generale del Consiglio di cooperazione del Golfo Albudaiwi definisce l'assedio un crimine umanitario e chiede misure internazionali, dopo un appello simile della Lega araba; nella notte gli Houthi lanciano quattro missili balistici su Marib, secondo l'esercito governativo.",
+    "sintesi": "Dal 10 dicembre gli Houthi attaccano le linee governative attorno a Taiz e tengono chiuso l'ultimo accesso alla città con un blackout delle comunicazioni; il comitato d'emergenza locale dice che sono a rischio 1,6 milioni di civili e i bombardamenti sui quartieri uccidono civili, tra cui bambini. Il 13 dicembre il segretario generale del Consiglio di cooperazione del Golfo Albudaiwi definisce l'assedio un crimine umanitario e chiede misure internazionali, dopo un appello simile della Lega araba; nella notte gli Houthi lanciano quattro missili balistici su Marib, secondo l'esercito governativo. Gli Houthi accusano a loro volta il governo e la coalizione saudita di colpire civili, come nel raid su Saada del 13 dicembre in cui dicono siano morte sette persone, sei delle quali bambini.",
     "natura": "fatto",
     "fonti": [
      {
@@ -66,6 +66,11 @@
       "nome": "Yemen Monitor",
       "titolo": "Arab League Warns of Humanitarian Catastrophe Due to Houthi Siege on Taiz",
       "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/190802"
+     },
+     {
+      "nome": "Middle East Eye",
+      "titolo": "Houthis, Yemeni government blame each other for Taiz seige",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-yemeni-government-blame-each-other-taiz-seige"
      }
     ]
    }

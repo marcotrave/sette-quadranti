@@ -1,6 +1,52 @@
 [
  {
   "data": "2026-12-14",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti: Trump minaccia il veto sulla legge della difesa se limiterà le operazioni offensive contro l'Iran, i democratici pensano di rinviarla a gennaio",
+    "sintesi": "Il 13 dicembre a Doral, accanto al ministro della Difesa saudita Khalid bin Salman, Trump dice che porrebbe il veto al National Defense Authorization Act da 1.150 miliardi di dollari se contenesse restrizioni alle operazioni offensive contro l'Iran, perché gli Stati Uniti potrebbero «passare all'offensiva» e chiudere la guerra, e definisce «antipatriottici» i democratici. La senatrice Duckworth sostiene che l'intesa su un divieto di finanziare nuove offensive senza autorizzazione del Congresso sia vicina; alcuni democratici propongono di rinviare la legge a gennaio, quando controlleranno entrambe le Camere, mentre il 14 dicembre la commissione Regole della Camera torna sul testo dopo che 14 repubblicani avevano affossato il voto procedurale.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Sacramento Bee (testo Reuters)",
+      "titolo": "Trump says he may veto defense spending bill if it restricts military action in Iran",
+      "url": "https://www.sacbee.com/news/nation-world/world/article318540694.html"
+     },
+     {
+      "nome": "Iran International (opposizione iraniana, finanziamenti contestati)",
+      "titolo": "Trump says he may veto defense bill restricting offensive operations against Iran",
+      "url": "https://www.iranintl.com/en/202612140753"
+     },
+     {
+      "nome": "The Independent (Londra)",
+      "titolo": "Trump threatens to veto defense spending bill if 'unpatriotic' Democrats push to restrict Iran war funding",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-veto-defense-bill-democrats-iran-war-b3101992.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: chiusi i ballottaggi in Louisiana, la nuova Camera sarà 260 a 175 per i democratici, la maggioranza più ampia dal 1990",
+    "sintesi": "Il 12 dicembre i repubblicani Gabe Firment e Blake Miguez vincono i ballottaggi del 5° e del 6° distretto della Louisiana, le ultime due sfide delle elezioni di metà mandato: il secondo seggio, ridisegnato dopo la sentenza Louisiana v. Callais della Corte suprema che ha eliminato uno dei due distretti a maggioranza nera, passa dai democratici ai repubblicani. Il conto finale della Camera che si insedierà a gennaio è di 260 democratici e 175 repubblicani, con un Senato 56 a 44 per i democratici: Trump governerà la seconda metà del mandato con entrambe le Camere all'opposizione.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Los Angeles Times (testo AP)",
+      "titolo": "Republicans win 2 Louisiana runoffs, the last U.S. House contests of the midterms",
+      "url": "https://www.latimes.com/world-nation/story/2026-12-12/republicans-win-2-louisiana-runoffs-last-u-s-house-contests-of-midterms"
+     },
+     {
+      "nome": "The Independent (Londra)",
+      "titolo": "Republicans claim final Louisiana House seats in runoff elections following brutal midterms",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/louisiana-house-runoffs-results-election-b3101949.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-14_nordamerica"
+ },
+ {
+  "data": "2026-12-14",
   "area": "mena",
   "voci": [
    {

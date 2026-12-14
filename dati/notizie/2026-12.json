@@ -1,5 +1,73 @@
 [
  {
+  "data": "2026-12-14",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Russia: Putin annuncia che il missile intercontinentale Sarmat è in servizio operativo da «un paio di mesi»",
+    "sintesi": "In un'intervista al giornalista della TV di Stato Pavel Zarubin diffusa il 13 dicembre, Putin afferma che il missile balistico intercontinentale pesante RS-28 Sarmat, destinato a sostituire i Voevoda sovietici, è stato messo in servizio di combattimento qualche mese fa, ammettendo che alcune componenti vanno ancora perfezionate; la risposta veniva a una domanda sulla prontezza russa a un conflitto con l'Europa. Il sistema doveva entrare in servizio nel 2018 e ha alle spalle ritardi e test falliti, l'ultimo grave a Plesetsk nel settembre 2024; secondo il Kyiv Independent la testata indipendente Astra conta almeno dieci annunci simili dal 2021, e manca una verifica indipendente.",
+    "natura": "voce-ufficiale",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Russia's 'most powerful' missile Sarmat enters active service, Putin claims",
+      "url": "https://kyivindependent.com/russias-most-powerful-missile-sarmat-enters-active-service-putin-claims"
+     },
+     {
+      "nome": "DW (in russo)",
+      "titolo": "Путин: Комплекс \"Сармат\" поставлен на боевое дежурство",
+      "url": "https://www.dw.com/ru/putin-raketnyj-kompleks-sarmat-postavlen-na-boevoe-dezurstvo/a-80214015?maca=rus-rss-ru-all-1126-rdf"
+     },
+     {
+      "nome": "RBC (Mosca, testata economica russa)",
+      "titolo": "Путин заявил, что «Сармат» поставлен на боевое дежурство",
+      "url": "https://www.rbc.ru/politics/13/12/2026/6b1e526a9936787d0650ba7f"
+     }
+    ]
+   },
+   {
+    "titolo": "Italia: il centrosinistra si spacca sulle armi a Kyiv, salta il tavolo del programma e le primarie sono a rischio",
+    "sintesi": "Il 12 dicembre, dal palco di Atreju, la festa di Fratelli d'Italia, Giuseppe Conte dice che un «patriota» dovrebbe annunciare a Zelensky lo stop agli invii di armi; nelle stesse ore il tavolo dei capigruppo del «campo largo» si interrompe senza accordo sulla formula del sostegno all'Ucraina, con il Pd (Boccia: senza programma unitario non si va avanti) e il M5S che si accusano a vicenda di aver respinto la mediazione. La rottura mette in dubbio le primarie per sfidare Meloni nel 2027 e arriva mentre il decreto che autorizza gli aiuti militari all'Ucraina scade il 31 dicembre: Palazzo Chigi assicura che sarà rinnovato, ma la Lega ha dato mandato a Salvini di opporsi.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "ANSA",
+      "titolo": "Conte ad Atreju: 'Da patrioti dire basta armi a Kiev, rompere l'inerzia verso la guerra'",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/conte-ad-atreju-da-patrioti-dire-basta-armi-a-kiev-rompere-linerzia-verso_2de9081e-7b82-4ce5-b15a-a17b2116abc3.html"
+     },
+     {
+      "nome": "Sky TG24",
+      "titolo": "Campo largo, rottura sull'Ucraina. Primarie sono a rischio",
+      "url": "https://tg24.sky.it/politica/2026/12/13/campo-largo-ucraina-ultime-notizie"
+     },
+     {
+      "nome": "Rapporteur",
+      "titolo": "Ukraine weapons row shatters Italy's anti-Meloni alliance",
+      "url": "https://www.rapporteur.com/news/ukraine-weapons-row-shatters-italys-anti-meloni-alliance/"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina: in una settimana 1.740 droni, 1.500 bombe plananti e oltre 80 missili, blackout da Žytomyr a Chernihiv; Kyiv chiede intercettori antibalistici",
+    "sintesi": "Il 13 dicembre Zelensky riferisce danni alle infrastrutture critiche in sei regioni dopo gli attacchi della notte (Zaporižžja, Chernihiv, Mykolaiv, Dnipropetrovsk, Chernivtsi, Ternopil) e un bilancio settimanale di circa 1.740 droni d'attacco, quasi 1.500 bombe aeree e più di 80 missili, chiedendo ai partner missili in grado di intercettare quelli balistici. A Chernihiv restano senza corrente circa 67.000 utenze, Žytomyr resta interamente al buio per i lavori d'emergenza e a Cherson 26.000 abitanti perdono il riscaldamento per i danni alla centrale termoelettrica.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Ukrainska Pravda",
+      "titolo": "Zelenskyy: Russian strikes damaged critical infrastructure in six Ukrainian oblasts overnight",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/13/8067556/"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Ukraine faces widespread power outages as Russia continues targeting energy infrastructure",
+      "url": "https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-14_europa"
+ },
+ {
   "data": "2026-12-13",
   "area": "nordamerica",
   "voci": [

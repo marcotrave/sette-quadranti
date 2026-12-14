@@ -66,6 +66,20 @@
       "url": "https://www.rfi.fr/fr/afrique/20261208-en-c%C3%B4te-d-ivoire-la-cheffe-de-la-diplomatie-europ%C3%A9enne-d%C3%A9fend-des-relations-sur-mesure-avec-les-pays-de-l-aes"
      }
     ]
+   },
+   {
+    "data": "2026-12-13",
+    "testo": "Il vertice CEDEAO di Abuja fissa a luglio 2027 l'avvio della brigata antiterrorismo con quartier generale in Nigeria, subordinato a nuovi finanziamenti, e punta a un accordo quadro con l'Alleanza degli Stati del Sahel entro metà 2027, rinnovando il mandato del negoziatore Kouyaté.",
+    "fonti": [
+     {
+      "nome": "RFI Afrique",
+      "url": "https://www.rfi.fr/fr/afrique/20261213-la-c%C3%A9d%C3%A9ao-annonce-une-brigade-antiterroriste-pour-mi-2027-et-avance-sur-son-projet-de-monnaie-unique"
+     },
+     {
+      "nome": "Guinee360 (Conakry)",
+      "url": "https://www.guinee360.com/14/12/2026/libre-circulation-commerce-regional-transport-aerien-eco-les-grandes-decisions-du-sommet-de-la-cedeao/"
+     }
+    ]
    }
   ],
   "id": "sahel"
@@ -291,6 +305,24 @@
       "url": "https://www.al-monitor.com/originals/2026/12/yemeni-authorities-say-four-killed-houthi-strike-aden-coastguards-after-arms"
      }
     ]
+   },
+   {
+    "data": "2026-12-13",
+    "testo": "Al quarto giorno dell'offensiva houthi su Taiz, con l'ultimo accesso alla città chiuso e le comunicazioni interrotte, il comitato d'emergenza locale avverte che sono a rischio 1,6 milioni di civili; il segretario generale del CCG Albudaiwi e la Lega araba parlano di crimine umanitario e chiedono misure internazionali. Gli Houthi accusano la coalizione di raid su civili a Saada e nella notte lanciano missili balistici su Marib.",
+    "fonti": [
+     {
+      "nome": "Consiglio di cooperazione del Golfo",
+      "url": "https://www.gcc-sg.org/en/MediaCenter/News/Pages/news-2026-12-13-1.aspx"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "url": "https://english.aawsat.com/arab-world/5352118-taiz-battles-wear-down-houthis-third-straight-day-despite-siege"
+     },
+     {
+      "nome": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-yemeni-government-blame-each-other-taiz-seige"
+     }
+    ]
    }
   ],
   "id": "yemen-arabia-saudita"
@@ -398,6 +430,20 @@
       "url": "https://actualite.cd/2026/12/12/fizi-intensification-des-combats-entre-fardcwazalendo-contre-twirwahenofrn-pres-de"
      }
     ]
+   },
+   {
+    "data": "2026-12-12",
+    "testo": "Kinshasa si dice d'accordo con una pausa umanitaria di un mese sugli altopiani di Minembwe, dove dal 9 dicembre l'esercito e i Wazalendo combattono i Twirwaneho alleati del FRN con armi pesanti e droni, ma la subordina a un impegno pubblico del Rwanda.",
+    "fonti": [
+     {
+      "nome": "KivuMedia (Bukavu)",
+      "url": "https://www.kivumedia.com/sud-kivu-kinshasa-accepte-l-idee-d-une-pause-humanitaire-d-un-mois-a-minembwe-mais-pas-sans-le-rwanda/"
+     },
+     {
+      "nome": "ReelActu (Kinshasa)",
+      "url": "https://reelactu.com/minembwe-kinshasa-pose-une-condition-a-une-treve-humanitaire-de-30-jours"
+     }
+    ]
    }
   ],
   "id": "rdc-est"
@@ -455,6 +501,20 @@
      {
       "nome": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-12",
+    "testo": "L'ufficio haitiano per le migrazioni evacua via mare migliaia di abitanti di Carrefour verso Port-au-Prince e poi Léogâne, mentre forze haitiane, soldati salvadoregni e la task force con droni combattono la banda Ti Bois per la Route Nationale 2; l'OIM contava già oltre 2.800 sfollati tra il 1° e il 9 dicembre e l'OCHA giudica l'accesso umanitario non garantito.",
+    "fonti": [
+     {
+      "nome": "NAGO (Port-au-Prince)",
+      "url": "https://news.nago.tv/en/haiti-ferries-thousands-out-of-carrefour-as-troops-press-offensive"
+     },
+     {
+      "nome": "The Haitian Times (testo AP)",
+      "url": "https://haitiantimes.com/2026/12/13/thousands-evacuated-carrefour-haiti-gang-violence"
      }
     ]
    }
@@ -562,6 +622,16 @@
      {
       "nome": "Radio Tamazuj",
       "url": "https://www.radiotamazuj.org/en/news/article/un-security-council-extends-sudan-sanctions-for-two-months"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-13",
+    "testo": "Fonte unica: secondo Radio Tamazuj l'inviato ONU Pekka Haavisto incontra a Khartoum il capo del Movimento islamico Ali Karti, figura del regime di Bashir, primo incontro pubblico con un funzionario internazionale dall'inizio della guerra, e un leader di una fazione dell'ex Partito del Congresso nazionale; il 13 dicembre vede anche al-Burhan, al quale esprime preoccupazione per l'escalation.",
+    "fonti": [
+     {
+      "nome": "Radio Tamazuj",
+      "url": "https://www.radiotamazuj.org/en/news/article/un-envoy-holds-talks-with-bashir-era-islamists-in-sudan-peace-push"
      }
     ]
    }
@@ -1333,6 +1403,24 @@
      {
       "nome": "Al Jazeera (Qatar)",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-13",
+    "testo": "La marina dei Pasdaran afferma che in un giorno cinque petroliere su rotte «non autorizzate» hanno urtato mine e preso fuoco nello Stretto, senza nominare navi né equipaggi, e rivendica l'abbattimento di un MQ-9 e la cattura di un drone americano su Qeshm; il CENTCOM smentisce che navi abbiano urtato mine nelle corsie riconosciute. In serata Trump dice che porrebbe il veto alla legge della difesa se limitasse le operazioni offensive, perché gli Stati Uniti potrebbero «passare all'offensiva» e chiudere la guerra.",
+    "fonti": [
+     {
+      "nome": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-oil-tankers-exploded-after-hitting-hormuz-naval-mines?source=newscura"
+     },
+     {
+      "nome": "The Tribune (testo ANI)",
+      "url": "https://www.tribuneindia.com/news/usa-news/centcom-irgc-trade-competing-claims-over-five-vessels-hitting-naval-mines-in-strait-of-hormuz"
+     },
+     {
+      "nome": "Sacramento Bee (testo Reuters)",
+      "url": "https://www.sacbee.com/news/nation-world/world/article318540694.html"
      }
     ]
    }

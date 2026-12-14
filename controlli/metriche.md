@@ -4,6 +4,7 @@ Si aggiorna ogni mattina. Prima di cambiare una regola si guarda la media della 
 
 | giorno | voci | aree ≤1 voce | % voci con 2 fonti | % fonti regionali (aree fragili) | % agenzie/trasversali | % fuori elenco | % fonti dal feed | % voci solo dal feed | ricerche notizie | fonti ed. | voto ed. | letture | letture non in inglese |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-14 | 20 | 0 | 100 | 81 | 9 | 52 | 0 | 0 | 73 | 14 | 4.6 | 0 | 0 |
 | 2026-12-13 | 18 | 0 | 100 | 92 | 17 | 17 | 2 | 0 | 74 | 15 | 4.6 | 0 | 0 |
 | 2026-12-12 | 19 | 0 | 79 | 88 | 5 | 8 | 3 | 0 |  | 16 | 4.2 | 0 | 0 |
 | 2026-12-11 | 18 | 0 | 94 | 80 | 20 | 19 | 0 | 0 | 73 | 18 | 4.4 | 0 | 0 |
@@ -17,22 +18,21 @@ Si aggiorna ogni mattina. Prima di cambiare una regola si guarda la media della 
 | 2026-12-03 | 12 | 2 | 83 | 100 | 15 | 48 | 0 | 0 | 52 | 13 |  | 6 | 2 |
 | 2026-12-02 | 15 | 3 | 73 | 80 | 11 | 32 | 0 | 0 |  | 14 |  | 7 | 1 |
 | 2026-12-01 | 19 | 1 | 95 | 69 | 11 | 46 | 0 | 0 |  | 10 |  | 7 | 1 |
-| 2026-11-30 | 17 | 2 | 100 | 89 | 11 | 51 | 0 | 0 |  | 14 |  | 7 | 2 |
 
 ## Ultimi 7 giorni rispetto ai 7 precedenti
 
 | misura | 7 precedenti | ultimi 7 |
 |---|---|---|
-| voci | 14.6 | 18.3 |
-| aree ≤1 voce | 2.1 | 0.3 |
-| % voci con 2 fonti | 85.9 | 94.6 |
-| % fonti regionali (aree fragili) | 85.6 | 86.4 |
-| % agenzie/trasversali | 13.3 | 12.7 |
-| % fuori elenco | 38.9 | 13.6 |
-| % fonti dal feed | 9.1 | 32.7 |
-| % voci solo dal feed | 4.1 | 20.3 |
-| ricerche notizie | 75.0 | 60.4 |
-| fonti ed. | 12.1 | 14.4 |
+| voci | 14.7 | 18.6 |
+| aree ≤1 voce | 2.0 | 0.1 |
+| % voci con 2 fonti | 84.3 | 96.1 |
+| % fonti regionali (aree fragili) | 86.3 | 84.6 |
+| % agenzie/trasversali | 13.6 | 12.1 |
+| % fuori elenco | 33.6 | 19.0 |
+| % fonti dal feed | 20.9 | 21.0 |
+| % voci solo dal feed | 12.9 | 11.6 |
+| ricerche notizie | 75.0 | 62.5 |
+| fonti ed. | 12.4 | 14.1 |
 | voto ed. | 4.3 | 4.4 |
-| letture | 6.7 | 3.0 |
-| letture non in inglese | 2.1 | 0.6 |
+| letture | 6.7 | 2.0 |
+| letture non in inglese | 2.1 | 0.3 |

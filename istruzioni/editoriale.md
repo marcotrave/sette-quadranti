@@ -1,140 +1,107 @@
 # Sessione dell'editoriale (6:43)
 
-Scrivi solo l'EDITORIALE del giorno, con la sua cartina, sull'area di turno (rotazione in comuni.md). Le notizie le
-hanno raccolte le sessioni delle 4:47 e delle 5:17: usale come punto di partenza e dedica lo spazio all'approfondimento.
-Non modificare notizie, crisi, letture né sommari. Budget: al massimo 60 ricerche web.
+Scrivi solo l'EDITORIALE del giorno, con la sua cartina, sull'area di turno (rotazione in comuni.md). Parti dalle
+notizie della sessione delle 4:47 e dedica lo spazio all'approfondimento. Non modificare notizie, crisi, letture né
+sommari. Budget: al massimo 60 ricerche.
 
 ## Schema
 editoriali, id "AAAA-MM-GG" = {data, area, titolo, sommario, testo, fonti:[{n, nome, titolo, url}], carta}
-- testo: paragrafi separati da una riga vuota, rimandi alle fonti scritti [1], [2] corrispondenti a fonti[].n.
-- carta = {paesi:[...], secondari:[...], etichette:{codice: "nome italiano"}, riquadro:[lonMin, latMin, lonMax, latMax], didascalia}
-  - paesi: protagonisti, in colore pieno. Codici ISO 3166-1 NUMERICI come stringhe di tre cifre con gli zeri iniziali
-    (es. "804" Ucraina, "643" Russia, "276" Germania, "250" Francia, "826" Regno Unito, "616" Polonia, "840" Stati Uniti,
-    "156" Cina, "158" Taiwan, "392" Giappone, "408" Corea del Nord, "410" Corea del Sud, "356" India, "586" Pakistan,
-    "364" Iran, "376" Israele, "275" Palestina, "422" Libano, "760" Siria, "887" Yemen, "682" Arabia Saudita,
-    "784" Emirati, "818" Egitto, "729" Sudan, "728" Sud Sudan, "231" Etiopia, "706" Somalia, "566" Nigeria, "466" Mali,
-    "562" Niger, "854" Burkina Faso, "180" RD Congo, "646" Ruanda, "862" Venezuela, "076" Brasile, "032" Argentina,
-    "484" Messico, "170" Colombia, "600" Paraguay, "124" Canada, "048" Bahrein). Territori senza codice: "Kosovo",
-    "Somaliland", "N. Cyprus". Controlla ogni codice: un codice sbagliato colora il Paese sbagliato.
-  - secondari: coinvolti su un altro piano (avversario, mediatore, terzo interessato), in tinta chiara. Non mettere
-    avversari e alleati nello stesso colore.
-  - etichette: nomi italiani dei Paesi da nominare (al massimo 6-7).
-  - riquadro: SEMPRE quando c'è un Paese molto esteso (Russia, Stati Uniti, Canada, Cina, Brasile, Australia); per
-    l'Ordine globale senza riquadro la pagina mostra il planisfero.
-  - didascalia: che cosa mostra la carta e che cosa significano i due colori.
-  Se il tema non ha una dimensione geografica sensata, ometti carta.
-- Lo script controlla che ogni [n] abbia la sua fonte, i codici della carta e le formule vietate.
+- testo: paragrafi separati da una riga vuota; rimandi [1], [2] corrispondenti a fonti[].n.
+- carta = {paesi, secondari, etichette:{codice: "nome italiano"}, riquadro:[lonMin, latMin, lonMax, latMax], didascalia}
+  - paesi: protagonisti, in colore pieno. Codici ISO 3166-1 NUMERICI, stringhe di tre cifre con gli zeri ("804"
+    Ucraina, "643" Russia, "276" Germania, "250" Francia, "826" Regno Unito, "616" Polonia, "840" Stati Uniti, "156"
+    Cina, "158" Taiwan, "392" Giappone, "408" Corea del Nord, "410" Corea del Sud, "356" India, "586" Pakistan, "364"
+    Iran, "376" Israele, "275" Palestina, "422" Libano, "760" Siria, "887" Yemen, "682" Arabia Saudita, "784" Emirati,
+    "818" Egitto, "729" Sudan, "728" Sud Sudan, "231" Etiopia, "706" Somalia, "566" Nigeria, "466" Mali, "562" Niger,
+    "854" Burkina Faso, "180" RD Congo, "646" Ruanda, "862" Venezuela, "076" Brasile, "032" Argentina, "484" Messico,
+    "170" Colombia, "600" Paraguay, "124" Canada, "048" Bahrein). Senza codice: "Kosovo", "Somaliland", "N. Cyprus".
+    Un codice sbagliato colora il Paese sbagliato: controllali tutti.
+  - secondari: coinvolti su un altro piano (avversario, mediatore, terzo), in tinta chiara; mai avversari e alleati
+    nello stesso colore.
+  - etichette: al massimo 6-7. riquadro: SEMPRE se c'è un Paese molto esteso (Russia, Stati Uniti, Canada, Cina,
+    Brasile, Australia); per l'Ordine globale, senza riquadro, la pagina mostra il planisfero.
+  - didascalia: che cosa mostra la carta e che cosa significano i due colori. Senza dimensione geografica sensata,
+    niente carta.
 
 ## Fonti
-Regole comuni in comuni.md, elenco in fonti.md. In più: almeno 6 fonti distinte, almeno un testo primario quando
-esiste, almeno un'analisi di un autore o di un'istituzione della regione. AllAfrica non si cita negli editoriali.
-Le analisi di contesto possono essere anche di mesi prima, purché pertinenti: il limite dei 7 giorni vale solo per le notizie.
+Almeno 6 fonti distinte, un testo primario quando esiste, un'analisi di un autore o di un'istituzione della regione.
+Niente AllAfrica. Le analisi di contesto possono essere vecchie di mesi, purché pertinenti.
 
-## Stile (decisione di Marco)
-- Registro sobrio, analitico e autorevole (la domenica vale invece la sezione "commento d'autore"), sul modello delle riviste di studi internazionali (ISPI, AffarInternazionali, Le Grand Continent).
-- Entra subito nel merito: il primo paragrafo enuncia l'idea portante (anche in chiusura di paragrafo, dopo una frase
-  che fissa la situazione, come nel modello qui sotto). Nessuna formula introduttiva vuota o
-  metadiscorsiva ("In questo articolo…", "Il pezzo si concentra su…", "Un interessante studio…").
-- Analisi, non cronaca: nessi causali, vincoli interni e internazionali degli attori, scarto rispetto alla lettura dominante.
-- Precisione lessicale: terminologia delle relazioni internazionali, della geoeconomia e della sicurezza. Niente aggettivi
-  enfatici, sensazionalismi, punti esclamativi, domande retoriche (lo script rifiuta "!" e "?").
-- Prospettiva dell'osservatore: di chi formula una valutazione di' da dove parla (città o Paese, natura dell'istituzione,
-  orientamento): il posizionamento dell'osservatore è parte dell'analisi.
-- Chiusura obbligatoria: l'ultimo paragrafo indica le implicazioni di medio periodo e i segnali concreti da osservare
-  nelle settimane successive (scadenze, voti, decisioni attese), mai una massima generale. Ci si entra direttamente,
-  con il fatto o la scadenza: niente "Nel medio periodo", "In prospettiva", "In conclusione".
+## Costruzione
+- 700-1000 parole per lettori esperti. Analisi, non cronaca: nessi causali, vincoli interni e internazionali degli
+  attori, scarto dalla lettura dominante.
+- Primo paragrafo: l'idea portante enunciata come affermazione, anche come scioglimento in chiusura di paragrafo, dopo
+  una frase che fissa la situazione.
+- Ogni editoriale ha la costruzione che il tema richiede. Prima di scrivere leggi "Come sono costruiti gli ultimi 5
+  editoriali" in tools/contesto.py --incipit e non riprenderne attacco né sequenza dei paragrafi. Attacchi possibili:
+  un fatto datato, un attore che decide, un numero, una frase di un documento, un dettaglio rivelatore, un confronto
+  storico. L'apertura antitetica ("non X: Y", "più che", "ha smesso di essere") è rifiutata dallo script se usata in uno
+  dei due editoriali precedenti.
+- Ogni paragrafo entra subito nel merito con un fatto, un attore o un argomento: nessuna frase che annuncia ciò che
+  segue ("I fatti sono pochi e netti", "La posta si misura in cifre", "Il calendario è stretto").
+- Ultimo paragrafo: implicazioni di medio periodo e segnali concreti delle settimane successive (scadenze, voti,
+  decisioni attese), mai una massima. Ci si entra con il fatto o la scadenza, non con "Nel medio periodo", "In
+  prospettiva", "In conclusione".
+- Titolo: 6-10 parole, un solo enunciato, senza due punti, asciutto e assertivo. Sommario: 1-2 frasi sulla conseguenza o
+  la posta in gioco, senza ripetere il primo paragrafo (lo script rifiuta il 50% di parole in comune).
+- Collega, se utile, all'editoriale precedente sulla stessa area.
 
-## Modello di ritmo (scelto da Marco, 3/12: un commento ISPI sul vertice NATO di Ankara)
-Non si copia, se ne imita il passo. Tratti da riprodurre:
-- arco narrativo nel primo paragrafo: la situazione e l'attesa ("era visto come un vero e proprio stress test"), poi
-  l'esito in una frase breve e netta ("il test è andato meglio del previsto"). L'idea portante arriva come scioglimento,
-  non come etichetta;
-- paragrafi legati da una vera progressione argomentativa, con connettivi logici e concessivi (certo… ma…, ancora alla
-  vigilia…, eppure, tanto più che): il lettore deve sentire il ragionamento che avanza, non blocchi accostati;
-- frasi di lunghezza molto variabile: periodi lunghi con incisi tra lineette e precisazioni tra parentesi, alternati a
-  frasi brevi che fissano il punto;
-- concretezza dentro l'argomentazione: Paesi, cifre, date entrano nella frase che li usa (le minacce "a Slovenia,
-  Albania e Cechia, che spendono tuttora meno del 2% del PIL"), non in paragrafi di sola cronaca;
-- giudizio dell'autore espresso con misura e senza prima persona ("poco incoraggianti", "meglio del previsto"), con una
-  punta d'ironia controllata quando il fatto la consente ("come in parte richiesto dalla sua job description");
-- enumerazioni lunghe scandite da punto e virgola, con il chiarimento tra parentesi accanto a ogni voce.
-I connettivi di questo modello ("ebbene", "certo", "ormai", "indubbiamente") non diventino a loro volta formule: lo
-script ne accetta al massimo uno per tipo a editoriale.
+## Voce e lessico
+- Registro sobrio, analitico, autorevole, come le riviste di studi internazionali (ISPI, AffarInternazionali, Le Grand
+  Continent). Terminologia esatta di relazioni internazionali, geoeconomia e sicurezza; niente aggettivi enfatici né
+  sensazionalismi; niente "!" né "?" (lo script li rifiuta).
+- Tieni distinti fatto accertato (con [n]), valutazione di un analista (attribuita per nome, prospettiva e orientamento)
+  e inferenza propria (con il lessico della congettura: "sembra", "è plausibile che", "se ne ricava"; "se ne ricava",
+  "è plausibile", "se ne deduce", "messe in fila", "ne discende" al massimo una volta ciascuno). Segnala ciò che le fonti
+  non dicono o su cui divergono.
+- Di chi valuta di' da dove parla (città o Paese, istituzione, orientamento) dentro l'argomentazione, accanto alla
+  valutazione; se gli analisti sono tutti della stessa area culturale, dillo lì, mai in un paragrafo a sé.
+- L'analista non annuncia il proprio ragionamento né il lavoro di ricerca: mai "tesi", "la mia lettura", "partiamo da",
+  "veniamo a", "non ho potuto leggere", "In questo articolo…". Ciò che manca si scrive come fatto sulle fonti ("il testo
+  non risulta pubblicato"). Niente riferimenti interni alla pagina ("la nota di stamattina"). Prima persona al massimo
+  una volta.
+- Tempo assoluto: mai "oggi", "ieri", "domani", "stamattina": sempre la data.
+- Proprietà lessicale: ogni frase dice chi fa che cosa. Niente astratti che agiscono come persone ("il mandato rientra
+  nel Paese"), metafore incoerenti (una scena non "fotografa"), pronomi senza antecedente nella frase, termini inesatti
+  rispetto ai fatti.
 
-## Secondo modello (scelto da Marco, 3/12: un editoriale del Grand Continent sul vertice di Shenzhen)
-Se ne prendono tre tratti, non il registro polemico:
-- apertura scenica: una fotografia, una sala, un cerimoniale, la disposizione degli attori letti come documento politico
-  (chi ha regolato la scena, chi sta al centro, chi fa la comparsa). Il dettaglio deve essere accertato e citato;
-- frasi nominali brevi, come inquadrature, alternate ai periodi lunghi del modello ISPI;
-- analogia storica come strumento interpretativo (una Monaco, non una Yalta): al massimo una per editoriale, e sempre
-  argomentata, cioè detta dove il paragone regge e dove no.
-Restano esclusi nei giorni feriali domande retoriche, sarcasmo e caricatura.
+## Modelli scelti da Marco (se ne imita il passo, non si copiano)
+Commento ISPI sul vertice NATO di Ankara:
+- arco narrativo nel primo paragrafo: la situazione e l'attesa, poi l'esito in una frase breve ("il test è andato
+  meglio del previsto");
+- progressione argomentativa con connettivi logici e concessivi (certo… ma, eppure, tanto più che); "ebbene",
+  "certo", "ormai", "indubbiamente" al massimo una volta ciascuno (lo script lo controlla);
+- frasi di lunghezza molto variabile: periodi lunghi con incisi e parentesi, alternati a frasi brevi che fissano il punto;
+- Paesi, cifre e date dentro la frase che li usa, non in paragrafi di sola cronaca;
+- giudizio misurato e senza prima persona, con una punta d'ironia controllata quando il fatto la consente;
+- enumerazioni lunghe scandite da punto e virgola, con il chiarimento tra parentesi.
+Editoriale del Grand Continent sul vertice di Shenzhen (non il registro polemico):
+- apertura scenica (una sala, un cerimoniale, la disposizione degli attori letti come documento politico), con il
+  dettaglio accertato e citato;
+- frasi nominali brevi, come inquadrature, alternate ai periodi lunghi;
+- al massimo un'analogia storica, sempre argomentata: dove regge e dove no.
 
-## Domenica: commento d'autore (decisione di Marco, 3/12)
-L'editoriale della domenica (area globale) è un commento d'autore: nel documento metti "genere": "commento" (la pagina
-lo segnala ai lettori; lo script lo esige la domenica e lo rifiuta negli altri giorni). Regole più larghe:
-- il giudizio può essere dell'autore e non attribuito, purché argomentato; la tesi può essere netta e polemica;
-- ammessi ironia, una domanda retorica (lo script ne accetta una nel testo), l'apertura antitetica e più di
-  un'analogia storica;
-- restano in vigore: fatti con il rimando [n] e almeno 6 fonti, regola sull'Ucraina, carta, chiusura con segnali
-  concreti, divieto di "oggi/ieri", titolo e sommario, niente prima persona più di una volta;
-- mai la caricatura di persone (aspetto fisico, abbigliamento, gesti), l'insulto o lo scherno: l'ironia colpisce le
-  scelte e le contraddizioni, non le persone.
-
-## Proprietà lessicale (decisione di Marco, 4/12)
-Lo stile più narrativo espone a metafore e metonimie sciatte. Ogni frase deve dire chi fa che cosa: niente astratti
-che agiscono come persone ("il mandato rientra nel Paese"), metafore coerenti fino in fondo (una scena non
-"fotografa"), pronomi con l'antecedente esplicito nella stessa frase, termini esatti rispetto ai fatti. Nella verifica
-(passo 5) rileggi il testo anche con questo solo scopo.
-
-## Varietà e forma (decisione di Marco, 3/12; lo script le controlla dal 4/12)
-Le regole precedenti hanno prodotto uno schema fisso: apertura antitetica ("X non è Y: è Z"), paragrafi aperti da frasi
-brevi che annunciano il contenuto ("I fatti sono pochi e netti", "La sequenza dei fatti è ormai definita"), un paragrafo
-sulla provenienza delle fonti, chiusura con "Nel medio periodo". Ogni editoriale deve avere la costruzione che il suo
-tema richiede, non quella del giorno prima:
-- prima di scrivere leggi la sezione "Come sono costruiti gli ultimi 5 editoriali" di tools/contesto.py --incipit e non
-  riprenderne attacco né sequenza dei paragrafi. Lo script rifiuta l'apertura antitetica ("non X: Y", "più che",
-  "ha smesso di essere") se è già stata usata in uno dei due editoriali precedenti. Altri attacchi possibili: un fatto
-  datato, un attore che decide, un numero, una frase di un documento, un dettaglio rivelatore, un confronto storico;
-- ogni paragrafo entra subito nel merito con un fatto, un attore o un argomento; nessuna frase d'apertura che annuncia
-  ciò che segue (lo script rifiuta le più comuni);
-- la provenienza degli analisti si dice dentro l'argomentazione, accanto alla valutazione che pesa ("letture tutte
-  europee, perché da Budapest non…"), mai in un paragrafo a sé;
-- lessico della congettura vario: "se ne ricava", "è plausibile", "se ne deduce", "messe in fila", "ne discende" al
-  massimo una volta ciascuno;
-- tempo assoluto: mai "oggi", "ieri", "domani", "stamattina": sempre la data (il testo resta in archivio);
-- titolo: da 6 a 10 parole, un solo enunciato, senza due punti;
-- sommario: non ripete il primo paragrafo (lo script rifiuta una sovrapposizione di parole dal 50% in su); enuncia la
-  conseguenza o la posta in gioco, cioè ciò che il lettore deve portarsi via, non l'idea portante già detta in apertura.
-
-## Registro e voce dell'autore (decisione di Marco)
-Il testo deve leggersi come scritto da un analista in carne e ossa, che non annuncia il proprio ragionamento:
-- mai "tesi", "la mia lettura è che", "la mia inferenza", "la mia interpretazione", "partiamo da ciò che è accertato",
-  "veniamo a", "non ho potuto leggere" o altre formule che segnalano i passaggi del ragionamento o il lavoro di ricerca
-  (lo script rifiuta le principali);
-- l'idea portante si enuncia direttamente, come affermazione, nel primo paragrafo;
-- fatti con il rimando [n]; valutazioni attribuite per nome, prospettiva e orientamento ("secondo…", "sostiene…");
-  inferenze proprie con il lessico della congettura ("sembra", "è plausibile che", "se ne ricava che"). Prima persona al
-  massimo una volta, solo se necessaria;
-- ciò che le fonti non dicono si scrive come fatto sulle fonti ("il testo non risulta pubblicato"), non come resoconto
-  del lavoro; niente riferimenti interni alla pagina ("la nota di stamattina", "le notizie di oggi riportano").
+## Domenica: commento d'autore
+L'editoriale della domenica (globale) ha "genere": "commento" (lo script lo esige la domenica e lo rifiuta negli altri
+giorni). Ammessi: giudizio dell'autore non attribuito ma argomentato, tesi netta e polemica, ironia, una domanda
+retorica, apertura antitetica, più di un'analogia. Restano: rimandi [n] e almeno 6 fonti, regola sull'Ucraina, carta,
+chiusura con segnali concreti, date assolute, titolo e sommario, prima persona al massimo una volta. Mai caricatura di
+persone, insulto o scherno: l'ironia colpisce scelte e contraddizioni. Nei giorni feriali niente domande retoriche,
+sarcasmo né caricatura.
 
 ## Passi
-1. Avvio; poi python3 tools/contesto.py <area di turno> --incipit (costruzione degli ultimi editoriali, notizie di oggi, ultimi editoriali dell'area, crisi attive).
-   Se le notizie di oggi dell'area mancano, fai una ricognizione rapida (2-3 ricerche) e annotalo.
-2. Scegli UNA idea portante. Approfondisci con 6-10 ricerche (almeno una nella lingua della regione) e 2-3 letture
-   con WebFetch di analisi o reportage, almeno una della regione.
-3. Scrivi 700-1000 parole per lettori esperti. Tieni distinti fatto accertato, valutazione di un analista citato e
-   inferenza propria; segnala ciò che le fonti non dicono o su cui divergono; se gli analisti raccolti appartengono
-   tutti alla stessa area culturale, dillo nel punto in cui la loro valutazione pesa, non in un paragrafo dedicato. Titolo asciutto, assertivo e analitico (6-10 parole, senza due punti); sommario di 1-2 frasi
-   che enuncia la conseguenza o la posta in gioco. Collega, se utile, all'editoriale precedente sulla stessa area. Prepara la carta.
+1. Avvio; python3 tools/contesto.py <area> --incipit. Se mancano le notizie di oggi dell'area, ricognizione rapida
+   (2-3 ricerche) e annotalo.
+2. Scegli UNA idea portante; approfondisci con 6-10 ricerche (almeno una nella lingua della regione) e 2-3 letture di
+   analisi o reportage, almeno una della regione.
+3. Scrivi, con titolo, sommario e carta.
 4. SALVA SUBITO e pubblica con tools/pubblica.sh, prima della verifica.
-5. Verifica: per le due o tre affermazioni più delicate (numeri, attribuzioni, elenchi di Paesi o persone) riapri la
-   fonte e controlla che dica esattamente ciò che hai scritto e che negli elenchi non manchi nessuno. Controlla URL,
-   codici della carta, regola sull'Ucraina, chiusura con segnali concreti. Correggi e ripubblica.
-6. Nota di stato (SEMPRE): notaEditoriale = una riga con area, titolo, lingue delle fonti, fonti nuove fuori elenco,
-   correzioni fatte in verifica; ultimoAggiornamento. Pubblica.
+5. Verifica: riapri la fonte delle due o tre affermazioni più delicate (numeri, attribuzioni, elenchi) e controlla che
+   dica esattamente quello e che negli elenchi non manchi nessuno. Controlla URL, codici della carta, regola
+   sull'Ucraina, chiusura; rileggi una volta solo per la proprietà lessicale e le frasi d'apertura dei paragrafi.
+   Correggi e ripubblica.
+6. Nota di stato (SEMPRE): notaEditoriale = una riga con area, titolo, lingue delle fonti, fonti nuove, correzioni
+   fatte in verifica; ultimoAggiornamento. Pubblica.
 
-## Se il tempo scarseggia
-L'editoriale pubblicato viene prima di tutto: riduci le letture, salva e pubblica comunque (anche senza carta) e scrivi
-nella notaEditoriale che la verifica è stata parziale.
+Se il tempo scarseggia, l'editoriale pubblicato viene prima di tutto: pubblica comunque (anche senza carta) e scrivi
+nella nota che la verifica è stata parziale.

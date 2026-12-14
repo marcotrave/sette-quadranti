@@ -1,6 +1,74 @@
 [
  {
   "data": "2026-12-14",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Haiti: evacuazione via mare da Carrefour mentre forze haitiane e truppe salvadoregne combattono le bande per la strada verso il sud",
+    "sintesi": "Il 12 dicembre l'ufficio haitiano per le migrazioni organizza l'evacuazione di migliaia di abitanti di Carrefour (circa 500.000 residenti) dal porto di Kwawolli verso Port-au-Prince e poi Léogâne, dove le scuole fanno da rifugio; non c'è un conteggio ufficiale. L'offensiva, avviata il 2 dicembre da polizia ed esercito haitiani con i soldati inviati da Bukele, la task force con droni legata a Vectus Global e la Gang Suppression Force autorizzata dall'ONU, punta a togliere alla banda Ti Bois il controllo della Route Nationale 2; secondo l'OIM tra il 1° e il 9 dicembre gli sfollati erano già oltre 2.800 e l'OCHA giudica l'accesso umanitario non garantito.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "NAGO (Port-au-Prince)",
+      "titolo": "Haiti ferries thousands out of Carrefour as troops press offensive against gangs",
+      "url": "https://news.nago.tv/en/haiti-ferries-thousands-out-of-carrefour-as-troops-press-offensive"
+     },
+     {
+      "nome": "The Haitian Times (testo AP)",
+      "titolo": "Thousands evacuated from Carrefour as international forces battle gangs near Haiti's capital",
+      "url": "https://haitiantimes.com/2026/12/13/thousands-evacuated-carrefour-haiti-gang-violence"
+     },
+     {
+      "nome": "CBC Barbados (agenzia CMC)",
+      "titolo": "Escalating gang violence displaces thousands in Haiti",
+      "url": "https://www.cbc.bb/main-stories/escalating-gang-violence-displaces-thousands-in-haiti"
+     }
+    ]
+   },
+   {
+    "titolo": "Cuba: Díaz-Canel avverte imprese e municipi che lo Stato non distribuirà più carburante, dovranno comprarlo con valuta propria",
+    "sintesi": "Chiudendo il 12 dicembre il XII Plenum del Comitato centrale del PCC, Díaz-Canel dice che nessuno deve aspettarsi carburante assegnato centralmente: imprese e municipi, nell'ambito della loro autonomia, dovranno generare valuta e comprarlo sul mercato, e anche il paniere alimentare andrà pensato su produzioni locali. È il riconoscimento formale di una prassi già in atto, con enti statali che acquistano dai privati il combustibile importato dagli Stati Uniti, mentre la stretta petrolifera americana in vigore da gennaio ha interrotto le forniture venezuelane e messicane; molte entità statali però incassano solo in pesos.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "Presidenza della Repubblica di Cuba (voce ufficiale)",
+      "titolo": "Las Transformaciones Económicas y Sociales constituyen una necesidad histórica y revolucionaria",
+      "url": "http://presidencia.gob.cu/es/noticias/las-transformaciones-economicas-y-sociales-constituyen-una-necesidad-historica-y-revolucionaria/"
+     },
+     {
+      "nome": "CiberCuba (testata digitale dell'esilio, critica del governo)",
+      "titolo": "Díaz-Canel pide a empresas y municipios buscar divisas para comprar combustible porque el Estado ya no puede garantizarlo",
+      "url": "https://www.cibercuba.com/noticias/2026-12-13-u1-e209363-s27061-nid348025-diaz-canel-pide-empresas-municipios-buscar-divisas"
+     }
+    ]
+   },
+   {
+    "titolo": "OSA: a Panamá niente consenso sul TIAR contro il crimine organizzato, la Dichiarazione esclude operazioni senza consenso dello Stato",
+    "sintesi": "La prima riunione interministeriale dell'OSA sulla criminalità organizzata transnazionale (Panamá, 11-12 dicembre) si chiude con una dichiarazione approvata all'unanimità su squadre investigative congiunte, intelligence condivisa e recupero dei beni, che subordina ogni cooperazione operativa alla richiesta e al consenso dello Stato interessato. La proposta del segretario generale Albert Ramdin, sostenuta da Washington, di usare contro le reti criminali il Trattato interamericano di assistenza reciproca del 1947 non ottiene consenso per l'opposizione di Brasile, Messico e Uruguay, che temono un varco a interventi militari; resta aperta la convocazione dell'organo di consultazione votata il 20 novembre da 14 Stati, limitata a misure non armate.",
+    "natura": "fatto",
+    "fonti": [
+     {
+      "nome": "La Estrella de Panamá",
+      "titolo": "Qué es el acuerdo del TIAR y por qué la OEA lo rechazó en su reunión interministerial en Panamá",
+      "url": "https://www.laestrella.com.pa/panama/nacional/que-es-el-acuerdo-del-tiar-y-por-que-la-oea-lo-rechazo-en-su-reunion-interministerial-en-panama-KE27987085"
+     },
+     {
+      "nome": "La Prensa (Panamá)",
+      "titolo": "Países de la OEA acuerdan en Panamá perseguir el dinero del crimen organizado",
+      "url": "https://www.prensa.com/politica/paises-de-la-oea-acuerdan-en-panama-perseguir-el-dinero-del-crimen-organizado/"
+     },
+     {
+      "nome": "Infobae",
+      "titolo": "Propuesta de reactivar el Tratado Interamericano de Asistencia Recíproca no logra consenso en reunión de la OEA en Panamá",
+      "url": "https://www.infobae.com/panama/2026/12/13/propuesta-de-reactivar-el-tratado-interamericano-de-asistencia-reciproca-no-logra-consenso-en-reunion-de-la-oea-en-panama/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-14_latam"
+ },
+ {
+  "data": "2026-12-14",
   "area": "europa",
   "voci": [
    {

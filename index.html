@@ -146,12 +146,20 @@ button.more.cont{margin:4px 0 0}
  .strip .cella{flex:0 0 31%;min-height:70px;border-top:0;scroll-snap-align:start}.strip .cella:nth-child(5){border-left:1px solid var(--rule)}
  nav.menu .wrap{-webkit-mask-image:linear-gradient(to right,#000 85%,transparent);mask-image:linear-gradient(to right,#000 85%,transparent)}
 }
+.coll{margin:12px 0 0;padding-top:8px;border-top:1px dashed var(--rule)}.coll .lab2{font:600 13px "Libre Franklin",sans-serif;color:var(--mute);margin:0 0 4px}
+.coll .row{padding:6px 0}.coll .row h3{font-size:16.5px}
+.crc{font:13.5px/1.5 "Libre Franklin",sans-serif;color:var(--mute);margin:14px 0 0}.crc a{color:var(--ink);cursor:pointer}
+mark{background:color-mix(in srgb,var(--acc) 18%,transparent);color:inherit;padding:0 1px}
+.ris{padding:12px 0;border-top:1px solid var(--rule)}.ris h3{margin:2px 0 4px;font:700 18px/1.3 "Playfair Display",Georgia,serif}.ris p{margin:4px 0;font-size:16px}
+.ris h3 a{text-decoration:none;cursor:pointer}.ris h3 a:hover{text-decoration:underline}
+h3.grp{font:700 15px "Libre Franklin",sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:28px 0 4px}
+.met{max-width:720px}.met h3{font:700 21px/1.25 "Playfair Display",Georgia,serif;margin:30px 0 6px}.met p,.met li{font-size:17px}.met ul{padding-left:1.2em}.met li{margin:0 0 6px}
 .ia{font:italic 13px/1.4 "Libre Franklin",sans-serif;color:var(--mute);margin:10px 0 0;text-align:left}
 </style>
 </head>
 <body>
 <header class="mast"><div class="wrap">
-<div class="mtop"><span id="oggiData"></span><span>Edizione quotidiana · testi redatti con intelligenza artificiale</span><span id="meta">Caricamento…</span></div>
+<div class="mtop"><span id="oggiData"></span><span>Edizione quotidiana · testi redatti con intelligenza artificiale · <a href="#metodo">come lavoriamo</a></span><span id="meta">Caricamento…</span></div>
 <h1><svg id="emb" viewBox="0 0 40 40" aria-hidden="true"><path id="embW" d="M20 20 L20.00 2.00 A18 18 0 0 1 34.07 8.78 Z" fill="var(--acc)"/><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.8"/><g stroke="currentColor" stroke-width="1.3"><line x1="20" y1="20" x2="20.00" y2="2.00"/><line x1="20" y1="20" x2="34.07" y2="8.78"/><line x1="20" y1="20" x2="37.55" y2="24.01"/><line x1="20" y1="20" x2="27.81" y2="36.22"/><line x1="20" y1="20" x2="12.19" y2="36.22"/><line x1="20" y1="20" x2="2.45" y2="24.01"/><line x1="20" y1="20" x2="5.93" y2="8.78"/></g></svg><span>Sette quadranti</span></h1>
 <p class="motto">La politica internazionale, un quadrante al giorno</p>
 <hr class="dbl">
@@ -160,7 +168,7 @@ button.more.cont{margin:4px 0 0}
 <nav class="menu" aria-label="Sezioni"><div class="wrap scroll" id="menu"></div></nav>
 <main id="view" class="band"><div class="wrap"><p class="note">Caricamento dell'archivio…</p></div></main>
 <footer class="band"><div class="wrap">
-<p>Conservazione: editoriali e letture permanenti; notizie complete per 90 giorni, poi condensate in un sommario settimanale per area; le crisi "in evidenza" mantengono la cronologia intera. Le fonti statali sono marcate come "voce ufficiale" e non valgono come cronaca. <strong>Avvertenza.</strong> Notizie ed editoriali sono selezionati e redatti da un sistema di intelligenza artificiale (Claude, di Anthropic) e pubblicati senza revisione umana preventiva. Ogni affermazione rimanda alla sua fonte: in caso di dubbio fa fede la fonte.</p>
+<p>Conservazione: editoriali e letture permanenti; notizie complete per 90 giorni, poi condensate in un sommario settimanale per area; le crisi "in evidenza" mantengono la cronologia intera. Le fonti statali sono marcate come "voce ufficiale" e non valgono come cronaca. <strong>Avvertenza.</strong> Notizie ed editoriali sono selezionati e redatti da un sistema di intelligenza artificiale (Claude, di Anthropic) e pubblicati senza revisione umana preventiva. Ogni affermazione rimanda alla sua fonte: in caso di dubbio fa fede la fonte. <a href="#metodo">Il metodo di lavoro</a>.</p>
 </div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
@@ -246,7 +254,7 @@ const editoriale=(e,full,anteprima)=>{const a=A[e.area]||A.globale,id='e'+e.data
  return `<article class="ed" id="${id}" style="--ac:${a.c}">
 <p class="kick"><span class="dot"></span>${esc(a.nome)} · ${fmt(e.data)}${e.genere==='commento'?' · Commento d\'autore':''}</p>
 <h2>${esc(e.titolo)}</h2>${e.sommario?`<p class="lead">${esc(e.sommario)}</p>`:''}
-${full&&e.carta?figCarta(e):''}${full?`<div class="body">${testo(e.testo,id)}</div>${(e.fonti||[]).length?`<ol class="fonti">${e.fonti.map((f,i)=>{const n=f.n||i+1;return `<li id="${id}-f${n}" value="${n}">${fonte(f)}</li>`}).join('')}</ol>`:''}<p class="ia">Editoriale redatto con un sistema di intelligenza artificiale e pubblicato senza revisione umana preventiva.</p>`:`<button class="more" data-open="${esc(e.data)}">Leggi l'editoriale</button>`}
+${full&&e.carta?figCarta(e):''}${full?`<div class="body">${testo(e.testo,id)}</div>${(e.fonti||[]).length?`<ol class="fonti">${e.fonti.map((f,i)=>{const n=f.n||i+1;return `<li id="${id}-f${n}" value="${n}">${fonte(f)}</li>`}).join('')}</ol>`:''}${(()=>{const cc=crisiDi(e);return cc.length?`<p class="crc">Crisi in evidenza collegate: ${cc.map(c=>`<a data-crisi="${esc(c.id)}" tabindex="0">${esc(c.titolo)}</a>`).join(' · ')}</p>`:''})()}<p class="ia">Editoriale redatto con un sistema di intelligenza artificiale e pubblicato senza revisione umana preventiva.</p>`:`<button class="more" data-open="${esc(e.data)}">Leggi l'editoriale</button>`}
 </article>`};
 const voce=v=>`<li class="v"><p class="vt"><span class="nat n-${esc(NAT[v.natura]?v.natura:'fatto')}">${esc(NAT[v.natura]||'Fatto')}</span>${esc(v.titolo)}</p>${v.sintesi?`<p class="vs">${esc(v.sintesi)}</p>`:''}${(v.fonti||[]).length?`<p class="vf">${v.fonti.map(fonte).join(' · ')}</p>`:''}</li>`;
 const blocco=(d,conData)=>{const a=A[d.area]||A.globale;return `<section class="blk" style="--ac:${a.c}"><h3><span class="dot"></span>${conData?esc(fmtB(d.data)):esc(a.breve)}</h3><ul>${(d.voci||[]).map(voce).join('')}</ul></section>`};
@@ -262,12 +270,21 @@ function striscia(){const t=oggi(),dom=addDays(t,-dow(t)),hm=/^#area-([a-z]+)$/.
   return `<a class="cella ${cls}" href="#area-${a.id}" style="--ac:${a.c}"><span class="gg">${GG[i]} ${Number(d.slice(8))}</span><span class="an">${esc(a.breve)}</span><span class="st">${st}</span></a>`}).join('')}</div>`;
  const m=S.meta;$('#meta').textContent=m&&m.ultimoAggiornamento?`Aggiornato ${fmtB(m.ultimoAggiornamento.slice(0,10))}, ore ${m.ultimoAggiornamento.slice(11,16)}`:(db?'In attesa del primo aggiornamento':'')}
 
-function menu(v){const items=[['oggi','Oggi'],...AREE.map(a=>['area-'+a.id,a.breve]),['editoriali','Editoriali'],['letture','Letture'],['evidenza','In evidenza'],['archivio','Archivio']];
+function menu(v){const items=[['oggi','Oggi'],...AREE.map(a=>['area-'+a.id,a.breve]),['editoriali','Editoriali'],['letture','Letture'],['evidenza','In evidenza'],['cerca','Cerca'],['archivio','Archivio']];
  $('#menu').innerHTML=items.map(([h,t])=>`<a href="#${h}" class="${v===h?'on':''}">${esc(t)}</a>`).join('')}
 
+const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const STOP=new Set(['guerra','guerre','crisi','conflitto','civile','stretto','tregua','occupazione','umanitaria','bande','armate','gang','suppression','force','tensione','est','usa','nell','della','del','dei','con','e']);
+const chiavi=c=>(c.parole&&c.parole.length?c.parole:String(c.titolo||'').split(/[^A-Za-zÀ-ÿ]+/).filter(w=>w.length>=3&&/^[A-ZÀ-Ý]/.test(w))).map(norm).filter(w=>!STOP.has(w));
+const temaEd=e=>{const c=e.carta||{},lab=c.etichette||{};return norm([e.titolo,...(c.paesi||[]).map(k=>lab[k]||'')].join(' '))};
+const parola=(t,k)=>new RegExp('(^|[^a-z])'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^a-z]|$)').test(t);
+const attinente=(c,e)=>{const t=temaEd(e);return chiavi(c).some(k=>parola(t,k))};
+const edCollegati=c=>S.ed.filter(e=>attinente(c,e)).slice(0,6);
+const crisiDi=e=>S.ev.filter(c=>c.attiva!==false&&attinente(c,e));
 function evdBox(c,full,breve){const a=A[c.area]||A.globale,tl=[...(c.cronologia||[])].sort((x,y)=>y.data<x.data?-1:1);
- return `<div class="evd" style="--ac:${a.c}"><p class="kick"><span class="dot"></span>${esc(a.breve)} · ${c.attiva===false?'chiusa':'aperta'} dal ${esc(fmtB(c.aperta||tl.at(-1)?.data||oggi()))}</p><h3>${esc(c.titolo)}</h3>
- ${full?`<ul class="tl">${tl.map(x=>`<li><time>${esc(fmtB(x.data))}</time><div>${esc(x.testo)}${(x.fonti||[]).length?`<p class="vf">${x.fonti.map(fonte).join(' · ')}</p>`:''}</div></li>`).join('')}</ul>`:(tl[0]?`<p class="ult"><strong>${esc(fmtB(tl[0].data))}:</strong> ${esc(breve?accorcia(tl[0].testo):tl[0].testo)}</p>`:'')}</div>`}
+ const ce=full?edCollegati(c):[];
+ return `<div class="evd" id="crisi-${esc(c.id||'')}" style="--ac:${a.c}"><p class="kick"><span class="dot"></span>${esc(a.breve)} · ${c.attiva===false?'chiusa':'aperta'} dal ${esc(fmtB(c.aperta||tl.at(-1)?.data||oggi()))}</p><h3>${esc(c.titolo)}</h3>
+ ${full?`<ul class="tl">${tl.map(x=>`<li><time>${esc(fmtB(x.data))}</time><div>${esc(x.testo)}${(x.fonti||[]).length?`<p class="vf">${x.fonti.map(fonte).join(' · ')}</p>`:''}</div></li>`).join('')}</ul>${ce.length?`<div class="coll"><p class="lab2">Editoriali collegati</p>${ce.map(e=>`<div class="row" data-open="${esc(e.data)}" data-go="editoriali"><h3>${esc(e.titolo)}</h3><time>${esc(fmtB(e.data))}</time></div>`).join('')}</div>`:''}`:(tl[0]?`<p class="ult"><strong>${esc(fmtB(tl[0].data))}:</strong> ${esc(breve?accorcia(tl[0].testo):tl[0].testo)}</p>`:'')}</div>`}
 const evdTitolo=c=>{const a=A[c.area]||A.globale,tl=[...(c.cronologia||[])].sort((x,y)=>y.data<x.data?-1:1);return `<a class="evd mini" href="#evidenza" style="--ac:${a.c}"><span class="kick"><span class="dot"></span>${esc(a.breve)}${tl[0]?' · '+esc(fmtB(tl[0].data)):''}</span><span class="t">${esc(c.titolo)}</span></a>`};
 const accorcia=t=>{t=String(t||'');if(t.length<=170)return t;const f=t.slice(0,170),i=Math.max(f.lastIndexOf('. '),f.lastIndexOf('; '));return (i>90?f.slice(0,i+1):f.slice(0,f.lastIndexOf(' '))+'…')};
 
@@ -301,6 +318,60 @@ function vEvidenza(){const att=S.ev.filter(c=>c.attiva!==false),chi=S.ev.filter(
  return `<div class="wrap" style="max-width:860px"><h2 class="sez">Crisi seguite giorno per giorno</h2><p class="note">Le crisi in corso più gravi, per vittime e sfollati, numero di Stati coinvolti o effetti sull'ordine internazionale, seguite giorno per giorno finché ciò che le rende gravi non si è esaurito.</p>
  ${caricando('ev')||((att.length?att.map(c=>evdBox(c,true)).join(''):vuoto('Nessuna crisi aperta.'))+(chi.length?'<h2 class="sez" style="margin-top:36px">Chiuse</h2>'+chi.map(c=>evdBox(c,true)).join(''):''))}</div>`}
 
+function vCerca(){return `<div class="wrap" style="max-width:900px"><h2 class="sez">Cerca in tutto l'archivio</h2>
+ <p class="note">Editoriali, notizie, letture, crisi e sommari settimanali. Più parole restringono la ricerca: compaiono i testi che le contengono tutte. Accenti e maiuscole non contano.</p>
+ <div class="ctl"><label>Parole<input id="qa" type="search" value="${esc(S.cq||'')}" placeholder="es. Cina Africa, Hormuz, Sahel"></label>
+ <label>Area<select id="qaa"><option value="">Tutte</option>${AREE.map(a=>`<option value="${a.id}" ${S.ca===a.id?'selected':''}>${esc(a.breve)}</option>`).join('')}</select></label></div>
+ <div id="qres">${S.cq?'':'<p class="note">Scrivi almeno tre lettere.</p>'}</div></div>`}
+const inizio=(n,t,from)=>{let i=n.indexOf(t,from||0);while(i>0&&/[a-z0-9]/.test(n[i-1]))i=n.indexOf(t,i+1);return i};
+const evid=(txt,terms)=>{const o=String(txt||''),n=norm(o);let p=-1;for(const t of terms){p=inizio(n,t);if(p>=0)break}
+ const a=Math.max(0,p-90),b=Math.min(o.length,(p<0?0:p)+170);let so=o.slice(a,b),sn=n.slice(a,b),out='',i=0;
+ while(i<so.length){let hit=null;for(const t of terms)if(t&&sn.startsWith(t,i)&&(i===0?!(a>0&&/[a-z0-9]/.test(n[a-1])):!/[a-z0-9]/.test(sn[i-1]))){hit=t;break}if(hit){out+='<mark>'+esc(so.slice(i,i+hit.length))+'</mark>';i+=hit.length}else{out+=esc(so[i]);i++}}
+ return (a>0?'…':'')+out+(b<o.length?'…':'')};
+let cercaT=null,cercaN=0;
+async function cerca(){const q=(S.cq||'').trim(),box=$('#qres');if(!box)return;const terms=norm(q).split(/\s+/).filter(t=>t.length>=2);
+ if(norm(q).replace(/\s/g,'').length<3){box.innerHTML='<p class="note">Scrivi almeno tre lettere.</p>';return}
+ const mio=++cercaN;if(!['ed','nw','le'].every(completo)){box.innerHTML='<p class="note">Carico l\'archivio completo…</p>';await Promise.all(['ed','nw','le'].map(tutto));if(mio!==cercaN||!$('#qres'))return}
+ const ok=x=>!S.ca||x.area===S.ca,tutti=t=>{const n=norm(t);return terms.every(k=>inizio(n,k)>=0)},MAX=40;
+ const ed=S.ed.filter(e=>ok(e)&&tutti([e.titolo,e.sommario,e.testo].join(' ')));
+ const nw=[];S.nw.filter(ok).forEach(d=>(d.voci||[]).forEach(v=>{if(tutti([v.titolo,v.sintesi,...(v.fonti||[]).map(f=>f.nome)].join(' ')))nw.push({d,v})}));
+ const le=S.le.filter(l=>ok(l)&&tutti([l.titolo,l.testo,(l.fonte||{}).nome,(l.fonte||{}).autore].join(' ')));
+ const ev=[];S.ev.filter(ok).forEach(c=>(c.cronologia||[]).forEach(x=>{if(tutti(c.titolo+' '+x.testo))ev.push({c,x})}));ev.sort((p,q)=>p.x.data<q.x.data?1:-1);
+ const so=S.so.filter(s=>ok(s)&&tutti(s.testo));
+ const kick=(a,d)=>`<p class="kick" style="--ac:${(A[a]||A.globale).c}"><span class="dot"></span>${esc((A[a]||A.globale).breve)} · ${esc(fmtB(d))}</p>`;
+ const grp=(t,arr,f)=>arr.length?`<h3 class="grp">${t} · ${arr.length}${arr.length>MAX?` (i ${MAX} più recenti)`:''}</h3>${arr.slice(0,MAX).map(f).join('')}`:'';
+ const tot=ed.length+nw.length+le.length+ev.length+so.length;
+ box.innerHTML=tot?grp('Editoriali',ed,e=>`<div class="ris">${kick(e.area,e.data)}<h3><a data-vai="ed|${esc(e.data)}" tabindex="0">${esc(e.titolo)}</a></h3><p>${evid(e.sommario+' '+e.testo,terms)}</p></div>`)
+  +grp('Crisi in evidenza',ev,({c,x})=>`<div class="ris">${kick(c.area,x.data)}<h3><a data-vai="ev|${esc(c.id)}" tabindex="0">${esc(c.titolo)}</a></h3><p>${evid(x.testo,terms)}</p></div>`)
+  +grp('Notizie',nw,({d,v})=>`<div class="ris">${kick(d.area,d.data)}<h3>${evid(v.titolo,terms)}</h3><p>${evid(v.sintesi,terms)}</p>${(v.fonti||[]).length?`<p class="vf">${v.fonti.map(fonte).join(' · ')}</p>`:''}</div>`)
+  +grp('Letture',le,l=>{const u=safeUrl((l.fonte||{}).url);return `<div class="ris">${kick(l.area,l.data)}<h3>${esc(l.titolo)}</h3><p class="vf">${esc([(l.fonte||{}).nome,(l.fonte||{}).autore].filter(Boolean).join(' · '))}${u?` · <a href="${esc(u)}" target="_blank" rel="noopener">originale</a>`:''}</p><p>${evid(l.testo,terms)}</p></div>`})
+  +grp('Sommari settimanali',so,s=>`<div class="ris">${kick(s.area,s.dal)}<p>${evid(s.testo,terms)}</p></div>`)
+  :vuoto('Nessun testo contiene tutte queste parole.')}
+
+function vMetodo(){return `<div class="wrap met"><h2 class="sez">Come lavora Sette quadranti</h2>
+<p>Sette quadranti è un osservatorio quotidiano di politica internazionale. I testi sono selezionati e scritti da un sistema di intelligenza artificiale (Claude, di Anthropic) che lavora ogni mattina senza intervento umano, seguendo regole scritte e controlli automatici. Il curatore del progetto decide le regole, sceglie fonti e modelli di stile e controlla il lavoro due volte a settimana; un'ulteriore revisione automatica settimanale verifica a campione fatti e fonti e pubblica le rettifiche. Non c'è revisione umana prima della pubblicazione: in caso di dubbio fa fede la fonte citata.</p>
+<h3>La giornata</h3>
+<ul><li><strong>Notizie</strong> (dalle 4:47): per ciascuna delle sette aree, due o tre fatti delle ultime 24-36 ore che cambiano uno stato di cose, spostano rapporti di forza, creano un precedente o segnano un'escalation. La dichiarazione senza conseguenze e la cronaca di costume restano fuori.</li>
+<li><strong>Editoriale</strong> (6:43): un'analisi di 700-1000 parole sull'area di turno, con almeno sei fonti, un testo primario quando esiste e un'analisi prodotta nella regione.</li>
+<li><strong>Revisione dell'editoriale</strong> (7:15): una seconda sessione, separata dalla prima, ricontrolla sulle fonti le affermazioni più delicate, la completezza degli elenchi e la struttura, e corregge ciò che è sbagliato.</li>
+<li><strong>Letture dal quadrante</strong> (7:37): quattro analisi altrui da quadranti diversi, riassunte in modo fedele, con autore, lingua e prospettiva di chi scrive.</li></ul>
+<h3>Le fonti</h3>
+<p>Ogni affermazione rimanda alla sua fonte. Le sessioni partono da un elenco di testate e centri studi per area, con un'attenzione particolare alle fonti prodotte nella regione (africane per l'Africa, latinoamericane per l'America Latina…) e alle ricerche nella lingua locale, prima delle agenzie internazionali. Quando esiste, si cita il testo primario: comunicato, risoluzione, sentenza, dato ufficiale. Le testate statali o allineate a un governo e i centri studi con un orientamento marcato sono citati dichiarandone l'orientamento. Non si citano testi a pagamento, aggregatori o ripubblicazioni, social anonimi o quote di mercati di scommesse. Le citazioni testuali non superano le 15 parole.</p>
+<h3>Le etichette delle notizie</h3>
+<ul><li><strong>Fatto</strong>: un avvenimento riportato da fonti di informazione.</li>
+<li><strong>Valutazione</strong>: un'analisi o una stima di esperti, centri studi o agenzie, attribuita a chi la formula.</li>
+<li><strong>Voce ufficiale</strong>: la posizione di un governo o di un media di Stato; una notizia che viene solo da lì resta una voce ufficiale e non vale come cronaca.</li>
+<li><strong>Fonte unica</strong>: la notizia ha una sola fonte; quando possibile ogni voce ne ha due indipendenti, e due testate che riprendono la stessa agenzia non contano come due.</li>
+<li><strong>(dal feed)</strong>: accanto al nome di una fonte indica che sono stati usati solo il titolo e il sommario pubblicati dal feed della testata, senza aprire l'articolo; la notizia non aggiunge nulla che non vi sia scritto.</li></ul>
+<h3>Le crisi in evidenza</h3>
+<p>Una crisi entra in evidenza per la sua gravità, non per la novità: un numero alto di vittime o di sfollati, il coinvolgimento diretto di più Stati, effetti sull'ordine internazionale (rotte commerciali, energia, alleanze, non proliferazione). La cronologia registra solo gli sviluppi che cambiano qualcosa; la scheda si chiude quando ciò che la rendeva grave si è esaurito.</p>
+<h3>Una regola fissa</h3>
+<p>La Crimea e le parti delle regioni ucraine controllate dalla Russia sono descritte come territorio ucraino sotto occupazione, secondo la risoluzione 68/262 dell'Assemblea generale delle Nazioni Unite; le rivendicazioni di Mosca sono riportate come posizioni russe.</p>
+<h3>I limiti</h3>
+<p>Un sistema di intelligenza artificiale può sbagliare: ricostruire in modo incompleto, attribuire male una dichiarazione, presentare come fatto un'interpretazione. Le regole e i controlli riducono questi errori, non li eliminano. Per questo ogni testo rimanda alle sue fonti: in caso di dubbio fa fede la fonte.</p>
+<h3>Conservazione</h3>
+<p>Editoriali, letture e cronologie delle crisi restano in archivio per sempre; le notizie complete restano 90 giorni, poi sono condensate in un sommario settimanale per area. L'intero archivio si può cercare dalla pagina <a href="#cerca">Cerca</a> e scaricare dalla pagina <a href="#archivio">Archivio</a>.</p></div>`}
+
 function vArchivio(){const t=oggi().slice(0,7);const r=S.arch;
  return `<div class="wrap"><h2 class="sez">Archivio per mese</h2>
  <div class="ctl"><label>Mese<input id="am" type="month" value="${esc(r?.mese||t)}" max="${t}"></label>
@@ -318,12 +389,14 @@ function archivioRes(r){if(r.loading)return '<p class="note">Caricamento…</p>'
  ${r.so.length?`<h3 style="margin-top:28px">Sommari settimanali</h3>${r.so.map(s=>`<div class="som"><p class="kick" style="--ac:${(A[s.area]||A.globale).c}"><span class="dot"></span>${esc((A[s.area]||A.globale).breve)} · ${esc(fmtB(s.dal))} – ${esc(fmtB(s.al))}</p><p>${esc(s.testo)}</p></div>`).join('')}`:''}
  ${!ed.length&&!r.nw.length&&!r.so.length?vuoto('Niente in archivio per questo mese.'):''}`}
 
-function render(){const h=(location.hash||'#oggi').slice(1);const v=/^(oggi|editoriali|letture|evidenza|archivio|area-[a-z]+)$/.test(h)?h:'oggi';
+function render(){const h=(location.hash||'#oggi').slice(1);const v=/^(oggi|editoriali|letture|evidenza|cerca|metodo|archivio|area-[a-z]+)$/.test(h)?h:'oggi';
  menu(v);striscia();
- $('#view').innerHTML=v==='oggi'?vOggi():v==='editoriali'?vEditoriali():v==='letture'?vLetture():v==='evidenza'?vEvidenza():v==='archivio'?vArchivio():vArea(v.slice(5));
+ $('#view').innerHTML=v==='oggi'?vOggi():v==='editoriali'?vEditoriali():v==='letture'?vLetture():v==='evidenza'?vEvidenza():v==='archivio'?vArchivio():v==='cerca'?vCerca():v==='metodo'?vMetodo():vArea(v.slice(5));
  if(S.persi.size)$('#view').insertAdjacentHTML('afterbegin',`<div class="wrap"><p class="note" role="status">Alcuni mesi non si sono caricati (${[...S.persi].sort().map(esc).join(', ')}): l'elenco qui sotto può essere incompleto. Ricarica la pagina per riprovare.</p></div>`);disegnaCarte();
  // l'archivio completo degli editoriali serve alla lista, alla ricerca e alle pagine d'area: si carica solo lì
- if(db&&(v==='editoriali'||v.startsWith('area-'))&&!completo('ed'))tutto('ed').then(c=>{if(c)render()})}
+ if(db&&(v==='editoriali'||v==='evidenza'||v.startsWith('area-'))&&!completo('ed'))tutto('ed').then(c=>{if(c)render()});
+ if(S.vaiCrisi){const el=document.getElementById('crisi-'+S.vaiCrisi);S.vaiCrisi=null;setTimeout(()=>el&&el.scrollIntoView({block:'start'}),30)}
+ if(v==='cerca'&&S.cq)cerca()}
 
 async function cercaMese(){const mese=$('#am').value,area=$('#aa').value;if(!mese)return;
  S.arch={mese,area,loading:true};if($('#ares'))$('#ares').innerHTML=archivioRes(S.arch);
@@ -351,6 +424,8 @@ async function esporta(kind){const area=$('#xa').value,xs=$('#xs');xs.textConten
  catch(e){xs.textContent='Download non riuscito.'}}
 
 document.addEventListener('click',e=>{const t=e.target;
+ const cr=t.closest('[data-crisi]');if(cr){S.vaiCrisi=cr.dataset.crisi;if(location.hash==='#evidenza')render();else location.hash='evidenza';return}
+ const cv=t.closest('[data-vai]');if(cv){const [k,d]=cv.dataset.vai.split('|');if(k==='ed'){S.open=d;location.hash='editoriali'}else if(k==='ev'){S.vaiCrisi=d;location.hash='evidenza'}return}
  const ci=t.closest('[data-intero]');if(ci){S.intero=ci.dataset.intero;render();return}
  const r=t.closest('[data-f]');if(r){let el=document.getElementById(r.dataset.f);if(!el&&/^e\d{4}-\d\d-\d\d-/.test(r.dataset.f)){S.intero=r.dataset.f.slice(1,11);render();el=document.getElementById(r.dataset.f)}if(el){el.scrollIntoView({block:'center',behavior:'smooth'});el.classList.add('hl');setTimeout(()=>el.classList.remove('hl'),1800)}return}
  const o=t.closest('[data-open]');if(o){S.open=o.dataset.open||null;if(o.dataset.go&&location.hash!=='#'+o.dataset.go){location.hash=o.dataset.go;return}render();if(S.open){const el=document.getElementById('e'+S.open);el&&el.scrollIntoView({block:'start'})}return}
@@ -358,9 +433,11 @@ document.addEventListener('click',e=>{const t=e.target;
  const cl=t.closest('[data-fl]');if(cl){S.fa=cl.dataset.fl;render();return}
  if(t.id==='ago'){cercaMese();return}
  const x=t.closest('[data-x]');if(x){esporta(x.dataset.x)}});
-document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.rif'))e.target.click()});
-document.addEventListener('input',e=>{if(e.target.id==='q'){S.q=e.target.value;$('#elist').innerHTML=listaEd();disegnaCarte()}});
-addEventListener('hashchange',()=>{render();scrollTo(0,0)});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.rif,[data-crisi],[data-vai]'))e.target.click()});
+document.addEventListener('input',e=>{if(e.target.id==='q'){S.q=e.target.value;$('#elist').innerHTML=listaEd();disegnaCarte()}
+ if(e.target.id==='qa'){S.cq=e.target.value;clearTimeout(cercaT);cercaT=setTimeout(cerca,250)}});
+document.addEventListener('change',e=>{if(e.target.id==='qaa'){S.ca=e.target.value;cerca()}});
+addEventListener('hashchange',()=>{const vai=S.vaiCrisi;render();if(!vai)scrollTo(0,0)});
 render();
 
 (async()=>{const get=getJ;

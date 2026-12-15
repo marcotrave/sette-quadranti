@@ -1,5 +1,92 @@
 [
  {
+  "data": "2026-12-15",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Israele: il governo Eisenkot istituisce all'unanimità la commissione statale d'inchiesta sul 7 ottobre, i membri li nomina la Corte suprema",
+    "natura": "fatto",
+    "sintesi": "Il 14 dicembre, alla prima riunione e 1.164 giorni dopo l'attacco di Hamas, il governo approva una commissione di cinque membri con poteri di convocazione, che esaminerà la condotta politica e militare a partire dalla fine della guerra di Gaza del 2014, compresi gli anni di Eisenkot da capo di stato maggiore. La nomina spetta al presidente della Corte suprema Yitzhak Amit, il punto su cui Netanyahu aveva bloccato l'inchiesta per tre anni; rapporto intermedio entro un anno, finale entro due. Il Likud la definisce una commissione «politica» dalle conclusioni già scritte.",
+    "fonti": [
+     {
+      "nome": "The Jerusalem Post",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918013"
+     },
+     {
+      "nome": "Globes (in ebraico)",
+      "url": "http://www.globes.co.il/news/article.aspx?did=1001567306"
+     },
+     {
+      "nome": "Kikar HaShabbat (testata haredi, in ebraico)",
+      "url": "https://www.kikar.co.il/news/state-inquiry-committee-october-7-approved"
+     },
+     {
+      "nome": "i24NEWS (in ebraico)",
+      "url": "https://www.i24news.tv/he/news/news/politics/eisenkot-government-approves-oct-7-inquiry"
+     }
+    ]
+   },
+   {
+    "titolo": "Marocco-Israele: Mohammed VI nomina Zineb Bentahila prima ambasciatrice in Israele, gli uffici di collegamento diventano ambasciate",
+    "natura": "fatto",
+    "sintesi": "La nomina, decisa il 14 dicembre nel Consiglio dei ministri di Rabat insieme ad altri 16 ambasciatori, attua l'intesa raggiunta a New York il 16 settembre con la mediazione americana, sei anni dopo la ripresa dei rapporti. Eisenkot parla di «decisione storica», Witkoff di un passo da estendere ad altri Paesi; in Marocco continuano le proteste contro la normalizzazione.",
+    "fonti": [
+     {
+      "nome": "Aldar (Marocco, in arabo)",
+      "url": "https://aldar.ma/465882.html"
+     },
+     {
+      "nome": "Ecopress (Marocco, in arabo)",
+      "url": "https://ecopress.ma/%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D8%B2%D9%8A%D9%86%D8%A8-%D8%A8%D9%86%D8%AA%D9%87%D9%8A%D9%84%D8%A9-%D8%B3%D9%81%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%84%D8%AF%D9%89-%D8%A5%D8%B3/"
+     },
+     {
+      "nome": "Asharq News (saudita, allineata, in arabo)",
+      "url": "https://asharq.com/politics/206284/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%B9%D9%8A-%D9%86-%D8%B2%D9%8A%D9%86%D8%A8-%D8%A8%D9%86%D8%AA%D9%87%D9%8A%D9%84%D8%A9-%D8%A3%D9%88%D9%84-%D8%B3%D9%81%D9%8A%D8%B1%D8%A9-%D9%84%D9%87-%D9%84%D8%AF%D9%89-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84/"
+     }
+    ]
+   },
+   {
+    "titolo": "Iran-Kuwait: i Pasdaran rivendicano missili e droni sulla base di Ali al-Salem, Kuwait City invoca il diritto all'autodifesa",
+    "natura": "fatto",
+    "sintesi": "All'alba del 14 dicembre l'Iran colpisce la base usata dagli americani, primo attacco rivendicato contro il Kuwait da settimane, presentandolo come risposta a un raid statunitense su una torre di telecomunicazioni nell'isola di Hengam. Teheran dice di aver distrutto un centro di guida dei droni; il Kuwait conferma solo l'intercettazione di droni, condanna l'«escalation pericolosa» e richiama l'articolo 51 della Carta dell'ONU. Né i danni né il raid americano risultano confermati da fonti indipendenti.",
+    "fonti": [
+     {
+      "nome": "Euronews Arabic",
+      "url": "https://arabic.euronews.com/2026/12/14/iran-targets-kuwaits-ali-al-salem-air-base-as-trump-hints-at-renewed-strikes"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "url": "https://english.aawsat.com/gulf/5352395-kuwaiti-air-defenses-intercept-hostile-drones-tanker-hit-near-strait-hormuz"
+     },
+     {
+      "nome": "Al-Wasat (Libia, in arabo)",
+      "url": "https://www.alwasat.ly/news/488468"
+     }
+    ]
+   },
+   {
+    "titolo": "Libano: il giudice Bitar convoca l'ex premier Diab e altre 29 persone, ultimo passaggio prima dell'atto d'accusa sull'esplosione del porto",
+    "natura": "fatto",
+    "sintesi": "Il 14 dicembre il giudice istruttore notifica la convocazione a ex ministri, all'ex capo dell'esercito Jean Kahwaji, agli ex capi della sicurezza Abbas Ibrahim e Tony Saliba e a tre magistrati: il 21 dicembre, secondo la fonte giudiziaria citata da Arab News e Asharq Al-Awsat, comunicherà a ciascuno se dispone l'arresto o la libertà. L'atto d'accusa è atteso tra fine dicembre e gennaio, oltre sei anni dopo una strage da più di 220 morti per la quale nessuno è detenuto, mentre Hezbollah è in piazza contro un altro rinvio alla Corte di giustizia.",
+    "fonti": [
+     {
+      "nome": "Arab News (saudita, allineato)",
+      "url": "https://www.arabnews.pk/middle-east/judge-in-lebanon-summons-ex-prime-minister-hassan-diab-and-officials-in-beirut-port-blast-probe-3009932"
+     },
+     {
+      "nome": "Nidaa al-Watan (Libano, critico di Hezbollah, in arabo)",
+      "url": "https://www.nidaalwatan.com/article/410824-%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%A7%D8%B1-%D9%8A%D8%B3%D8%AA%D8%AF%D8%B9%D9%8A-30-%D8%B4%D8%AE%D8%B5%D8%A7-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%AD%D8%B3%D8%A7%D9%86-%D8%AF%D9%8A%D8%A7%D8%A8-%D9%88%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%B3%D8%A7%D8%A8%D9%82%D9%88%D9%86-%D9%87%D9%84-%D8%AA%D8%B5%D8%AF%D8%B1-%D9%85%D8%B0%D9%83%D8%B1%D8%A7%D8%AA-%D8%AA%D9%88%D9%82%D9%8A%D9%81"
+     },
+     {
+      "nome": "Euronews Arabic",
+      "url": "http://arabic.euronews.com/2026/12/14/beirut-port-blast-judge-summons-30-officials-amid-rising-tensions-in-lebanon"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-15_mena"
+ },
+ {
   "data": "2026-12-14",
   "area": "nordamerica",
   "voci": [

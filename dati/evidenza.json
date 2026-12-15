@@ -80,6 +80,24 @@
       "url": "https://www.guinee360.com/14/12/2026/libre-circulation-commerce-regional-transport-aerien-eco-les-grandes-decisions-du-sommet-de-la-cedeao/"
      }
     ]
+   },
+   {
+    "data": "2026-12-14",
+    "testo": "La Nigeria registra nello Yobe almeno 3.345 arabi Mahamid espulsi dal Niger, dove la giunta accusa la comunità di legami con Boko Haram e le ha imposto di partire entro il 31 dicembre; oltre mille erano già arrivati in Ciad, che denuncia un'espulsione collettiva.",
+    "fonti": [
+     {
+      "nome": "TheCable (Nigeria)",
+      "url": "https://www.thecable.ng/theyre-seeking-asylum-nis-clarifies-presence-of-arabs-expelled-from-niger-republic-in-yobe/"
+     },
+     {
+      "nome": "Africa Radio",
+      "url": "https://www.africaradio.com/actualite-117839-nigeria-plus-de-3-300-mahamid-expulses-du-niger-enregistres-dans-l-etat-de-yobe"
+     },
+     {
+      "nome": "Timbuktu Institute (Dakar, analisi)",
+      "url": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1895-chad-the-expulsion-of-the-mahamid-a-new-front-between-n-djamena-and-niamey"
+     }
+    ]
    }
   ],
   "id": "sahel"
@@ -162,6 +180,20 @@
       "url": "https://www.dawan.africa/news/ethiopia-parliament-approves-first-constitutional-amendment-making-pm-president"
      }
     ]
+   },
+   {
+    "data": "2026-12-11",
+    "testo": "Human Rights Watch documenta almeno 62 civili uccisi o feriti ad Alamata e Maichew, nel Tigray meridionale, nei bombardamenti di fine settembre dell'esercito federale e, in misura minore, del TPLF, e parla di possibili crimini di guerra; i combattimenti proseguono vicino al confine eritreo.",
+    "fonti": [
+     {
+      "nome": "Human Rights Watch",
+      "url": "https://www.hrw.org/news/2026/12/11/ethiopia-unlawful-shelling-kills-civilians-in-southern-tigray"
+     },
+     {
+      "nome": "Addis Standard",
+      "url": "https://addisstandard.com/hrw-says-ethiopian-forces-tplf-shelling-killed-and-wounded-at-least-62-civilians-in-two-tigray-towns-calls-attacks-possible-war-crimes"
+     }
+    ]
    }
   ],
   "id": "guerra-etiopia"
@@ -172,6 +204,20 @@
   "attiva": true,
   "aperta": "2026-11-30",
   "cronologia": [
+   {
+    "data": "2026-11-29",
+    "testo": "La coalizione a guida saudita colpisce il quartier generale della leadership houthi a Saada e il porto di Ras Isa, il giorno in cui gli Houthi rendono pubblica la proposta di tregua passata dall'Oman; il PAM conta oltre 370.000 sfollati.",
+    "fonti": [
+     {
+      "nome": "Gulf News (Dubai, filogovernativo)",
+      "url": "https://gulfnews.com/world/gulf/saudi/houthi-drone-targets-saudi-gas-plant-as-coalition-strikes-yemen-1.500766857"
+     },
+     {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
+     }
+    ]
+   },
    {
     "data": "2026-11-30",
     "testo": "Dal luglio 2026 la guerra in Yemen è ripresa e si è estesa al territorio saudita: gli Houthi hanno preso la costa del Mar Rosso e Bab el-Mandeb, sono a circa 60 km da Aden e colpiscono Riad, raffinerie e porti sauditi, mentre la coalizione a guida saudita bombarda Sanaa, Hodeida e Saada; l'OMS conta oltre 2.300 morti sul fronte yemenita da agosto e l'OCHA almeno 213.000 sfollati dopo l'offensiva di settembre. È una crisi distinta dalla guerra USA-Iran, pur collegata: coinvolge più Stati (Arabia Saudita, patto della Mecca con Pakistan e Turchia, sostegno iraniano agli Houthi, mediazione dell'Oman) e minaccia il Mar Rosso mentre Hormuz è bloccato.",
@@ -187,20 +233,6 @@
      {
       "nome": "ABC News Australia",
       "url": "https://www.abc.net.au/news/2026-11-29/saudi-coalition-says-war-could-end-tomorrow/107440420"
-     }
-    ]
-   },
-   {
-    "data": "2026-11-29",
-    "testo": "La coalizione a guida saudita colpisce il quartier generale della leadership houthi a Saada e il porto di Ras Isa, il giorno in cui gli Houthi rendono pubblica la proposta di tregua passata dall'Oman; il PAM conta oltre 370.000 sfollati.",
-    "fonti": [
-     {
-      "nome": "Gulf News (Dubai, filogovernativo)",
-      "url": "https://gulfnews.com/world/gulf/saudi/houthi-drone-targets-saudi-gas-plant-as-coalition-strikes-yemen-1.500766857"
-     },
-     {
-      "nome": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
      }
     ]
    },
@@ -323,6 +355,28 @@
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-yemeni-government-blame-each-other-taiz-seige"
      }
     ]
+   },
+   {
+    "data": "2026-12-14",
+    "testo": "Al quinto giorno dell'offensiva houthi su Taiz i combattimenti si concentrano sul monte Sabir, che domina la città, con 54 raid in una giornata secondo l'esercito governativo e almeno cinque civili uccisi dai bombardamenti houthi secondo le autorità locali. Gli Houthi attribuiscono ai sauditi un raid sull'ospedale di Bajil, a Hodeida, con sette morti, accusa contestata dal governo yemenita; la coalizione dice di aver sventato un attacco di droni contro un edificio civile di Riad e gli Houthi tornano a intimare l'evacuazione del porto di Gedda.",
+    "fonti": [
+     {
+      "nome": "Al-Masdar Online (Yemen, vicino al governo, in arabo)",
+      "url": "https://almasdaronline.com/articles/355372"
+     },
+     {
+      "nome": "Al-Masdar Online, bilancio delle vittime (in arabo)",
+      "url": "https://almasdaronline.com/articles/355377"
+     },
+     {
+      "nome": "BBC Arabic",
+      "url": "https://www.bbc.com/arabic/articles/c6vg2yl09wlzo.amp"
+     },
+     {
+      "nome": "Al Jazeera Net (Qatar, in arabo)",
+      "url": "https://www.ajnet.me/politics/2026/12/14/%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D9%85%D9%86-%D9%85%D8%B3%D8%A7%D9%81%D8%A9-%D8%B5%D9%81%D8%B1-%D9%85%D8%B9%D8%A7%D8%B1%D9%83-%D8%B9%D9%86%D9%8A%D9%81%D8%A9-%D9%81%D9%8A"
+     }
+    ]
    }
   ],
   "id": "yemen-arabia-saudita"
@@ -414,6 +468,20 @@
      {
       "nome": "Actualite.cd (Kinshasa)",
       "url": "https://actualite.cd/2026/12/10/le-frn-de-kabila-affirme-avoir-ete-recu-gitega-par-le-president-burundais-evariste"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-11",
+    "testo": "Entra in vigore il regolamento UE che sanziona Alice Uwase, direttrice dell'ente minerario rwandese, per il commercio di minerali provenienti dalle zone controllate dall'M23; il regime di sanzioni è prorogato al 12 dicembre 2027.",
+    "fonti": [
+     {
+      "nome": "Congo Inter",
+      "url": "https://congointer.info/2026/12/14/rdc-ue-sanctions-alice-uwase-minerais-m23-rwanda/"
+     },
+     {
+      "nome": "Mines.cd (RD Congo)",
+      "url": "https://mines.cd/rdc-rwanda-lunion-europeenne-sanctionne-alice-uwase-patronne-du-regulateur-minier-rwandais/"
      }
     ]
    },
@@ -515,6 +583,24 @@
      {
       "nome": "The Haitian Times (testo AP)",
       "url": "https://haitiantimes.com/2026/12/13/thousands-evacuated-carrefour-haiti-gang-violence"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-13",
+    "testo": "Polizia e task force haitiane, con il contingente salvadoregno, riprendono il terminal petrolifero di Thor, due giorni dopo aver ricongiunto Carrefour e Gressier lungo la Route Nationale 2; la strada non è ancora riaperta ai civili e Carrefour resta in parte in mano alle bande.",
+    "fonti": [
+     {
+      "nome": "Rezo Nòdwès (Haiti)",
+      "url": "https://rezonodwes.com/2026/12/rapport-de-situation-en-haiti-reprise-du-terminal-de-thor-repli-des-gangs-et-montee-de-la-justice-populaire/"
+     },
+     {
+      "nome": "Vant Bèf Info (Haiti)",
+      "url": "https://vantbefinfo.com/de-carrefour-a-lartibonite-les-forces-de-lordre-gagnent-du-terrain-face-aux-gangs/"
+     },
+     {
+      "nome": "Diario Libre (Rep. Dominicana)",
+      "url": "https://www.diariolibre.com/mundo/haiti/2026/12/14/haiti-anuncia-avances-en-cuatro-frentes-contra-pandillas/3749090"
      }
     ]
    }
@@ -634,6 +720,24 @@
       "url": "https://www.radiotamazuj.org/en/news/article/un-envoy-holds-talks-with-bashir-era-islamists-in-sudan-peace-push"
      }
     ]
+   },
+   {
+    "data": "2026-12-14",
+    "testo": "Khartoum denuncia l'ammassamento delle RSF nella regione etiope dell'Amhara, di fronte allo Stato di Gedaref, e chiede a Unione africana e ONU di fermarlo, riservandosi ogni misura legittima; all'alba droni colpiscono la capitale, uccidendo una donna, e l'esercito li dice lanciati dall'Etiopia. Addis Abeba nega da sempre e l'origine dei droni non è verificata in modo indipendente.",
+    "fonti": [
+     {
+      "nome": "Sudan Tribune",
+      "url": "https://sudantribune.com/article/322370"
+     },
+     {
+      "nome": "Radio Tamazuj",
+      "url": "https://www.radiotamazuj.org/en/news/article/sudanese-army-says-rsf-drones-hit-khartoum-causing-casualties"
+     },
+     {
+      "nome": "The Abay Times (Etiopia)",
+      "url": "https://abaytimes.com/conflict/sudan-army-says-rsf-drones-from-ethiopia-targeted-khartoum"
+     }
+    ]
    }
   ],
   "id": "guerra-sudan"
@@ -655,6 +759,20 @@
      {
       "nome": "OCHA, Myanmar Humanitarian Needs and Response Plan 2026 (ReliefWeb)",
       "url": "https://reliefweb.int/report/myanmar/myanmar-humanitarian-needs-and-response-plan-2026-enmy"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-12",
+    "testo": "L'Esercito dell'Arakan intensifica la pressione su Kyaukphyu, porto dei progetti cinesi e una delle ultime zone del Rakhine in mano alla giunta, che manda rinforzi via mare; due giorni prima le Forze di difesa popolare avevano distrutto a Taungtha, nella regione di Mandalay, un avamposto a guardia degli oleodotti per la Cina, dopo l'attacco del 6 dicembre a Natogyi respinto con l'aviazione.",
+    "fonti": [
+     {
+      "nome": "Mizzima (Myanmar, in esilio)",
+      "url": "https://eng.mizzima.com/2026/12/12/41867"
+     },
+     {
+      "nome": "The Irrawaddy (Myanmar, in esilio)",
+      "url": "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-regime-outpost-falls-as-battle-rages-around-chinese-pipelines.html"
      }
     ]
    }
@@ -730,6 +848,24 @@
      {
       "nome": "Times of Israel",
       "url": "https://www.timesofisrael.com/trump-confident-israel-will-implement-his-gaza-plan-regardless-of-whos-in-charge/"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-14",
+    "testo": "Il Board of Peace annuncia per questa settimana ad Abu Dhabi colloqui con funzionari della sicurezza israeliani, i primi dal cambio di governo, per preparare entro 60 giorni il primo schieramento della forza internazionale. Secondo una fonte israeliana il comitato tecnico palestinese chiede prima il ritiro dell'esercito dalle zone di Rafah destinate alla forza; intanto proseguono i raid ed Eisenkot promette di smantellare Hamas entro un anno e mezzo.",
+    "fonti": [
+     {
+      "nome": "The New Arab (proprietà qatariota)",
+      "url": "https://www.newarab.com/news/board-peace-hold-gaza-talks-israel-abu-dhabi-week"
+     },
+     {
+      "nome": "Sawa (Gaza)",
+      "url": "https://palsawa.com/en/israeli-news/2026/12/14/israeli-security-talks-in-abu-dhabi-discuss-gaza-governance-international-force"
+     },
+     {
+      "nome": "Ynet",
+      "url": "https://www.ynetnews.com/article/rytjyctxxe"
      }
     ]
    }
@@ -1028,6 +1164,24 @@
      {
       "nome": "Kyiv Independent",
       "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-14",
+    "testo": "Al G20 di Miami, cui Kyiv non è invitata, Putin nega in video l'invasione e lega un accordo anche alla conferma di legittimità della Corte costituzionale ucraina; Zelensky lo giudica un pretesto per proseguire la guerra. Trump dice che Mosca ha confermato una terza tregua, dal 24 al 26 dicembre. A Bruxelles i ministri degli Esteri danno l'assenso politico al 22° pacchetto di sanzioni, con il divieto d'ingresso per circa 650.000 combattenti russi: l'adozione formale è attesa in settimana.",
+    "fonti": [
+     {
+      "nome": "The Kyiv Independent",
+      "url": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy"
+     },
+     {
+      "nome": "Ukrinform (agenzia di Stato ucraina)",
+      "url": "https://www.ukrinform.net/rubric-polytics/4195226-zelensky-thanks-leaders-who-stood-up-to-putin-and-backed-ukraine-at-g20-summit.html"
+     },
+     {
+      "nome": "Novaya Gazeta Europe (in russo)",
+      "url": "https://novayagazeta.eu/articles/2026/12/14/vezd-v-es-zapretiat-650-tysiacham-rossiiskim-voennym-uchastvovavshim-vo-vtorzhenii-v-ukrainu-news"
      }
     ]
    }
@@ -1421,6 +1575,24 @@
      {
       "nome": "Sacramento Bee (testo Reuters)",
       "url": "https://www.sacbee.com/news/nation-world/world/article318540694.html"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-14",
+    "testo": "I Pasdaran rivendicano missili e droni contro la base di Ali al-Salem in Kuwait, primo attacco dichiarato al Paese da settimane, presentato come risposta a un raid americano sull'isola di Hengam; il Kuwait conferma l'intercettazione di droni, parla di escalation pericolosa e richiama il diritto all'autodifesa dell'articolo 51. Danni e raid americano non sono confermati da fonti indipendenti.",
+    "fonti": [
+     {
+      "nome": "Euronews Arabic",
+      "url": "https://arabic.euronews.com/2026/12/14/iran-targets-kuwaits-ali-al-salem-air-base-as-trump-hints-at-renewed-strikes"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "url": "https://english.aawsat.com/gulf/5352395-kuwaiti-air-defenses-intercept-hostile-drones-tanker-hit-near-strait-hormuz"
+     },
+     {
+      "nome": "Al-Wasat (Libia, in arabo)",
+      "url": "https://www.alwasat.ly/news/488468"
      }
     ]
    }

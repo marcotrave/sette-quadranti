@@ -243,6 +243,70 @@
  },
  {
   "data": "2026-12-15",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Ucraina: al G20 Putin nega l'invasione e chiede la legittimazione della Corte costituzionale di Kyiv prima di qualunque accordo",
+    "natura": "voce-ufficiale",
+    "sintesi": "Nel videointervento del 14 dicembre al vertice di Miami, dove Zelensky non è stato invitato, il presidente russo aggiunge una condizione: oltre ai vertici ucraini, anche la Corte costituzionale deve «confermare» la propria legittimità, senza la quale a suo dire non si possono tenere né referendum né pace. Carney, Macron e Albanese lo contestano in sala; Zelensky parla di pretesti per portare la guerra nel prossimo anno. Trump dice che Mosca ha confermato la tregua dal 24 al 26 dicembre, in aggiunta a quelle di Capodanno e del Natale ortodosso.",
+    "fonti": [
+     {
+      "nome": "The Kyiv Independent",
+      "url": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy"
+     },
+     {
+      "nome": "RBC-Ukraine",
+      "url": "https://newsukraine.rbc.ua/news/putin-speaks-at-g20-key-statements-on-ukraine-1797275617.html"
+     },
+     {
+      "nome": "Ukrinform (agenzia di Stato ucraina)",
+      "url": "https://www.ukrinform.net/rubric-polytics/4195226-zelensky-thanks-leaders-who-stood-up-to-putin-and-backed-ukraine-at-g20-summit.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Regno Unito-Russia: Londra attribuisce all'FSB un attacco informatico di giugno al settore energetico e sanziona il Centro 16",
+    "natura": "fatto",
+    "sintesi": "Il 14 dicembre Downing Street parla del primo attacco informatico offensivo noto dello Stato russo contro il Paese, «quasi certamente» opera dell'unità già accusata per la rete elettrica polacca nel dicembre 2025. L'effetto è stato limitato e le forniture non sono mai state a rischio; il governo non rende noti né il bersaglio né le prove. Il Cremlino definisce l'accusa infondata.",
+    "fonti": [
+     {
+      "nome": "The Kyiv Independent",
+      "url": "https://kyivindependent.com/uk-sanctions-russian-fsb-linked-cyber-unit-over-attacks-on-its-energy-sector"
+     },
+     {
+      "nome": "Computer Weekly (Regno Unito)",
+      "url": "https://www.computerweekly.com/news/366655771/Russia-accused-of-cyber-attack-on-UK-energy-sector"
+     },
+     {
+      "nome": "RTHK (emittente pubblica di Hong Kong, con agenzie)",
+      "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/en/component/k2/1881472-20261214.htm"
+     }
+    ]
+   },
+   {
+    "titolo": "Grecia: lo scandalo Predator raggiunge i servizi, Mitsotakis valuta il voto anticipato a gennaio ma il portavoce smentisce",
+    "natura": "fatto",
+    "sintesi": "Il fondatore di Intellexa Tal Dilian ha dichiarato in appello che il servizio segreto greco acquistò e gestì da solo lo spyware usato contro politici e giornalisti, contro la versione tenuta dal governo dal 2022. La corte ha convocato per il 21 dicembre l'ex capo dei servizi Kontoleon e l'ex segretario generale del premier Dimitriadis. La stampa greca indica il 17 o il 31 gennaio come date possibili; il 14 dicembre il portavoce dice che il calendario non cambia, e Mitsotakis parla in Parlamento il 15, alla chiusura del dibattito sul bilancio.",
+    "fonti": [
+     {
+      "nome": "To Vima (Grecia)",
+      "url": "https://www.tovima.com/politics/greece-spyware-scandal-puts-mitsotakis-government-under-pressure"
+     },
+     {
+      "nome": "Parapolitika (Grecia)",
+      "url": "https://en.parapolitika.gr/politics/335212/early-elections-in-greece-mitsotakis-weighs-his-options/"
+     },
+     {
+      "nome": "Daily Sabah (Turchia, filogovernativo)",
+      "url": "https://www.dailysabah.com/world/europe/greek-pm-mitsotakis-dismisses-possibility-of-snap-vote-amid-pressure"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-15_europa"
+ },
+ {
+  "data": "2026-12-15",
   "area": "africa",
   "voci": [
    {

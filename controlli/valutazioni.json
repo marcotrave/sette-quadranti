@@ -223,5 +223,26 @@
    "Data di trasmissione del rapporto (20 ottobre) e quota sul PDF della Commissione economica eurasiatica [3]: PDF non aperto; JAMnews conferma le cifre ma non la data"
   ],
   "note": "Primo giro: fonti 5, completezza 5, prospettiva 5, struttura 3, regole 4. Verificati: Armenpress [1] (ritiro alle 19:55 dell'8/12 su istruzione dell'amministrazione presidenziale, oggetto del decreto); JAMnews [4] (PIL -15,6%, gas 177,5→300, Convenzione di Vienna, sospensione fino al referendum, Papoyan -0,61%, Davtyan); PISM [6] (64/29/12 su 105, soglia 70); RFE/RL [2] (attese EAEU per il 2026, due voti nel 2027, «If the people say no, I will resign immediately»); Eurasianet [7] (Narek Karapetyan, preambolo, minaccia di scioglimento); Echo [8] (Peskov, Farmanyan, Khachatryan); IDEA [9] (art. 207); 1lurer [10] (51/13/32, 3-13 febbraio); RTVI [11] (0,3%, 72 mln, 0,01%, grano via Russia-Azerbaigian-Georgia); ARKA [14] e The Star (dichiarazione dei quattro, Astana 29 maggio, rapporto al Consiglio supremo di dicembre). Difetti minori non corretti: «il fronte dei quattro partner … esita» (collettivo che agisce, al limite); analogia storica di nuovo al §6 e chiusura su scadenze come negli editoriali dell'11, 12 e 13/12; Eurasianet senza orientamento dichiarato. 14 ricerche web (tutte standard)."
+ },
+ {
+  "data": "2026-12-15",
+  "voti": {
+   "fonti": 5,
+   "completezza": 5,
+   "prospettiva": 4,
+   "struttura": 4,
+   "regole": 4
+  },
+  "media": 4.4,
+  "giri": 2,
+  "correzioni": [
+   "Fonti (attribuzione forzata): §6 «Washington e Riad avevano già premuto per il deferimento, come riconosce Michael Young» → «Molte notizie circolate in Libano, richiamate da Michael Young, … attribuiscono a Washington e Riad pressioni sul governo perché decidesse sul caso» [15]: Young riferisce notizie di stampa, non conferma le pressioni",
+   "Struttura: §4 «Il punto debole sta all'origine.» (frase che annuncia il contenuto) → il paragrafo apre con il fatto: «Il Consiglio giudiziario non può aprire un caso da sé: occorre un decreto del Consiglio dei ministri [6], e questa origine politica è il punto debole del deferimento.»",
+   "Regole (termine improprio): §6 «Di tempi così lunghi i partner di Beirut non intendono disporre.» → «Tempi così lunghi i partner di Beirut non sembrano disposti a concederli.»"
+  ],
+  "non_verificabili": [
+   "Convocazione di trenta persone da parte di Bitar (Diab, Kahwaji) e data del 21 dicembre [11]: articolo di Arab News non restituito da 4 ricerche; la voce coincide con le notizie del 15/12, che citano anche Nidaa al-Watan ed Euronews Arabic, ma nessuna delle tre fonti è stata aperta"
+  ],
+  "note": "Primo giro: fonti 3, completezza 5, prospettiva 4, struttura 3, regole 4. Verificati aprendo la fonte: Amnesty [1] (assoluzione per la chiesa, dieci anni, Comitato dei diritti umani); Al-Modon [2] e [8]; An-Nahar [4] (decisione del 1969, al-Tini), [6] (poteri del giudice istruttore, legge del 2005), [9] (Sader), [12] (Gemayel 1982-2017), [19] (Abboud, atto d'accusa entro il 2026); Asharq News [5] (sequestro del 5/10, nomina unanime del 10/12); Euronews Arabic [7] (13 incriminati, 2 detenuti, smentita su Qassem) e [13] (tre mesi, ala militare); Arab News [14] (quindici Paesi contati uno a uno, carta coerente, firma entro due settimane); Carnegie [15]; Al Jazeera [16]; Choucair [17]; AP [18] (voto atteso il 17/12, 31/3/2027); FDD [20]. Non aperte: [3] e [10]. Difetti minori non corretti: la data del 5 ottobre (§1) ha il rimando [2], che non la riporta (è in [5] e [8]); orientamento di An-Nahar e Al-Modon non dichiarato, e nessuna voce giuridica vicina a Hezbollah accanto ad al-Tini e Sader; chiusura su scadenze come negli editoriali dell'11, 12, 13 e 14/12. 20 ricerche web (tutte standard)."
  }
 ]

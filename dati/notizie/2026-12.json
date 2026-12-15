@@ -243,6 +243,66 @@
  },
  {
   "data": "2026-12-15",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "G20 di Miami: nella prima giornata Xi risponde ai dazi, Takaichi attacca la sovraccapacità cinese, Lula difende il Sudafrica escluso",
+    "natura": "fatto",
+    "sintesi": "Il 14 dicembre Trump apre il vertice rivendicando dazi e deregolamentazione; Xi replica che gli squilibri si correggono ampliando la cooperazione, la premier giapponese denuncia i sussidi e le restrizioni «arbitrarie» sui minerali critici. Lula contesta l'assenza di Pretoria, membro fondatore non invitato, mentre Washington sostiene l'ingresso della Polonia. A fine giornata non risultava concordato un testo comune; il 15 sono previsti il bilaterale Trump-Xi e la discussione sulla tregua commerciale che scade il 10 gennaio.",
+    "fonti": [
+     {
+      "nome": "The Asia Business Daily (Corea del Sud)",
+      "url": "https://view.asiae.co.kr/en/article/political-general/2026121508393329508"
+     },
+     {
+      "nome": "WION (India)",
+      "url": "https://www.wionews.com/world/xi-jinping-warns-g20-leaders-against-protectionism-advocates-unfettered-and-balanced-global-trade-1797274398727"
+     },
+     {
+      "nome": "Horizon Reports",
+      "url": "https://horizonreports.org/article/lula-at-trump-s-g20-a-balanced-g20-does-not-accept-the-absence-of-south-africa"
+     },
+     {
+      "nome": "Deccan Herald (India, con PTI)",
+      "url": "https://www.deccanherald.com/world/rest-of-world/south-africas-g20-absence-sparks-diplomatic-and-economic-debate-4254430"
+     }
+    ]
+   },
+   {
+    "titolo": "Conflitti: per ACLED nel 2026 la violenza politica cresce del 16% e gli attacchi dal cielo del 63%, Myanmar primo davanti a Nigeria e Yemen",
+    "natura": "valutazione",
+    "sintesi": "L'indice annuale pubblicato il 14 dicembre, riferito al periodo dal 1° dicembre 2025 al 30 novembre 2026, stima che una persona su sei sia stata esposta a un conflitto. L'Ucraina resta il Paese con più morti, quasi 62.000, seguita dalla Nigeria con oltre 15.400 a un mese dal voto presidenziale; l'Iran entra tra i primi trenta con più di 7.000 uccisi e le monarchie del Golfo registrano l'aumento maggiore. La graduatoria combina quattro indicatori e non misura solo le vittime: per questo l'Ucraina è nona.",
+    "fonti": [
+     {
+      "nome": "ACLED (indice 2026)",
+      "url": "https://acleddata.com/series/acled-conflict-index"
+     },
+     {
+      "nome": "TheCable (Nigeria)",
+      "url": "https://www.thecable.ng/nigeria-ranked-second-deadliest-conflict-nation-after-ukraine/"
+     },
+     {
+      "nome": "Ukrinform (agenzia di Stato ucraina)",
+      "url": "https://www.ukrinform.net/rubric-ato/4195123-ukraine-ranks-ninth-in-acled-conflict-index-myanmar-tops-list.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Armi chimiche: la Siria consegna altre due bombe del tipo usato a Khan Shaykhun, l'OPCW punta a visitare i siti principali entro metà 2027",
+    "natura": "fatto",
+    "sintesi": "Il 14 dicembre la direttrice dell'OPCW Sabrina Dallafior riferisce al Consiglio di sicurezza che due ordigni M4000, trovati in un ex sito militare e messi in custodia, potrebbero contenere agenti chimici; le verifiche sono in corso. In agosto era stata certificata la distruzione di 42 bombe, la prima di armi dichiarate in Siria dal 2014. L'OPCW attribuisce all'aviazione di Assad sei dei sette attacchi su cui ha indagato per stabilire le responsabilità.",
+    "fonti": [
+     {
+      "nome": "UN News",
+      "url": "https://news.un.org/en/story/2026/12/1169002"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-15_globale"
+ },
+ {
+  "data": "2026-12-15",
   "area": "europa",
   "voci": [
    {

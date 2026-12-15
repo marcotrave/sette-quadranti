@@ -83,6 +83,13 @@ Trump"). Ogni partito ha Paese e posizione ("Contratto civile, il partito di gov
 nazionalista turco-cipriota"). Ogni sigla si scioglie alla prima menzione, salvo ONU, UE, NATO, USA. Dopo la prima
 menzione basta il cognome.
 
+## Accuse a persone, aziende e organizzazioni (tutti i testi)
+Un reato o una condotta disonorevole si riporta solo con un atto ufficiale o due fonti indipendenti, sempre attribuendo
+l'accusa a chi la formula. Indica lo stato esatto del procedimento (indagato, imputato, condannato in primo grado,
+condanna definitiva, mandato d'arresto) e la sua data. Senza condanna definitiva non presentare la colpevolezza come un
+fatto. Se l'interessato ha smentito, riportalo. Non nominare privati cittadini coinvolti in accuse. Se manca una di
+queste condizioni, l'accusa non si pubblica.
+
 ## Territori contesi e occupati (regola generale)
 Status e confini contestati si descrivono secondo il diritto internazionale e le risoluzioni delle Nazioni Unite, non
 secondo la posizione di una parte. Le annessioni e le rivendicazioni non riconosciute si riportano come posizioni

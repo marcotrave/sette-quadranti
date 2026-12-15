@@ -54,6 +54,8 @@ sessioni o ricerche "extended", stima il costo e chiedi.
 - Controllo della pagina nel controllo del mercoledì (sola lettura, con tools/prova_pagina.sh): proposto, non deciso.
 - Crisi ↔ editoriali: la pagina accetta un campo facoltativo "parole" nelle schede delle crisi per collegarle meglio;
   nessuna sessione lo compila ancora.
+- Contatto per segnalazioni e rettifiche (piè di pagina e pagina Metodo): testo approvato da Marco il 15/12, manca
+  l'indirizzo e-mail; prima di pubblicarlo mostrargli l'anteprima.
 - Pagina Metodo: "il curatore del progetto" senza nome; Marco deve dire se vuole il suo nome.
 - Pagine statiche per i motori di ricerca: rimandate (prima Metodo, poi eventualmente).
 - Présidentielle 2027: istruzioni/aggiornamento.md di quel repository parla ancora di aggiornamento quotidiano e di

@@ -7,7 +7,9 @@ ricerche.
 ## Criteri (da 1 a 5: 5 nessun difetto, 4 difetti minori, 3 o meno da correggere)
 1. Fonti. Scegli le tre affermazioni più delicate (numeri, attribuzioni, voti, date, citazioni) e verifica che la fonte
    dica esattamente quello. Per aprirla cercane titolo o testata e parole chiave con WebSearch e apri il link dei
-   risultati: gli indirizzi scritti nell'editoriale non si aprono direttamente.
+   risultati: gli indirizzi scritti nell'editoriale non si aprono direttamente. Se il testo contiene accuse a persone,
+   aziende o organizzazioni, controllale tutte, oltre alle tre, secondo la regola di comuni.md: un'accusa che non la
+   rispetta porta il voto sotto 4 e va corretta o tolta.
 2. Completezza. Negli elenchi di Paesi, persone, voti o misure non manca nessuno; i numeri hanno l'ordine di grandezza
    giusto.
 3. Prospettiva. C'è un'analisi della regione; le fonti di parte hanno l'orientamento dichiarato; se gli analisti sono

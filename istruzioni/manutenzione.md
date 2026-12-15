@@ -1,0 +1,62 @@
+# Manutenzione di Sette quadranti (per le conversazioni con Marco, non per le sessioni automatiche)
+
+Le sessioni automatiche non leggono questo file. Lo legge chi lavora con Marco su regole, pagina o attività programmate.
+Una conversazione per blocco di lavoro: le decisioni stanno nei commit e in questo file, non nella memoria della chat.
+Alla fine di ogni sessione di manutenzione aggiorna "Cose aperte" e pubblica.
+
+## Dove stanno le cose
+- Regole delle sessioni: istruzioni/comuni.md (tutte), fonti.md (elenco e stato di accesso), notizie.md, editoriale.md,
+  valutazione.md, letture.md, controllo.md. Le decide Marco; ogni modifica nel commit dice "decisione di Marco, GG/MM".
+- Pagina: index.html (un solo file: HTML, CSS, JS). Dati in dati/ (mai a mano: tools/salva.py).
+- Controlli meccanici: tools/salva.py (schema, fonti vietate, formule, limiti: rifiuta i documenti fuori regola).
+- Cruscotto: controlli/metriche.md (tools/metriche.py, aggiornato ogni mattina dalla Verifica quotidiana su GitHub);
+  voti del valutatore in controlli/valutazioni.json.
+- Storia delle decisioni: git log --format='%ad %s' --date=short -- istruzioni/ index.html tools/
+
+## Attività programmate (ora di Roma; leggile con mcp__claude-code-remote__list_triggers, anche enabled=false)
+- 4:47 "Sette quadranti – 1. notizie": comuni, fonti, notizie. Unica con il connettore Parallel Search (prova 10-16/12).
+- 6:43 "2. editoriale"; 7:15 "2b. valutazione editoriale"; 7:37 "3. letture dal quadrante" (DISATTIVATA dal 10/12, vedi
+  sotto); mercoledì 7:52 "controllo settimanale" (notifica push a Marco); 9:07 "sveglia verifica" (fa partire la
+  Verifica quotidiana su GitHub, che apre una segnalazione per email se manca qualcosa).
+- Fuori progetto ma sullo stesso piano: "Présidentielle 2027" ogni tre giorni alle 6:31 (altro repository).
+- I prompt delle attività dicono quali file leggere e poco altro: se una regola nuova richiede un file in più o uno
+  strumento nuovo, aggiorna il prompt (update_trigger) oltre al file. I connettori di un'attività li aggiunge Marco
+  dall'app (Edit > Advanced settings > Connectors); i permessi dei singoli strumenti del connettore vanno su
+  "Consenti sempre", altrimenti la sessione si ferma ad aspettare.
+
+## Come si cambia una regola
+1. Modifica il file in istruzioni/ (e, se serve un controllo meccanico, tools/salva.py con una data di decorrenza,
+   come STILE_DAL o FEED_DAL, così i documenti vecchi restano solo "avvisi").
+2. python3 tools/salva.py --controlla deve dare "Tutto in ordine".
+3. bash tools/pubblica.sh "Regole: … (decisione di Marco, GG/MM)". Le sessioni la applicano dalla mattina dopo.
+
+## Come si cambia la pagina
+1. Copia index.html in prova.html, modifica la prova, poi: bash tools/prova_pagina.sh prova.html /tmp/prova
+   (screenshot da computer e telefono con i dati veri, pagine Evidenza e Cerca, errori del browser; nel cloud lo script
+   sostituisce da solo caratteri e librerie bloccati dalla rete).
+2. Mostra a Marco gli screenshot prima/dopo. prova.html NON va nel repository (sarebbe pubblica): spostala fuori.
+3. Con il suo sì: copia la prova su index.html, controlla, pubblica, verifica con
+   gh api "repos/marcotrave/sette-quadranti/actions/runs?per_page=3" che "pages build and deployment" sia riuscito.
+
+## Rettifiche ai contenuti
+Correggi solo ciò che è sbagliato, con lo script (documento intero) e un commit "Rettifica: <documento>, <cosa>".
+Le pagine citate si aprono con WebFetch solo se vengono da una ricerca; altrimenti con Parallel (web_fetch).
+
+## Piano d'uso
+Marco ha un piano Pro: le sessioni consumano la quota settimanale anche quando lui non usa Claude. Prima di aggiungere
+sessioni o ricerche "extended", stima il costo e chiedi.
+
+## Cose aperte (aggiornate al 15/12)
+- Letture: l'attività è disattivata dal 10/12 alle 12:02 e l'homepage mostra ancora le letture del 10/12. Chiedere a
+  Marco se è voluto (risparmio del piano?) e, nel caso, se nascondere la sezione o segnalare la pausa ai lettori.
+  Il suo prompt è anche l'unico non aggiornato all'avvio "se la cartella è già un clone…".
+- Prova Parallel (notizie): finisce il 16/12; bilancio nel controllo del mercoledì 16/12. Decidere se tenerla ed
+  estenderla a editoriale e letture (servirebbe il connettore anche su quelle attività).
+- Controllo della pagina nel controllo del mercoledì (sola lettura, con tools/prova_pagina.sh): proposto, non deciso.
+- Crisi ↔ editoriali: la pagina accetta un campo facoltativo "parole" nelle schede delle crisi per collegarle meglio;
+  nessuna sessione lo compila ancora.
+- Pagina Metodo: "il curatore del progetto" senza nome; Marco deve dire se vuole il suo nome.
+- Pagine statiche per i motori di ricerca: rimandate (prima Metodo, poi eventualmente).
+- Présidentielle 2027: istruzioni/aggiornamento.md di quel repository parla ancora di aggiornamento quotidiano e di
+  24-36 ore; il prompt dell'attività lo scavalca, ma va allineato quando si lavora su quel repository.
+- Feed in errore da settimane (23 su 118 al 9/12): da riparare o sostituire in tools/feed.json.

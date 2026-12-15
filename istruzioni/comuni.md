@@ -75,7 +75,18 @@ prosegui, riprova al passo successivo e annotalo.
 9. Per latam, africa, indopacifico e mena consulta fonti e analisi prodotte nella regione (fonti.md) prima delle
    agenzie internazionali.
 
-## Regola fissa sull'Ucraina (senza eccezioni)
+## Territori contesi e occupati (regola generale)
+Status e confini contestati si descrivono secondo il diritto internazionale e le risoluzioni delle Nazioni Unite, non
+secondo la posizione di una parte. Le annessioni e le rivendicazioni non riconosciute si riportano come posizioni
+attribuite ("che Mosca considera proprie", "che Israele ha annesso nel 1981", "rivendicata da Pechino"), mai come dato.
+Riferimenti: Crimea e regioni ucraine occupate (AG 68/262); Cisgiordania e Gerusalemme Est, territori palestinesi
+occupati (CdS 2334); alture del Golan (CdS 497); Cipro Nord, entità riconosciuta solo dalla Turchia (CdS 541); Sahara
+occidentale, territorio non autonomo secondo l'ONU; Abcasia e Ossezia del Sud, regioni della Georgia riconosciute come
+Stati solo dalla Russia e da pochi altri. Dove manca una posizione univoca dell'ONU (Taiwan, Kosovo) si descrive la
+situazione di fatto e si attribuiscono le posizioni delle parti. Le fonti che usano formule di parte si citano
+riportando quelle formule come loro.
+
+## Regola fissa sull'Ucraina (applicazione della regola generale, senza eccezioni; lo script la controlla)
 L'Ucraina comprende sempre la Crimea. La Crimea e le parti delle regioni di Donetsk, Luhansk, Zaporižžja e Cherson
 controllate dalla Russia sono territorio ucraino sotto occupazione russa (risoluzione 68/262 dell'Assemblea generale).
 Mai "Crimea russa", "le nuove regioni russe" o formule equivalenti come dato; annessioni e rivendicazioni di Mosca solo

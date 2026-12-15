@@ -88,6 +88,93 @@
  },
  {
   "data": "2026-12-15",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Colombia: De la Espriella rompe le relazioni diplomatiche con Cuba e Nicaragua e dà 24 ore ai diplomatici",
+    "natura": "fatto",
+    "sintesi": "L'annuncio televisivo del 14 dicembre formalizza una promessa elettorale, già preparata con la chiusura delle ambasciate all'Avana e a Managua: il presidente accusa i due governi di dare rifugio a «corrotti e criminali». Bogotá si allinea così a Washington mentre Trump stringe la pressione su Cuba, il Paese che aveva ospitato i negoziati dell'accordo di pace del 2016 con le FARC.",
+    "fonti": [
+     {
+      "nome": "Noticias Caracol (Colombia, con EFE)",
+      "url": "https://www.noticiascaracol.com/politica/de-la-espriella-anuncia-que-colombia-rompe-formalmente-relaciones-diplomaticas-con-cuba-y-nicaragua-rg10"
+     },
+     {
+      "nome": "Artículo 66 (Nicaragua, in esilio)",
+      "url": "https://www.articulo66.com/2026/12/14/colombia-rompe-relaciones-con-el-regimen-de-daniel-ortega/"
+     },
+     {
+      "nome": "Agencia de Periodismo Investigativo (Colombia)",
+      "url": "https://www.agenciapi.co/noticia/gobierno/presidente-abelardo-de-la-espriella-rompe-relaciones-diplomaticas-con-cuba-y-nicaragua"
+     }
+    ]
+   },
+   {
+    "titolo": "Venezuela: Delcy Rodríguez firma l'indulto per oltre mille persone, prime scarcerazioni ma la lista non è pubblica",
+    "natura": "fatto",
+    "sintesi": "Il decreto annunciato il 14 dicembre riguarda persone processate o condannate per «violenza e destabilizzazione politica»: poco più di 300 erano in carcere, le altre sotto misure cautelari; con altri 200 provvedimenti il governo arriva a circa 1.200. Foro Penal, che al 9 dicembre contava 319 prigionieri politici, conferma alcune liberazioni e chiede di pubblicare il testo per sapere chi ne beneficia.",
+    "fonti": [
+     {
+      "nome": "El Diario (Venezuela)",
+      "url": "https://eldiario.com/2026/12/14/foro-penal-publicar-decreto-indulto/"
+     },
+     {
+      "nome": "El Cooperante (Venezuela)",
+      "url": "https://elcooperante.com/delcy-rodriguez-decreta-indulto-para-mas-de-1-000-detenidos-vinculados-al-conflicto-politico"
+     },
+     {
+      "nome": "Contrapunto (Venezuela)",
+      "url": "https://contrapunto.com/nacional/foro-penal-confirma-liberaciones-y-trabaja-en-verificaciones/"
+     },
+     {
+      "nome": "DW",
+      "url": "https://www.dw.com/es/venezuela-comienzan-lliberaciones-tras-anuncio-de-masivo-indulto/a-80225224"
+     }
+    ]
+   },
+   {
+    "titolo": "Colombia: 14 attacchi in tre giorni dopo l'attentato al presidente, strage a Padilla nel Cauca",
+    "natura": "fatto",
+    "sintesi": "Nella notte del 13 dicembre uomini armati uccidono almeno 14 persone in una casa di Yarumales, nel comune di Padilla: il ministro della Difesa l'attribuisce in via preliminare a una vendetta interna ai dissidenti delle FARC di Iván Mordisco. La Silla Vacía conta 14 attacchi in otto dipartimenti, molti con droni ed esplosivi, e rileva che il governo non ha ancora un piano di difesa. Per i fermati dell'attentato con drone a De la Espriella, Bogotá avvia l'estradizione verso gli Stati Uniti.",
+    "fonti": [
+     {
+      "nome": "La Silla Vacía (Colombia)",
+      "url": "https://www.lasillavacia.com/silla-nacional/un-gobierno-sin-plan-de-defensa-se-topa-con-la-contraofensiva-armada/"
+     },
+     {
+      "nome": "El Colombiano",
+      "url": "https://www.elcolombiano.com/colombia/masacre-en-padilla-cauca-asi-va-la-investigacion-judicial-del-caso-MK44825238"
+     },
+     {
+      "nome": "Caracol Radio (Colombia)",
+      "url": "https://caracol.com.co/2026/12/14/cinco-presuntos-implicados-en-atentado-contra-de-la-espriella-tienen-orden-de-extradicion-gobierno"
+     }
+    ]
+   },
+   {
+    "titolo": "Nicaragua: media in esilio riferiscono di Ortega in ospedale in gravi condizioni, il governo tace",
+    "natura": "fatto",
+    "sintesi": "Secondo Divergentes, che cita tre fonti vicine alla famiglia, il presidente, 81 anni, è ricoverato dall'inizio di dicembre nell'ospedale militare di Managua; Nicaragua Investiga lo dà in condizioni gravi e fonti del suo partito hanno confermato all'AFP una ricaduta. Non c'è alcun bollettino ufficiale e Ortega non appare in pubblico dal 9 novembre. La riforma costituzionale del 2025 affiderebbe il resto del mandato alla copresidente e moglie Rosario Murillo.",
+    "fonti": [
+     {
+      "nome": "Divergentes (Nicaragua, in esilio; via Connectas)",
+      "url": "https://www.connectas.org/salud-de-daniel-ortega-bajo-reserva-sufre-su-segunda-recaida-en-menos-de-cuatro-meses/"
+     },
+     {
+      "nome": "AP",
+      "url": "https://apnews.com/article/daniel-ortega-nicaragua-hospitalizacion-presidente-47fe470d57855fb61bcd8b24a229c5b8"
+     },
+     {
+      "nome": "La FM (Colombia, con AFP)",
+      "url": "https://www.lafm.com.co/internacional/daniel-ortega-hospitalizado-urgencia-nicaragua-420151"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-15_latam"
+ },
+ {
+  "data": "2026-12-15",
   "area": "africa",
   "voci": [
    {

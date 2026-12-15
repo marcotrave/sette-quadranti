@@ -175,6 +175,74 @@
  },
  {
   "data": "2026-12-15",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Corea del Nord: Kim visita una base nucleare e il partito annuncia obiettivi atomici «riveduti», a fine mese nuove misure al plenum",
+    "natura": "voce-ufficiale",
+    "sintesi": "In una dichiarazione diffusa il 15 dicembre dall'agenzia di Stato KCNA, il dirigente Kim Jong-sik collega la revisione alle consultazioni nucleari tra Seul e Washington e ai missili giapponesi schierati a Hokkaido, che avrebbero fatto dell'isola un «bersaglio importante». Il giorno prima, all'apertura del G20, Kim Jong-un aveva fissato traguardi annuali per il settore nucleare. Pyongyang respinge inoltre la stima del direttore dell'AIEA Grossi, che parla di un arsenale vicino alle cento testate.",
+    "fonti": [
+     {
+      "nome": "Kyodo",
+      "url": "https://english.kyodonews.net/articles/-/94525"
+     },
+     {
+      "nome": "Yonhap",
+      "url": "https://en.yna.co.kr/view/AEN20261215000700315?section=nk/nk"
+     },
+     {
+      "nome": "The Herald Business (Corea del Sud)",
+      "url": "https://mbiz.heraldcorp.com/article/10969365"
+     }
+    ]
+   },
+   {
+    "titolo": "India e Vietnam firmano con Trump intese commerciali al G20, ma l'aliquota americana resta da fissare",
+    "natura": "fatto",
+    "sintesi": "Il 14 dicembre a Doral Nuova Delhi e Washington annunciano la conclusione «sostanziale» di un accordo provvisorio: l'India riduce i dazi sui prodotti industriali americani e dichiara di voler comprare 500 miliardi di dollari di merci in cinque anni, tutelando latte, mais e OGM. Hanoi azzera quasi tutti i dazi e ordina aerei Boeing. Mancano testo finale e tariffe: dipendono dall'indagine americana sulla sovraccapacità, che propone il 17% per l'India e il 20% per il Vietnam in caso di accordo, e non saranno definite prima dell'inizio del 2027. Per Fulcrum, senza intesa Hanoi rischiava il 35% e il ritorno di fabbriche in Cina.",
+    "fonti": [
+     {
+      "nome": "The Kathmandu Post (Nepal, con Reuters)",
+      "url": "https://kathmandupost.com/world/2026/12/15/trump-signs-trade-deal-with-india-tariff-details-pending"
+     },
+     {
+      "nome": "News18 (India)",
+      "url": "https://www.news18.com/india/india-us-trade-deal-decoded-17-tariff-1850-exempt-product-categories-and-what-india-gains-ws-l-10467119.html"
+     },
+     {
+      "nome": "Daily Sun (Bangladesh, con Reuters)",
+      "url": "https://www.daily-sun.com/index.php/world/914938/us-vietnam-sign-trade-document-at-g20-summit"
+     },
+     {
+      "nome": "Fulcrum (ISEAS, Singapore, istituto legato al governo; analisi)",
+      "url": "https://fulcrum.sg/article/commentaries/whats-at-stake-for-southeast-asia-in-mar-a-lago/"
+     }
+    ]
+   },
+   {
+    "titolo": "Afghanistan: a Teheran Pakistan, Iran, Cina e Russia concordano consultazioni più frequenti, i talebani assenti",
+    "natura": "fatto",
+    "sintesi": "Al gruppo di contatto del 14 dicembre Islamabad cerca appoggio regionale dopo l'attacco a Reko Diq del 5 dicembre e i raid incrociati con Kabul, chiedendo azioni «verificabili» contro i gruppi armati in territorio afghano. Il risultato è modesto: l'esito è noto quasi solo dalla dichiarazione dell'inviato pakistano Mohammad Sadiq, senza comunicato congiunto né impegni degli altri tre sull'antiterrorismo. Kabul nega di ospitare i responsabili.",
+    "fonti": [
+     {
+      "nome": "The Express Tribune (Pakistan)",
+      "url": "https://tribune.com.pk/story/2645618/pakistan-presses-afghan-security-concerns-at-four-nation-tehran-talks"
+     },
+     {
+      "nome": "Amu TV (Afghanistan, in esilio)",
+      "url": "https://amu.tv/258806/"
+     },
+     {
+      "nome": "Arab News Pakistan (saudita, allineato)",
+      "url": "https://www.arabnews.pk/pakistan/pakistan-iran-china-russia-hold-talks-agree-to-more-frequent-dialogue-on-afghanistan-3009970"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-15_indopacifico"
+ },
+ {
+  "data": "2026-12-15",
   "area": "africa",
   "voci": [
    {

@@ -15,8 +15,8 @@ Alla fine di ogni sessione di manutenzione aggiorna "Cose aperte" e pubblica.
 
 ## Attività programmate (ora di Roma; leggile con mcp__claude-code-remote__list_triggers, anche enabled=false)
 - 4:47 "Sette quadranti – 1. notizie": comuni, fonti, notizie. Unica con il connettore Parallel Search (prova 10-16/12).
-- 6:43 "2. editoriale"; 7:15 "2b. valutazione editoriale"; 7:37 "3. letture dal quadrante" (DISATTIVATA dal 10/12, vedi
-  sotto); mercoledì 7:52 "controllo settimanale" (notifica push a Marco); 9:07 "sveglia verifica" (fa partire la
+- 6:43 "2. editoriale"; 7:15 "2b. valutazione editoriale"; 7:37 "3. letture dal quadrante" (sospesa da Marco dal 10 al
+  15/12 per il piano, riattivata il 15/12); mercoledì 7:52 "controllo settimanale" (notifica push a Marco); 9:07 "sveglia verifica" (fa partire la
   Verifica quotidiana su GitHub, che apre una segnalazione per email se manca qualcosa).
 - Fuori progetto ma sullo stesso piano: "Présidentielle 2027" ogni tre giorni alle 6:31 (altro repository).
 - I prompt delle attività dicono quali file leggere e poco altro: se una regola nuova richiede un file in più o uno
@@ -46,10 +46,9 @@ Le pagine citate si aprono con WebFetch solo se vengono da una ricerca; altrimen
 Marco ha un piano Pro: le sessioni consumano la quota settimanale anche quando lui non usa Claude. Prima di aggiungere
 sessioni o ricerche "extended", stima il costo e chiedi.
 
-## Cose aperte (aggiornate al 15/12)
-- Letture: l'attività è disattivata dal 10/12 alle 12:02 e l'homepage mostra ancora le letture del 10/12. Chiedere a
-  Marco se è voluto (risparmio del piano?) e, nel caso, se nascondere la sezione o segnalare la pausa ai lettori.
-  Il suo prompt è anche l'unico non aggiornato all'avvio "se la cartella è già un clone…".
+## C- Segnalazione n. 3 su GitHub ("11/12 qualcosa non è uscito", per le letture sospese): chiuderla dopo le letture del
+  16/12, se escono.
+se la cartella è già un clone…".
 - Prova Parallel (notizie): finisce il 16/12; bilancio nel controllo del mercoledì 16/12. Decidere se tenerla ed
   estenderla a editoriale e letture (servirebbe il connettore anche su quelle attività).
 - Controllo della pagina nel controllo del mercoledì (sola lettura, con tools/prova_pagina.sh): proposto, non deciso.

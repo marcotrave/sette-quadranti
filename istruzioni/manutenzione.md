@@ -7,6 +7,8 @@ Alla fine di ogni sessione di manutenzione aggiorna "Cose aperte" e pubblica.
 ## Dove stanno le cose
 - Regole delle sessioni: istruzioni/comuni.md (tutte), fonti.md (elenco e stato di accesso), notizie.md, editoriale.md,
   valutazione.md, letture.md, controllo.md. Le decide Marco; ogni modifica nel commit dice "decisione di Marco, GG/MM".
+- Caratteri e librerie (d3, topojson): cartella risorse/, con le licenze. La pagina non deve caricare nulla da altri
+  siti (privacy dei lettori: niente Google Fonts, CDN, statistiche, video incorporati; decisione di Marco, 15/12).
 - Pagina: index.html (un solo file: HTML, CSS, JS). Dati in dati/ (mai a mano: tools/salva.py).
 - Controlli meccanici: tools/salva.py (schema, fonti vietate, formule, limiti: rifiuta i documenti fuori regola).
 - Cruscotto: controlli/metriche.md (tools/metriche.py, aggiornato ogni mattina dalla Verifica quotidiana su GitHub);
@@ -54,6 +56,7 @@ sessioni o ricerche "extended", stima il costo e chiedi.
 - Controllo della pagina nel controllo del mercoledì (sola lettura, con tools/prova_pagina.sh): proposto, non deciso.
 - Crisi ↔ editoriali: la pagina accetta un campo facoltativo "parole" nelle schede delle crisi per collegarle meglio;
   nessuna sessione lo compila ancora.
+- Informativa privacy: manca. Servono l'indirizzo e-mail e la decisione di Marco su come indicare il titolare.
 - Contatto per segnalazioni e rettifiche (piè di pagina e pagina Metodo): testo approvato da Marco il 15/12, manca
   l'indirizzo e-mail; prima di pubblicarlo mostrargli l'anteprima.
 - Pagina Metodo: "il curatore del progetto" senza nome; Marco deve dire se vuole il suo nome.

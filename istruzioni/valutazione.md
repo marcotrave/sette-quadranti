@@ -18,7 +18,8 @@ ricerche.
    frasi, senza toccare fatti e fonti.
 5. Regole. Rileggi ogni frase chiedendoti chi fa che cosa e correggi riscrivendo solo la frase: metafore incoerenti,
    astratti che agiscono come persone, pronomi senza antecedente nella frase, termini impropri rispetto ai fatti; più di
-   un difetto così porta il voto sotto 4. Poi: regola sull'Ucraina, carta coerente con il testo, nessun riferimento
+   un difetto così porta il voto sotto 4. Poi: persone, partiti e sigle presentati alla prima menzione con carica e Paese (comuni.md; correggi aggiungendo solo
+   l'apposizione), regola sull'Ucraina, carta coerente con il testo, nessun riferimento
    interno alla pagina, prima persona al massimo una volta. Le formule vietate le blocca lo script.
 
 Domenica (commento d'autore, vedi editoriale.md): un giudizio non attribuito ma argomentato o una domanda retorica non

@@ -98,7 +98,8 @@ sarcasmo né caricatura.
 4. SALVA SUBITO e pubblica con tools/pubblica.sh, prima della verifica.
 5. Verifica: riapri la fonte delle due o tre affermazioni più delicate (numeri, attribuzioni, elenchi) e controlla che
    dica esattamente quello e che negli elenchi non manchi nessuno. Controlla URL, codici della carta, regola
-   sull'Ucraina, chiusura; rileggi una volta solo per la proprietà lessicale e le frasi d'apertura dei paragrafi.
+   sull'Ucraina, chiusura; rileggi una volta solo per la proprietà lessicale, le frasi d'apertura dei paragrafi e la prima menzione di persone,
+   partiti e sigle (carica e Paese).
    Correggi e ripubblica.
 6. Nota di stato (SEMPRE): notaEditoriale = una riga con area, titolo, lingue delle fonti, fonti nuove, correzioni
    fatte in verifica; ultimoAggiornamento. Pubblica.

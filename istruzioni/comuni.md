@@ -75,6 +75,14 @@ prosegui, riprova al passo successivo e annotalo.
 9. Per latam, africa, indopacifico e mena consulta fonti e analisi prodotte nella regione (fonti.md) prima delle
    agenzie internazionali.
 
+## Persone, partiti e sigle (tutti i testi)
+Il lettore è colto ma non conosce la politica interna di ogni Paese. Alla prima menzione ogni persona ha carica e Paese
+("il presidente kazako Kassym-Jomart Tokayev", "il ministro dell'Economia armeno Gevorg Papoyan", "Lilit Dallakyan,
+politologa di Erevan"); vale anche per i leader noti, con una formula breve ("il presidente statunitense Donald
+Trump"). Ogni partito ha Paese e posizione ("Contratto civile, il partito di governo armeno"; "l'UBP, il partito
+nazionalista turco-cipriota"). Ogni sigla si scioglie alla prima menzione, salvo ONU, UE, NATO, USA. Dopo la prima
+menzione basta il cognome.
+
 ## Territori contesi e occupati (regola generale)
 Status e confini contestati si descrivono secondo il diritto internazionale e le risoluzioni delle Nazioni Unite, non
 secondo la posizione di una parte. Le annessioni e le rivendicazioni non riconosciute si riportano come posizioni

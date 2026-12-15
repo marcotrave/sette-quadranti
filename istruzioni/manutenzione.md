@@ -46,9 +46,9 @@ Le pagine citate si aprono con WebFetch solo se vengono da una ricerca; altrimen
 Marco ha un piano Pro: le sessioni consumano la quota settimanale anche quando lui non usa Claude. Prima di aggiungere
 sessioni o ricerche "extended", stima il costo e chiedi.
 
-## C- Segnalazione n. 3 su GitHub ("11/12 qualcosa non è uscito", per le letture sospese): chiuderla dopo le letture del
+## Cose aperte (aggiornate al 15/12)
+- Segnalazione n. 3 su GitHub ("11/12 qualcosa non è uscito", per le letture sospese): chiuderla dopo le letture del
   16/12, se escono.
-se la cartella è già un clone…".
 - Prova Parallel (notizie): finisce il 16/12; bilancio nel controllo del mercoledì 16/12. Decidere se tenerla ed
   estenderla a editoriale e letture (servirebbe il connettore anche su quelle attività).
 - Controllo della pagina nel controllo del mercoledì (sola lettura, con tools/prova_pagina.sh): proposto, non deciso.

@@ -757,12 +757,15 @@
   "fonti_regionale_pct": 89,
   "fragili_regionali_pct": 89,
   "fonti_fuori_elenco_pct": 65,
-  "editoriale": false,
+  "editoriale": true,
+  "ed_parole": 1016,
+  "ed_fonti": 20,
   "letture": 0,
   "letture_non_inglese": 0,
   "letture_fuori_elenco": 0,
   "ricerche_notizie": 74,
-  "ricerche_editoriale": null,
-  "ricerche_letture": 48
+  "ricerche_editoriale": 24,
+  "ricerche_letture": 48,
+  "ed_voto": 4.4
  }
 ]

@@ -1,6 +1,70 @@
 [
  {
   "data": "2026-12-15",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti-Turchia: Trump annuncia che Ankara cede gli S-400 russi e apre alla vendita degli F-35, i termini restano ignoti",
+    "natura": "voce-ufficiale",
+    "sintesi": "Dopo l'incontro con Erdoğan al G20, il 14 dicembre, il presidente dice che l'intesa sui sistemi antiaerei è fatta e che si può dire raggiunta anche quella sui caccia, salvo precisare che se ne sta ancora discutendo; non rivela il Paese destinatario degli S-400. La presidenza turca parla solo di «progressi positivi». Una legge del 2019 vieta la vendita degli F-35 finché Ankara possiede gli S-400 e, per togliere le sanzioni CAATSA, il presidente deve certificarne l'uscita al Congresso.",
+    "fonti": [
+     {
+      "nome": "Reuters (via Internazionale)",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/15/trump-says-turkey-wants-to-buy-large-number-of-f-35s-talks-ongoing"
+     },
+     {
+      "nome": "T24 (Turchia, indipendente)",
+      "url": "https://t24.com.tr/dunya/cumhurbaskani-erdogan-ve-abd-baskani-donald-trumpin-ikili-gorusmesi-sona-erdi,1364261"
+     },
+     {
+      "nome": "Defence Industry Europe",
+      "url": "https://defence-industry.eu/trump-says-turkey-wants-a-large-number-of-f-35-stealth-fighters-as-washington-and-ankara-negotiate-deal/"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: la Casa Bianca tiene a porte chiuse l'udienza per rimuovere Lisa Cook dalla Federal Reserve, senza di lei",
+    "natura": "fatto",
+    "sintesi": "Il 14 dicembre il comitato d'inchiesta voluto da Trump, di cui fa parte il consigliere economico Kevin Hassett, esamina le accuse di false dichiarazioni sui mutui; la governatrice nega e i suoi legali parlano di un'imboscata. Lo stesso comitato ammette che il Dipartimento di Giustizia non ha indagini penali attive su di lei. La procedura, senza precedenti, risponde alla sentenza di giugno della Corte suprema, che lasciò Cook in carica ma ammise un nuovo tentativo con preavviso e diritto di replica; ora spetta al comitato la raccomandazione al presidente.",
+    "fonti": [
+     {
+      "nome": "NPR",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook"
+     },
+     {
+      "nome": "PBS NewsHour (con AP)",
+      "url": "https://www.pbs.org/newshour/politics/white-house-says-there-is-no-active-criminal-investigation-of-federal-reserve-governor-lisa-cook"
+     },
+     {
+      "nome": "Just The News (conservatore)",
+      "url": "http://justthenews.com/government/white-house/fed-gov-lisa-cook-skips-unprecedented-white-house-removal-hearing"
+     }
+    ]
+   },
+   {
+    "titolo": "Caso Nvidia: quattro senatori dei due partiti chiedono di revocare le licenze per i chip alla Cina, Trump difende l'export",
+    "natura": "fatto",
+    "sintesi": "Il 14 dicembre Warren, Kim, Banks e Kennedy scrivono al segretario al Commercio Lutnick, atteso il 17 alla commissione Banche del Senato, e il repubblicano Hawley deposita un disegno di legge per vietare esportazioni, ricerca e investimenti nell'IA cinese. Trump, alla vigilia del bilaterale con Xi, risponde che il blocco spingerebbe Pechino all'autosufficienza e si dice pronto a rinunciare al privilegio esecutivo perché Lutnick parli liberamente.",
+    "fonti": [
+     {
+      "nome": "CBS News",
+      "url": "https://www.cbsnews.com/news/trump-would-waive-executive-privilege-howard-lutnick-testimony"
+     },
+     {
+      "nome": "Financial News (Corea del Sud)",
+      "url": "https://en.fnnews.com/news/202612150950295591"
+     },
+     {
+      "nome": "FrameSignal (analisi del testo del disegno di legge)",
+      "url": "https://framesignal.com/stories/hawley-bill-ban-ai-chips-technology-research-investment-china"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-15_nordamerica"
+ },
+ {
+  "data": "2026-12-15",
   "area": "mena",
   "voci": [
    {

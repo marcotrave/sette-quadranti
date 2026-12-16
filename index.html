@@ -392,7 +392,7 @@ function vLetture(){const r=S.le.filter(x=>!S.fa||x.area===S.fa).slice(0,140);
  ${caricando('le')||(r.length?`<div class="grid">${r.map(x=>lettura(x,true)).join('')}</div>`:vuoto('Nessuna lettura ancora.'))}</div>`}
 
 function vEvidenza(){const att=S.ev.filter(c=>c.attiva!==false),chi=S.ev.filter(c=>c.attiva===false);
- return `<div class="wrap" style="max-width:860px"><h2 class="sez">Crisi seguite giorno per giorno</h2><p class="note">Le crisi in corso più gravi per numero di vittime e sfollati, Stati coinvolti o effetti sull'ordine internazionale. Ogni scheda resta aperta finché la crisi risponde a questi criteri.</p>
+ return `<div class="wrap" style="max-width:860px"><h2 class="sez">Crisi seguite giorno per giorno</h2><p class="note">Le crisi in corso più gravi per numero di vittime e sfollati, Stati coinvolti o effetti sull'ordine internazionale.</p>
  ${caricando('ev')||((att.length?att.map(c=>evdBox(c,true)).join(''):vuoto('Nessuna crisi aperta.'))+(chi.length?'<h2 class="sez" style="margin-top:36px">Chiuse</h2>'+chi.map(c=>evdBox(c,true)).join(''):''))}</div>`}
 
 function vCerca(){return `<div class="wrap" style="max-width:900px"><h2 class="sez">Cerca in tutto l'archivio</h2>

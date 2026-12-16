@@ -17,6 +17,22 @@
  },
  {
   "data": "2026-12-16",
+  "area": "europa",
+  "titolo": "Putin cerca un posto nella sicurezza europea, non un confine in Ucraina",
+  "fonte": {
+   "nome": "Carnegie Politika (Carnegie Russia Eurasia Center)",
+   "prospettiva": "Berlino, centro dedicato a Russia ed Eurasia del think tank statunitense Carnegie, con analisti russi in esilio; critico del Cremlino",
+   "lingua": "inglese",
+   "autore": "Tatiana Stanovaya",
+   "qualifica": "senior fellow del Carnegie Russia Eurasia Center",
+   "data": "2026-12-11",
+   "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/12/russia-putin-press-conference-meaning"
+  },
+  "testo": "Dalla conferenza stampa di fine anno del presidente russo Vladimir Putin, Stanovaya ricava che la guerra non ha un traguardo territoriale. La presa integrale delle quattro regioni ucraine che Mosca ha dichiarato annesse nel 2022 non basterebbe a chiuderla: l'obiettivo, sostiene, è un'Ucraina «amica», neutrale e senza un vero esercito, e con essa un posto riconosciuto alla Russia nelle decisioni sulla sicurezza euroatlantica. Pesa, secondo l'autrice, un complesso di inferiorità verso l'Occidente, dove molti confidano in un ripensamento del Cremlino che lei giudica impossibile. All'Europa resterebbe l'alternativa posta da Mosca: trattare alle sue condizioni o subire un'escalation che Putin non esclude possa diventare nucleare. I segnali indicati sono le tensioni nel Baltico e nel Mar Nero e gli attacchi ucraini in territorio russo.",
+  "id": "2026-12-16_europa"
+ },
+ {
+  "data": "2026-12-16",
   "area": "africa",
   "titolo": "Guinea-Bissau, votare senza un patto sulle regole prolunga l'instabilità",
   "fonte": {

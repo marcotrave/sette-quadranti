@@ -892,7 +892,7 @@
    {
     "titolo": "Taiwan: 47 stazioni satellitari installate sui tetti di privati, la sicurezza teme che servano a guidare missili e droni cinesi",
     "natura": "voce-ufficiale",
-    "sintesi": "Il ministro della Difesa Wellington Koo conferma il 14 dicembre che la questione è seguita dai servizi e invita a non montare apparecchi non autorizzati: la società GEODNET offre 500 dollari l'anno a chi ospita i ricevitori. Secondo funzionari della sicurezza, la tecnologia ha legami con l'industria militare cinese e potrebbe correggere la posizione calcolata con i satelliti Beidou. Non sono state rese note prove di un uso militare, e le stesse stazioni hanno impieghi civili comuni.",
+    "sintesi": "Il ministro della Difesa Wellington Koo conferma il 14 dicembre che la questione è seguita dai servizi e invita a non montare apparecchi non autorizzati: la società GEODNET offre 500 dollari l'anno a chi ospita i ricevitori. Secondo funzionari della sicurezza, la tecnologia ha legami con l'industria militare cinese e potrebbe correggere la posizione calcolata con i satelliti Beidou. L'azienda, con sede in California, nega ogni legame con forze armate o industrie della difesa e ha sospeso la promozione a Taiwan. Non sono state rese note prove di un uso militare, e le stesse stazioni hanno impieghi civili comuni.",
     "fonti": [
      {
       "nome": "Taiwan News (in cinese)",
@@ -905,6 +905,11 @@
      {
       "nome": "United Daily News (Taiwan, vicino al Kuomintang, in cinese)",
       "url": "https://udn.com/news/story/10930/9939067"
+     },
+     {
+      "nome": "Taipei Times (Taiwan, vicino al partito di governo)",
+      "titolo": "Satellite navigation company denies Chinese collusion",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869559"
      }
     ]
    }

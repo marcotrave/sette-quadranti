@@ -1,5 +1,106 @@
 [
  {
+  "titolo": "Guerra in Somalia (Baidoa e al-Shabaab)",
+  "area": "africa",
+  "attiva": true,
+  "aperta": "2026-12-16",
+  "cronologia": [
+   {
+    "data": "2026-03-30",
+    "testo": "Le truppe federali prendono Baidoa, capoluogo dello Stato del Sud-Ovest, dopo che Mogadiscio ha respinto la rielezione contestata del presidente regionale Abdiaziz Laftagareen, che si dimette lo stesso giorno; a giugno gli succede Aden Madobe, sostenuto dal governo federale.",
+    "fonti": [
+     {
+      "nome": "Nala Center (bollettino settimanale, 8 dicembre)",
+      "url": "https://www.nalacenter.org/uploads/nala-weekly/Nala-Weekly-Issue-11.pdf"
+     },
+     {
+      "nome": "AP (via Hiiraan Online)",
+      "url": "https://hiiraan.com/news4/2026/Dec/206993/fighters_loyal_to_former_state_president_take_control_of_the_somali_city_of_baidoa.aspx"
+     }
+    ]
+   },
+   {
+    "data": "2026-10-23",
+    "testo": "Il rapporto del gruppo di esperti ONU su al-Shabaab, il movimento jihadista legato ad al-Qaeda, conta circa 3,3 milioni di sfollati interni a fine agosto e 1,11 milioni di nuovi spostamenti da novembre 2025, dovuti per il 77% alla siccità e per il 18% ai conflitti, che però da giugno sono la prima causa. Circa 400 i civili uccisi in episodi legati al conflitto fino a metà settembre; ad agosto e settembre attacchi attribuiti ad al-Shabaab colpiscono Baidoa.",
+    "fonti": [
+     {
+      "nome": "Consiglio di sicurezza ONU, S/2026/846 (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/file/local/2148164/n2625816.pdf"
+     }
+    ]
+   },
+   {
+    "data": "2026-11-05",
+    "testo": "Cinque giudici della Corte suprema stabiliscono che il mandato del presidente somalo Hassan Sheikh Mohamud è scaduto: la proroga da quattro a cinque anni votata in marzo non vale per chi era già in carica. Il governo respinge la sentenza; Puntland e Jubaland, due Stati membri della federazione, hanno sospeso la cooperazione con Mogadiscio.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://aljazeera.com/news/2026/11/19/somalias-constitutional-overhaul-tests-its-fragile-federal-bargain"
+     },
+     {
+      "nome": "Daily News Egypt – DNE Africa (Il Cairo)",
+      "url": "https://africa.dailynewsegypt.com/somalia-al-shabaab-explained/"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-08",
+    "testo": "Con un'offensiva cominciata il 6 dicembre le forze fedeli a Laftagareen prendono quasi tutta Baidoa; truppe federali e amministrazione Madobe ripiegano verso l'aeroporto, protetto dai soldati etiopi della missione dell'Unione africana AUSSOM. I residenti contano almeno 40 morti nel primo giorno, un ufficiale parla di quasi 80 soldati uccisi; manca un bilancio indipendente. Mogadiscio attribuisce l'attacco anche ad al-Shabaab, Laftagareen nega ogni legame; la Turchia nega di aver bombardato la città con i suoi F-16.",
+    "fonti": [
+     {
+      "nome": "AP (via Hiiraan Online)",
+      "url": "https://hiiraan.com/news4/2026/Dec/206993/fighters_loyal_to_former_state_president_take_control_of_the_somali_city_of_baidoa.aspx"
+     },
+     {
+      "nome": "Daily Maverick (testo Reuters)",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-07-fighting-in-southern-somali-city-of-baidoa-kills-at-least-40-residents-say/"
+     },
+     {
+      "nome": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/09/turkey-f16s-somalia-baidoa/"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-12",
+    "testo": "L'Uganda ritira gli ultimi equipaggi presenti in Somalia su base bilaterale dopo lo schianto di un elicottero somalo con due piloti ugandesi vicino a Baidoa; il suo contingente resta in AUSSOM. Lo stesso giorno i presidenti di Puntland e Jubaland chiedono a Mohamud di annunciare entro fine dicembre che lascerà il potere.",
+    "fonti": [
+     {
+      "nome": "Garowe Online (Puntland)",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/uganda-pulls-all-technical-staff-from-somali-air-force-army-chief-says"
+     },
+     {
+      "nome": "New Vision (Kampala, quotidiano a controllo statale)",
+      "url": "https://www.newvision.co.ug/category/news/updf-to-withdraw-remaining-air-crew-members-f-NV_245699_122026"
+     },
+     {
+      "nome": "Daily News Egypt – DNE Africa (Il Cairo)",
+      "url": "https://africa.dailynewsegypt.com/somalia-al-shabaab-explained/"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-15",
+    "testo": "Laftagareen chiede ad AUSSOM la consegna del palazzo presidenziale di Baidoa, dentro il perimetro protetto dagli etiopi, accanto al quale restano tra 1.500 e 2.000 soldati federali: il comandante del settore aveva avvertito il 12 che il campo può diventare un fronte. Davanti agli ambasciatori Mogadiscio accusa al-Shabaab e «attori stranieri» di sostenere l'offensiva, senza riscontri indipendenti; gli Emirati, chiamati in causa nelle settimane precedenti, negano ingerenze.",
+    "fonti": [
+     {
+      "nome": "Garowe Online (Puntland)",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-aussom-warns-of-possible-clashes-in-baidoa"
+     },
+     {
+      "nome": "Garowe Online (Puntland), rassegna del 16 dicembre",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-roundup-envoys-meet-opposition-as-mogadishu-blames-foreign-actors-for-baidoa"
+     },
+     {
+      "nome": "Daily News Egypt – DNE Africa (Il Cairo)",
+      "url": "https://africa.dailynewsegypt.com/baidoa-palace-aussom/"
+     }
+    ]
+   }
+  ],
+  "id": "somalia"
+ },
+ {
   "titolo": "Guerra nel Sahel (Mali, Burkina Faso, Niger)",
   "area": "africa",
   "attiva": true,

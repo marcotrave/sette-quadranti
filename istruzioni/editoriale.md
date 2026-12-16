@@ -105,7 +105,7 @@ Editoriale del Grand Continent sul vertice di Shenzhen (non il registro polemico
 L'editoriale della domenica (globale) ha "genere": "commento" (lo script lo esige la domenica e lo rifiuta negli altri
 giorni). Ammessi: giudizio dell'autore non attribuito ma argomentato, tesi netta e polemica, ironia, una domanda
 retorica, apertura antitetica, più di un'analogia. Restano: rimandi [n] e almeno 6 fonti, regola sull'Ucraina, carta,
-chiusura con segnali concreti, date assolute, titolo e sommario, prima persona al massimo una volta. Mai caricatura di
+chiusura con al massimo due segnali, date assolute, titolo e sommario, prima persona al massimo una volta. Mai caricatura di
 persone, insulto o scherno: l'ironia colpisce scelte e contraddizioni. Nei giorni feriali niente domande retoriche,
 sarcasmo né caricatura.
 
@@ -117,7 +117,9 @@ sarcasmo né caricatura.
 3. Scrivi, con titolo, sommario e carta; poi misura_stile.py e correzioni (vedi "Ritmo e misura").
 4. SALVA SUBITO e pubblica con tools/pubblica.sh, prima della verifica.
 5. Verifica: riapri la fonte delle due o tre affermazioni più delicate (numeri, attribuzioni, elenchi) e controlla che
-   dica esattamente quello e che negli elenchi non manchi nessuno. Controlla URL, codici della carta, regola
+   dica esattamente quello e che negli elenchi non manchi nessuno. Non rendere più forte ciò che la fonte dice: "non
+   tra le massime priorità" non è "non tra le priorità". Poi 1-2 ricerche sugli ultimi 7 giorni: è uscito un fatto
+   (annuncio, voto, smentita) che cambia la conclusione? Se sì, entra nel testo. Controlla URL, codici della carta, regola
    sull'Ucraina, chiusura; rileggi una volta solo per la proprietà lessicale, le frasi d'apertura dei paragrafi e la prima menzione di persone,
    partiti e sigle (carica e Paese).
    Correggi e ripubblica.

@@ -3,6 +3,8 @@
 
   python3 tools/classifica.py [AAAA-MM-GG]                 # elenco numerato delle voci del giorno (predefinito: oggi)
   python3 tools/classifica.py [AAAA-MM-GG] --ordine 7,2,15,…  # salva la classifica: TUTTI i numeri dell'elenco, dalla più importante
+  python3 tools/classifica.py --crisi                      # crisi aperte, nell'ordine attuale
+  python3 tools/classifica.py --crisi id1,id2,…            # salva l'ordine delle crisi: TUTTE quelle aperte, dalla più grave
   python3 tools/classifica.py --aree [giorni]              # quante volte ogni area è nelle prime sei (predefinito: 7 giorni)
 """
 import sys, os
@@ -14,7 +16,24 @@ from salva import carica, scrivi, controlla_doc, AREE, DATA
 PRIME = 6
 
 
+def crisi(a):
+    tutte = carica('evidenza')
+    aperte = {c['id']: c for c in tutte if c.get('attiva') is not False}
+    if a:
+        ids = [x for x in ' '.join(a).replace(',', ' ').split()]
+        if sorted(ids) != sorted(aperte):
+            sys.exit(f'Ordine NON salvato: servono tutte le crisi aperte, una volta sola. Mancano: {sorted(set(aperte) - set(ids))}; '
+                     f'non aperte o sconosciute: {sorted(set(ids) - set(aperte))}')
+        for n, x in enumerate(ids, 1): aperte[x]['ordine'] = n
+        for c in tutte:
+            if c['id'] not in aperte: c.pop('ordine', None)
+        scrivi('evidenza', tutte)
+        print('Ordine delle crisi salvato:')
+    for c in sorted(aperte.values(), key=lambda c: c.get('ordine', 99)): print(f"  {c.get('ordine', '-')}. {c['id']}: {c['titolo']}")
+
+
 def main(a):
+    if a[:1] == ['--crisi']: return crisi(a[1:])
     tutte = carica('notizie')
     if a[:1] == ['--aree']:
         n = int(a[1]) if len(a) > 1 else 7

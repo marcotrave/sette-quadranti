@@ -389,6 +389,8 @@ def main(a):
     vecchio = next((d for d in dati if d.get('id') == ident), None)
     if unisci and vecchio:
         doc = {**vecchio, **doc}
+    if c == 'evidenza' and vecchio:  # ordine e coordinate non si perdono se la sessione riscrive la scheda
+        doc = {**{k: vecchio[k] for k in ('ordine', 'punto') if k in vecchio}, **doc}
     doc['id'] = ident
     e = controlla_doc(c, doc) + regole_doc(c, doc)
     if c == 'editoriali':

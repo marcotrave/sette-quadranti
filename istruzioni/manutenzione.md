@@ -15,7 +15,7 @@ Alla fine di ogni sessione di manutenzione aggiorna "Cose aperte" e pubblica.
   16/12). Va aggiornata se cambiano hosting, posta o se si aggiungono statistiche, moduli o contenuti esterni.
   Segnalazioni: settequadrantiadmin@gmail.com (piè di pagina e pagina Metodo).
 - Pagina: index.html (un solo file: HTML, CSS, JS). Dati in dati/ (mai a mano: tools/salva.py).
-- Prima pagina (decisione di Marco, 16/12): a sinistra editoriale, carta delle crisi (campo "punto"), letture; a destra le
+- Prima pagina (decisione di Marco, 16/12): a sinistra editoriale, carta delle crisi (campi "punto" e "ordine", da tools/classifica.py --crisi), letture; a destra le
   notizie, prime sei per importanza e poi per giorno (campi "importanza", da tools/classifica.py, e "quando").
 - Controlli meccanici: tools/salva.py (schema, fonti vietate, formule, limiti: rifiuta i documenti fuori regola).
 - Cruscotto: controlli/metriche.md (tools/metriche.py, aggiornato ogni mattina dalla Verifica quotidiana su GitHub);

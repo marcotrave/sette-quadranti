@@ -32,6 +32,8 @@ last_run delle attività il cui nome comincia con "Sette quadranti – 1.", "–
 7. Crisi in evidenza (criterio in notizie.md): le crisi aperte soddisfano ancora il criterio? Ne manca una evidente?
    Ce n'è una aperta per riempire o che mescola conflitti diversi? Le cronologie registrano sviluppi reali? Se una
    decisione è chiaramente sbagliata correggila; se è discutibile proponila a Marco.
+   Ordine per gravità (python3 tools/classifica.py --crisi): è ancora giusto? Cambialo solo per uno spostamento reale di
+   peso, non per le notizie della settimana, e di' a Marco quale crisi hai spostato e perché.
    Classifica delle notizie ("Importanza" in notizie.md): su due giornate, le prime sei rispettano il criterio? Con
    python3 tools/classifica.py --aree conta le aree nelle prime sei: se una manca sempre non riequilibrare, ma di' a Marco
    se dipende dai fatti o da una raccolta debole.

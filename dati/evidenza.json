@@ -102,7 +102,8 @@
   "punto": [
    43.6,
    3.1
-  ]
+  ],
+  "ordine": 11
  },
  {
   "titolo": "Guerra nel Sahel (Mali, Burkina Faso, Niger)",
@@ -227,7 +228,8 @@
   "punto": [
    -1,
    15
-  ]
+  ],
+  "ordine": 9
  },
  {
   "titolo": "Conflitto Pakistan-Afghanistan",
@@ -268,7 +270,8 @@
   "punto": [
    67,
    32
-  ]
+  ],
+  "ordine": 12
  },
  {
   "titolo": "Guerra in Etiopia (Tigray, Amhara) e tensione con l'Eritrea",
@@ -331,7 +334,8 @@
   "punto": [
    38.5,
    12.5
-  ]
+  ],
+  "ordine": 8
  },
  {
   "titolo": "Guerra Yemen-Arabia Saudita (Houthi)",
@@ -540,7 +544,8 @@
   "punto": [
    45,
    16
-  ]
+  ],
+  "ordine": 4
  },
  {
   "titolo": "Guerra nell'est della RD Congo",
@@ -683,7 +688,8 @@
   "punto": [
    28.5,
    -2
-  ]
+  ],
+  "ordine": 7
  },
  {
   "titolo": "Haiti: bande armate e Gang Suppression Force",
@@ -796,7 +802,8 @@
   "punto": [
    -72.4,
    18.9
-  ]
+  ],
+  "ordine": 10
  },
  {
   "titolo": "Guerra in Sudan",
@@ -953,7 +960,8 @@
   "punto": [
    29.5,
    14.5
-  ]
+  ],
+  "ordine": 2
  },
  {
   "titolo": "Guerra civile in Myanmar",
@@ -1008,7 +1016,8 @@
   "punto": [
    96,
    21
-  ]
+  ],
+  "ordine": 6
  },
  {
   "titolo": "Gaza: tregua, occupazione e crisi umanitaria",
@@ -1123,7 +1132,8 @@
   "punto": [
    34.4,
    31.4
-  ]
+  ],
+  "ordine": 5
  },
  {
   "aperta": "2026-11-10",
@@ -1462,7 +1472,8 @@
   "punto": [
    35,
    48.5
-  ]
+  ],
+  "ordine": 1
  },
  {
   "aperta": "2026-11-04",
@@ -1899,6 +1910,7 @@
   "punto": [
    56,
    27
-  ]
+  ],
+  "ordine": 3
  }
 ]

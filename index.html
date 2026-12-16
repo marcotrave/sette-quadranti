@@ -443,7 +443,7 @@ function vMetodo(){return `<div class="wrap met"><h2 class="sez">Come lavora Set
 <h3>L'ordine delle notizie</h3>
 <p>Nella prima pagina le sei notizie più importanti della giornata stanno in alto, le altre seguono per giorno. L'importanza si misura, in quest'ordine, su vittime e sfollati, coinvolgimento diretto di più Stati, effetti sull'ordine internazionale (rotte commerciali, energia, alleanze, non proliferazione) e cambiamenti difficili da annullare. Non contano la novità, lo spazio sui media o l'area geografica. Una voce ufficiale entra tra le prime sei solo se contiene anche un fatto accertato.</p>
 <h3>Le crisi in evidenza</h3>
-<p>Una crisi entra in evidenza per la sua gravità, non per la novità: un numero alto di vittime o di sfollati, il coinvolgimento diretto di più Stati, effetti sull'ordine internazionale (rotte commerciali, energia, alleanze, non proliferazione). La cronologia registra solo gli sviluppi che cambiano qualcosa; la scheda si chiude quando la crisi non risponde più a questi criteri.</p>
+<p>Una crisi entra in evidenza per la sua gravità, non per la novità: un numero alto di vittime o di sfollati, il coinvolgimento diretto di più Stati, effetti sull'ordine internazionale (rotte commerciali, energia, alleanze, non proliferazione). La cronologia registra solo gli sviluppi che cambiano qualcosa; la scheda si chiude quando la crisi non risponde più a questi criteri. Le crisi sono numerate dalla più alla meno grave, secondo il loro peso complessivo sugli stessi criteri; l'ordine si rivede ogni settimana.</p>
 <h3>Territori contesi e occupati</h3>
 <p>Status e confini contestati sono descritti secondo il diritto internazionale e le risoluzioni delle Nazioni Unite, non secondo la posizione di una delle parti. Annessioni e rivendicazioni non riconosciute sono riportate come posizioni di chi le sostiene, mai come dati di fatto. Così la Crimea e le regioni ucraine controllate dalla Russia sono territorio ucraino sotto occupazione (risoluzione 68/262 dell'Assemblea generale); la Cisgiordania e Gerusalemme Est sono territori palestinesi occupati (risoluzione 2334 del Consiglio di sicurezza); l'annessione israeliana delle alture del Golan non è riconosciuta (risoluzione 497); Cipro Nord è un'entità riconosciuta solo dalla Turchia (risoluzione 541); il Sahara occidentale è un territorio non autonomo secondo l'ONU. Dove le Nazioni Unite non hanno una posizione univoca, come per Taiwan o il Kosovo, si descrive la situazione di fatto e si riportano le posizioni delle parti, attribuite.</p>
 <h3>I limiti</h3>
@@ -527,7 +527,7 @@ render();
  // ultimi due mesi dai file mensili; se l'indice manca, il vecchio file unico
  const recenti=async k=>{try{if(S.ind)await caricaMesi(k,mesiDi(k).slice(0,2));else{S[k]=(await get(CO[k])).filter(Boolean).sort(byData)}}catch(e){S[k]=[];S.lost=true}S.got[k]=1};
  try{S.ind=await get('indice')}catch(e){S.ind=null}
- await Promise.all([recenti('ed'),recenti('nw'),carica('so','sommari',(x,y)=>x.dal<y.dal?1:-1),carica('ev','evidenza'),recenti('le'),
+ await Promise.all([recenti('ed'),recenti('nw'),carica('so','sommari',(x,y)=>x.dal<y.dal?1:-1),carica('ev','evidenza',(x,y)=>(x.ordine||99)-(y.ordine||99)),recenti('le'),
   get('stato').then(m=>{S.meta=m}).catch(()=>{S.meta=null})]);
  clearTimeout(timer);db=true;render();
 })();

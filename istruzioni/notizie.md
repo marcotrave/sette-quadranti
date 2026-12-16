@@ -116,6 +116,10 @@ diversi. Si chiude (attiva:false, con una voce finale che dice perché) solo qua
 esaurito: silenzio delle fonti o tregua precaria non bastano. La cronologia registra solo sviluppi che cambiano qualcosa:
 aggiungi una voce solo in quel caso (parti dalle notizie di oggi), risalva il documento intero. Annota aperture e
 chiusure; il controllo del mercoledì le rivede.
+Ordine (decisione di Marco, 16/12): le crisi sono numerate dalla più alla meno grave, secondo il peso complessivo sui tre
+criteri qui sopra; contano la dimensione e la durata, non le notizie del giorno. Ogni giorno l'ordine NON si tocca: si
+rivede il mercoledì. Solo se apri o chiudi una crisi rilancia python3 tools/classifica.py --crisi id1,id2,… con tutte le
+crisi aperte, inserendo la nuova al suo posto senza spostare le altre tra loro.
 
 ## Conservazione
 Notizie più vecchie di 90 giorni: per settimana ISO e area scrivi il sommario (120-200 parole, fatti chiave, fino a 6

@@ -58,6 +58,8 @@ sessioni o ricerche "extended", stima il costo e chiedi.
   aperta la crisi "somalia". Nel controllo del 23/12 verificare che le istituzioni non si ripetano più.
 - Parallel: tenuto per le notizie con tetto di un terzo alle fonti fuori elenco (decisione di Marco, 16/12); non esteso a
   editoriale e letture. Da guardare il 23/12: "% fuori elenco" e accuse rettificate nelle notizie.
+- Stile degli editoriali: dal 17/12 regole "Ritmo e misura" e istruzioni/modello-editoriale.md, misurate con
+  tools/misura_stile.py. Rileggere con Marco dopo una settimana: gli editoriali si somigliano troppo al modello?
 - Testate fuori elenco ricorrenti e identificabili: proporre a Marco quali aggiungere a fonti.md.
 - Controllo della pagina nel controllo del mercoledì (sola lettura, con tools/prova_pagina.sh): proposto, non deciso.
 - Crisi ↔ editoriali: la pagina accetta un campo facoltativo "parole" nelle schede delle crisi per collegarle meglio;

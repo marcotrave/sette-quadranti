@@ -9,7 +9,8 @@ last_run delle attività il cui nome comincia con "Sette quadranti – 1.", "–
    diversi? Segnala giorni mancanti o sessioni fallite. Con git log --format='%ad %s' --date=iso verifica che le
    sessioni pubblichino un'unità alla volta (commit distanziati), non tutto nello stesso minuto.
 2. Editoriali: almeno tre. Ricontrolla sulla fonte le due affermazioni più delicate (numeri, attribuzioni, voti,
-   elenchi: un elenco incompleto è un errore). Controlla attacco diretto, chiusura con segnali concreti, un'analisi
+   elenchi: un elenco incompleto è un errore). Con python3 tools/misura_stile.py AAAA-MM-GG controlla lunghezza, ritmo
+   e tempi verbali di ogni editoriale dal 17/12. Controlla attacco diretto, chiusura con al massimo due segnali, un'analisi
    della regione, orientamento delle fonti di parte, regola sull'Ucraina, codici della carta coerenti con le etichette.
    Le formule vietate le blocca lo script: guarda gli AVVISI di python3 tools/salva.py --controlla.
 3. Letture: tre di quadranti diversi. Apri l'originale: il riassunto dice ciò che l'autore sostiene? autore, data,

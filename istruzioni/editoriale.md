@@ -28,7 +28,7 @@ Almeno 6 fonti distinte, un testo primario quando esiste, un'analisi di un autor
 Niente AllAfrica. Le analisi di contesto possono essere vecchie di mesi, purché pertinenti.
 
 ## Costruzione
-- 700-1000 parole per lettori esperti. Analisi, non cronaca: nessi causali, vincoli interni e internazionali degli
+- 700-850 parole per lettori esperti (vedi "Ritmo e misura"). Analisi, non cronaca: nessi causali, vincoli interni e internazionali degli
   attori, scarto dalla lettura dominante.
 - Primo paragrafo: l'idea portante enunciata come affermazione, anche come scioglimento in chiusura di paragrafo, dopo
   una frase che fissa la situazione.
@@ -39,12 +39,31 @@ Niente AllAfrica. Le analisi di contesto possono essere vecchie di mesi, purché
   dei due editoriali precedenti.
 - Ogni paragrafo entra subito nel merito con un fatto, un attore o un argomento: nessuna frase che annuncia ciò che
   segue ("I fatti sono pochi e netti", "La posta si misura in cifre", "Il calendario è stretto").
-- Ultimo paragrafo: implicazioni di medio periodo e segnali concreti delle settimane successive (scadenze, voti,
-  decisioni attese), mai una massima. Ci si entra con il fatto o la scadenza, non con "Nel medio periodo", "In
-  prospettiva", "In conclusione".
+- Ultimo paragrafo: implicazioni di medio periodo e al massimo DUE segnali concreti delle settimane successive, scelti
+  perché decidono la questione, in prosa e mai in elenco ("i segnali sono tre: …; …; …", "se… se… se…"). Può chiudere
+  anche un giudizio argomentato; mai una massima. Ci si entra con il fatto o la scadenza, non con "Nel medio periodo",
+  "In prospettiva", "In conclusione".
 - Titolo: 6-10 parole, un solo enunciato, senza due punti, asciutto e assertivo. Sommario: 1-2 frasi sulla conseguenza o
   la posta in gioco, senza ripetere il primo paragrafo (lo script rifiuta il 50% di parole in comune).
 - Collega, se utile, all'editoriale precedente sulla stessa area.
+
+## Ritmo e misura (decisione di Marco, 16/12)
+Vale tutti i giorni, domenica compresa. Esempio approvato: istruzioni/modello-editoriale.md. Leggilo per intero prima di
+scrivere e imitane il passo, non la costruzione né le formule.
+- Lunghezza: 700-850 parole, rimandi esclusi. Frasi di 18-23 parole in media, nessuna oltre 40, almeno cinque di 10
+  parole o meno: la frase breve cade dove c'è il punto, mai più di due di seguito.
+- Una frase, un'idea, con il soggetto vicino al verbo. Non spezzare però un ragionamento in frasette: dove c'è una causa
+  o un'opposizione, il connettivo si scrive.
+- Scegli. Un dato, una sigla, una data o un nome restano solo se il ragionamento senza di loro non sta in piedi. Di una
+  serie di cifre tieni quella che mostra il cambiamento. Ciò che è verificato ma non serve si taglia.
+- Tagliando non si perdono mai: la replica di chi è criticato o accusato, almeno una voce della regione, le cautele
+  ("avrebbe", "non risulta", "secondo") e l'attribuzione delle fonti anonime.
+- Tempi verbali: niente passato remoto. Per i fatti recenti passato prossimo ("ha vietato"); per i precedenti storici
+  passato prossimo o presente storico ("nel 1996 la corte assolve Geagea"), trapassato per ciò che precede. Il passato
+  remoto resta solo dentro una citazione testuale o se ogni alternativa è scorretta. Non mescolare presente storico e
+  passato prossimo nello stesso episodio.
+- Controllo: python3 tools/misura_stile.py /tmp/ed.json PRIMA di salvare; correggi ciò che è segnato con <<< e giudica
+  uno per uno i passati remoti indicati (sono candidati, non errori certi).
 
 ## Voce e lessico
 - Registro sobrio, analitico, autorevole, come le riviste di studi internazionali (ISPI, AffarInternazionali, Le Grand
@@ -71,10 +90,11 @@ Commento ISPI sul vertice NATO di Ankara:
   meglio del previsto");
 - progressione argomentativa con connettivi logici e concessivi (certo… ma, eppure, tanto più che); "ebbene",
   "certo", "ormai", "indubbiamente" al massimo una volta ciascuno (lo script lo controlla);
-- frasi di lunghezza molto variabile: periodi lunghi con incisi e parentesi, alternati a frasi brevi che fissano il punto;
+- frasi di lunghezza variabile, entro i limiti di "Ritmo e misura": qualche periodo più ampio, alternato a frasi brevi
+  che fissano il punto;
 - Paesi, cifre e date dentro la frase che li usa, non in paragrafi di sola cronaca;
 - giudizio misurato e senza prima persona, con una punta d'ironia controllata quando il fatto la consente;
-- enumerazioni lunghe scandite da punto e virgola, con il chiarimento tra parentesi.
+- enumerazioni rare e corte; se un elenco serve, dev'essere completo.
 Editoriale del Grand Continent sul vertice di Shenzhen (non il registro polemico):
 - apertura scenica (una sala, un cerimoniale, la disposizione degli attori letti come documento politico), con il
   dettaglio accertato e citato;
@@ -94,7 +114,7 @@ sarcasmo né caricatura.
    (2-3 ricerche) e annotalo.
 2. Scegli UNA idea portante; approfondisci con 6-10 ricerche (almeno una nella lingua della regione) e 2-3 letture di
    analisi o reportage, almeno una della regione.
-3. Scrivi, con titolo, sommario e carta.
+3. Scrivi, con titolo, sommario e carta; poi misura_stile.py e correzioni (vedi "Ritmo e misura").
 4. SALVA SUBITO e pubblica con tools/pubblica.sh, prima della verifica.
 5. Verifica: riapri la fonte delle due o tre affermazioni più delicate (numeri, attribuzioni, elenchi) e controlla che
    dica esattamente quello e che negli elenchi non manchi nessuno. Controlla URL, codici della carta, regola

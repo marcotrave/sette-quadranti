@@ -17,7 +17,9 @@ ricerche.
 4. Struttura. Idea portante nel primo paragrafo; analisi e non cronaca; ultimo paragrafo con implicazioni e segnali
    concreti. Confronta con python3 tools/contesto.py --incipit: se attacco e sequenza ricalcano un editoriale recente, o
    un paragrafo apre con una frase che annuncia il contenuto, il voto non supera 3; correggi riformulando solo quelle
-   frasi, senza toccare fatti e fonti.
+   frasi, senza toccare fatti e fonti. Lancia python3 tools/misura_stile.py (regole in "Ritmo e misura" di
+   editoriale.md): spezza le frasi oltre 40 parole e togli i passati remoti evitabili; se la lunghezza è fuori misura o
+   la chiusa è un elenco di scadenze, il voto non supera 3 e correggi tagliando, mai la replica né la voce regionale.
 5. Regole. Rileggi ogni frase chiedendoti chi fa che cosa e correggi riscrivendo solo la frase: metafore incoerenti,
    astratti che agiscono come persone, pronomi senza antecedente nella frase, termini impropri rispetto ai fatti; più di
    un difetto così porta il voto sotto 4. Poi: persone, partiti e sigle presentati alla prima menzione con carica e Paese (comuni.md; correggi aggiungendo solo

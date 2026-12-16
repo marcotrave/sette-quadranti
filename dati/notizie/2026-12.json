@@ -266,6 +266,77 @@
  },
  {
   "data": "2026-12-16",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "G20 di Miami: pubblicata la «Dichiarazione di Doral» senza la firma del Brasile, niente clima né guerra in Ucraina",
+    "natura": "fatto",
+    "sintesi": "Il testo diffuso dalla Casa Bianca il 15 dicembre, sottoscritto anche da Cina e Russia, afferma il diritto sovrano di ogni Paese al proprio mix energetico, lascia agli Stati le regole sull'intelligenza artificiale (chiamata «Super Intelligence» per riguardo alla presidenza americana) e giudica essenziale la libertà di navigazione a Hormuz, Bab el-Mandeb e nel Mar Nero. Il ministero degli Esteri brasiliano non lo riconosce come dichiarazione dei leader: contesta l'esclusione del clima e del Sudafrica e la legittimazione dei dazi. Per prassi la dichiarazione richiede il consenso di tutti i membri, già incrinato nel 2025 dal boicottaggio americano del vertice di Johannesburg. Riad presiederà nel 2030.",
+    "fonti": [
+     {
+      "nome": "Casa Bianca (testo integrale)",
+      "titolo": "Doral Declaration",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+     },
+     {
+      "nome": "Agência Brasil (agenzia pubblica brasiliana)",
+      "titolo": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca"
+     },
+     {
+      "nome": "Sabq (Arabia Saudita, filogovernativo)",
+      "url": "https://sabq.org/en/article/saudi-arabia-to-assume-g20-presidency-in-2030-as-doral-declaration-pledges"
+     },
+     {
+      "nome": "Council on Foreign Relations (USA; analisi, 14 dicembre)",
+      "titolo": "The Doral G20: Geopolitics Trumps Economics",
+      "url": "https://www.cfr.org/articles/the-doral-g20-geopolitics-trumps-economics"
+     }
+    ]
+   },
+   {
+    "titolo": "Brasile, Canada e Messico lanciano un partenariato a tre a margine del G20, senza nominare gli Stati Uniti",
+    "natura": "fatto",
+    "sintesi": "La dichiarazione di sei pagine del 15 dicembre, firmata dal presidente brasiliano Luiz Inácio Lula da Silva, dal premier canadese Mark Carney e dalla presidente messicana Claudia Sheinbaum, prevede cooperazione su commercio, minerali critici e crimine organizzato nel rispetto della sovranità, difende l'Accordo di Parigi e il sistema multilaterale e fissa un nuovo incontro nel 2027, senza obiettivi quantificati. Ottawa e Brasilia avviano anche negoziati per un accordo di libero scambio. Con Washington, invece, Carney non registra progressi, mentre a gennaio i dazi sulle auto canadesi possono salire al 50%.",
+    "fonti": [
+     {
+      "nome": "Folha de S.Paulo",
+      "titolo": "No G20, Brasil, Canadá e México anunciam parceria para ampliar cooperação",
+      "url": "https://www1.folha.uol.com.br/mundo/2026/12/no-g20-brasil-canada-e-mexico-anunciam-parceria-para-ampliar-cooperacao.shtml"
+     },
+     {
+      "nome": "Global News (Canada)",
+      "url": "https://globalnews.ca/news/12193083/mark-carney-g20-summit-miami"
+     },
+     {
+      "nome": "AP (via ABC News)",
+      "titolo": "Carney rules out a bad trade deal with Trump",
+      "url": "https://abcnews.com/Business/wireStory/carney-rules-bad-trade-deal-trump-warns-ai-138949327"
+     }
+    ]
+   },
+   {
+    "titolo": "Corte penale internazionale: il vicepresidente Aitala chiede all'UE lo «statuto di blocco» e un conto in una banca centrale dell'eurozona",
+    "natura": "fatto",
+    "sintesi": "Il 15 dicembre a Strasburgo, ritirando il premio Sacharov assegnato alla Corte, il giudice Rosario Aitala definisce urgenti le due misure contro le sanzioni statunitensi decise a ottobre sull'intera istituzione, operative da aprile: nove transazioni su dieci della CPI passano per l'Unione. Lo statuto vieterebbe alle imprese europee di applicarle. Bruxelles si dice pronta a ogni misura necessaria ma punta ancora a convincere Washington, il cui segretario di Stato Marco Rubio ha promesso di smantellare la Corte «pezzo per pezzo».",
+    "fonti": [
+     {
+      "nome": "Euronews",
+      "titolo": "'Time to act is now': ICC urges EU to take action to protect it against US sanctions",
+      "url": "https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions"
+     },
+     {
+      "nome": "Punch (Nigeria, con AFP)",
+      "titolo": "ICC seeks EU protection against US sanctions",
+      "url": "https://punchng.com/icc-seeks-eu-protection-against-us-sanctions/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-16_globale"
+ },
+ {
+  "data": "2026-12-16",
   "area": "europa",
   "voci": [
    {

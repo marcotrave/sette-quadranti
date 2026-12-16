@@ -1,6 +1,107 @@
 [
  {
   "data": "2026-12-16",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Iraq: il premier al-Zaidi scioglie tre brigate di Kataib Hezbollah, che rifiuta di lasciare la roccaforte di Jurf al-Sakhar",
+    "natura": "fatto",
+    "sintesi": "Il 15 dicembre, alla scadenza dell'ultimatum per la cittadina a sud di Baghdad, il primo ministro iracheno Ali al-Zaidi dissolve le brigate 45, 46 e 47 e il comando operativo al-Jazira delle Forze di mobilitazione popolare, l'ombrello statale delle milizie: i combattenti hanno 72 ore per presentarsi ai campi di raccolta, rompendo con il gruppo filoiraniano, o rischiano l'arresto. Kataib Hezbollah parla di decisioni «emotive» e invita i suoi alla calma. La coalizione sciita di governo sostiene al-Zaidi. Per il Middle East Council di Doha gli Stati arabi avanzano, ma le armi dei gruppi restano in circolazione.",
+    "fonti": [
+     {
+      "nome": "Shafaq News (Iraq, testata curda fayli)",
+      "titolo": "Al-Zaidi orders dissolution of three Kataib Hezbollah brigades, PMF command",
+      "url": "http://www.shafaq.com/en/Iraq/Al-Zaidi-dissolves-Al-Jazeera-Operations-Command-and-Kataib-Hezbollah-brigades"
+     },
+     {
+      "nome": "Shafaq News (in arabo)",
+      "titolo": "كتائب حزب الله ترد على قرارات الزيدي",
+      "url": "https://shafaq.com/ar/%D8%B3%DB%8C%D8%A7%D8%B3%D8%A9/%D9%83%D8%AA%D8%A7-%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%B1%D9%8A%D8%AF-%D8%B9%D9%84%D9%89-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D8%A7%D9%84%D8%A7%D9%86%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D9%88%D8%AA%D8%AF%D8%B9%D9%88-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D9%8A%D9%87%D8%A7-%D9%84%D8%B6%D8%A8%D8%B7-%D8%A7%D9%84%D9%86%D9%81%D8%B3"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/15/iraqs-ruling-coalition-backs-al-zaidis-push-to-assert-state-authority/"
+     },
+     {
+      "nome": "Middle East Council on Global Affairs (Doha, sede in Qatar; analisi)",
+      "titolo": "Arab Governments' Fleeting Opportunity to Tackle Non-State Actors",
+      "url": "https://mecouncil.org/blog_posts/arab-governments-fleeting-opportunity-to-tackle-non-state-actors/"
+     }
+    ]
+   },
+   {
+    "titolo": "Iran-Stati Uniti: Teheran dice di aver ordinato di rompere il blocco navale, colpita a Hormuz una metaniera del Qatar",
+    "natura": "voce-ufficiale",
+    "sintesi": "Il segretario del Consiglio supremo di sicurezza nazionale iraniano Mohsen Rezaei afferma il 14 dicembre che le forze armate hanno l'ordine di colpire le navi americane oltre una distanza non precisata e che, senza l'accettazione di sette condizioni, non ci saranno né riapertura dello Stretto né negoziati. Il comando statunitense CENTCOM dichiara 170 mercantili dirottati dalla ripresa del blocco, il 14 luglio. Lo stesso giorno un «oggetto non identificato» danneggia la metaniera Al Kharsaah, senza feriti: nessuna attribuzione da parte dell'armatore qatariota.",
+    "fonti": [
+     {
+      "nome": "BBC Persian",
+      "url": "https://www.bbc.com/persian/live/crjeq85en97vt"
+     },
+     {
+      "nome": "Euronews",
+      "titolo": "Iran threatens US warships as it says blockade-breaking has begun",
+      "url": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun"
+     },
+     {
+      "nome": "Al Jazeera (Qatar, finanziata da Doha, parte in causa)",
+      "titolo": "Qatar LNG carrier hit by 'unidentified object' in Strait of Hormuz",
+      "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+     }
+    ]
+   },
+   {
+    "titolo": "UE-Israele: Kallas è la prima a visitare il governo Eisenkot e parla di «nuove basi», ma i raid su Gaza continuano",
+    "natura": "fatto",
+    "sintesi": "Il 15 dicembre a Gerusalemme l'alta rappresentante UE Kaja Kallas incontra il ministro degli Esteri israeliano Yair Lapid, per il quale la violenza dei coloni «ci copre di vergogna», e saluta la svolta rispetto alle politiche «estremiste» del governo precedente. Sullo sfondo c'è la proposta di sospendere in parte Israele dal programma di ricerca Horizon. La protezione civile di Gaza, sotto l'autorità di Hamas, conta intanto almeno 28 palestinesi uccisi dall'insediamento del premier Gadi Eisenkot, il 10 dicembre, molti dei quali sfollati in tenda.",
+    "fonti": [
+     {
+      "nome": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/kallas-says-eu-and-israel-can-have-a-new-start-welcomes-shift-from-extremist-policies"
+     },
+     {
+      "nome": "Globes (Israele, in ebraico)",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567545"
+     },
+     {
+      "nome": "The Guardian",
+      "titolo": "New Israeli foreign minister says settler violence in West Bank 'brings shame on us'",
+      "url": "http://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Gazans say 'nothing has stopped the killing' under new Israeli government",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/15/gazans-say-nothing-has-stopped-the-killing-under-new-israeli-government/"
+     }
+    ]
+   },
+   {
+    "titolo": "Arabia Saudita-Stati Uniti: Riad firma la lettera d'accettazione per 48 F-35 da 24,3 miliardi di dollari",
+    "natura": "fatto",
+    "sintesi": "Secondo due fonti di Al-Monitor il ministero della Difesa saudita può ora negoziare il contratto con Lockheed Martin: sarebbe il primo Stato arabo e il secondo della regione, dopo Israele, ad avere il caccia. Il termine perché il Congresso bloccasse la vendita, approvata a settembre, è scaduto a ottobre, ma la Casa Bianca può ancora sospenderla. La firma arriva con il regno sotto attacco degli Houthi yemeniti e mentre il presidente statunitense Donald Trump apre alla consegna degli stessi aerei alla Turchia.",
+    "fonti": [
+     {
+      "nome": "Al-Monitor",
+      "titolo": "Saudi Arabia, US move ahead with $24B F-35 fighter jet sale: What to know",
+      "url": "https://www.al-monitor.com/originals/2026/12/saudi-arabia-us-move-ahead-24b-f-35-fighter-jet-sale-what-know"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "Saudi Arabia signs letter of offer for $24.3B F-35 deal with US",
+      "url": "http://www.aa.com.tr/en/middle-east/saudi-arabia-signs-letter-of-offer-for-243b-f-35-deal-with-us/4159114"
+     },
+     {
+      "nome": "Reuters (17 settembre)",
+      "titolo": "US clears way for $24.3 billion fighter jet sale to Saudi Arabia",
+      "url": "https://www.reuters.com/business/aerospace-defense/us-state-department-oks-possible-243-billion-military-aircraft-sale-saudi-arabia-2026-09-17"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-16_mena"
+ },
+ {
+  "data": "2026-12-16",
   "area": "latam",
   "voci": [
    {

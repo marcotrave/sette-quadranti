@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-16 13:35 UTC
+# Raccolta feed — 2026-12-16 13:46 UTC
 
-Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1621.
+Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1623.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -34,11 +34,11 @@ Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1621.
 | europa | Notes from Poland | OK | 5 | 12 |  |
 | europa | Novaya Gazeta Europe | OK | 39 | 100 |  |
 | europa | OC Media | OK | 16 | 16 |  |
-| europa | OSW | OK | 1 | 10 |  |
-| europa | RFE/RL | OK | 11 | 20 | (feed scoperto: https://www.rferl.org/api/) |
+| europa | OSW | OK | 0 | 10 |  |
+| europa | RFE/RL | OK | 10 | 20 | (feed scoperto: https://www.rferl.org/api/) |
 | europa | Rapporteur (ex Euractiv) | OK | 83 | 100 |  |
 | europa | SEAE (Servizio europeo per l'azione esterna) | ERRORE | 0 | 0 |  |
-| europa | The Moscow Times | OK | 16 | 50 |  |
+| europa | The Moscow Times | OK | 17 | 50 |  |
 | europa | The Times of Central Asia | OK | 10 | 10 |  |
 | europa | Ukrainska Pravda | OK | 20 | 20 |  |
 | globale | AIEA (dichiarazioni del Direttore generale) | OK | 0 | 15 |  |
@@ -98,8 +98,8 @@ Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1621.
 | mena | Middle East Eye | OK | 20 | 20 |  |
 | mena | Nawaat | OK | 2 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
-| mena | The National (Abu Dhabi, filogovernativo) | OK | 80 | 100 |  |
-| mena | The New Arab | OK | 47 | 103 |  |
+| mena | The National (Abu Dhabi, filogovernativo) | OK | 82 | 100 |  |
+| mena | The New Arab | OK | 48 | 103 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 11 | 15 |  |

@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-16T13:35:57.230266+00:00",
+ "generato": "2026-12-16T13:46:23.093686+00:00",
  "ore": 36,
  "voci": [
   {
@@ -642,13 +642,6 @@
   {
    "area": "africa",
    "testata": "Premium Times",
-   "titolo": "MEA Energy Trading Ltd opens ₦100bn commercial paper offer, paying investors up to 24% yield",
-   "link": "https://www.premiumtimesng.com/promoted/932853-mea-energy-trading-ltd-opens-%e2%82%a6100bn-commercial-paper-offer-paying-investors-up-to-24-yield.html",
-   "data": "2026-12-16T10:00:59+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Premium Times",
    "titolo": "118 Edo youths complete vocational training under Okomu Oil, PIND programme",
    "link": "https://www.premiumtimesng.com/regional/south-south-regional/932866-118-edo-youths-complete-vocational-training-under-okomu-oil-pind-programme.html",
    "data": "2026-12-16T10:07:44+00:00"
@@ -858,6 +851,13 @@
   },
   {
    "area": "africa",
+   "testata": "Premium Times",
+   "titolo": "Africa CDC urges West Africa to establish scorecard for PHCs’ transformation",
+   "link": "https://www.premiumtimesng.com/health/health-news/932920-africa-cdc-urges-west-africa-to-establish-scorecard-for-phcs-transformation.html",
+   "data": "2026-12-16T13:38:19+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "Daily Maverick",
    "titolo": "MEDIA UNDER ATTACK : 341 journalists jailed globally as some pass quarter-century in detention",
    "link": "https://www.dailymaverick.co.za/article/2026-12-16-341-journalists-jailed-globally-as-some-pass-quarter-century-in-detention/",
@@ -904,13 +904,6 @@
    "titolo": "Azerbaijan sparks new feud with Russia",
    "link": "https://eurasianet.org/azerbaijan-sparks-new-feud-with-russia",
    "data": null
-  },
-  {
-   "area": "europa",
-   "testata": "RFE/RL",
-   "titolo": "'All I Could Do Was Cry': Residents Describe Destruction After Serbian Factory Explosion",
-   "link": "https://www.rferl.org/a/serbia-factory-explosion-destruction-witnesses/33920009.html",
-   "data": "2026-12-15T01:42:10+00:00"
   },
   {
    "area": "europa",
@@ -1278,13 +1271,6 @@
   },
   {
    "area": "europa",
-   "testata": "OSW",
-   "titolo": "Russia’s difficulties in assessing the situation on the front line. Day 1,756 of the war",
-   "link": "https://www.osw.waw.pl/en/publikacje/analyses/2026-12-15/russias-difficulties-assessing-situation-front-line-day-1756-war",
-   "data": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "area": "europa",
    "testata": "Meduza",
    "titolo": "Putin tells G20 leaders Russia didn’t invade Ukraine, then logs off as European leaders take aim at him. Kremlin insists he kept listening.",
    "link": "https://meduza.io/en/feature/2026/12/15/putin-tells-g20-leaders-russia-didn-t-invade-ukraine-then-disconnects-as-european-leaders-take-aim-at-him-kremlin-insists-he-kept-listening",
@@ -1380,13 +1366,6 @@
    "titolo": "MEPs agree on roll-back of petrol car ban",
    "link": "https://www.rapporteur.com/news/meps-agree-on-roll-back-of-petrol-car-ban/",
    "data": "2026-12-15T13:36:17+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "JAMnews",
-   "titolo": "‘Take a moment to appreciate this’: Pashinyan on Armenia’s participation in G20 summit",
-   "link": "https://jam-news.net/take-a-moment-to-appreciate-this-pashinyan-on-armenias-participation-in-g20-summit/",
-   "data": "2026-12-15T13:37:11+00:00"
   },
   {
    "area": "europa",
@@ -1776,13 +1755,6 @@
   {
    "area": "europa",
    "testata": "Kyiv Independent",
-   "titolo": "'She tried to defend the truth' — Russia sentences 67-year-old Ukrainian doctor for alleged donations to Ukraine's army",
-   "link": "https://kyivindependent.com/she-tried-to-defend-the-truth-how-russia-sentenced-67-year-old-ukrainian-mother-for-alleged-donations-to-ukraines-army/",
-   "data": "2026-12-15T18:49:31+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "Kyiv Independent",
    "titolo": "IMF board to sign $1.6 billion tranche for Ukraine next week, FT reports",
    "link": "https://kyivindependent.com/imf-board-to-sign-1-6-billion-tranche-for-ukraine-next-week-ft-reports/",
    "data": "2026-12-15T19:06:46+00:00"
@@ -2122,13 +2094,6 @@
    "titolo": "Nearly 14,000 From Central Asia Killed In Russia's War On Ukraine, Leaked Data Shows",
    "link": "https://www.rferl.org/a/ukraine-war-russia-central-asians-deaths-leak/33919719.html",
    "data": "2026-12-16T07:27:04+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "Ukrainska Pravda",
-   "titolo": "Russian drone damages grain storage facility in Mykolaiv Oblast",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8067985/",
-   "data": "2026-12-16T07:38:00+00:00"
   },
   {
    "area": "europa",
@@ -2699,6 +2664,13 @@
   },
   {
    "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "Second stage of prisoner swap nearing completion, third expected by end of year",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068038/",
+   "data": "2026-12-16T12:49:00+00:00"
+  },
+  {
+   "area": "europa",
    "testata": "Kyiv Independent",
    "titolo": "Ukrainian, Russian, US officials hold talks on Belarusian border amid POW exchange",
    "link": "https://kyivindependent.com/ukrainian-russian-us-officials-hold-talks-on-belarusian-border-amid-pow-exchange/",
@@ -2769,6 +2741,13 @@
   },
   {
    "area": "europa",
+   "testata": "JAMnews",
+   "titolo": "‘TRIPP is expanding, with prospects of reopening the Armenia-Turkey border’: views from Yerevan",
+   "link": "https://jam-news.net/tripp-is-expanding-with-prospects-of-reopening-the-armenia-turkey-border-views-from-yerevan/",
+   "data": "2026-12-16T13:22:48+00:00"
+  },
+  {
+   "area": "europa",
    "testata": "Rapporteur (ex Euractiv)",
    "titolo": "Pharma scandal involving 1,300 doctors rocks Greece",
    "link": "https://www.rapporteur.com/news/pharma-scandal-involving-1300-doctors-rocks-greece/",
@@ -2780,6 +2759,20 @@
    "titolo": "Parliament backs Indonesia trade deal amid halal, fisheries concerns",
    "link": "https://www.rapporteur.com/news/parliament-backs-indonesia-trade-deal-amid-halal-fisheries-concerns/",
    "data": "2026-12-16T13:30:46+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "Kyiv Independent",
+   "titolo": "Ukraine brings home 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
+   "link": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/",
+   "data": "2026-12-16T13:35:52+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "The Moscow Times",
+   "titolo": "‘Arrested by Coincidence’: The Desperate Fight to Free a Belgian-Russian Citizen From Prison",
+   "link": "https://www.themoscowtimes.com/2026/12/16/arrested-by-coincidence-the-desperate-fight-to-free-a-belgian-russian-citizen-a812541",
+   "data": "2026-12-16T13:40:16+00:00"
   },
   {
    "area": "globale",
@@ -4170,13 +4163,6 @@
   {
    "area": "indopacifico",
    "testata": "South China Morning Post",
-   "titolo": "Brazil’s Lula shrugs off China’s support for G20 text, saying it ‘votes the way it wants’",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3378245/brazils-lula-shrugs-chinas-support-g20-text-saying-it-votes-way-it-wants",
-   "data": "2026-12-16T03:21:26+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "South China Morning Post",
    "titolo": "US fires 2 air traffic controllers who left early on night of deadly LaGuardia crash",
    "link": "https://www.scmp.com/news/world/united-states-canada/article/3378242/us-fires-2-air-traffic-controllers-who-left-early-night-deadly-laguardia-crash",
    "data": "2026-12-16T03:23:06+00:00"
@@ -4257,13 +4243,6 @@
    "titolo": "Lee, Burnham hold 1st summit, agree to swiftly bring upgraded FTA into force",
    "link": "https://en.yna.co.kr/view/AEN20261216006400315",
    "data": "2026-12-16T04:34:25+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "PTV spends Rs2.8bn on channel without new hires",
-   "link": "https://www.dawn.com/news/2051535/ptv-spends-rs28bn-on-channel-without-new-hires",
-   "data": "2026-12-16T04:43:06+00:00"
   },
   {
    "area": "indopacifico",
@@ -4891,13 +4870,6 @@
   {
    "area": "indopacifico",
    "testata": "CNA Singapore",
-   "titolo": "Yacht captain fined for entering Southern Islands live-firing area twice to fish",
-   "link": "https://www.channelnewsasia.com/singapore/yacht-captain-fishing-restricted-military-live-firing-6720116",
-   "data": "2026-12-16T10:08:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "CNA Singapore",
    "titolo": "Swiss cybersecurity incidents at key infrastructure hit record for second month running",
    "link": "https://www.channelnewsasia.com/business/swiss-cybersecurity-incidents-key-infrastructure-hit-record-second-month-running-6720211",
    "data": "2026-12-16T10:08:04+00:00"
@@ -5227,8 +5199,8 @@
   {
    "area": "indopacifico",
    "testata": "CNA Singapore",
-   "titolo": "Cybersecurity company Cyera valued at $20 billion in latest funding round",
-   "link": "https://www.channelnewsasia.com/business/cybersecurity-company-cyera-valued-20-billion-in-latest-funding-round-6720466",
+   "titolo": "Cyera hits $20 billion valuation as investors bet on AI security",
+   "link": "https://www.channelnewsasia.com/business/cyera-hits-20-billion-valuation-investors-bet-ai-security-6720466",
    "data": "2026-12-16T12:14:04+00:00"
   },
   {
@@ -5408,10 +5380,31 @@
   },
   {
    "area": "indopacifico",
+   "testata": "CNA Singapore",
+   "titolo": "Meta launches teen safety controls for Instagram, Facebook in US",
+   "link": "https://www.channelnewsasia.com/business/meta-launches-teen-safety-controls-instagram-facebook-in-us-6720676",
+   "data": "2026-12-16T13:32:28+00:00"
+  },
+  {
+   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "Why has Sino Group-linked foundation bought second Lantau stone cottage?",
    "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378363/why-has-sino-group-linked-foundation-bought-second-lantau-stone-cottage",
    "data": "2026-12-16T13:35:19+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Dawn",
+   "titolo": "Fauji Fertiliser not entirely govt-owned, cannot be taxed as public company, SC rules",
+   "link": "https://www.dawn.com/news/2051661/fauji-fertiliser-not-entirely-govt-owned-cannot-be-taxed-as-public-company-sc-rules",
+   "data": "2026-12-16T13:40:02+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "South China Morning Post",
+   "titolo": "Infant’s dismembered body found at Tokyo house a day after woman gave birth",
+   "link": "https://www.scmp.com/news/asia/east-asia/article/3378364/infants-dismembered-body-found-tokyo-house-day-after-woman-gave-birth",
+   "data": "2026-12-16T13:41:40+00:00"
   },
   {
    "area": "latam",
@@ -5664,13 +5657,6 @@
    "titolo": "Bianca Censori, en versión robot: la mujer de Kanye West se replica a sí misma en una escultura de tres metros que habla con su voz",
    "link": "https://elpais.com/gente/2026-12-15/bianca-censori-en-version-robot-la-mujer-de-kanye-west-se-replica-a-si-misma-en-una-escultura-de-tres-metros-que-habla-con-su-voz.html",
    "data": "2026-12-15T18:21:04+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "DeepSeek admitió que entrenó su nuevo modelo con chips de Nvidia y de Huawei pese a los controles de Estados Unidos",
-   "link": "https://www.infobae.com/tecno/2026/12/15/deepseek-admitio-que-entreno-su-nuevo-modelo-con-chips-de-nvidia-y-de-huawei-pese-a-los-controles-de-estados-unidos/",
-   "data": "2026-12-15T18:48:25+00:00"
   },
   {
    "area": "latam",
@@ -6056,13 +6042,6 @@
    "titolo": "Ucrania, y Putin, exponen las divisiones de un G-20 con Trump de anfitrión y Lula en rebeldía",
    "link": "https://elpais.com/us/2026-12-15/la-cumbre-del-g-20-deja-en-evidencia-las-discrepancias-entre-trump-y-sus-socios-europeos.html",
    "data": "2026-12-16T00:32:32+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Agência Brasil",
-   "titolo": "PF desarticula quadrilha que agia contra correntistas da Caixa",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa",
-   "data": "2026-12-16T00:44:00+00:00"
   },
   {
    "area": "latam",
@@ -6634,15 +6613,8 @@
   {
    "area": "latam",
    "testata": "Infobae América",
-   "titolo": "Keith Richards y su polémica definición sobre un clásico de The Beatles: “Es una mezcla de basura”",
-   "link": "https://www.infobae.com/entretenimiento/2026/12/16/keith-richards-y-su-polemica-definicion-sobre-un-clasico-de-the-beatles-es-una-mezcla-de-basura/",
-   "data": "2026-12-16T09:00:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Por qué el esmalte dental prehistórico podría ayudar a reconstruir la dieta de los dinosaurios",
-   "link": "https://www.infobae.com/america/ciencia-america/2026/12/16/por-que-el-esmalte-dental-prehistorico-podria-ayudar-a-reconstruir-la-dieta-de-los-dinosaurios/",
+   "titolo": "Alemania prohíbe la donación de órganos tras un paro cardíaco: las razones detrás de una norma que divide al continente",
+   "link": "https://www.infobae.com/america/mundo/2026/12/16/alemania-prohibe-la-donacion-de-organos-tras-un-paro-cardiaco-las-razones-detras-de-una-norma-que-divide-al-continente/",
    "data": "2026-12-16T09:00:01+00:00"
   },
   {
@@ -6655,8 +6627,15 @@
   {
    "area": "latam",
    "testata": "Infobae América",
-   "titolo": "Alemania prohíbe la donación de órganos tras un paro cardíaco: las razones detrás de una norma que divide al continente",
-   "link": "https://www.infobae.com/america/mundo/2026/12/16/alemania-prohibe-la-donacion-de-organos-tras-un-paro-cardiaco-las-razones-detras-de-una-norma-que-divide-al-continente/",
+   "titolo": "Keith Richards y su polémica definición sobre un clásico de The Beatles: “Es una mezcla de basura”",
+   "link": "https://www.infobae.com/entretenimiento/2026/12/16/keith-richards-y-su-polemica-definicion-sobre-un-clasico-de-the-beatles-es-una-mezcla-de-basura/",
+   "data": "2026-12-16T09:00:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Por qué el esmalte dental prehistórico podría ayudar a reconstruir la dieta de los dinosaurios",
+   "link": "https://www.infobae.com/america/ciencia-america/2026/12/16/por-que-el-esmalte-dental-prehistorico-podria-ayudar-a-reconstruir-la-dieta-de-los-dinosaurios/",
    "data": "2026-12-16T09:00:01+00:00"
   },
   {
@@ -7060,6 +7039,13 @@
   },
   {
    "area": "latam",
+   "testata": "Agência Brasil",
+   "titolo": "Alckmin sanciona lei que institui imposto para big techs",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
+   "data": "2026-12-16T13:09:00+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "Infobae América",
    "titolo": "El Reino Unido planea cobrar un nuevo impuesto a cada hogar para financiar la BBC",
    "link": "https://www.infobae.com/america/mundo/2026/12/16/el-reino-unido-planea-cobrar-un-nuevo-impuesto-a-cada-hogar-para-financiar-la-bbc/",
@@ -7092,6 +7078,13 @@
    "titolo": "Retiran del mercado más de 101.000 baterías externas por riesgo de incendio: qué modelos están afectados y cómo obtener un reemplazo",
    "link": "https://www.infobae.com/estados-unidos/2026/12/15/retiran-del-mercado-mas-de-101000-baterias-externas-por-riesgo-de-incendio-que-modelos-estan-afectados-y-como-obtener-un-reemplazo/",
    "data": "2026-12-16T13:29:06+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "EEUU imputa a cinco personas por un presunto fraude de USD 139 millones con inversiones en bonos internacionales",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/16/eeuu-imputa-a-cinco-personas-por-un-presunto-fraude-de-usd-139-millones-con-inversiones-en-bonos-internacionales/",
+   "data": "2026-12-16T13:32:16+00:00"
   },
   {
    "area": "mena",
@@ -7645,13 +7638,6 @@
    "titolo": "LNG Tanker Hit in Strait of Hormuz, Iran Says 2 Tankers Struck Naval Mines",
    "link": "https://english.aawsat.com/node/5352934",
    "data": "2026-12-15T11:42:59+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Amwaj.media",
-   "titolo": "Iran’s hardliners on back foot after failed impeachment, activist’s arrest",
-   "link": "https://amwaj.media/en/media-monitor/irans-hardliners-on-back-foot-after-failed-impeachment-activists-arrest",
-   "data": "2026-12-15T11:47:14+00:00"
   },
   {
    "area": "mena",
@@ -9252,7 +9238,7 @@
   {
    "area": "mena",
    "testata": "Al Jazeera",
-   "titolo": "Modi’s mega diaspora rallies cause backlash over conflict of interest",
+   "titolo": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding",
    "link": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
    "data": "2026-12-16T12:49:57+00:00"
   },
@@ -9269,6 +9255,13 @@
    "titolo": "PSG vs Mamelodi Sundown LIVE: FIFA Intercontinental Cup Final",
    "link": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
    "data": "2026-12-16T13:04:50+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Amwaj.media",
+   "titolo": "Iran’s hardliners on back foot after failed impeachment, activist’s arrest",
+   "link": "https://amwaj.media/en/media-monitor/irans-hardliners-on-back-foot-after-failed-impeachment-activists-arrest",
+   "data": "2026-12-16T13:05:47+00:00"
   },
   {
    "area": "mena",
@@ -9290,6 +9283,27 @@
    "titolo": "Art Dubai reveals 2027 line-up and new gallery payment model",
    "link": "https://www.thenationalnews.com/arts-culture/art-design/2026/12/16/art-dubai-reveals-2027-line-up-and-new-gallery-payment-model/",
    "data": "2026-12-16T13:14:35+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "The National (Abu Dhabi, filogovernativo)",
+   "titolo": "Britain to impose BBC charge for all households to protect 'national institution'",
+   "link": "https://www.thenationalnews.com/news/uk/2026/12/16/britain-to-impose-bbc-charge-for-all-households-to-protect-national-institution/",
+   "data": "2026-12-16T13:29:59+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "The National (Abu Dhabi, filogovernativo)",
+   "titolo": "With Unifil gone, will south Lebanon be safe for Christmas next year?",
+   "link": "https://www.thenationalnews.com/news/mena/2026/12/16/with-unifil-gone-will-south-lebanon-be-safe-for-christmas-next-year/",
+   "data": "2026-12-16T13:35:20+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "The New Arab",
+   "titolo": "EHCR to take no action against Greens over 'Zionism is racism'",
+   "link": "https://www.newarab.com/news/ehcr-take-no-action-against-greens-over-zionism-racism",
+   "data": "2026-12-16T13:37:00+00:00"
   },
   {
    "area": "nordamerica",
@@ -11261,13 +11275,6 @@
   {
    "area": "trasversale",
    "testata": "The Guardian World",
-   "titolo": "Four states sue major tech companies in effort to block AI systems that could threaten public safety – live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-   "data": "2026-12-16T13:10:53+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "The Guardian World",
    "titolo": "MacKenzie Scott donates record $1bn to Feeding America amid rising food bank demand",
    "link": "https://www.theguardian.com/us-news/2026/dec/16/mackenzie-scott-feeding-america-donation",
    "data": "2026-12-16T13:11:47+00:00"
@@ -11330,13 +11337,6 @@
   },
   {
    "area": "trasversale",
-   "testata": "The Guardian World",
-   "titolo": "Nandy says new BBC licence fee will be £100 for poorer households – UK politics live",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
-   "data": "2026-12-16T13:25:25+00:00"
-  },
-  {
-   "area": "trasversale",
    "testata": "France 24",
    "titolo": "Writer Robinne Lee: 'Women of colour need a seat at the table'",
    "link": "https://www.france24.com/en/tv-shows/perspective/20261216-writer-robinne-lee-women-of-colour-need-a-seat-at-the-table",
@@ -11348,6 +11348,20 @@
    "titolo": "Tommy Robinson says he is ‘very happy’ as he avoids jail for harassing journalists – live updates",
    "link": "https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates",
    "data": "2026-12-16T13:29:57+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "Four states sue major tech companies in effort to block AI systems that could threaten public safety – live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+   "data": "2026-12-16T13:33:12+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "Nandy says new BBC licence fee will be £100 for poorer households – UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+   "data": "2026-12-16T13:35:07+00:00"
   }
  ]
 }

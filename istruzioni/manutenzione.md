@@ -49,6 +49,8 @@ Marco ha un piano Pro: le sessioni consumano la quota settimanale anche quando l
 sessioni o ricerche "extended", stima il costo e chiedi.
 
 ## Cose aperte (aggiornate al 16/12)
+- Fatto il 16/12 (decisione di Marco): contesto.py ordina per data e mostra tutte le letture degli ultimi 14 giorni;
+  aperta la crisi "somalia". Nel controllo del 23/12 verificare che le istituzioni non si ripetano più.
 - Parallel: tenuto per le notizie con tetto di un terzo alle fonti fuori elenco (decisione di Marco, 16/12); non esteso a
   editoriale e letture. Da guardare il 23/12: "% fuori elenco" e accuse rettificate nelle notizie.
 - Testate fuori elenco ricorrenti e identificabili: proporre a Marco quali aggiungere a fonti.md.

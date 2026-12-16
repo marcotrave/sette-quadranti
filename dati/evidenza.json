@@ -98,7 +98,11 @@
     ]
    }
   ],
-  "id": "somalia"
+  "id": "somalia",
+  "punto": [
+   43.6,
+   3.1
+  ]
  },
  {
   "titolo": "Guerra nel Sahel (Mali, Burkina Faso, Niger)",
@@ -219,7 +223,11 @@
     ]
    }
   ],
-  "id": "sahel"
+  "id": "sahel",
+  "punto": [
+   -1,
+   15
+  ]
  },
  {
   "titolo": "Conflitto Pakistan-Afghanistan",
@@ -256,7 +264,11 @@
     ]
    }
   ],
-  "id": "pakistan-afghanistan"
+  "id": "pakistan-afghanistan",
+  "punto": [
+   67,
+   32
+  ]
  },
  {
   "titolo": "Guerra in Etiopia (Tigray, Amhara) e tensione con l'Eritrea",
@@ -315,7 +327,11 @@
     ]
    }
   ],
-  "id": "guerra-etiopia"
+  "id": "guerra-etiopia",
+  "punto": [
+   38.5,
+   12.5
+  ]
  },
  {
   "titolo": "Guerra Yemen-Arabia Saudita (Houthi)",
@@ -520,7 +536,11 @@
     ]
    }
   ],
-  "id": "yemen-arabia-saudita"
+  "id": "yemen-arabia-saudita",
+  "punto": [
+   45,
+   16
+  ]
  },
  {
   "titolo": "Guerra nell'est della RD Congo",
@@ -659,7 +679,11 @@
     ]
    }
   ],
-  "id": "rdc-est"
+  "id": "rdc-est",
+  "punto": [
+   28.5,
+   -2
+  ]
  },
  {
   "titolo": "Haiti: bande armate e Gang Suppression Force",
@@ -768,7 +792,11 @@
     ]
    }
   ],
-  "id": "haiti"
+  "id": "haiti",
+  "punto": [
+   -72.4,
+   18.9
+  ]
  },
  {
   "titolo": "Guerra in Sudan",
@@ -921,7 +949,11 @@
     ]
    }
   ],
-  "id": "guerra-sudan"
+  "id": "guerra-sudan",
+  "punto": [
+   29.5,
+   14.5
+  ]
  },
  {
   "titolo": "Guerra civile in Myanmar",
@@ -972,7 +1004,11 @@
     ]
    }
   ],
-  "id": "guerra-myanmar"
+  "id": "guerra-myanmar",
+  "punto": [
+   96,
+   21
+  ]
  },
  {
   "titolo": "Gaza: tregua, occupazione e crisi umanitaria",
@@ -1083,7 +1119,11 @@
     ]
    }
   ],
-  "id": "gaza"
+  "id": "gaza",
+  "punto": [
+   34.4,
+   31.4
+  ]
  },
  {
   "aperta": "2026-11-10",
@@ -1418,7 +1458,11 @@
    }
   ],
   "titolo": "Guerra in Ucraina",
-  "id": "negoziato-ucraina"
+  "id": "negoziato-ucraina",
+  "punto": [
+   35,
+   48.5
+  ]
  },
  {
   "aperta": "2026-11-04",
@@ -1851,6 +1895,10 @@
    }
   ],
   "titolo": "Guerra USA-Iran e Stretto di Hormuz",
-  "id": "iran-hormuz"
+  "id": "iran-hormuz",
+  "punto": [
+   56,
+   27
+  ]
  }
 ]

@@ -32,6 +32,9 @@ last_run delle attività il cui nome comincia con "Sette quadranti – 1.", "–
 7. Crisi in evidenza (criterio in notizie.md): le crisi aperte soddisfano ancora il criterio? Ne manca una evidente?
    Ce n'è una aperta per riempire o che mescola conflitti diversi? Le cronologie registrano sviluppi reali? Se una
    decisione è chiaramente sbagliata correggila; se è discutibile proponila a Marco.
+   Classifica delle notizie ("Importanza" in notizie.md): su due giornate, le prime sei rispettano il criterio? Con
+   python3 tools/classifica.py --aree conta le aree nelle prime sei: se una manca sempre non riequilibrare, ma di' a Marco
+   se dipende dai fatti o da una raccolta debole.
 8. Accuse a persone, aziende e organizzazioni (regola in comuni.md, dal 16/12): cercale nei testi della settimana e
    verificane fonti, attribuzione e stato del procedimento. Se una non rispetta la regola, correggila o toglila e
    segnalala a Marco per prima nel resoconto.

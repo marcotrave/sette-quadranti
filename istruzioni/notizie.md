@@ -86,11 +86,27 @@ comuni.md):
 Se un punto manca e non si trova, togli l'accusa o la voce. Nella nota: "Accuse: N rilette, N corrette, N tolte".
 
 ## Schema
-- notizie, id "AAAA-MM-GG_area" = {data, area, voci:[{titolo, sintesi, natura, fonti:[{nome, titolo?, url}]}]}.
+- notizie, id "AAAA-MM-GG_area" = {data, area, voci:[{titolo, sintesi, natura, quando, fonti:[{nome, titolo?, url}]}]}.
+  quando: giorno del fatto, AAAA-MM-GG (se la fonte non lo dice, il giorno in cui è stato reso noto), obbligatorio.
+  importanza: non scriverla a mano, la mette tools/classifica.py (sotto).
   natura: "fatto", "valutazione" (analisi di think tank, agenzie, esperti) o "voce-ufficiale" (governi e media di Stato;
   una notizia che viene solo da un media di Stato è sempre "voce-ufficiale"). Sintesi: 1-3 frasi tue con date precise.
-- evidenza, id = slug = {titolo, area, attiva, aperta, cronologia:[{data, testo, fonti:[{nome,url}]}]}
+- evidenza, id = slug = {titolo, area, attiva, aperta, punto, cronologia:[{data, testo, fonti:[{nome,url}]}]}
+  punto: [longitudine, latitudine] del centro della crisi per la carta della prima pagina, obbligatorio; non cambiarlo
+  nelle crisi già aperte.
 - sommari, id "AAAA-Www_area" = {settimana, dal (lunedì), al (domenica), area, testo, fonti:[{nome,url}]}
+
+## Importanza (decisione di Marco, 16/12)
+La prima pagina mette in alto le sei notizie più importanti della giornata, poi le altre per giorno. Quando tutte le aree
+sono salvate, metti in ordine TUTTE le voci, dalla più alla meno importante, confrontandole tra loro. Unico criterio, in
+quest'ordine: (1) vittime e sfollati; (2) coinvolgimento diretto di più Stati; (3) effetti sull'ordine internazionale
+(rotte, energia, alleanze, non proliferazione); (4) cambiamenti difficili da annullare. NON contano: novità, spazio sui
+media, notorietà dei protagonisti, area, quadrante del giorno; non alternare e non equilibrare le aree. A parità di peso
+il fatto accertato precede la dichiarazione; una "voce-ufficiale" sta tra le prime sei solo se contiene anche un fatto
+accertato.
+python3 tools/classifica.py (elenco numerato), poi python3 tools/classifica.py --ordine 7,2,15,… (tutti i numeri), infine
+bash tools/pubblica.sh "Notizie AAAA-MM-GG: importanza". Se dopo risalvi un'area, rifai la classifica. Nella nota di
+stato: le prime sei, con una parola sul perché della prima.
 
 ## Crisi in evidenza
 Una crisi entra per GRAVITÀ, non per novità (anche una guerra lunga), se in corso ha almeno uno di: (1) molte vittime o
@@ -110,7 +126,7 @@ fonti), poi cancella quei documenti con --cancella. Editoriali, letture e crisi 
 2. Le aree UNA ALLA VOLTA, nell'ordine: raccolta dell'area, ricerche, scelta, rilettura delle accuse,
    salvataggio (id oggi_area), tools/fuori_elenco.py, bash tools/pubblica.sh "Notizie AAAA-MM-GG: area"; la successiva
    solo dopo PUBBLICATO.
-3. Crisi, poi conservazione; pubblica dopo ciascuna.
+3. Classifica per importanza (sopra), poi crisi, poi conservazione; pubblica dopo ciascuna.
 4. Nota di stato (SEMPRE): notaNotizie = "GG/MM: …" con voci per area (e aree vuote), ricerche per area, fonti regionali
    e lingue, analisi regionali trovate (o perché mancano), fonti nuove, citazioni "dal feed" e "via AllAfrica", fonti
    "non raggiungibili" e "non trovate dalla ricerca" (distinte), raccolta (arrivata o no, quante voci), crisi

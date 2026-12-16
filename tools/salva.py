@@ -40,6 +40,8 @@ FORMULE_EDITORIALE = re.compile(r'\btesi\b|\bmia (lettura|inferenza|interpretazi
 STILE_DAL = '2026-12-04'
 # Citazioni "dal feed" (decisione di Marco del 9/12): valgono dalle notizie del 10/12 in poi.
 FEED_DAL = '2026-12-10'
+# Giorno del fatto ("quando") in ogni notizia e coordinate ("punto") in ogni crisi aperta: decisione di Marco del 16/12.
+QUANDO_DAL = '2026-12-17'
 GIORNI_LETTURE = {'latam': 14}  # altrimenti 10
 DEITTICI = re.compile(r'\b(oggi|ieri|domani|stamattina|stamane|stasera|stanotte|l\'altro ieri|dopodomani)\b', re.I)
 ANTITESI = re.compile(r'\bnon\b[^.]{0,160}?(:\s|\bbensì\b|\bma\b|;\s*ne\b)|\bha smesso di essere\b|\bpiù che\b', re.I)
@@ -97,7 +99,16 @@ def regole_doc(c, d):
                     err.append(f'{i} voce {k}: {nf} fonti "dal feed" (al massimo una per voce: cerca e apri le altre)')
                 if ff and nf == len(ff) and not str(v.get('sintesi', '')).startswith('Fonte unica (dal feed)'):
                     err.append(f'{i} voce {k}: la voce poggia solo sul feed: la sintesi comincia con "Fonte unica (dal feed): …"')
+                if str(d.get('data', '')) >= QUANDO_DAL:
+                    from datetime import date, timedelta
+                    q, dd = str(v.get('quando', '')), str(d['data'])
+                    try: ok = (date.fromisoformat(dd) - timedelta(days=7)).isoformat() <= date.fromisoformat(q).isoformat() <= dd
+                    except ValueError: ok = False
+                    if not ok: err.append(f'{i} voce {k}: "quando" mancante o non valido (giorno del fatto, AAAA-MM-GG, negli ultimi 7 giorni)')
     elif c == 'evidenza':
+        p = d.get('punto')
+        if d.get('attiva') is not False and not (isinstance(p, list) and len(p) == 2 and all(isinstance(x, (int, float)) for x in p) and abs(p[0]) <= 180 and abs(p[1]) <= 85):
+            err.append(f'{i}: "punto" mancante o non valido ([longitudine, latitudine] per la carta delle crisi)')
         for k, v in enumerate(d.get('cronologia') or []):
             regole_fonti(v.get('fonti'), f'{i} cronologia {k}', err, allafrica_ok=True)
     elif c == 'editoriali':
@@ -273,6 +284,7 @@ def controlla_doc(c, d):
         for k, v in enumerate(d.get('voci') or []):
             if not v.get('titolo'): err.append(f'{i} voce {k}: titolo mancante')
             if v.get('natura') not in NATURE: err.append(f'{i} voce {k}: natura non valida')
+            if 'importanza' in v and not (isinstance(v['importanza'], int) and v['importanza'] > 0): err.append(f'{i} voce {k}: importanza non valida')
             fonti_ok(v.get('fonti', []), f'{i} voce {k}', err)
         if not d.get('voci'): err.append(f'{i}: nessuna voce')
     elif c == 'editoriali':

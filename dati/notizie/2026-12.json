@@ -23,7 +23,9 @@
       "titolo": "Section 702 FISA renewal faces delay after House GOP leadership punts vote",
       "url": "https://thehill.com/homenews/house/6282500-house-gop-punts-fisa-vote"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 12
    },
    {
     "titolo": "Caso Nvidia: l'azienda sospende le spedizioni in Cina di quattro chip che la legge americana le consente di vendere",
@@ -40,7 +42,9 @@
       "titolo": "Nvidia reportedly pauses AI chip shipments to China",
       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/?source=newscura"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 15
    },
    {
     "titolo": "Stati Uniti: il Minnesota incrimina per omicidio un agente federale della Border Patrol per la morte di Alex Pretti",
@@ -62,7 +66,9 @@
       "titolo": "Border Patrol Agent Charged With Murder, Testing Federal Immunity",
       "url": "https://www.lawyerherald.com/articles/64234/20261215/border-patrol-agent-charged-murder-alex-pretti-killing-testing-federal-immunity.htm"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 25
    }
   ],
   "id": "2026-12-16_nordamerica"
@@ -95,7 +101,9 @@
       "titolo": "Arab Governments' Fleeting Opportunity to Tackle Non-State Actors",
       "url": "https://mecouncil.org/blog_posts/arab-governments-fleeting-opportunity-to-tackle-non-state-actors/"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 6
    },
    {
     "titolo": "Iran-Stati Uniti: Teheran dice di aver ordinato di rompere il blocco navale, colpita a Hormuz una metaniera del Qatar",
@@ -116,7 +124,9 @@
       "titolo": "Qatar LNG carrier hit by 'unidentified object' in Strait of Hormuz",
       "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
      }
-    ]
+    ],
+    "quando": "2026-12-14",
+    "importanza": 2
    },
    {
     "titolo": "UE-Israele: Kallas è la prima a visitare il governo Eisenkot e parla di «nuove basi», ma i raid su Gaza continuano",
@@ -141,7 +151,9 @@
       "titolo": "Gazans say 'nothing has stopped the killing' under new Israeli government",
       "url": "https://www.thenationalnews.com/news/mena/2026/12/15/gazans-say-nothing-has-stopped-the-killing-under-new-israeli-government/"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 10
    },
    {
     "titolo": "Arabia Saudita-Stati Uniti: Riad firma la lettera d'accettazione per 48 F-35 da 24,3 miliardi di dollari",
@@ -163,7 +175,9 @@
       "titolo": "US clears way for $24.3 billion fighter jet sale to Saudi Arabia",
       "url": "https://www.reuters.com/business/aerospace-defense/us-state-department-oks-possible-243-billion-military-aircraft-sale-saudi-arabia-2026-09-17"
      }
-    ]
+    ],
+    "quando": "2026-12-14",
+    "importanza": 14
    }
   ],
   "id": "2026-12-16_mena"
@@ -196,7 +210,9 @@
       "titolo": "Exportar el modelo Bukele: lecciones de Haití",
       "url": "https://latinoamerica21.com/es/exportar-el-modelo-bukele-lecciones-de-haiti"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 3
    },
    {
     "titolo": "Cuba: indulto per 709 detenuti comunicato al papa, L'Avana non dice se tra loro ci sono prigionieri politici",
@@ -213,7 +229,9 @@
       "titolo": "En medio de presiones de EE. UU., el régimen cubano anuncia el indulto de 709 sancionados",
       "url": "https://www.cubanet.org/en-medio-de-presiones-de-ee-uu-el-regimen-cubano-anuncia-el-indulto-de-709-sancionados/"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 23
    },
    {
     "titolo": "Guatemala: Arévalo proroga lo stato d'assedio e lo estende a Escuintla e al confine col Messico, giovedì il voto del Congresso",
@@ -233,7 +251,9 @@
       "nome": "Infobae",
       "url": "https://www.infobae.com/guatemala/2026/12/15/guatemala-publica-el-decreto-de-ampliacion-del-estado-de-sitio-y-el-congreso-lo-discutira-el-jueves"
      }
-    ]
+    ],
+    "quando": "2026-12-14",
+    "importanza": 24
    }
   ],
   "id": "2026-12-16_latam"
@@ -261,7 +281,9 @@
       "nome": "Sing Tao Headline (Hong Kong, vicino a Pechino)",
       "url": "https://www.stheadline.com/zh-hans/realtime-china/3648503/G20%E5%B3%B0%E4%BC%9A%E7%BB%93%E6%9D%9F-%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E4%BC%9A%E6%99%A4"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 5
    },
    {
     "titolo": "Myanmar: l'esercito riprende Kanpetlet, nel sud dello Stato Chin, mentre prepara un piano di pace a «doppio binario»",
@@ -286,7 +308,9 @@
       "titolo": "Taking Myanmar's Pulse in 2026",
       "url": "https://fulcrum.sg/article/commentaries/taking-myanmars-pulse-in-2026-vital-signs-are-weak-but-will-to-recover-is-not/"
      }
-    ]
+    ],
+    "quando": "2026-12-14",
+    "importanza": 11
    },
    {
     "titolo": "Taiwan-Cina: il Forum Taipei-Shanghai si tiene nonostante i divieti d'ingresso, Pechino accusa Taipei di ostruzionismo",
@@ -307,7 +331,9 @@
       "titolo": "Shanghai forum delegation arrives",
       "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869557"
      }
-    ]
+    ],
+    "quando": "2026-12-16",
+    "importanza": 19
    },
    {
     "titolo": "Indonesia: finisce in scontri con la polizia il presidio di una settimana degli studenti papuani alla sede ONU di Jakarta",
@@ -327,7 +353,9 @@
       "nome": "West Java Today (Indonesia)",
       "url": "https://www.westjavatoday.com/demo-mahasiswa-papua-di-kantor-pbb-berujung-bentrok-19-polisi-terluka-dan-massa-ancam-kembali-aksi"
      }
-    ]
+    ],
+    "quando": "2026-12-14",
+    "importanza": 20
    }
   ],
   "id": "2026-12-16_indopacifico"
@@ -360,7 +388,9 @@
       "titolo": "The Doral G20: Geopolitics Trumps Economics",
       "url": "https://www.cfr.org/articles/the-doral-g20-geopolitics-trumps-economics"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 9
    },
    {
     "titolo": "Brasile, Canada e Messico lanciano un partenariato a tre a margine del G20, senza nominare gli Stati Uniti",
@@ -381,7 +411,9 @@
       "titolo": "Carney rules out a bad trade deal with Trump",
       "url": "https://abcnews.com/Business/wireStory/carney-rules-bad-trade-deal-trump-warns-ai-138949327"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 18
    },
    {
     "titolo": "Corte penale internazionale: il vicepresidente Aitala chiede all'UE lo «statuto di blocco» e un conto in una banca centrale dell'eurozona",
@@ -398,7 +430,9 @@
       "titolo": "ICC seeks EU protection against US sanctions",
       "url": "https://punchng.com/icc-seeks-eu-protection-against-us-sanctions/"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 13
    }
   ],
   "id": "2026-12-16_globale"
@@ -430,7 +464,9 @@
       "titolo": "Russian missile strike on Kyiv kills seven, including four at a bus stop",
       "url": "https://meduza.io/en/news/2026/12/16/russian-missile-strike-on-kyiv-kills-seven-including-four-at-a-bus-stop-as-trump-envoys-witkoff-and-kushner-head-back-to-ukraine"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 1
    },
    {
     "titolo": "Caucaso: Turchia, Kazakistan e Uzbekistan firmano a Miami la dichiarazione sul corridoio TRIPP con Armenia, Azerbaigian e Stati Uniti",
@@ -455,7 +491,9 @@
       "nome": "Horizon Weekly (Canada, diaspora armena, critica di Erevan)",
       "url": "https://horizonweekly.ca/en/tripp-expands-to-include-turkey-and-central-asian-states-as-key-concerns-for-armenia-remain-unresolved/"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 16
    },
    {
     "titolo": "Allargamento UE: Ungheria e Slovacchia fermano gli ultimi due gruppi di capitoli di Ucraina e Moldova",
@@ -472,7 +510,9 @@
       "titolo": "Member states unanimously adopt conclusions on EU enlargement",
       "url": "https://agenceurope.eu/en/bulletin/article/14004/24/member-states-unanimously-adopt-conclusions-on-eu-enlargement-at-general-affairs-council"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 17
    },
    {
     "titolo": "Ucraina occupata: per la Commissione d'inchiesta ONU la scuola russa imposta ai bambini è un crimine contro l'umanità",
@@ -488,7 +528,9 @@
       "nome": "Deutsche Welle (in ucraino)",
       "url": "https://www.dw.com/uk/oon-navazuvanna-osviti-rf-v-okupacii-e-zlocinom-proti-ludanosti/a-80231044"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 7
    }
   ],
   "id": "2026-12-16_europa"
@@ -517,7 +559,9 @@
       "titolo": "Who Is Fighting in Blue Nile?",
       "url": "https://atarnetwork.com/?p=38972"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 8
    },
    {
     "titolo": "Ciad-Francia: esercizio aeroterrestre congiunto fino ad Abéché a due anni dalla rottura, una cinquantina di militari francesi a N'Djamena",
@@ -539,7 +583,9 @@
       "titolo": "Chad's quiet return to French military support",
       "url": "https://issafrica.org/iss-today/chad-s-quiet-return-to-french-military-support"
      }
-    ]
+    ],
+    "quando": "2026-12-14",
+    "importanza": 22
    },
    {
     "titolo": "Sud Sudan: miliziani dello Jonglei prendono Gumuruk e mettono in fuga oltre 30.000 persone, Londra sanziona quattro figure militari e d'opposizione",
@@ -564,7 +610,9 @@
       "titolo": "A shrinking UNMISS must pre-empt South Sudan's electoral violence",
       "url": "http://www.polity.org.za/article/a-shrinking-unmiss-must-pre-empt-south-sudans-electoral-violence-2026-12-01"
      }
-    ]
+    ],
+    "quando": "2026-12-15",
+    "importanza": 4
    },
    {
     "titolo": "Ghana: il Parlamento riapprova la legge che punisce la «promozione» LGBTQ+, la decisione passa al presidente Mahama",
@@ -581,7 +629,9 @@
       "titolo": "Parliament passes anti-LGBTQ+ bill again after fixing penalty errors",
       "url": "https://3news.com/news/politics/anti-lgbtq-bill-passed-third-reading"
      }
-    ]
+    ],
+    "quando": "2026-12-14",
+    "importanza": 21
    }
   ],
   "id": "2026-12-16_africa"

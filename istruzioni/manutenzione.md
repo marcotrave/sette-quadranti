@@ -11,6 +11,9 @@ Alla fine di ogni sessione di manutenzione aggiorna "Cose aperte" e pubblica.
   siti (privacy dei lettori: niente Google Fonts, CDN, statistiche, video incorporati; decisione di Marco, 15/12).
 - Indirizzo: https://settequadranti.it (dominio su Aruba, collegato il 16/12 con il file CNAME: non cancellarlo, o il
   sito torna al vecchio indirizzo github.io). DNS: quattro record A di GitHub Pages su @; www è un CNAME su @.
+- Informativa: privacy.html (non indicizzata; titolare e conservazione delle e-mail, 24 mesi, approvati da Marco il
+  16/12). Va aggiornata se cambiano hosting, posta o se si aggiungono statistiche, moduli o contenuti esterni.
+  Segnalazioni: settequadrantiadmin@gmail.com (piè di pagina e pagina Metodo).
 - Pagina: index.html (un solo file: HTML, CSS, JS). Dati in dati/ (mai a mano: tools/salva.py).
 - Controlli meccanici: tools/salva.py (schema, fonti vietate, formule, limiti: rifiuta i documenti fuori regola).
 - Cruscotto: controlli/metriche.md (tools/metriche.py, aggiornato ogni mattina dalla Verifica quotidiana su GitHub);
@@ -60,9 +63,6 @@ sessioni o ricerche "extended", stima il costo e chiedi.
 - Crisi ↔ editoriali: la pagina accetta un campo facoltativo "parole" nelle schede delle crisi per collegarle meglio;
   nessuna sessione lo compila ancora.
 - Dominio: quando il certificato è pronto attivare "Enforce HTTPS" in Settings > Pages su GitHub; controllare anche www.
-- Informativa privacy: manca. Servono l'indirizzo e-mail e la decisione di Marco su come indicare il titolare.
-- Contatto per segnalazioni e rettifiche (piè di pagina e pagina Metodo): testo approvato da Marco il 15/12, manca
-  l'indirizzo e-mail; prima di pubblicarlo mostrargli l'anteprima.
 - Pagina Metodo: "il curatore del progetto" senza nome; Marco deve dire se vuole il suo nome.
 - Pagine statiche per i motori di ricerca: rimandate (prima Metodo, poi eventualmente).
 - Présidentielle 2027: istruzioni/aggiornamento.md di quel repository parla ancora di aggiornamento quotidiano e di

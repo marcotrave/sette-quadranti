@@ -183,6 +183,7 @@ h3.grp{font:700 15px "Libre Franklin",sans-serif;text-transform:uppercase;letter
 <main id="view" class="band"><div class="wrap"><p class="note">Caricamento dell'archivio…</p></div></main>
 <footer class="band"><div class="wrap">
 <p>Conservazione: editoriali e letture permanenti; notizie complete per 90 giorni, poi condensate in un sommario settimanale per area; le crisi "in evidenza" mantengono la cronologia intera. Le fonti statali sono marcate come "voce ufficiale" e non valgono come cronaca. <strong>Avvertenza.</strong> Notizie ed editoriali sono selezionati e redatti da un sistema di intelligenza artificiale (Claude, di Anthropic) e pubblicati senza revisione umana preventiva. Ogni affermazione rimanda alla sua fonte: in caso di dubbio fa fede la fonte. <a href="#metodo">Il metodo di lavoro</a>.</p>
+<p id="contatti"><strong>Segnalazioni e rettifiche.</strong> Per segnalare un errore o chiedere una rettifica scrivi a <a href="mailto:settequadrantiadmin@gmail.com">settequadrantiadmin@gmail.com</a>, indicando la data e il titolo del testo. Le segnalazioni sono lette da una persona; gli errori accertati vengono corretti e la correzione resta nella cronologia pubblica del progetto. <a href="privacy.html">Informativa privacy</a>.</p>
 </div></footer>
 <script src="risorse/js/d3-7.8.5.min.js"></script>
 <script src="risorse/js/topojson-3.0.2.min.js"></script>
@@ -384,7 +385,7 @@ function vMetodo(){return `<div class="wrap met"><h2 class="sez">Come lavora Set
 <h3>I limiti</h3>
 <p>Un sistema di intelligenza artificiale può sbagliare: ricostruire in modo incompleto, attribuire male una dichiarazione, presentare come fatto un'interpretazione. Le regole e i controlli riducono questi errori, non li eliminano. Per questo ogni testo rimanda alle sue fonti: in caso di dubbio fa fede la fonte.</p>
 <h3>Conservazione</h3>
-<p>Editoriali, letture e cronologie delle crisi restano in archivio per sempre; le notizie complete restano 90 giorni, poi sono condensate in un sommario settimanale per area. L'intero archivio si può cercare dalla pagina <a href="#cerca">Cerca</a> e scaricare dalla pagina <a href="#archivio">Archivio</a>.</p></div>`}
+<p>Editoriali, letture e cronologie delle crisi restano in archivio per sempre; le notizie complete restano 90 giorni, poi sono condensate in un sommario settimanale per area. L'intero archivio si può cercare dalla pagina <a href="#cerca">Cerca</a> e scaricare dalla pagina <a href="#archivio">Archivio</a>.</p><h3>Segnalazioni e rettifiche</h3><p>Per segnalare un errore o chiedere una rettifica scrivi a <a href="mailto:settequadrantiadmin@gmail.com">settequadrantiadmin@gmail.com</a>, indicando la data e il titolo del testo. Le segnalazioni sono lette da una persona; gli errori accertati vengono corretti e la correzione resta nella cronologia pubblica del progetto.</p></div>`}
 
 function vArchivio(){const t=oggi().slice(0,7);const r=S.arch;
  return `<div class="wrap"><h2 class="sez">Archivio per mese</h2>

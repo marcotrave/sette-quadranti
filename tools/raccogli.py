@@ -20,7 +20,7 @@ from urllib.parse import urljoin
 RADICE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 ORE = 36
 ESTRATTO = 600  # caratteri del sommario del feed: bastano a confermare un fatto, non sostituiscono l'articolo
-UA = 'Mozilla/5.0 (compatible; SetteQuadranti-raccolta/1.0; +https://marcotrave.github.io/sette-quadranti/)'
+UA = 'Mozilla/5.0 (compatible; SetteQuadranti-raccolta/1.0; +https://settequadranti.it/)'
 
 
 def scarica(url, timeout=25):

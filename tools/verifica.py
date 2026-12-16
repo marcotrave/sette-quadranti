@@ -66,7 +66,7 @@ def main(a):
         righe += ['## Problemi', ''] + [f'- {x}' for x in gravi] + ['']
     if avvisi:
         righe += ['## Da guardare', ''] + [f'- {x}' for x in avvisi] + ['']
-    righe += ['## In ordine', ''] + [f'- {x}' for x in ok] + ['', 'Sito: https://marcotrave.github.io/sette-quadranti/']
+    righe += ['## In ordine', ''] + [f'- {x}' for x in ok] + ['', 'Sito: https://settequadranti.it/']
     testo = '\n'.join(righe)
     print(testo)
     out = os.environ.get('GITHUB_STEP_SUMMARY')

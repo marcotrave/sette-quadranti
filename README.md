@@ -4,7 +4,7 @@
 
 Osservatorio di politica internazionale diviso in sette aree, curato da Marco Trave. Ogni mattina escono le notizie delle sette aree, quattro letture da quadranti diversi (analisi altrui riassunte, con autore, prospettiva e lingua originale) e un editoriale su un'area a rotazione: domenica Ordine globale, lunedì Europa e spazio post-sovietico, martedì Medio Oriente e Nord Africa, mercoledì Indo-Pacifico, giovedì Nord America, venerdì America Latina e Caraibi, sabato Africa subsahariana.
 
-Leggi il sito: https://marcotrave.github.io/sette-quadranti/
+Leggi il sito: https://settequadranti.it/
 
 ## Avvertenza
 

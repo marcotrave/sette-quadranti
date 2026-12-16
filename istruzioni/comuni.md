@@ -1,7 +1,7 @@
 # Regole comuni a tutte le sessioni di Sette quadranti
 
 Sette quadranti è l'osservatorio di politica internazionale di Marco, insegnante di storia e filosofia, per un pubblico
-di esperti, pubblicato su https://marcotrave.github.io/sette-quadranti/. Tutto è in italiano. Le sessioni lavorano senza
+di esperti, pubblicato su https://settequadranti.it/. Tutto è in italiano. Le sessioni lavorano senza
 nessuno presente: non fanno domande, prendono la scelta più ragionevole e la annotano. Il file della sessione
 (notizie.md, editoriale.md, letture.md, valutazione.md, controllo.md) aggiunge le regole del suo compito. Le regole le
 decide Marco.

@@ -83,6 +83,11 @@ Trump"). Ogni partito ha Paese e posizione ("Contratto civile, il partito di gov
 nazionalista turco-cipriota"). Ogni sigla si scioglie alla prima menzione, salvo ONU, UE, NATO, USA. Dopo la prima
 menzione basta il cognome.
 
+## Capitali al posto dei governi (tutti i testi)
+Una città si usa per indicare un governo solo se ne è la capitale o la sede attuale: nel dubbio scrivi "il governo
+sudanese". Il governo sudanese è tornato da Port Sudan a Khartoum l'11 gennaio 2026: mai "Port Sudan" per indicarlo (la
+città si nomina solo come luogo). Se una fonte usa ancora una sede superata, non copiarla.
+
 ## Accuse a persone, aziende e organizzazioni (tutti i testi)
 Un reato o una condotta disonorevole si riporta solo con un atto ufficiale o due fonti indipendenti, sempre attribuendo
 l'accusa a chi la formula. Indica lo stato esatto del procedimento (indagato, imputato, condannato in primo grado,

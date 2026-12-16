@@ -35,6 +35,7 @@ A_PAGAMENTO = ('nytimes.com', 'wsj.com', 'ft.com', 'bloomberg.com', 'washingtonp
 BLOCCATI = ('thehindu.com', 'indianexpress.com', 'balkaninsight.com')
 AGGREGATORI = ('news.yahoo.com', 'yahoo.com/news', 'newsnow.co.uk', 'politicalwire.com', 'msn.com/')
 FORMULE_UCRAINA = re.compile(r'crimea russa|nuov[ei] regioni russe|nuov[ei] territori russi|regioni russe di (donetsk|luhansk|lugansk|zapori|cherson|kherson)', re.I)
+SEDE_SUPERATA = re.compile(r'governo (sudanese )?di Port Sudan|\bPort Sudan (accusa|applaude|denuncia|chiede|respinge|nega|accoglie)\b|\btra Port Sudan e\b', re.I)
 FORMULE_EDITORIALE = re.compile(r'\btesi\b|\bmia (lettura|inferenza|interpretazione)\b|\bpartiamo da\b|\bveniamo a\b|nota di stamattina|notizie di oggi riportano|non ho potuto leggere', re.I)
 # Regole di stile degli editoriali decise da Marco il 3/12: valgono dagli editoriali del 4/12 in poi.
 STILE_DAL = '2026-12-04'
@@ -88,6 +89,8 @@ def regole_doc(c, d):
     testo = '\n'.join(str(t) for t in testi_di(c, d))
     m = FORMULE_UCRAINA.search(testo)
     if m: err.append(f'{i}: formula vietata dalla regola sull\'Ucraina: "{m.group(0)}"')
+    m = SEDE_SUPERATA.search(testo)
+    if m: err.append(f'{i}: "{m.group(0)}": il governo sudanese è a Khartoum da gennaio 2026')
     if c == 'notizie':
         if len(d.get('voci') or []) > 4: err.append(f'{i}: più di 4 voci (massimo 4)')
         for k, v in enumerate(d.get('voci') or []):

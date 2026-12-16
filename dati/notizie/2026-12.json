@@ -1338,7 +1338,7 @@
   "voci": [
    {
     "titolo": "Filippine: la Corte suprema lascia al Senato il quorum per condannare Sara Duterte, verdetto il 17 dicembre con soglia probabile a 14 voti",
-    "sintesi": "Con un voto di 9 a 5 reso pubblico l'11 dicembre, la Corte suprema respinge i ricorsi della vicepresidente Sara Duterte e dei senatori Padilla e Go contro la decisione del tribunale d'impeachment di calcolare i due terzi necessari per la condanna solo sui senatori in grado di partecipare, definendola una «questione politica» di esclusiva competenza del Senato. Con 20 senatori-giudici attivi su 24 la soglia scenderebbe da 16 a 14 voti sull'unico capo d'accusa rimasto, la ricchezza non dichiarata: arringhe finali il 16 dicembre e voto per appello nominale il 17; il portavoce di Duterte dice che lei probabilmente non sarà presente.",
+    "sintesi": "Con un voto di 9 a 5 reso pubblico l'11 dicembre, la Corte suprema respinge i ricorsi della vicepresidente Sara Duterte e dei senatori Padilla e Go contro la decisione del tribunale d'impeachment di calcolare i due terzi necessari per la condanna solo sui senatori in grado di partecipare, definendola una «questione politica» di esclusiva competenza del Senato. Con 20 senatori-giudici attivi su 24 la soglia scenderebbe da 16 a 14 voti sull'unico capo d'accusa rimasto, la ricchezza non dichiarata, che Duterte ha negato deponendo il 4 dicembre: arringhe finali il 16 dicembre e voto per appello nominale il 17; il portavoce di Duterte dice che lei probabilmente non sarà presente.",
     "natura": "fatto",
     "fonti": [
      {
@@ -1355,6 +1355,11 @@
       "nome": "Philippine News Agency (agenzia statale)",
       "titolo": "EXPLAINER: The road to a verdict in VP Sara's impeachment trial",
       "url": "https://www.pna.gov.ph/article/explainer-the-road-to-a-verdict-in-vp-saras-impeachment-trial"
+     },
+     {
+      "nome": "Rappler (Manila)",
+      "titolo": "VP Sara refutes unexplained wealth claim, distances self from husband's finances",
+      "url": "https://www.rappler.com/philippines/sara-duterte-refutes-unexplained-wealth-allegation-distances-mans-carpio-finances"
      }
     ]
    },

@@ -28,8 +28,13 @@ TRASVERSALI = re.compile(r'^(Reuters|AP|Associated Press|AFP|Agence France|BBC|D
 ELENCO = open(os.path.join(RADICE, 'istruzioni', 'fonti.md'), encoding='utf-8').read().lower()
 
 
+ALTRI_NOMI = re.compile(r'^(deutsche welle|bbc|council on foreign relations|associated press|agence france)', re.I)
+
+
 def in_elenco(nome):
     t = testata(nome).lower()
+    if ALTRI_NOMI.search(t):  # nell'elenco con la sigla o con il nome della rete: DW, BBC, CFR, AP, AFP
+        return True
     return bool(t) and (t in ELENCO or t.split(' ')[0] in ELENCO and len(t.split(' ')[0]) > 4)
 
 

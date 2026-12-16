@@ -29,21 +29,28 @@ Un articolo della raccolta che non riesci a leggere in nessun modo si può citar
 - Rapporteur (ex Euractiv, in abbonamento) non si cita mai "dal feed".
 Conta le citazioni "dal feed" nella nota.
 
-## Parallel Search (prova fino al 16/12)
-Se c'è mcp__Parallel_Search__web_fetch (ToolSearch "parallel web_fetch"), usalo per leggere i link della raccolta e le
-pagine che WebFetch non apre.
-- Indirizzi esatti, più URL con lo stesso scopo in una chiamata, "objective" breve (data, fatti, autore); full_content
-  spento. Controlla la data nella pagina.
+## Parallel Search (stabile dal 17/12, solo per le notizie)
+Carica gli strumenti con ToolSearch "parallel web_fetch".
+- Ricerca: mcp__Parallel_Search__web_search come prima ricerca; WebSearch per i riscontri, sempre quando la voce ha una
+  fonte sola o contiene un'accusa. Le ricerche dei due strumenti si sommano nel budget. Confronti non più richiesti.
+- Lettura: mcp__Parallel_Search__web_fetch per i link della raccolta e le pagine che WebFetch non apre. Indirizzi
+  esatti, più URL con lo stesso scopo in una chiamata, "objective" breve (data, fatti, autore); full_content spento.
+  Controlla la data nella pagina.
 - Estratto povero (solo titolo, menu o attacco): riprova UNA volta con un objective più preciso e search_queries di
   3-6 parole; se resta povero, non usarlo per dettagli che non vi compaiono.
 - Una pagina letta così si cita come fonte normale, senza "(dal feed)".
-- Mai per i siti che vietano la lettura automatica (fonti.md) né per testi a pagamento.
-- Confronto 14-16/12: per ogni area, sui primi 2 candidati usa mcp__Parallel_Search__web_search come prima ricerca,
-  poi la WebSearch equivalente, e confronta freschezza, pertinenza e fonti regionali. Conta nel budget; minimi e tetto
-  restano. Fuori dal confronto, usalo come seconda ricerca quando WebSearch non trova nulla.
-- Nella nota: "Parallel: N pagine lette (N link della raccolta), N errori, N estratti poveri (N recuperati)" e
-  "Confronto ricerche: N casi, Parallel meglio N, WebSearch meglio N, pari N", con un esempio per tipo. Il 16/12 aggiungi
-  un bilancio della prova in due righe. Se lo strumento manca o non risponde, scrivilo e lavora come prima.
+- Mai per i siti che vietano la lettura automatica (fonti.md) né per testi a pagamento. Scarta i siti automatici o
+  scritti con l'IA che la ricerca propone.
+- Nella nota: "Parallel: N ricerche, N pagine lette, N errori, N estratti poveri". Se lo strumento manca o non risponde,
+  scrivilo e lavora con WebSearch e WebFetch.
+
+## Fonti fuori elenco: al massimo un terzo
+Sul totale del giorno, al massimo un terzo delle fonti non primarie può stare fuori dall'elenco di fonti.md. Dopo ogni
+area lancia python3 tools/fuori_elenco.py: se il totale supera il tetto, nelle aree successive cerca prima per nome le
+testate dell'elenco e, dove la stessa notizia è data anche da una di loro, sostituisci la fonte.
+- Non sostituire una testata della regione con un'agenzia internazionale solo per rientrare, non togliere l'unica
+  conferma di una voce e non citare una fonte che non hai letto.
+- Se a fine lavoro il totale resta oltre il tetto, dillo nella nota con la percentuale e il motivo.
 
 ## Selezione
 Una notizia entra se: (a) cambia uno stato di cose (decisione, voto, accordo firmato, nomina, operazione militare,
@@ -65,6 +72,18 @@ criteri, una voce o nessuna (in quel caso non salvare il documento e annotalo): 
   (UA, ONU, governo), oppure dice perché manca.
 - Pluralità: prima di ogni area lancia tools/conta_fonti.py <area>; per le testate con >>> cerca conferme o alternative
   altrove (le fonti primarie non contano).
+
+## Rilettura delle accuse (obbligatoria prima di salvare)
+Prima di salvare ogni area e ogni crisi, individua le frasi che attribuiscono a una persona, a un'azienda o a
+un'organizzazione un reato, una sanzione o una condotta disonorevole e rileggile una per una sulla fonte (regola in
+comuni.md):
+1. Stato del procedimento: indagato, imputato, condannato in primo grado, condanna definitiva, mandato d'arresto,
+   sanzionato; con la data.
+2. Ruolo di OGNI persona nominata nella frase: chi è accusato, chi è testimone, chi è solo citato. Un'accusa rivolta a
+   uno non deve sembrare estesa agli altri.
+3. Chi formula l'accusa, nominato nella frase.
+4. Smentita o replica: cercala con una ricerca dedicata e riportala; se non la trovi, non scrivere che non c'è stata.
+Se un punto manca e non si trova, togli l'accusa o la voce. Nella nota: "Accuse: N rilette, N corrette, N tolte".
 
 ## Schema
 - notizie, id "AAAA-MM-GG_area" = {data, area, voci:[{titolo, sintesi, natura, fonti:[{nome, titolo?, url}]}]}.
@@ -88,8 +107,9 @@ fonti), poi cancella quei documenti con --cancella. Editoriali, letture e crisi 
 
 ## Passi
 1. Avvio; bash tools/richiedi_raccolta.sh, python3 tools/contesto.py, python3 tools/conta_fonti.py.
-2. Le aree UNA ALLA VOLTA, nell'ordine: raccolta dell'area, ricerche, scelta, salvataggio (id oggi_area), bash
-   tools/pubblica.sh "Notizie AAAA-MM-GG: area"; la successiva solo dopo PUBBLICATO.
+2. Le aree UNA ALLA VOLTA, nell'ordine: raccolta dell'area, ricerche, scelta, rilettura delle accuse,
+   salvataggio (id oggi_area), tools/fuori_elenco.py, bash tools/pubblica.sh "Notizie AAAA-MM-GG: area"; la successiva
+   solo dopo PUBBLICATO.
 3. Crisi, poi conservazione; pubblica dopo ciascuna.
 4. Nota di stato (SEMPRE): notaNotizie = "GG/MM: …" con voci per area (e aree vuote), ricerche per area, fonti regionali
    e lingue, analisi regionali trovate (o perché mancano), fonti nuove, citazioni "dal feed" e "via AllAfrica", fonti

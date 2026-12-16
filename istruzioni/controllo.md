@@ -26,9 +26,8 @@ last_run delle attività il cui nome comincia con "Sette quadranti – 1.", "–
    raggiungibili prova tu a raggiungerle dalla ricerca (due tentativi) e di' se il blocco è reale. Proponi quali fonti
    nuove ricorrenti aggiungere. Conta dalle note le ricerche "extended" e quante hanno trovato qualcosa: di' se il
    limite (1 notizie, 1 editoriale, 2 letture) va tenuto, allargato o tolto.
-   Prova Parallel (notizie, 10-16/12): confronta le due percentuali "dal feed" con la settimana prima, conta dalle note
-   le pagine lette con Parallel, gli errori e l'esito del confronto delle ricerche, e di' a Marco se tenerlo ed
-   estenderlo a editoriale e letture.
+   Parallel (stabile nelle notizie dal 17/12): nel cruscotto guarda "% fuori elenco" (tetto: un terzo al giorno) e di'
+   in quali giorni e aree è stato superato (python3 tools/fuori_elenco.py AAAA-MM-GG).
 7. Crisi in evidenza (criterio in notizie.md): le crisi aperte soddisfano ancora il criterio? Ne manca una evidente?
    Ce n'è una aperta per riempire o che mescola conflitti diversi? Le cronologie registrano sviluppi reali? Se una
    decisione è chiaramente sbagliata correggila; se è discutibile proponila a Marco.

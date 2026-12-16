@@ -16,7 +16,7 @@ Alla fine di ogni sessione di manutenzione aggiorna "Cose aperte" e pubblica.
 - Storia delle decisioni: git log --format='%ad %s' --date=short -- istruzioni/ index.html tools/
 
 ## Attività programmate (ora di Roma; leggile con mcp__claude-code-remote__list_triggers, anche enabled=false)
-- 4:47 "Sette quadranti – 1. notizie": comuni, fonti, notizie. Unica con il connettore Parallel Search (prova 10-16/12).
+- 4:47 "Sette quadranti – 1. notizie": comuni, fonti, notizie. Unica con il connettore Parallel Search (stabile dal 17/12).
 - 6:43 "2. editoriale"; 7:15 "2b. valutazione editoriale"; 7:37 "3. letture dal quadrante" (sospesa da Marco dal 10 al
   15/12 per il piano, riattivata il 15/12); mercoledì 7:52 "controllo settimanale" (notifica push a Marco); 9:07 "sveglia verifica" (fa partire la
   Verifica quotidiana su GitHub, che apre una segnalazione per email se manca qualcosa).
@@ -48,11 +48,10 @@ Le pagine citate si aprono con WebFetch solo se vengono da una ricerca; altrimen
 Marco ha un piano Pro: le sessioni consumano la quota settimanale anche quando lui non usa Claude. Prima di aggiungere
 sessioni o ricerche "extended", stima il costo e chiedi.
 
-## Cose aperte (aggiornate al 15/12)
-- Segnalazione n. 3 su GitHub ("11/12 qualcosa non è uscito", per le letture sospese): chiuderla dopo le letture del
-  16/12, se escono.
-- Prova Parallel (notizie): finisce il 16/12; bilancio nel controllo del mercoledì 16/12. Decidere se tenerla ed
-  estenderla a editoriale e letture (servirebbe il connettore anche su quelle attività).
+## Cose aperte (aggiornate al 16/12)
+- Parallel: tenuto per le notizie con tetto di un terzo alle fonti fuori elenco (decisione di Marco, 16/12); non esteso a
+  editoriale e letture. Da guardare il 23/12: "% fuori elenco" e accuse rettificate nelle notizie.
+- Testate fuori elenco ricorrenti e identificabili: proporre a Marco quali aggiungere a fonti.md.
 - Controllo della pagina nel controllo del mercoledì (sola lettura, con tools/prova_pagina.sh): proposto, non deciso.
 - Crisi ↔ editoriali: la pagina accetta un campo facoltativo "parole" nelle schede delle crisi per collegarle meglio;
   nessuna sessione lo compila ancora.

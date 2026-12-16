@@ -17,6 +17,8 @@ Alla fine di ogni sessione di manutenzione aggiorna "Cose aperte" e pubblica.
 - Pagina: index.html (un solo file: HTML, CSS, JS). Dati in dati/ (mai a mano: tools/salva.py).
 - Prima pagina (decisione di Marco, 16/12): a sinistra editoriale, carta delle crisi (campi "punto" e "ordine", da tools/classifica.py --crisi), letture; a destra le
   notizie, prime sei per importanza e poi per giorno (campi "importanza", da tools/classifica.py, e "quando").
+- Schermi larghi (decisione di Marco, 16/12): da 1440 e da 1680 px la pagina si allarga e i caratteri crescono, stessa
+  disposizione a due colonne. Le tre colonne sono state provate e scartate: penalizzano l'editoriale.
 - Controlli meccanici: tools/salva.py (schema, fonti vietate, formule, limiti: rifiuta i documenti fuori regola).
 - Cruscotto: controlli/metriche.md (tools/metriche.py, aggiornato ogni mattina dalla Verifica quotidiana su GitHub);
   voti del valutatore in controlli/valutazioni.json.

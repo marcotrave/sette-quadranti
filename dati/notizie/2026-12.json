@@ -1,5 +1,99 @@
 [
  {
+  "data": "2026-12-16",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Stati Uniti-Cina: la cena privata tra Trump e Xi a Doral si chiude senza annunci sulla proroga della tregua commerciale",
+    "natura": "fatto",
+    "sintesi": "Il 15 dicembre, chiuso il G20, il presidente statunitense Donald Trump e il presidente cinese Xi Jinping cenano per quasi tre ore nel resort di Doral: è il quarto incontro del 2026. Nessuna proroga annunciata per la tregua che scade il 10 gennaio; poche ore prima il rappresentante al Commercio Jamieson Greer aveva escluso un'intesa a tavola e indicato le terre rare come tema principale, dicendosi fiducioso in un rinnovo breve. Restano aperti Taiwan, i controlli sui chip all'esame del Congresso, contro cui Pechino minaccia ritorsioni, e le regole comuni sull'intelligenza artificiale evocate da Trump.",
+    "fonti": [
+     {
+      "nome": "Lianhe Zaobao (Singapore, gruppo SPH sostenuto da fondi pubblici)",
+      "titolo": "特朗普为习近平设私人晚宴 持续近三小时",
+      "url": "https://www.zaobao.com.sg/news/china/story20261216-10161246"
+     },
+     {
+      "nome": "The Herald Business (Corea del Sud, con Reuters)",
+      "titolo": "Greer signals no trade truce extension deal at Trump-Xi dinner",
+      "url": "https://mbiz.heraldcorp.com/article/10970599"
+     },
+     {
+      "nome": "Sing Tao Headline (Hong Kong, vicino a Pechino)",
+      "url": "https://www.stheadline.com/zh-hans/realtime-china/3648503/G20%E5%B3%B0%E4%BC%9A%E7%BB%93%E6%9D%9F-%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E4%BC%9A%E6%99%A4"
+     }
+    ]
+   },
+   {
+    "titolo": "Myanmar: l'esercito riprende Kanpetlet, nel sud dello Stato Chin, mentre prepara un piano di pace a «doppio binario»",
+    "natura": "fatto",
+    "sintesi": "La sera del 14 dicembre, dopo oltre sei mesi di offensiva e con l'appoggio dell'aviazione, le truppe rientrano nella cittadina tenuta dalla resistenza chin; il 15 si combatteva ancora nei dintorni. Lo stesso giorno il presidente ed ex capo della giunta Min Aung Hlaing invita i gruppi armati dell'Arakan a lasciare le armi. Secondo un documento visto da Reuters, il comitato negoziale dei militari offrirà percorsi di dialogo e incentivi economici senza fermare le operazioni. In un sondaggio non rappresentativo dell'ISEAS su 3.178 birmani, il 72% ritiene che il Paese vada nella direzione sbagliata.",
+    "fonti": [
+     {
+      "nome": "Myanmar Now (indipendente, in esilio)",
+      "titolo": "Myanmar junta takes key resistance-held town in southern Chin State",
+      "url": "https://myanmar-now.org/en/news/myanmar-junta-takes-key-resistance-held-town-in-southern-chin-state/"
+     },
+     {
+      "nome": "DVB (Democratic Voice of Burma, in esilio)",
+      "url": "https://english.dvb.no/min-aung-hlaing-urges-armed-groups-to-abandon-armed-struggle-on-52nd-rakhine-state-day/"
+     },
+     {
+      "nome": "The Kathmandu Post (Nepal, con Reuters)",
+      "url": "https://kathmandupost.com/world/2026/12/14/myanmar-s-military-backed-government-prepares-new-peace-plan-to-engage-rebels"
+     },
+     {
+      "nome": "Fulcrum (ISEAS, Singapore, istituto legato al governo; analisi)",
+      "titolo": "Taking Myanmar's Pulse in 2026",
+      "url": "https://fulcrum.sg/article/commentaries/taking-myanmars-pulse-in-2026-vital-signs-are-weak-but-will-to-recover-is-not/"
+     }
+    ]
+   },
+   {
+    "titolo": "Taiwan-Cina: il Forum Taipei-Shanghai si tiene nonostante i divieti d'ingresso, Pechino accusa Taipei di ostruzionismo",
+    "natura": "fatto",
+    "sintesi": "Il 16 dicembre il sindaco di Taipei Chiang Wan-an, del Kuomintang (il principale partito d'opposizione), e il vicesindaco di Shanghai Lu Shan aprono la diciassettesima edizione, con due memorandum previsti su moda e trasporti: uno dei pochi canali ufficiali rimasti tra le due sponde. Chiang chiede meno aerei e navi che si fronteggiano nello Stretto; il portavoce dell'Ufficio cinese per gli affari di Taiwan, Chen Binhua, non commenta la frase e denuncia «difficoltà create ad arte» nella preparazione. Il governo taiwanese, che ha escluso due dirigenti dell'ufficio di Shanghai, respinge l'accusa.",
+    "fonti": [
+     {
+      "nome": "United Daily News (Taiwan, vicino al Kuomintang)",
+      "titolo": "蔣萬安雙城論壇提「兩岸飛機船艦對峙」國台辦「1句話」回應",
+      "url": "https://udn.com/news/story/125094/9943211"
+     },
+     {
+      "nome": "United Daily News (Taiwan, vicino al Kuomintang)",
+      "url": "https://udn.com/news/story/125094/9943059"
+     },
+     {
+      "nome": "Taipei Times (Taiwan, vicino al partito di governo)",
+      "titolo": "Shanghai forum delegation arrives",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869557"
+     }
+    ]
+   },
+   {
+    "titolo": "Indonesia: la polizia scioglie con la forza il presidio degli studenti papuani davanti alla sede ONU di Jakarta",
+    "natura": "fatto",
+    "sintesi": "Il 14 dicembre, dopo una settimana di presidio iniziato l'8, gli studenti tentano di entrare nell'edificio per incontrare i rappresentanti delle Nazioni Unite; falliti i negoziati, scoppiano gli scontri e la massa si disperde verso mezzanotte. La polizia conta 19 agenti feriti, sei dei quali inviati in ospedale, e il 15 tiene ancora 1.254 uomini sul posto. La protesta segue le violenze di inizio dicembre in Papua, dove i morti erano almeno 38, e porta nella capitale la richiesta di un coinvolgimento dell'ONU. Il bilancio dei feriti tra i manifestanti manca nelle fonti consultate.",
+    "fonti": [
+     {
+      "nome": "CNN Indonesia",
+      "titolo": "Massa di Kantor PBB Bubar Usai Sepekan Bertahan, Polisi Masih Siaga",
+      "url": "https://www.cnnindonesia.com/nasional/20261215135144-20-1439077/massa-di-kantor-pbb-bubar-usai-sepekan-bertahan-polisi-masih-siaga"
+     },
+     {
+      "nome": "Suara.com (Indonesia)",
+      "url": "https://www.suara.com/news/2026/12/15/113017/19-polisi-cedera-saat-kawal-demo-mahasiswa-papua-di-kantor-pbb-6-dirawat-inap"
+     },
+     {
+      "nome": "West Java Today (Indonesia)",
+      "url": "https://www.westjavatoday.com/demo-mahasiswa-papua-di-kantor-pbb-berujung-bentrok-19-polisi-terluka-dan-massa-ancam-kembali-aksi"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-16_indopacifico"
+ },
+ {
   "data": "2026-12-15",
   "area": "nordamerica",
   "voci": [

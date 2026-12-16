@@ -513,7 +513,7 @@
    },
    {
     "data": "2026-12-11",
-    "testo": "Entra in vigore il regolamento UE che sanziona Alice Uwase, direttrice dell'ente minerario rwandese, per il commercio di minerali provenienti dalle zone controllate dall'M23; il regime di sanzioni è prorogato al 12 dicembre 2027.",
+    "testo": "Entra in vigore il regolamento UE che sanziona Alice Uwase, direttrice dell'ente minerario rwandese, accusandola di favorire il commercio di minerali provenienti dalle zone controllate dall'M23; il regime di sanzioni è prorogato al 12 dicembre 2027. Il 15 dicembre il presidente ruandese Paul Kagame, che l'ha nominata ministra delle Risorse minerarie, ha respinto le accuse: secondo lui Uwase non ha commesso illeciti e l'UE vuole punire il Rwanda.",
     "fonti": [
      {
       "nome": "Congo Inter",
@@ -522,6 +522,10 @@
      {
       "nome": "Mines.cd (RD Congo)",
       "url": "https://mines.cd/rdc-rwanda-lunion-europeenne-sanctionne-alice-uwase-patronne-du-regulateur-minier-rwandais/"
+     },
+     {
+      "nome": "The Straits Times (Singapore, testo Reuters)",
+      "url": "https://www.straitstimes.com/world/rwandas-president-says-mining-minister-sanctioned-by-eu-did-nothing-wrong"
      }
     ]
    },

@@ -62,7 +62,8 @@ sessioni o ricerche "extended", stima il costo e chiedi.
 - Controllo della pagina nel controllo del mercoledì (sola lettura, con tools/prova_pagina.sh): proposto, non deciso.
 - Crisi ↔ editoriali: la pagina accetta un campo facoltativo "parole" nelle schede delle crisi per collegarle meglio;
   nessuna sessione lo compila ancora.
-- Dominio: quando il certificato è pronto attivare "Enforce HTTPS" in Settings > Pages su GitHub; controllare anche www.
+- Dominio: HTTPS attivo dal 16/12 ("Enforce HTTPS" spuntato da Marco). Da controllare che https://www.settequadranti.it si apra; se no,
+  su Aruba puntare il CNAME www a marcotrave.github.io.
 - Pagina Metodo: "il curatore del progetto" senza nome; Marco deve dire se vuole il suo nome.
 - Pagine statiche per i motori di ricerca: rimandate (prima Metodo, poi eventualmente).
 - Présidentielle 2027: istruzioni/aggiornamento.md di quel repository parla ancora di aggiornamento quotidiano e di

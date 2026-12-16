@@ -313,7 +313,7 @@ ${full&&e.carta?figCarta(e):''}${full?`<div class="body">${testo(e.testo,id)}</d
 const voce=v=>`<li class="v"><p class="vt"><span class="nat n-${esc(NAT[v.natura]?v.natura:'fatto')}">${esc(NAT[v.natura]||'Fatto')}</span>${esc(v.titolo)}</p>${v.sintesi?`<p class="vs">${esc(v.sintesi)}</p>`:''}${(v.fonti||[]).length?`<p class="vf">${v.fonti.map(fonte).join(' · ')}</p>`:''}</li>`;
 const blocco=(d,conData)=>{const a=A[d.area]||A.globale;return `<section class="blk" style="--ac:${a.c}"><h3><span class="dot"></span>${conData?esc(fmtB(d.data)):esc(a.breve)}</h3><ul>${(d.voci||[]).map(voce).join('')}</ul></section>`};
 const vuoto=t=>`<div class="empty">${t}</div>`;
-const lettura=(l,conArea)=>{const a=A[l.area]||A.globale,f=l.fonte||{},u=safeUrl(f.url);const m=[f.nome,f.prospettiva,f.lingua,[f.autore,f.qualifica].filter(Boolean).join(', '),f.data?fmtB(f.data):''].filter(Boolean).map(esc).join(' · ');
+const lettura=(l,conArea)=>{const a=A[l.area]||A.globale,f=l.fonte||{},u=safeUrl(f.url);const m=[f.nome,f.prospettiva,f.lingua?'originale in '+f.lingua:'',[f.autore,f.qualifica].filter(Boolean).join(', '),f.data?fmtB(f.data):''].filter(Boolean).map(esc).join(' · ');
  return `<article class="let" style="--ac:${a.c}"><p class="kick"><span class="dot"></span>${conArea?esc(a.breve)+' · ':''}${esc(fmtB(l.data))}</p><h3>${esc(l.titolo)}</h3><p class="lm">${m}</p><p>${esc(l.testo)}</p>${u?`<p class="vf"><a href="${esc(u)}" target="_blank" rel="noopener">Leggi l'analisi originale</a></p>`:''}</article>`};
 const caricando=k=>!S.got[k]?(S.lost?vuoto('Dati non raggiungibili per ora. Riprova più tardi.'):'<p class="note">Caricamento…</p>'):null;
 

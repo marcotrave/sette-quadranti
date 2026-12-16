@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-16",
+  "area": "latam",
+  "titolo": "Bolivia, cede l'equilibrio informale del narcotraffico prima che maturi lo Stato",
+  "fonte": {
+   "nome": "Americas Quarterly",
+   "prospettiva": "New York, rivista di politica latinoamericana legata ad Americas Society/Council of the Americas: sede statunitense, esterna al quadrante",
+   "lingua": "inglese",
+   "autore": "Eduardo A. Gamarra",
+   "qualifica": "docente di politica e relazioni internazionali alla Florida International University",
+   "data": "2026-12-10",
+   "url": "https://www.americasquarterly.org/article/bolivias-flawed-security-equilibrium-is-breaking-down/"
+  },
+  "testo": "L'assalto del 7 dicembre a una clinica di Santa Cruz, per liberare un brasiliano ritenuto legato al Primeiro Comando da Capital (PCC), mostra per Gamarra il logorarsi di un equilibrio ventennale. Tra il 2005 e il 2025, sostiene, parti dello Stato boliviano e attori territoriali hanno contenuto la violenza della cocaina con repressione selettiva, mediazioni e protezioni corrotte, senza controllare i traffici. L'autore respinge l'etichetta di narco-Stato e non imputa al presidente boliviano Rodrigo Paz la rottura del 2016 tra il PCC e il Comando Vermelho, suo rivale brasiliano. Paz governa però senza i legami territoriali del Movimento al socialismo, la sinistra prima al potere, e ogni arresto può aprire lotte di successione. Più dei sequestri conteranno indagini finanziarie, tribunali credibili e carceri sicure; il rischio è una violenza stabile.",
+  "id": "2026-12-16_latam"
+ },
+ {
+  "data": "2026-12-16",
   "area": "africa",
   "titolo": "Guinea-Bissau, votare senza un patto sulle regole prolunga l'instabilità",
   "fonte": {

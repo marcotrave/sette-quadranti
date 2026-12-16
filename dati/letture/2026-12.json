@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-16",
+  "area": "nordamerica",
+  "titolo": "Dazi, il Congresso può riprendersi i poteri ma la finestra è breve",
+  "fonte": {
+   "nome": "Cato Institute – Commentary",
+   "prospettiva": "Washington, think tank libertario, favorevole al libero scambio e critico dei dazi; testo uscito in origine su The Dispatch, testata conservatrice",
+   "lingua": "inglese",
+   "autore": "Scott Lincicome",
+   "qualifica": "vicepresidente per l'economia generale e il centro studi sul commercio del Cato Institute",
+   "data": "2026-12-10",
+   "url": "https://www.cato.org/commentary/congress-will-tackle-tariffs-next-year-only-question-how"
+  },
+  "testo": "Il Congresso statunitense interverrà sui dazi nel 2027, e per Lincicome resta da capire come. La radice del problema, sostiene, precede il presidente Donald Trump: le leggi che delegano i poteri tariffari, scritte tra il 1930 e il 1974, presuppongono un presidente liberoscambista e contengono perciò criteri vaghi, scadenze deboli e scarsi controlli. Servono il voto delle due Camere sulle nuove misure, definizioni più strette di sicurezza nazionale e controllo giudiziario. Il vincolo è il veto: per superarlo occorrono 290 deputati e 67 senatori, mentre i democratici ne hanno circa 260 e 56. L'autore prevede voti sui dazi vigenti a inizio anno, una o due leggi forse a prova di veto e una riforma più ampia entro metà 2027, prima che la campagna presidenziale ne esaurisca la spinta.",
+  "id": "2026-12-16_nordamerica"
+ },
+ {
+  "data": "2026-12-16",
   "area": "latam",
   "titolo": "Bolivia, cede l'equilibrio informale del narcotraffico prima che maturi lo Stato",
   "fonte": {

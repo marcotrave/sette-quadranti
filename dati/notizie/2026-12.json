@@ -1,6 +1,74 @@
 [
  {
   "data": "2026-12-16",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti: la Camera blocca di nuovo la legge della difesa da 1.150 miliardi, rinviato anche il voto sulla sorveglianza senza mandato",
+    "natura": "fatto",
+    "sintesi": "Il 15 dicembre la mozione procedurale per aprire il dibattito cade per 216 voti a 212: quattro repubblicani si uniscono a tutti i democratici, che rifiutano un testo privo di limiti alla guerra contro l'Iran. È il secondo fallimento in una settimana e mette a rischio una serie di 65 anni consecutivi di approvazione. La dirigenza repubblicana ritira inoltre il voto sul rinnovo della sezione 702 della legge sull'intelligence estera (FISA), perché il Freedom Caucus, la destra del partito, pretende un mandato del giudice. Dal 3 gennaio la maggioranza passa ai democratici.",
+    "fonti": [
+     {
+      "nome": "Roll Call",
+      "titolo": "NDAA stumbles again in House, jeopardizing 65-year streak",
+      "url": "https://www.rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
+     },
+     {
+      "nome": "ABC News",
+      "titolo": "House again fails to advance crucial defense spending bill",
+      "url": "https://abcnews.com/Politics/house-fails-advance-crucial-defense-spending-bill/story?id=138957136"
+     },
+     {
+      "nome": "The Hill",
+      "titolo": "Section 702 FISA renewal faces delay after House GOP leadership punts vote",
+      "url": "https://thehill.com/homenews/house/6282500-house-gop-punts-fisa-vote"
+     }
+    ]
+   },
+   {
+    "titolo": "Caso Nvidia: l'azienda sospende le spedizioni in Cina di quattro chip che la legge americana le consente di vendere",
+    "natura": "fatto",
+    "sintesi": "Fonte unica: Reuters, che il 15 dicembre cita due persone informate; gli altri media la riprendono. Lo stop riguarda tra gli altri L20, RTX Pro 5000 e RTX Pro 6000D, e l'azienda ha annullato anche le prime consegne del nuovo RTX Pro 5500. È un'inversione rispetto alla strategia difesa due settimane fa dall'amministratore delegato Jensen Huang, sotto esame bipartisan al Congresso per la presunta deviazione in Cina di chip più potenti; Nvidia sostiene di aver rispettato tutte le norme sull'export.",
+    "fonti": [
+     {
+      "nome": "CNBC (con Reuters)",
+      "titolo": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+     },
+     {
+      "nome": "TechCrunch",
+      "titolo": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/?source=newscura"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: il Minnesota incrimina per omicidio un agente federale della Border Patrol per la morte di Alex Pretti",
+    "natura": "fatto",
+    "sintesi": "Il 15 dicembre la procura della contea di Hennepin contesta a un agente due capi d'imputazione per omicidio di secondo grado, per l'uccisione dell'infermiere durante le proteste del 24 gennaio a Minneapolis contro l'operazione federale sull'immigrazione; un giudice ha emesso un mandato d'arresto. L'uomo, che non è stato processato, ha detto agli inquirenti di non aver visto né le mani né la pistola nella fondina della vittima; l'amministrazione Trump aveva difeso gli agenti. Il caso metterà alla prova l'immunità dei funzionari federali davanti alla giustizia di uno Stato.",
+    "fonti": [
+     {
+      "nome": "Minnesota Lawyer",
+      "titolo": "Border Patrol agent charged with murder in Pretti killing",
+      "url": "https://minnlawyer.com/2026/12/15/border-patrol-agent-charged-with-murder-in-minnesota-protest-killing"
+     },
+     {
+      "nome": "Heartland Signal (Midwest, area progressista)",
+      "titolo": "Minnesota files charges against a federal agent in killing of Alex Pretti",
+      "url": "https://heartlandsignal.com/2026/12/15/minnesota-files-charges-against-a-federal-agent-in-killing-of-alex-pretti/"
+     },
+     {
+      "nome": "Lawyer Herald",
+      "titolo": "Border Patrol Agent Charged With Murder, Testing Federal Immunity",
+      "url": "https://www.lawyerherald.com/articles/64234/20261215/border-patrol-agent-charged-murder-alex-pretti-killing-testing-federal-immunity.htm"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-16_nordamerica"
+ },
+ {
+  "data": "2026-12-16",
   "area": "mena",
   "voci": [
    {

@@ -387,7 +387,7 @@ function vEditoriali(){return `<div class="wrap"><h2 class="sez">Archivio editor
  <div id="elist">${caricando('ed')||listaEd()}</div></div>`}
 
 function vLetture(){const r=S.le.filter(x=>!S.fa||x.area===S.fa).slice(0,140);
- return `<div class="wrap"><h2 class="sez">Letture dal quadrante <small>${totale('le')} in totale</small></h2><p class="note">Ogni giorno quattro analisi altrui, da quadranti diversi, riassunte in poche righe, con autore, prospettiva e lingua originale. Il riassunto non sostituisce il testo: per le argomentazioni complete vale l'originale.</p>
+ return `<div class="wrap"><h2 class="sez">Letture dal quadrante <small>${totale('le')} in totale</small></h2><p class="note">Ogni giorno quattro analisi altrui, da quadranti diversi, riassunte in italiano in poche righe. Per ciascuna sono indicati l'autore, la sua prospettiva e la lingua del testo originale. Il riassunto non sostituisce il testo: per le argomentazioni complete vale l'originale.</p>
  <div class="chips" id="lchips">${[['','Tutte'],...AREE.map(a=>[a.id,a.breve])].map(([i,t])=>`<button data-fl="${i}" class="${S.fa===i?'on':''}">${esc(t)}</button>`).join('')}</div>
  ${caricando('le')||(r.length?`<div class="grid">${r.map(x=>lettura(x,true)).join('')}</div>`:vuoto('Nessuna lettura ancora.'))}</div>`}
 
@@ -431,7 +431,7 @@ function vMetodo(){return `<div class="wrap met"><h2 class="sez">Come lavora Set
 <ul><li><strong>Notizie</strong> (dalle 4:47): per ciascuna delle sette aree, due o tre fatti delle ultime 24-36 ore che cambiano uno stato di cose, spostano rapporti di forza, creano un precedente o segnano un'escalation. La dichiarazione senza conseguenze e la cronaca di costume restano fuori.</li>
 <li><strong>Editoriale</strong> (6:43): un'analisi di 700-850 parole sull'area di turno, con almeno sei fonti, un testo primario quando esiste e un'analisi prodotta nella regione.</li>
 <li><strong>Revisione dell'editoriale</strong> (7:15): una seconda sessione, separata dalla prima, ricontrolla sulle fonti le affermazioni più delicate, la completezza degli elenchi e la struttura, e corregge ciò che è sbagliato.</li>
-<li><strong>Letture dal quadrante</strong> (7:37): quattro analisi altrui da quadranti diversi, riassunte in modo fedele, con autore, lingua e prospettiva di chi scrive.</li></ul>
+<li><strong>Letture dal quadrante</strong> (7:37): quattro analisi altrui da quadranti diversi, riassunte in italiano in modo fedele, con l'indicazione dell'autore, della sua prospettiva e della lingua del testo originale.</li></ul>
 <h3>Le fonti</h3>
 <p>Ogni affermazione rimanda alla sua fonte. Le sessioni partono da un elenco di testate e centri studi per area, con un'attenzione particolare alle fonti prodotte nella regione (africane per l'Africa, latinoamericane per l'America Latina…) e alle ricerche nella lingua locale, prima delle agenzie internazionali. Quando esiste, si cita il testo primario: comunicato, risoluzione, sentenza, dato ufficiale. Le testate statali o allineate a un governo e i centri studi con un orientamento marcato sono citati dichiarandone l'orientamento. Non si citano testi a pagamento, aggregatori o ripubblicazioni, social anonimi o quote di mercati di scommesse. Le citazioni testuali non superano le 15 parole.</p>
 <h3>Le etichette delle notizie</h3>

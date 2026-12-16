@@ -6,7 +6,7 @@ Uso:
   python3 tools/contesto.py africa latam    # solo alcune aree
   python3 tools/contesto.py mena --incipit  # in più: come sono costruiti gli ultimi 5 editoriali
 Stampa, per area: i titoli delle notizie degli ultimi 7 giorni (per evitare doppioni),
-gli ultimi 3 editoriali sull'area, le ultime letture e le crisi in evidenza attive con l'ultima voce.
+gli ultimi 3 editoriali sull'area, tutte le letture degli ultimi 14 giorni (più l'ultima, se più vecchia) e le crisi in evidenza attive con l'ultima voce.
 """
 import json, os, sys
 from datetime import date, timedelta
@@ -35,6 +35,7 @@ def incipit():
 def main(aree):
     oggi = date.today()
     limite = (oggi - timedelta(days=7)).isoformat()
+    limite_le = (oggi - timedelta(days=14)).isoformat()
     notizie = carica('notizie'); editoriali = carica('editoriali')
     letture = carica('letture'); crisi = carica('evidenza')
     for a in aree:
@@ -44,14 +45,16 @@ def main(aree):
                         key=lambda d: d['data'], reverse=True):
             for v in d.get('voci', []):
                 print(f"  {d['data']}  {v.get('titolo', '')}")
-        ed = [e for e in editoriali if e.get('area') == a][:3]
+        ed = sorted((e for e in editoriali if e.get('area') == a), key=lambda e: e['data'], reverse=True)[:3]
         if ed:
             print('Ultimi editoriali:')
             for e in ed:
                 print(f"  {e['data']}  {e.get('titolo', '')}")
-        le = [l for l in letture if l.get('area') == a][:5]
+        # carica() unisce i mesi senza ordinarli: qui si ordina per data, altrimenti le letture recenti spariscono
+        le = sorted((l for l in letture if l.get('area') == a), key=lambda l: l['data'], reverse=True)
+        le = [l for l in le if l['data'] >= limite_le] or le[:1]
         if le:
-            print('Ultime letture (istituzione da non ripetere entro 14 giorni):')
+            print('Letture degli ultimi 14 giorni (istituzioni da non ripetere):')
             for l in le:
                 print(f"  {l['data']}  {(l.get('fonte') or {}).get('nome', '')}: {l.get('titolo', '')}")
         cr = [c for c in crisi if c.get('area') == a and c.get('attiva')]

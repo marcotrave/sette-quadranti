@@ -1,6 +1,76 @@
 [
  {
   "data": "2026-12-16",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Haiti: l'ONU conta 297 morti in nove giorni di offensiva a Carrefour e chiede un'inchiesta indipendente, uccisi tre soldati salvadoregni",
+    "natura": "fatto",
+    "sintesi": "Il 15 dicembre l'Alto commissario ONU per i diritti umani Volker Türk rende noti i dati dell'ufficio delle Nazioni Unite ad Haiti (BINUH): tra il 2 e il 10 dicembre almeno 297 morti e 150 feriti, oltre 16.000 sfollati, un bilancio che «solleva interrogativi» sulla condotta delle operazioni. All'offensiva, con droni armati ed elicotteri, partecipano la polizia haitiana, le truppe inviate dal presidente salvadoregno Nayib Bukele e la società privata Vectus Global di Erik Prince. Lo stesso giorno muoiono tre militari salvadoregni, sei dall'inizio del dispiegamento. Su Latinoamérica21 la missione è letta come una vetrina per esportare il «modello Bukele», con costi democratici.",
+    "fonti": [
+     {
+      "nome": "NAGO News (Haiti)",
+      "titolo": "Carrefour : l'ONU recense 297 morts en neuf jours d'offensive contre les gangs",
+      "url": "https://news.nago.tv/carrefour-l-onu-recense-297-morts-en-neuf-jours-d-offensive-contre-les-gangs"
+     },
+     {
+      "nome": "AP (via Independent en Español)",
+      "titolo": "La ONU reporta al menos 297 muertos en una ofensiva antipandillas en Haití",
+      "url": "https://www.independentespanol.com/noticias/america-latina/la-onu-reporta-al-menos-297-muertos-en-una-ofensiva-antipandillas-en-haiti-b3103357.html"
+     },
+     {
+      "nome": "Noticias RCN (Colombia)",
+      "url": "https://www.noticiasrcn.com/internacional/tres-militares-salvadorenos-murieron-en-operativo-contra-pandillas-en-haiti-1092201"
+     },
+     {
+      "nome": "Latinoamérica21 (analisi, 29 novembre)",
+      "titolo": "Exportar el modelo Bukele: lecciones de Haití",
+      "url": "https://latinoamerica21.com/es/exportar-el-modelo-bukele-lecciones-de-haiti"
+     }
+    ]
+   },
+   {
+    "titolo": "Cuba: indulto per 709 detenuti comunicato al papa, L'Avana non dice se tra loro ci sono prigionieri politici",
+    "natura": "fatto",
+    "sintesi": "Il governo del presidente Miguel Díaz-Canel lo annuncia il 15 dicembre sull'organo di partito Granma come «gesto sovrano» nel quadro dei rapporti con la Santa Sede: è il terzo del 2026, dopo quelli di febbraio e aprile, e arriva mentre Washington preme perché i vertici lascino il potere. Mancano nomi, reati e date delle scarcerazioni. La ONG Prisoners Defenders (Madrid, critica del governo cubano) contava a fine novembre 1.360 prigionieri politici, un massimo storico.",
+    "fonti": [
+     {
+      "nome": "BBC News Mundo",
+      "titolo": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
+      "url": "https://www.bbc.com/mundo/articles/c893rzn12x30o"
+     },
+     {
+      "nome": "CubaNet (testata di opposizione con sede a Miami)",
+      "titolo": "En medio de presiones de EE. UU., el régimen cubano anuncia el indulto de 709 sancionados",
+      "url": "https://www.cubanet.org/en-medio-de-presiones-de-ee-uu-el-regimen-cubano-anuncia-el-indulto-de-709-sancionados/"
+     }
+    ]
+   },
+   {
+    "titolo": "Guatemala: Arévalo proroga lo stato d'assedio e lo estende a Escuintla e al confine col Messico, giovedì il voto del Congresso",
+    "natura": "fatto",
+    "sintesi": "Il decreto 9-2026, firmato il 14 dicembre e in vigore dal 15, prolunga di trenta giorni la misura nei dipartimenti di Izabal e Zacapa e vi aggiunge Escuintla e i municipi di Ixchiguán e Tajumulco, nel San Marcos, limitando alcuni diritti costituzionali e affiancando l'esercito alla polizia contro il narcotraffico. I 160 deputati sono convocati il 17 dicembre per ratificarlo, modificarlo o respingerlo. Il presidente Bernardo Arévalo, di centrosinistra, adotta così uno strumento d'eccezione sempre più diffuso nella regione.",
+    "fonti": [
+     {
+      "nome": "Prensa Libre (Guatemala)",
+      "titolo": "Arévalo se pronuncia por ampliación del estado de sitio a Escuintla y dos municipios de San Marcos",
+      "url": "https://www.prensalibre.com/ahora/guatemala/politica/arevalo-se-pronuncia-por-ampliacion-del-estado-de-sitio-a-escuintla-y-dos-municipios-de-san-marcos/"
+     },
+     {
+      "nome": "CRN Noticias (Guatemala)",
+      "url": "https://crnnoticias.com/estado-de-sitio-escuintla-san-marcos-zacapa-izabal-diciembre-2026/"
+     },
+     {
+      "nome": "Infobae",
+      "url": "https://www.infobae.com/guatemala/2026/12/15/guatemala-publica-el-decreto-de-ampliacion-del-estado-de-sitio-y-el-congreso-lo-discutira-el-jueves"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-16_latam"
+ },
+ {
+  "data": "2026-12-16",
   "area": "indopacifico",
   "voci": [
    {

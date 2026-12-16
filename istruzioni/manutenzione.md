@@ -58,7 +58,6 @@ sessioni o ricerche "extended", stima il costo e chiedi.
 ## Cose aperte (aggiornate al 16/12)
 - Nuova prima pagina online dal 16/12: il 17/12 controllare che la sessione delle notizie abbia scritto "quando" e la
   classifica; il 23/12 rivedere con Marco la scelta delle prime sei.
-- Pagina Metodo: dice ancora editoriali di 700-1000 parole; la regola dal 17/12 è 700-850. Da allineare con il sì di Marco.
 - Fatto il 16/12 (decisione di Marco): contesto.py ordina per data e mostra tutte le letture degli ultimi 14 giorni;
   aperta la crisi "somalia". Nel controllo del 23/12 verificare che le istituzioni non si ripetano più.
 - Parallel: tenuto per le notizie con tetto di un terzo alle fonti fuori elenco (decisione di Marco, 16/12); non esteso a

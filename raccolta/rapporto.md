@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-17 08:37 UTC
+# Raccolta feed — 2026-12-17 08:56 UTC
 
-Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1488.
+Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1490.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -35,7 +35,7 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1488.
 | europa | Novaya Gazeta Europe | OK | 26 | 100 |  |
 | europa | OC Media | OK | 6 | 16 |  |
 | europa | OSW | OK | 0 | 10 |  |
-| europa | RFE/RL | OK | 9 | 20 | (feed scoperto: https://www.rferl.org/api/) |
+| europa | RFE/RL | OK | 8 | 20 | (feed scoperto: https://www.rferl.org/api/) |
 | europa | Rapporteur (ex Euractiv) | OK | 63 | 100 |  |
 | europa | SEAE (Servizio europeo per l'azione esterna) | ERRORE | 0 | 0 |  |
 | europa | The Moscow Times | OK | 9 | 50 |  |
@@ -55,7 +55,7 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1488.
 | indopacifico | CNA Singapore | OK | 20 | 20 |  |
 | indopacifico | Dawn | OK | 28 | 28 |  |
 | indopacifico | East Asia Forum | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
-| indopacifico | Focus Taiwan (agenzia statale) | OK | 31 | 54 |  |
+| indopacifico | Focus Taiwan (agenzia statale) | OK | 36 | 59 |  |
 | indopacifico | ISEAS Fulcrum | OK | 5 | 10 |  |
 | indopacifico | Islands Business | OK | 12 | 12 |  |
 | indopacifico | Kyodo | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
@@ -64,7 +64,7 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1488.
 | indopacifico | Rappler | OK | 10 | 10 |  |
 | indopacifico | Scroll | OK | 36 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
 | indopacifico | South China Morning Post | OK | 50 | 50 |  |
-| indopacifico | The Daily Star | OK | 0 | 10 |  |
+| indopacifico | The Daily Star | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
 | indopacifico | The Diplomat | OK | 12 | 96 |  |
 | indopacifico | The Irrawaddy | OK | 5 | 10 |  |
 | indopacifico | The Wire | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
@@ -75,9 +75,9 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1488.
 | latam | Animal Político | ERRORE | 0 | 0 | HTTPError: HTTP Error 504: Gateway Timeout |
 | latam | CIPER | OK | 9 | 16 |  |
 | latam | Confidencial | OK | 11 | 60 |  |
-| latam | Efecto Cocuyo | OK | 10 | 10 |  |
+| latam | Efecto Cocuyo | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | latam | El Faro | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| latam | El País América | OK | 74 | 99 |  |
+| latam | El País América | OK | 75 | 99 |  |
 | latam | InSight Crime | OK | 0 | 11 |  |
 | latam | Infobae América | OK | 100 | 100 |  |
 | latam | La Silla Vacía | OK | 10 | 10 |  |
@@ -91,15 +91,15 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1488.
 | mena | Al-Monitor | OK | 20 | 20 |  |
 | mena | Amwaj.media | OK | 6 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 72 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 74 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | Enab Baladi | OK | 15 | 20 |  |
 | mena | Mada Masr | OK | 0 | 10 |  |
 | mena | Middle East Eye | OK | 20 | 20 |  |
 | mena | Nawaat | OK | 2 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
-| mena | The National (Abu Dhabi, filogovernativo) | OK | 78 | 100 |  |
-| mena | The New Arab | OK | 42 | 101 |  |
+| mena | The National (Abu Dhabi, filogovernativo) | OK | 80 | 100 |  |
+| mena | The New Arab | OK | 44 | 103 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 8 | 15 |  |
@@ -113,7 +113,7 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1488.
 | nordamerica | Responsible Statecraft (Quincy) | OK | 3 | 30 |  |
 | nordamerica | The Hill | OK | 100 | 100 |  |
 | nordamerica | War on the Rocks | OK | 4 | 100 |  |
-| trasversale | BBC World | OK | 32 | 32 |  |
+| trasversale | BBC World | OK | 33 | 33 |  |
 | trasversale | DW | OK | 9 | 12 |  |
 | trasversale | France 24 | OK | 24 | 24 |  |
 | trasversale | ISPI | OK | 0 | 2 |  |

@@ -374,6 +374,82 @@
  },
  {
   "data": "2026-12-17",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "ONU: fallisce anche l'undicesimo sondaggio per il segretario generale, Guterres prevede un reggente dal 1° gennaio",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Nel voto informale del 16 dicembre la costaricana Rebeca Grynspan resta prima con dieci favorevoli su quindici, ma con due no di membri permanenti; l'emiratina Lana Nusseibeh si ferma a otto, con un no permanente. A due settimane dalla fine del mandato il segretario generale uscente António Guterres giudica «molto probabile» un reggente scelto da Consiglio e Assemblea, il primo dalla morte di Dag Hammarskjöld nel 1961. L'ambasciatore di Panamá all'ONU Eloy Alfaro de Alba imputa lo stallo ad alcuni membri permanenti, che a suo dire scavalcano il turno dell'America Latina.",
+    "fonti": [
+     {
+      "nome": "PassBlue (New York, indipendente, specializzata sull'ONU)",
+      "titolo": "G20 Summit Fails to Break Deadlock Over UN Chief Selection",
+      "url": "https://passblue.com/2026/12/16/g20-summit-fails-to-break-deadlock-over-un-chief-selection/"
+     },
+     {
+      "nome": "Al-Monitor (testo Reuters)",
+      "titolo": "UN Security Council fails to break deadlock over UN chief",
+      "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-fails-break-deadlock-over-un-chief"
+     },
+     {
+      "nome": "The Straits Times",
+      "titolo": "UN faces prospect of having an interim secretary-general with deadlock",
+      "url": "https://www.straitstimes.com/world/un-faces-prospect-of-having-an-interim-secretary-general-with-deadlock"
+     }
+    ]
+   },
+   {
+    "titolo": "UE-India: firmato a Bruxelles l'accordo di libero scambio, il più vasto mai concluso dalle due parti",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Diciannove anni dopo l'avvio dei negoziati, il commissario europeo al Commercio Maroš Šefčovič e il ministro indiano del Commercio Piyush Goyal firmano l'intesa alla presenza del premier indiano Narendra Modi. L'India liberalizza, del tutto o in parte, il 96,6% del valore delle importazioni europee e porta i dazi sulle auto fino al 10% entro una quota annua; quasi tutto l'export indiano entra nell'UE a condizioni preferenziali. Il Consiglio UE ha già autorizzato l'applicazione provvisoria, in attesa dell'entrata in vigore. Modi la contrappone alle «barriere» che si alzano altrove.",
+    "fonti": [
+     {
+      "nome": "Commissione europea (comunicato)",
+      "titolo": "EU and India sign landmark Free Trade Agreement",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+     },
+     {
+      "nome": "Consiglio UE (comunicato del 9/12)",
+      "titolo": "EU-India: Council greenlights signature of historic free trade agreement",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement"
+     },
+     {
+      "nome": "The Wire (India, indipendente)",
+      "titolo": "India, EU Sign Free Trade Deal",
+      "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     }
+    ]
+   },
+   {
+    "titolo": "Attacchi informatici: con una falla di Microsoft colpiti circa 80 enti pubblici americani, l'Australia conta oltre venti grandi vittime",
+    "natura": "fatto",
+    "quando": "2026-12-14",
+    "sintesi": "Dati esaminati da Reuters il 14 dicembre indicano circa 80 enti federali, statali e locali degli Stati Uniti, dalla NASA al Dipartimento dell'Energia, compromessi dopo la pubblicazione di una vulnerabilità dei server Microsoft, con strumenti di intelligenza artificiale a velocizzare l'intrusione; la gravità resta da accertare. In Australia l'elenco aggiornato il 16 va dai supermercati Woolworths alle poste e alla banca NAB, e per il ministro dell'Interno australiano Tony Burke non c'è un unico autore. Le aziende hanno ormai poche ore, non settimane, tra l'annuncio di una falla e il suo sfruttamento.",
+    "fonti": [
+     {
+      "nome": "Digital Watch (Ginevra, Diplo/Geneva Internet Platform; riprende Reuters)",
+      "titolo": "80 US government agencies targeted in AI hacking campaign exploiting Microsoft vulnerability",
+      "url": "https://dig.watch/updates/80-us-government-agencies-ai-hacking-microsoft"
+     },
+     {
+      "nome": "The Guardian",
+      "titolo": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+      "url": "http://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update"
+     },
+     {
+      "nome": "ABC News (Australia, emittente pubblica)",
+      "titolo": "Cyber attacks a 'certain' part of life in age of AI, Tony Burke says",
+      "url": "https://www.abc.net.au/news/2026-12-10/tony-burke-ai-cyber-attacks/107482572"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-17_globale"
+ },
+ {
+  "data": "2026-12-17",
   "area": "europa",
   "voci": [
    {
@@ -431,7 +507,7 @@
     "titolo": "Difesa europea: Belgio e Canada entrano in Freyja, lo scudo antibalistico con Kyiv che vuole ridurre la dipendenza dai Patriot",
     "natura": "fatto",
     "quando": "2026-12-16",
-    "sintesi": "A Parigi il presidente francese Emmanuel Macron e il presidente ucraino Volodymyr Zelensky portano a tredici i Paesi della coalizione nata in luglio: nascono un comitato direttivo e un ufficio di progetto a Copenaghen, con parte del personale a Kyiv. Il sistema unisce un intercettore ucraino a radar e guida europei; i primi test sono previsti a inizio 2027. Zelensky lo presenta come alternativa ai Patriot statunitensi, le cui consegne sono in ritardo: entra in funzione, se i tempi reggono, dopo l'inverno in cui servirebbe di più.",
+    "sintesi": "A Parigi il presidente francese Emmanuel Macron e il presidente ucraino Volodymyr Zelensky portano a tredici i Paesi della coalizione nata in luglio: nascono un comitato direttivo e un ufficio di progetto in Danimarca. Il sistema unisce un intercettore ucraino a radar e guida europei; i primi test sono previsti a inizio 2027. Zelensky lo presenta come alternativa ai Patriot statunitensi, le cui consegne sono in ritardo: non arriverà comunque in tempo per questo inverno.",
     "fonti": [
      {
       "nome": "Politico Europe",
@@ -439,9 +515,9 @@
       "url": "https://www.politico.eu/article/belgium-canada-join-multinational-missile-shield-project/"
      },
      {
-      "nome": "Interfax-Ukraine (in ucraino)",
-      "titolo": "Антибалістична коаліція розширилася до 13 країн і відкриває проєктний офіс FREYJA у Копенгагені",
-      "url": "https://interfax.com.ua/news/general/1253517.html"
+      "nome": "Kyiv Independent",
+      "titolo": "Ukrainian-European air defense initiative Freyja to launch in 2027, Zelensky says",
+      "url": "https://kyivindependent.com/ukrainian-european-air-defense-initiative-freyja-to-launch-in-2027-zelensky-says/"
      },
      {
       "nome": "Defence24 (Polonia, analisi)",

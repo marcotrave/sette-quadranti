@@ -43,7 +43,9 @@ Niente AllAfrica. Le analisi di contesto possono essere vecchie di mesi, purché
   perché decidono la questione, in prosa e mai in elenco ("i segnali sono tre: …; …; …", "se… se… se…"). Può chiudere
   anche un giudizio argomentato; mai una massima. Ci si entra con il fatto o la scadenza, non con "Nel medio periodo",
   "In prospettiva", "In conclusione".
-- Titolo: 6-10 parole, un solo enunciato, senza due punti, asciutto e assertivo. Sommario: 1-2 frasi sulla conseguenza o
+- Titolo: 6-10 parole, un solo enunciato, senza due punti, asciutto e assertivo. Dice chi fa che cosa e con quale
+  conseguenza, senza formule astratte (decisione di Marco, 17/12): «Per fermare Trump in Iran il Congresso espone gli
+  alleati», non «Lo scontro sull'Iran indebolisce il freno ai ritiri dagli alleati». Sommario: 1-2 frasi sulla conseguenza o
   la posta in gioco, senza ripetere il primo paragrafo (lo script rifiuta il 50% di parole in comune).
 - Collega, se utile, all'editoriale precedente sulla stessa area.
 
@@ -83,6 +85,8 @@ scrivere e imitane il passo, non la costruzione né le formule.
 - Proprietà lessicale: ogni frase dice chi fa che cosa. Niente astratti che agiscono come persone ("il mandato rientra
   nel Paese"), metafore incoerenti (una scena non "fotografa"), pronomi senza antecedente nella frase, termini inesatti
   rispetto ai fatti.
+- Mai «sotto» e «sopra» da soli, senza il termine di riferimento (decisione di Marco, 17/12): non «per scendere sotto»,
+  ma «per scendere sotto la soglia» o «al di sotto di tale cifra».
 
 ## Modelli scelti da Marco (se ne imita il passo, non si copiano)
 Commento ISPI sul vertice NATO di Ankara:

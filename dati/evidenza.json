@@ -338,6 +338,11 @@
   "ordine": 8
  },
  {
+  "ordine": 4,
+  "punto": [
+   45,
+   16
+  ],
   "titolo": "Guerra Yemen-Arabia Saudita (Houthi)",
   "area": "mena",
   "attiva": true,
@@ -538,14 +543,27 @@
       "url": "https://www.arab48.com/%25D8%25A3%25D8%25AE%25D8%25A8%25D8%25A7%25D8%25B1-%25D8%25B9%25D8%25B1%25D8%25A8%25D9%258A%25D8%25A9-%25D9%2588%25D8%25AF%25D9%2588%25D9%2584%25D9%258A%25D8%25A9/%25D8%25A3%25D8%25AE%25D8%25A8%25D8%25A7%25D8%25B1--%25D8%25A7%25D9%2584%25D9%2588%25D8%25B7%25D9%2586-%25D8%25A7%25D9%2584%25D8%25B9%25D8%25B1%25D8%25A8%25D9%258A/2026/12/15/%25D8%25B5%25D8%25A7%25D8%25B1%25D9%2588%25D8%25AE-%25D8%25AD%25D9%2588%25D8%25AB%25D9%258A-%25D9%2586%25D8%25AD%25D9%2588-%25D8%25A7%25D9%2584%25D8%25B1%25D9%258A%25D8%25A7%25D8%25B6-%25D9%2588%25D8%25AA%25D9%2587%25D8%25AF%25D9%258A%25D8%25AF%25D8%25A7%25D8%25AA-%25D9%2584%25D8%25AC%25D8%25AF%25D8%25A9-%25D9%2585%25D8%25B9-%25D8%25AA%25D8%25B5%25D8%25A7%25D8%25B9%25D8%25AF-%25D8%25A7%25D9%2584%25D9%2585%25D8%25B9%25D8%25A7%25D8%25B1%25D9%2583-%25D9%2581%25D9%258A-%25D8%25AA%25D8%25B9%25D8%25B2"
      }
     ]
+   },
+   {
+    "data": "2026-12-16",
+    "testo": "Un proiettile non identificato affonda a 33 miglia da Gibuti la Lilac, petroliera gestita da una società saudita: quattro marinai dispersi, diciannove salvati. Nessuna rivendicazione; società di sicurezza marittima ritengono probabile la mano degli Houthi, che avevano minacciato le navi saudite. La coalizione attribuisce agli Houthi anche un attacco alla centrale elettrica di Jazan, con interruzioni limitate e nessuna vittima, e promette una risposta.",
+    "fonti": [
+     {
+      "nome": "Asharq Al-Awsat (in arabo; saudita, allineato)",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5353595-%D8%BA%D8%B1%D9%82-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%AC%D9%8A%D8%A8%D9%88%D8%AA%D9%8A-%D9%88%D8%AA%D8%B1%D8%AC%D9%8A%D8%AD%D8%A7%D8%AA-%D8%A8%D9%88%D9%82%D9%88%D9%81-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%88%D8%B1%D8%A7%D8%A1-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81%D9%87%D8%A7"
+     },
+     {
+      "nome": "Yemen Monitor (in arabo)",
+      "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191214"
+     },
+     {
+      "nome": "SPA (agenzia di Stato saudita)",
+      "url": "https://www.spa.gov.sa/en/N2756589"
+     }
+    ]
    }
   ],
-  "id": "yemen-arabia-saudita",
-  "punto": [
-   45,
-   16
-  ],
-  "ordine": 4
+  "id": "yemen-arabia-saudita"
  },
  {
   "titolo": "Guerra nell'est della RD Congo",
@@ -692,6 +710,11 @@
   "ordine": 7
  },
  {
+  "ordine": 10,
+  "punto": [
+   -72.4,
+   18.9
+  ],
   "titolo": "Haiti: bande armate e Gang Suppression Force",
   "area": "latam",
   "attiva": true,
@@ -796,16 +819,26 @@
       "url": "https://www.noticiasrcn.com/internacional/tres-militares-salvadorenos-murieron-en-operativo-contra-pandillas-en-haiti-1092201"
      }
     ]
+   },
+   {
+    "data": "2026-12-16",
+    "testo": "Secondo dati ONU preliminari oltre 30.000 persone sono fuggite dall'area di Port-au-Prince dal 30 novembre, quasi il doppio della stima precedente, e migliaia restano bloccate a Carrefour; due imbarcazioni noleggiate portano gli sfollati verso Miragoâne, Léogâne e Petit-Goâve. L'ospedale avventista di Diquini ha sospeso l'attività l'11 dicembre per mancanza di carburante e ossigeno.",
+    "fonti": [
+     {
+      "nome": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169018"
+     }
+    ]
    }
   ],
-  "id": "haiti",
-  "punto": [
-   -72.4,
-   18.9
-  ],
-  "ordine": 10
+  "id": "haiti"
  },
  {
+  "ordine": 2,
+  "punto": [
+   29.5,
+   14.5
+  ],
   "titolo": "Guerra in Sudan",
   "area": "africa",
   "attiva": true,
@@ -954,16 +987,34 @@
       "url": "https://www.dabangasudan.org/en/all-news/article/eight-countries-warn-against-military-escalation-on-sudans-eastern-borders"
      }
     ]
+   },
+   {
+    "data": "2026-12-16",
+    "testo": "Oltre dieci droni colpiscono Gedaref, nell'est finora quasi al riparo, puntando sul comando della 2ª divisione: secondo i residenti sentiti da Radio Dabanga muore un sottufficiale, il governatore nega vittime e accusa le RSF. Fonti militari dicono i velivoli partiti dalla regione etiope dell'Amhara; Addis Abeba ha sempre respinto l'accusa di sostenere le RSF. Nello stesso giorno G7, UE e Svezia esprimono «profonda preoccupazione» per l'ammassamento di combattenti al confine, senza nominare responsabili.",
+    "fonti": [
+     {
+      "nome": "Radio Dabanga",
+      "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-on-el-gedaref-target-saf-hq-and-kills-intelligence-officer"
+     },
+     {
+      "nome": "Sudan Tribune (edizione araba)",
+      "url": "https://sudantribune.net/article/322427"
+     },
+     {
+      "nome": "Sudan Tribune",
+      "url": "https://sudantribune.com/article/322441"
+     }
+    ]
    }
   ],
-  "id": "guerra-sudan",
-  "punto": [
-   29.5,
-   14.5
-  ],
-  "ordine": 2
+  "id": "guerra-sudan"
  },
  {
+  "ordine": 6,
+  "punto": [
+   96,
+   21
+  ],
   "titolo": "Guerra civile in Myanmar",
   "area": "indopacifico",
   "attiva": true,
@@ -1010,14 +1061,23 @@
       "url": "https://kathmandupost.com/world/2026/12/14/myanmar-s-military-backed-government-prepares-new-peace-plan-to-engage-rebels"
      }
     ]
+   },
+   {
+    "data": "2026-12-16",
+    "testo": "In Rakhine l'Arakan Army riprende Khamaungtaw, vicino alla base navale che copre il capoluogo assediato Sittwe, meno di tre settimane dopo che l'esercito ne aveva annunciato la conquista. Nella regione di Sagaing circa 800 soldati avanzano nel distretto di Wetlet per riaprire la strada verso Shwebo: secondo la resistenza e fonti locali bruciano villaggi e mettono in fuga migliaia di civili.",
+    "fonti": [
+     {
+      "nome": "The Irrawaddy (Myanmar, in esilio)",
+      "url": "https://www.irrawaddy.com/news/burma/thousands-flee-as-myanmar-regime-burns-villages-in-push-for-key-sagaing-road.html"
+     },
+     {
+      "nome": "The Irrawaddy (Myanmar, in esilio)",
+      "url": "https://www.irrawaddy.com/news/war-against-the-junta/arakan-army-recaptures-strategic-village-in-siege-of-regime-held-sittwe.html"
+     }
+    ]
    }
   ],
-  "id": "guerra-myanmar",
-  "punto": [
-   96,
-   21
-  ],
-  "ordine": 6
+  "id": "guerra-myanmar"
  },
  {
   "titolo": "Gaza: tregua, occupazione e crisi umanitaria",
@@ -1136,6 +1196,11 @@
   "ordine": 5
  },
  {
+  "ordine": 1,
+  "punto": [
+   35,
+   48.5
+  ],
   "aperta": "2026-11-10",
   "area": "europa",
   "attiva": true,
@@ -1465,17 +1530,35 @@
       "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/"
      }
     ]
+   },
+   {
+    "data": "2026-12-16",
+    "testo": "Seconda giornata dello scambio: altri 502 prigionieri per parte, 1.002 in due giorni, il più grande della guerra; una terza tornata da circa 700 è attesa entro l'anno. Missili e droni russi uccidono almeno tre persone a Kharkiv. In serata i leader UE, caduto il veto ungherese, concordano di aprire entro dicembre gli ultimi due gruppi di capitoli dell'adesione; a Parigi Belgio e Canada entrano nel progetto antibalistico Freyja con Kyiv.",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "url": "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/"
+     },
+     {
+      "nome": "Euronews",
+      "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     }
+    ]
    }
   ],
   "titolo": "Guerra in Ucraina",
-  "id": "negoziato-ucraina",
-  "punto": [
-   35,
-   48.5
-  ],
-  "ordine": 1
+  "id": "negoziato-ucraina"
  },
  {
+  "ordine": 3,
+  "punto": [
+   56,
+   27
+  ],
   "aperta": "2026-11-04",
   "area": "mena",
   "attiva": true,
@@ -1903,14 +1986,27 @@
       "url": "https://english.news.cn/20261215/97f11a8bae024ec2b1a698801ad9817d/c.html"
      }
     ]
+   },
+   {
+    "data": "2026-12-16",
+    "testo": "I Pasdaran annunciano una «nuova fase» nel controllo dello Stretto e dicono che quattro petroliere «in violazione» sono esplose su mine in un pomeriggio, due durante un trasbordo: è una versione di parte, non verificata. Davanti a Bassora, in acque irachene, droni non identificati colpiscono due petroliere e ne prendono di mira una terza, il giorno dopo un altro attacco. Baghdad parla di violazione della sovranità e non ha ancora identificato gli autori.",
+    "fonti": [
+     {
+      "nome": "Press TV (TV di Stato iraniana)",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/16/783358/irgc-four-oil-tankers-explodes-near-strait-of-hormuz"
+     },
+     {
+      "nome": "Al Jazeera (in arabo; Qatar)",
+      "url": "https://www.ajnet.me/news/2026/12/16/%d9%85%d8%b3%d9%8a%d8%b1%d8%a7%d8%aa-%d9%85%d8%ac%d9%87%d9%88%d9%84%d8%a9-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82"
+     },
+     {
+      "nome": "Arab News (saudita, allineato; testo Reuters)",
+      "url": "https://www.arabnews.com/middle-east/two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-3016714"
+     }
+    ]
    }
   ],
   "titolo": "Guerra USA-Iran e Stretto di Hormuz",
-  "id": "iran-hormuz",
-  "punto": [
-   56,
-   27
-  ],
-  "ordine": 3
+  "id": "iran-hormuz"
  }
 ]

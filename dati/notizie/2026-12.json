@@ -280,6 +280,100 @@
  },
  {
   "data": "2026-12-17",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Corea del Nord: missili verso il Mar Giallo nel giorno in cui l'ONU vota sui diritti umani e gli Stati Uniti si astengono",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Il 16 dicembre Pyongyang lancia da Jongju diversi ordigni, tra cui missili balistici a gittata inferiore ai 300 chilometri: è il terzo lancio del mese e il ventunesimo dell'anno, arrivato subito dopo l'annuncio del vertice tra il presidente sudcoreano Lee Jae-myung e Trump. La stampa nordcoreana tace sui test e mostra il leader Kim Jong-un in una fabbrica di munizioni. Nello stesso giorno l'Assemblea generale ONU approva la risoluzione sui diritti umani nel Nord con 95 sì, 13 no e 63 astenuti: dal 2016 passava per consenso, ma Washington ha chiesto il voto contestando il riferimento alla Corte penale internazionale e si è astenuta.",
+    "fonti": [
+     {
+      "nome": "Yonhap (in coreano)",
+      "titolo": "北 서해로 탄도미사일…G20 美中 한반도논의·한미회담 발표직후(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261216156251504"
+     },
+     {
+      "nome": "Yonhap",
+      "titolo": "U.N. adopts N. Korean human rights resolution in 1st vote since 2015; U.S. abstains",
+      "url": "https://en.yna.co.kr/view/AEN20261217000451315?section=national/diplomacy"
+     },
+     {
+      "nome": "Korea JoongAng Daily",
+      "titolo": "North launches short-range ballistic missiles toward Yellow Sea",
+      "url": "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729"
+     }
+    ]
+   },
+   {
+    "titolo": "Cina-Corea del Sud: otto anni di carcere per spionaggio a un ex ingegnere Samsung, primo caso noto con la legge del 2023",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Il tribunale di Hefei condanna in primo grado un ingegnere sudcoreano, già alla Samsung e poi al produttore cinese di memorie CXMT, arrestato nel dicembre 2023: secondo l'accusa passò ai servizi di Seul l'organigramma e un elenco di dipendenti dell'azienda. La procura chiedeva 13 anni; la famiglia sostiene che non aveva accesso a informazioni decisive e valuta l'appello, mentre Reuters non ha potuto leggere la sentenza. I media di Seul scrivono che l'uomo aveva segnalato ai servizi sudcoreani fughe di tecnologia verso la Cina: la contesa sui semiconduttori entra così nella giustizia penale.",
+    "fonti": [
+     {
+      "nome": "Yonhap (in coreano)",
+      "titolo": "中, '반간첩법 위반 혐의' 韓반도체기술자에 징역 8년 선고",
+      "url": "https://www.yna.co.kr/view/AKR20261216190700083?section=international/china"
+     },
+     {
+      "nome": "Reuters (via The Japan News)",
+      "titolo": "China Jails South Korean Chip Engineer for 8 Years on Espionage Charges, Daughter Says",
+      "url": "https://japannews.yomiuri.co.jp/news-services/reuters/20261217-364477/"
+     }
+    ]
+   },
+   {
+    "titolo": "Taiwan: firmato a Tokyo l'accordo economico quadro con il Giappone, mentre Kiribati chiude per Costituzione la porta a Taipei",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Le due associazioni che fanno le veci delle ambasciate firmano il 16 dicembre un accordo quadro in cinque settori, dalla resilienza economica al commercio digitale, con un meccanismo stabile di consultazione; il ministero degli Esteri taiwanese vuole partire da semiconduttori e intelligenza artificiale. Non prevede tagli ai dazi ma intese settoriali successive, in un momento di tensione tra Tokyo e Pechino. In direzione opposta, osserva il Lowy Institute, il Parlamento di Kiribati ha approvato un emendamento che limita i rapporti diplomatici agli Stati membri dell'ONU: renderebbe molto difficile tornare a riconoscere Taipei, abbandonata nel 2019.",
+    "fonti": [
+     {
+      "nome": "Governo di Taiwan, Ufficio per i negoziati commerciali (comunicato)",
+      "titolo": "臺日簽署經濟架構協議，建構制度化諮商機制並深化新興領域合作",
+      "url": "https://www.ey.gov.tw/File/F6FAD0CA0F7CAC14?A=C"
+     },
+     {
+      "nome": "Liberty Times (Taiwan, vicino al partito di governo, in cinese)",
+      "titolo": "總合外交新里程碑！台日今正式簽署經濟架構協議",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674836"
+     },
+     {
+      "nome": "Lowy Interpreter (Australia)",
+      "titolo": "Kiribati closes the constitutional door on Taiwan",
+      "url": "https://www.lowyinstitute.org/the-interpreter/kiribati-closes-the-constitutional-door-on-taiwan"
+     }
+    ]
+   },
+   {
+    "titolo": "Myanmar: l'esercito brucia villaggi per riaprire la strada Sagaing-Shwebo, ma a Sittwe perde un caposaldo appena conquistato",
+    "natura": "fatto",
+    "quando": "2026-12-13",
+    "sintesi": "Nella regione di Sagaing circa 800 soldati avanzano dall'inizio di dicembre nel distretto di Wetlet incendiando case, e domenica 13 l'aviazione ha colpito quattro volte: migliaia di civili in fuga, secondo la resistenza e fonti locali sentite da The Irrawaddy. Più a nord, lo stesso giorno, raid e scontri hanno svuotato i villaggi tra Katha e Tigyaing. In Rakhine l'Arakan Army, la principale forza etnica armata dello Stato, ha invece ripreso il villaggio di Khamaungtaw, vicino alla base navale che protegge il capoluogo Sittwe, che l'esercito aveva dichiarato preso il 30 novembre.",
+    "fonti": [
+     {
+      "nome": "The Irrawaddy (Myanmar, in esilio)",
+      "titolo": "Thousands Flee as Myanmar Regime Burns Villages in Push for Key Sagaing Road",
+      "url": "https://www.irrawaddy.com/news/burma/thousands-flee-as-myanmar-regime-burns-villages-in-push-for-key-sagaing-road.html"
+     },
+     {
+      "nome": "The Irrawaddy (Myanmar, in esilio)",
+      "titolo": "Arakan Army Recaptures Strategic Village in Siege of Regime-Held Sittwe",
+      "url": "https://www.irrawaddy.com/news/war-against-the-junta/arakan-army-recaptures-strategic-village-in-siege-of-regime-held-sittwe.html"
+     },
+     {
+      "nome": "Burma News International / Kachin News Group",
+      "titolo": "Intense fighting and airstrikes displace thousands near Katha-Tigyaing border",
+      "url": "http://www.bnionline.net/en/news/intense-fighting-and-airstrikes-displace-thousands-near-katha-tigyaing-border"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-17_indopacifico"
+ },
+ {
+  "data": "2026-12-17",
   "area": "africa",
   "voci": [
    {

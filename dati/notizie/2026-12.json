@@ -1,5 +1,76 @@
 [
  {
+  "data": "2026-12-17",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Canada-Iran: il capo dei servizi collega a Teheran gli spari contro il consolato americano e le sinagoghe di Toronto",
+    "natura": "valutazione",
+    "quando": "2026-12-16",
+    "sintesi": "Nel discorso annuale del 16 dicembre Dan Rogers, direttore del servizio di intelligence canadese (CSIS), dice che le sparatorie del 2026 contro sinagoghe, attività ebraiche e il consolato statunitense portano «i segni distintivi» dei metodi iraniani: è la prima attribuzione pubblica a Teheran, ma Rogers non presenta prove e precisa che le indagini continuano. Il primo ministro canadese Mark Carney intima all'Iran di «cessare e desistere». La missione iraniana all'ONU non ha risposto subito a Reuters; in passato Teheran ha negato accuse analoghe su complotti in Occidente.",
+    "fonti": [
+     {
+      "nome": "BBC",
+      "titolo": "Canada links Iran to shootings at Toronto synagogues and US consulate",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyw0ye0e1do"
+     },
+     {
+      "nome": "CityNews Toronto (testo The Canadian Press)",
+      "titolo": "CSIS director links Toronto synagogue, U.S. consulate shootings to Iran",
+      "url": "https://toronto.citynews.ca/2026/12/16/csis-director-links-toronto-synagogue-u-s-consulate-shootings-to-iran"
+     },
+     {
+      "nome": "Reuters (via The Straits Times)",
+      "titolo": "Canada's spy agency says shooting at US consulate in Toronto bears 'hallmarks' of Iran",
+      "url": "https://www.straitstimes.com/world/middle-east/canadas-spy-agency-says-shooting-at-us-consulate-in-toronto-bears-hallmarks-of-iran"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: la Camera boccia per la terza volta la legge della difesa, ma proroga fino a giugno la sorveglianza senza mandato",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "La sera del 16 dicembre la legge da 1.150 miliardi di dollari si ferma a 205 voti contro 216, lontano dai due terzi chiesti dalla procedura accelerata: 15 repubblicani votano no, solo quattro democratici sì. Il capo della maggioranza repubblicana al Senato John Thune non vede un'intesa sui limiti alla guerra contro l'Iran, la condizione posta dai democratici. Passa invece, 333 a 88, la proroga della sezione 702 della legge sull'intelligence estera (FISA) fino a giugno 2027, accorciata per ottenere i voti democratici: la riforma toccherà al nuovo Congresso.",
+    "fonti": [
+     {
+      "nome": "The Hill",
+      "titolo": "House rejects $1.15 trillion annual defense policy bill for a third time",
+      "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/"
+     },
+     {
+      "nome": "Washington Examiner (conservatore)",
+      "titolo": "House passes shorter extension of government spy program after last-minute bipartisan deal",
+      "url": "https://www.washingtonexaminer.com/news/house/4837181/house-passes-fisa-spy-program-extension/"
+     },
+     {
+      "nome": "Reuters (via Sacramento Bee)",
+      "titolo": "Top US Senate Republican sees no path for Iran war restrictions in funding talks",
+      "url": "https://www.sacbee.com/news/nation-world/world/article318590671.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: il missile nucleare Sentinel costerà fino a 185 miliardi, più del doppio del previsto, ma il Pentagono conferma il programma",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "L'aeronautica statunitense ridà il via libera allo sviluppo del missile intercontinentale destinato a sostituire i Minuteman III e ne fissa il costo tra 155 e 185 miliardi di dollari del 2020, contro i 77,7 stimati allora (+138% nell'ipotesi alta) e i 141 della revisione del 2024. L'entrata in servizio slitta dalla fine del decennio alla prima metà degli anni Trenta, il primo volo è atteso nell'estate 2027. I Minuteman resteranno in linea negli anni Quaranta: la componente terrestre della deterrenza americana poggerà ancora a lungo su vettori schierati dal 1970.",
+    "fonti": [
+     {
+      "nome": "Breaking Defense",
+      "titolo": "New US ICBM costs rise again in newest estimate, up to $185 billion",
+      "url": "https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/"
+     },
+     {
+      "nome": "DefenseScoop",
+      "titolo": "Restructured Sentinel program yields $185B expected cost, Minuteman extension",
+      "url": "https://defensescoop.com/2026/12/16/restructured-sentinel-program-expected-cost-minuteman-extension/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-17_nordamerica"
+ },
+ {
   "data": "2026-12-16",
   "area": "nordamerica",
   "voci": [

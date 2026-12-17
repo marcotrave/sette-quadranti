@@ -72,6 +72,110 @@
  },
  {
   "data": "2026-12-17",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Siria: un colpo d'artiglieria israeliano uccide quattro caschi blu nepalesi a due settimane dalla scadenza del mandato ONU",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Il 16 dicembre un proiettile sparato dalle truppe israeliane nella zona che occupano nel sud della Siria colpisce una postazione della forza ONU di disimpegno (UNDOF) vicino al monte Hermon: quattro soldati nepalesi morti e una decina di feriti. L'esercito israeliano ammette il colpo, lo definisce involontario e promette un'inchiesta; il Nepal parla di «grave violazione del diritto internazionale» e chiede che i responsabili rispondano. L'incidente cade mentre Washington prova a riaprire i colloqui di sicurezza tra la Siria e il nuovo governo di Gadi Eisenkot.",
+    "fonti": [
+     {
+      "nome": "The Kathmandu Post (Nepal)",
+      "titolo": "Four Nepali peacekeepers killed in Israeli strike on UN position in Golan",
+      "url": "https://kathmandupost.com/national/2026/12/17/three-nepali-peacekeepers-killed-in-israeli-strike-on-un-post-in-syria"
+     },
+     {
+      "nome": "Al-Monitor",
+      "titolo": "Israeli shelling kills 4 UN peacekeepers in Syria, wounds 10",
+      "url": "https://www.al-monitor.com/originals/2026/12/israeli-shelling-kills-4-un-peacekeepers-syria-wounds-10"
+     },
+     {
+      "nome": "Ministero degli Esteri del Nepal (comunicato)",
+      "titolo": "Condemnation of the Heinous Attack on Nepali Peacekeepers in Syria",
+      "url": "https://www.mofa.gov.np/content/1947/condemnation-of-the-heinous-attack/"
+     }
+    ]
+   },
+   {
+    "titolo": "Mar Rosso: affondata al largo di Gibuti una petroliera gestita da una società saudita, colpita anche una centrale a Jazan",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Il 16 dicembre un proiettile non identificato affonda la Lilac, bandiera della Dominica, a 33 miglia da Gibuti: 19 marinai salvati, quattro dispersi. Nessuno ha rivendicato; due società di sicurezza marittima ritengono probabile la mano degli Houthi, il movimento yemenita alleato dell'Iran, che aveva minacciato le navi saudite e non ha commentato. Lo stesso giorno la coalizione a guida saudita attribuisce agli Houthi un attacco alla centrale elettrica di Jazan, senza vittime e con blackout limitati, e promette una risposta. Già in ottobre il Sana'a Center, centro studi yemenita, leggeva la battaglia di Taiz come il tentativo houthi di consolidare il controllo sull'accesso a Bab el-Mandeb.",
+    "fonti": [
+     {
+      "nome": "Asharq Al-Awsat (in arabo; saudita, allineato)",
+      "titolo": "غرق ناقلة نفط قبالة جيبوتي... وترجيحات بوقوف الحوثيين وراء استهدافها",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5353595-%D8%BA%D8%B1%D9%82-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%AC%D9%8A%D8%A8%D9%88%D8%AA%D9%8A-%D9%88%D8%AA%D8%B1%D8%AC%D9%8A%D8%AD%D8%A7%D8%AA-%D8%A8%D9%88%D9%82%D9%88%D9%81-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%88%D8%B1%D8%A7%D8%A1-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81%D9%87%D8%A7"
+     },
+     {
+      "nome": "Yemen Monitor (in arabo)",
+      "titolo": "هجوم يُغرق ناقلة في خليج عدن يعتقد بأن الحوثيين وراءه",
+      "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191214"
+     },
+     {
+      "nome": "SPA (agenzia di Stato saudita)",
+      "titolo": "Ministry of Energy: Attack on Jazan Power Plant Cuts Electricity to Limited Number of Subscribers",
+      "url": "https://www.spa.gov.sa/en/N2756589"
+     },
+     {
+      "nome": "Sana'a Center (analisi del 2/10/2026)",
+      "titolo": "The Battle for Taiz and the Struggle for Yemen",
+      "url": "https://sanaacenter.org/publications/perspectives-and-analyses/28435"
+     }
+    ]
+   },
+   {
+    "titolo": "Cisgiordania occupata: sotto il nuovo governo Eisenkot avanzano 3.104 alloggi negli insediamenti israeliani",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "A sei giorni dalla fiducia, il Consiglio superiore di pianificazione israeliano fa avanzare i piani per 3.104 abitazioni, secondo il conteggio di Peace Now, l'organizzazione israeliana che si oppone agli insediamenti, e riconosce tre avamposti. La lista risaliva al governo Netanyahu, ma Peace Now accusa il premier israeliano Gadi Eisenkot e il ministro della Difesa Avigdor Lieberman di non averla fermata; Lieberman promette altre costruzioni. Per la risoluzione 2334 del Consiglio di sicurezza gli insediamenti nei territori palestinesi occupati non hanno validità legale, posizione che Israele contesta.",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (testo Reuters)",
+      "titolo": "Israel approves the advancement of new settlement plans in occupied West Bank",
+      "url": "https://www.al-monitor.com/originals/2026/12/israel-approves-advancement-new-settlement-plans-occupied-west-bank"
+     },
+     {
+      "nome": "The Guardian",
+      "titolo": "Israel approves new settlement expansion in occupied West Bank",
+      "url": "http://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government"
+     },
+     {
+      "nome": "The Jerusalem Post (Israele, centrodestra)",
+      "titolo": "Israel's new government advances thousands of West Bank housing units",
+      "url": "http://www.jpost.com/israel-news/article-918458"
+     }
+    ]
+   },
+   {
+    "titolo": "Iraq: droni su tre petroliere presso Bassora nel giorno in cui Baghdad affida nuovi giacimenti a Chevron ed ExxonMobil",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Due petroliere sono colpite il 16 dicembre vicino al porto di Bassora, durante il carico, e una terza è presa di mira al largo, il giorno dopo un altro attacco: il governo iracheno parla di violazione della sovranità e dice di non aver ancora identificato gli autori. Nelle stesse ore l'Iraq firma accordi preliminari con Chevron ed ExxonMobil per West Qurna-2 e Majnoon. Gli attacchi cadono mentre scorre l'ultimatum di 72 ore con cui il premier iracheno Ali al-Zaidi ha sciolto tre brigate di Kataib Hezbollah, milizia filoiraniana; nessun nesso è stato accertato.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (in arabo; Qatar)",
+      "titolo": "مسيّرات مجهولة تستهدف ناقلات نفط بالعراق والحكومة تتوعد المتورطين",
+      "url": "https://www.ajnet.me/news/2026/12/16/%d9%85%d8%b3%d9%8a%d8%b1%d8%a7%d8%aa-%d9%85%d8%ac%d9%87%d9%88%d9%84%d8%a9-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82"
+     },
+     {
+      "nome": "Arab News (saudita, allineato; testo Reuters)",
+      "titolo": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore",
+      "url": "https://www.arabnews.com/middle-east/two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-3016714"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Iraq signs agreements with Chevron and ExxonMobil to develop major oilfields",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/16/iraq-signs-agreements-with-chevron-and-exxonmobil-to-develop-major-oilfields"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-17_mena"
+ },
+ {
+  "data": "2026-12-17",
   "area": "latam",
   "voci": [
    {

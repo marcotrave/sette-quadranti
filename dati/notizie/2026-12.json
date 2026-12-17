@@ -71,6 +71,110 @@
   "id": "2026-12-17_nordamerica"
  },
  {
+  "data": "2026-12-17",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Sudan: droni sul comando dell'esercito a Gedaref, Khartoum li dice partiti dall'Etiopia mentre il G7 chiede moderazione",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Il 16 dicembre oltre dieci droni colpiscono Gedaref, capoluogo dell'est vicino al confine etiope, puntando sul quartier generale della 2ª divisione dell'esercito: i residenti sentiti da Radio Dabanga parlano di un sottufficiale ucciso e di feriti, il governatore nega vittime e attribuisce l'attacco alle Forze di supporto rapido (RSF), i paramilitari in guerra con l'esercito, che non hanno commentato. Fonti militari sudanesi sostengono di averli tracciati dalla regione etiope dell'Amhara; Addis Abeba ha finora respinto ogni accusa di sostegno alle RSF. Nello stesso giorno G7, UE e Svezia si dicono preoccupati per l'ammassamento di combattenti al confine senza indicare responsabili, e un consigliere del Consiglio sovrano giudica il testo «deludente».",
+    "fonti": [
+     {
+      "nome": "Radio Dabanga",
+      "titolo": "Drone attacks on El Gedaref target SAF HQ and kills intelligence officer",
+      "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-on-el-gedaref-target-saf-hq-and-kills-intelligence-officer"
+     },
+     {
+      "nome": "Sudan Tribune (edizione araba)",
+      "titolo": "الجيش السوداني يُسقط مسيّرات استهدفت مواقع عسكرية ومدنية بالقضارف",
+      "url": "https://sudantribune.net/article/322427"
+     },
+     {
+      "nome": "Sudan Tribune",
+      "titolo": "G7 and partners warn of military buildup on Ethiopia-Sudan border",
+      "url": "https://sudantribune.com/article/322441"
+     },
+     {
+      "nome": "Al Jazeera (in arabo; Qatar)",
+      "titolo": "الخرطوم تنتقد موقف مجموعة السبع وتعلن إسقاط 13 مسيّرة",
+      "url": "https://www.ajnet.me/news/2026/12/17/%d8%a7%d9%84%d8%ae%d8%b1%d8%b7%d9%88%d9%85-%d8%aa%d9%86%d8%aa%d9%82%d8%af-%d9%85%d9%88%d9%82%d9%81-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b3%d8%a8%d8%b9-%d8%a5%d8%b2%d8%a7%d8%a1"
+     }
+    ]
+   },
+   {
+    "titolo": "Uganda: l'esercito arresta l'ex comandante Mugisha Muntu, leader d'opposizione, e il figlio di Museveni minaccia di farlo uccidere",
+    "natura": "fatto",
+    "quando": "2026-12-15",
+    "sintesi": "Il 15 dicembre le forze armate ugandesi annunciano l'arresto del generale a riposo Mugisha Muntu, capo dell'Alleanza per la trasformazione nazionale (ANT), partito d'opposizione, che andrà davanti alla corte marziale per «attività sovversive» non precisate; il partito respinge le accuse e ne chiede il rilascio. Il capo delle forze armate Muhoozi Kainerugaba, figlio del presidente ugandese Yoweri Museveni, scrive su X di aver ordinato l'arresto, invoca la pena di morte e il 16 minaccia di ucciderlo entro 30 giorni, poi fa marcia indietro «su istruzione» del padre. Già a settembre l'ISS di Pretoria vedeva nell'esercito l'arbitro della successione a Museveni.",
+    "fonti": [
+     {
+      "nome": "Daily Nation (Kenya)",
+      "titolo": "Muhoozi seeks death penalty for former army commander Mugisha Muntu",
+      "url": "https://nation.africa/kenya/news/africa/muhoozi-seeks-death-penalty-for-mugisha-muntu-11251750"
+     },
+     {
+      "nome": "Eagle Online (Uganda)",
+      "titolo": "Mzee has instructed me not to kill Mugisha Muntu - Gen Muhoozi",
+      "url": "https://eagle.co.ug/2026/12/16/mzee-has-instructed-me-not-to-kill-mugisha-muntu-gen-muhoozi/"
+     },
+     {
+      "nome": "Edge (Uganda)",
+      "titolo": "Army arrests Muntu",
+      "url": "https://edge.ug/army-arrests-muntu/"
+     },
+     {
+      "nome": "ISS Africa (Pretoria; analisi del 16/9/2026)",
+      "titolo": "Uganda's military takes centre stage in Museveni succession",
+      "url": "https://issafrica.org/iss-today/uganda-s-military-takes-centre-stage-in-museveni-succession"
+     }
+    ]
+   },
+   {
+    "titolo": "RD Congo: il regolatore sospende TV5 Monde per 78 giorni dopo un servizio sull'inchiesta belga che tocca la famiglia Tshisekedi",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Il Consiglio superiore dell'audiovisivo congolese accusa l'emittente francofona di aver citato cifre «non verificate» sulle perquisizioni del 14 ottobre in Belgio, disposte in un'inchiesta per riciclaggio nata dalla denuncia di ONG del Katanga contro nove familiari del presidente congolese Félix Tshisekedi. L'indagine è in corso e coperta dal segreto: la procura federale belga conferma le perquisizioni ma il 15 dicembre ha smentito gli importi pubblicati da La Libre Belgique, e gli avvocati della famiglia parlano di «pura invenzione». Il regolatore contesta a TV5 Monde anche di non aver dato la parola agli interessati.",
+    "fonti": [
+     {
+      "nome": "AP",
+      "titolo": "Congo media regulator suspends TV5 Monde for 78 days over report on president's family",
+      "url": "https://apnews.com/article/congo-tv5-monde-suspension-belgium-investigation-money-laundering-88181fa809749a911f4c2c281a36ba31"
+     },
+     {
+      "nome": "Radio Okapi (emittente della missione ONU MONUSCO con la Fondation Hirondelle)",
+      "titolo": "Affaire des 446 millions d'euros en Belgique : la famille Tshisekedi dénonce des « allégations sensationnalistes »",
+      "url": "https://www.radiookapi.net/2026/12/16/actualite/justice/affaire-des-446-millions-deuros-en-belgique-la-famille-tshisekedi"
+     },
+     {
+      "nome": "La Libre Belgique",
+      "titolo": "Perquisitions chez les Tshisekedi: le Parquet fédéral dément les montants saisis",
+      "url": "https://www.lalibre.be/belgique/judiciaire/2026/12/16/perquisitions-chez-les-tshisekedi-le-parquet-federal-dement-les-montants-saisis-DHKHHYMDHRGNRMUMQNQO2MRZGU/"
+     }
+    ]
+   },
+   {
+    "titolo": "Centrafrica: la Corte penale speciale condanna tre uomini a 30-40 anni per i massacri di Guen del 2014",
+    "natura": "fatto",
+    "quando": "2026-12-15",
+    "sintesi": "Il 15 dicembre a Bangui la Corte, tribunale ibrido creato nel 2015 con giudici nazionali e internazionali, condanna in primo grado tre uomini, uno dei quali in contumacia, per crimini di guerra e contro l'umanità commessi tra febbraio e marzo 2014 a Guen, Djomo e Gadzi, nell'ovest del Paese, durante gli attacchi delle milizie anti-balaka ai civili; due imputati sono assolti. La difesa contesta il verdetto e annuncia ricorso. È il quarto processo che la Corte conclude in primo grado.",
+    "fonti": [
+     {
+      "nome": "Corte penale speciale della Repubblica Centrafricana (comunicato)",
+      "titolo": "Affaire dite « Guen » : Jugement sur l'action publique",
+      "url": "https://cpsrca.cf/sites/default/files/2026-12/communique-de-presse_cps_sa_verdict_affaire_guen_151226.pdf"
+     },
+     {
+      "nome": "Radio Ndeke Luka (Bangui, Fondation Hirondelle)",
+      "titolo": "Affaire Guen : Beina, Boybanda et Bahara, reconnus coupables crimes de guerre et de crimes contre l'humanité",
+      "url": "https://www.radiondekeluka.org/109855-affaire-guen-beina-boybanda-et-bahara-reconnus-coupables-crimes-de-guerre-et-de-crimes-contre-lhumanite"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-17_africa"
+ },
+ {
   "data": "2026-12-16",
   "area": "nordamerica",
   "voci": [

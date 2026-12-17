@@ -61,7 +61,7 @@ Le pagine citate si aprono con WebFetch solo se vengono da una ricerca; altrimen
 Marco ha un piano Pro: le sessioni consumano la quota settimanale anche quando lui non usa Claude. Prima di aggiungere
 sessioni o ricerche "extended", stima il costo e chiedi.
 
-## Cose aperte (aggiornate al 16/12)
+## Cose aperte (aggiornate al 17/12)
 - Nuova prima pagina online dal 16/12: il 17/12 controllare che la sessione delle notizie abbia scritto "quando" e la
   classifica; il 23/12 rivedere con Marco la scelta delle prime sei.
 - Fatto il 16/12 (decisione di Marco): contesto.py ordina per data e mostra tutte le letture degli ultimi 14 giorni;
@@ -80,4 +80,12 @@ sessioni o ricerche "extended", stima il costo e chiedi.
 - Pagine statiche per i motori di ricerca: rimandate (prima Metodo, poi eventualmente).
 - Présidentielle 2027: istruzioni/aggiornamento.md di quel repository parla ancora di aggiornamento quotidiano e di
   24-36 ore; il prompt dell'attività lo scavalca, ma va allineato quando si lavora su quel repository.
+- Dal controllo del 16/12, da decidere con Marco:
+  - Budget di ricerca: 190 (notizie.md) e 120 (letture.md) superano il tetto tecnico di 100 chiamate web (ricerche più
+    pagine) delle sessioni programmate; vanno riscritti.
+  - Letture pubblicate tutte insieme e non una alla volta: quattro in 10 secondi il 16/12 e di nuovo il 17/12.
+  - Arab Reform Initiative risulta "non trovata", ma ha testi di dicembre: si raggiunge limitando la ricerca al suo sito
+    (allowed_domains di WebSearch). Provare lo stesso con gli altri centri dati per "senza testi recenti".
+  - contesto.py elenca le istituzioni già usate ma non blocca le ripetizioni: se il 23/12 ce ne sono ancora, mettere il
+    divieto in tools/salva.py.
 - Feed in errore da settimane (23 su 118 al 9/12): da riparare o sostituire in tools/feed.json.

@@ -265,5 +265,27 @@
    "Cena di Doral del 15/12, durata di quasi tre ore e assenza di annunci sulla proroga [2]: articolo di Lianhe Zaobao non restituito da 3 ricerche; coincide con le notizie del 16/12, che citano la stessa fonte"
   ],
   "note": "Primo giro: fonti 3, completezza 4, prospettiva 4, struttura 4, regole 3. Verificati aprendo la pagina (estratti di WebFetch, spesso parafrasati): Jiji [1] (industrie americane, violazione indiretta della tregua, rapporti separati); CSIS [3] (1.631-1.590, 1.015-326, 443-1.090 tonnellate, -75%); Kyodo [4] (887-18 tonnellate, -98%, -26%, Germania e Corea del Sud); S&P [5] (sette elementi, 10/1/2027); annuncio 1/2026 [6] (divieto e responsabilità dei terzi); AFP [7] (Mao Ning, difesa statunitense, scorte per mesi); CSIS [8] (63% dei metalli nel 2024, Lynas 2011, Taiwan); Munakata [9]; China Briefing [10]; SCMP [11]; Koga [12]; Covington [13] (15-20%, 20-40%, 5 e 25 gennaio); AFP [14]; Hokkaido Shimbun [15]. Difetti minori non corretti: il testo non dice che Trump aveva già annunciato l'11/12 l'intenzione di prorogare la tregua (titoli Bloomberg e The Star; anche AFP [14] riferisce che se l'aspetta); per la Cina manca l'aliquota del 10% e l'esenzione per alcune merci [13]; SCMP [11] dice «non tra le massime priorità», il testo «non tra le sue priorità»; nessun analista cinese, la posizione di Pechino è solo ufficiale; Busan senza indicazione del Paese; chiusura su scadenze come negli ultimi editoriali. 18 ricerche web (tutte standard). Aggiunta della sera: voti riferiti alla prima versione, poi sostituita; l'annuncio di Trump è del 10/12, non dell'11/12."
+ },
+ {
+  "data": "2026-12-17",
+  "voti": {
+   "fonti": 4,
+   "completezza": 4,
+   "prospettiva": 4,
+   "struttura": 4,
+   "regole": 4
+  },
+  "media": 4.0,
+  "giri": 2,
+  "correzioni": [
+   "Struttura (frasi che annunciano il contenuto): §3 tolto «In Europa il margine è sottile», il margine (2.000 uomini) è ora nella frase del dato; §5 tolto «A Seul la bocciatura si legge in due modi», il paragrafo apre sull'ostacolo al passaggio del comando",
+   "Regole (pronomi senza antecedente): §1 «rinnovarle» → «rinnovare le due soglie»; §4 «non ama neppure quelle» → «neppure le soglie»; §5 «lo vuole» → «vuole il passaggio»; §6 «spostare lì» → «sul fianco orientale»; §7 «quale dei due documenti» → «la revisione o la nuova legge»",
+   "Regole (termine improprio): §6 «dimostrare» → «certificare», come nella fonte [3]",
+   "Regole (persone e sigle): «presidente statunitense Donald Trump»; sciolti CSIS e OSW"
+  ],
+  "non_verificabili": [
+   "Voto del 16/12, 205 a 216 [2]: articolo di The Hill non restituito da 2 ricerche mirate; coincide con le notizie del 17/12, che citano la stessa fonte"
+  ],
+  "note": "Primo giro: fonti 4, completezza 4, prospettiva 4, struttura 3, regole 3. Verificati aprendo la pagina (WebFetch, spesso in parafrasi): legge 119-60 [1], sezioni 1249 e 1268 (76.000, 28.500, certificazione, consultazione, 60 giorni, fondi 2026, scadenza 31/12/2027 solo per l'Europa); Stars and Stripes [3] [4] [6]; Reuters [7] [12]; FDD [8]; Al Jazeera [9]; Defense Post [10]; Gulf News [11]; Casa Bianca [13]; Korea Herald [14]; Korea Times [15]; Chung [16]; Rathke [17]; Cato [18]; OSW [19]; CBS [20]; sintesi della legge ponte [5]. Difetti minori non corretti: il testo non dice che la soglia europea vale solo per riduzioni oltre i 45 giorni [1][3]; non riporta che il 9/12 il segretario di Stato Rubio ha detto che i ritiri non dipendono solo dallo shutdown (Fox News, 10/12); la maggioranza democratica dal 3/1 è senza rimando (confermata dalle notizie del 14/12); la Polonia è sulla carta ma nel testo compare solo come fianco orientale e sede dell'OSW; l'attacco con una data e un'istituzione somiglia a quello del 15/12, ma la sequenza è diversa. Nessuna accusa di reato. Nessun fatto successivo trovato che cambi la conclusione. 22 ricerche web (tutte standard)."
  }
 ]

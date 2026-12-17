@@ -83,6 +83,11 @@ Trump"). Ogni partito ha Paese e posizione ("Contratto civile, il partito di gov
 nazionalista turco-cipriota"). Ogni sigla si scioglie alla prima menzione, salvo ONU, UE, NATO, USA. Dopo la prima
 menzione basta il cognome.
 
+## Attribuzioni in italiano naturale (decisione di Marco, 17/12; tutti i testi, titoli compresi)
+Mai "dire", "dichiarare" e simili con oggetto e participio ("Khartoum li dice partiti dall'Etiopia", "fonti militari
+dicono i velivoli partiti", "lo dichiara concluso"). Scrivi "secondo X", "X accusa: …" o "X sostiene che …". Restano le
+formule giuridiche correnti ("dichiarare nullo", "dichiarare colpevole").
+
 ## Capitali al posto dei governi (tutti i testi)
 Una città si usa per indicare un governo solo se ne è la capitale o la sede attuale: nel dubbio scrivi "il governo
 sudanese". Il governo sudanese è tornato da Port Sudan a Khartoum l'11 gennaio 2026: mai "Port Sudan" per indicarlo (la

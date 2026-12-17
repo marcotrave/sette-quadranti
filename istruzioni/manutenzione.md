@@ -21,6 +21,8 @@ Alla fine di ogni sessione di manutenzione aggiorna "Cose aperte" e pubblica.
   disposizione a due colonne. Le tre colonne sono state provate e scartate: penalizzano l'editoriale.
 - Diritto d'autore (decisioni di Marco, 17/12): nella raccolta dei feed solo titoli e link, niente estratti; nelle letture
   titolo originale e riga di commento ("perche").
+  Il 17/12 la cronologia è stata riscritta per togliere gli estratti dalle versioni passate: i codici dei commit anteriori
+  sono cambiati.
 - Controlli meccanici: tools/salva.py (schema, fonti vietate, formule, limiti: rifiuta i documenti fuori regola).
 - Cruscotto: controlli/metriche.md (tools/metriche.py, aggiornato ogni mattina dalla Verifica quotidiana su GitHub);
   voti del valutatore in controlli/valutazioni.json.

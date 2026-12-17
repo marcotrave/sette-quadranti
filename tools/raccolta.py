@@ -3,7 +3,6 @@
 
 Uso:
   python3 tools/raccolta.py africa latam            # voci delle ultime 36 ore per area, più recenti prima
-  python3 tools/raccolta.py --sommari africa        # come sopra, con il sommario pubblicato dal feed
   python3 tools/raccolta.py --trasversali           # agenzie e testate internazionali (BBC, DW, France 24, ...)
   python3 tools/raccolta.py --stato                 # quando è stata generata e quali feed non funzionano
 NON aprire i link della raccolta con WebFetch: nelle sessioni senza nessuno presente vengono rifiutati.
@@ -33,8 +32,6 @@ def main(a):
         for v in voci:
             d = (v['data'] or 'senza data')[:16].replace('T', ' ')
             print(f"- [{d}] {v['testata']}: {v['titolo']}\n    {v['link']}")
-            if '--sommari' in a and v.get('estratto'):
-                print(f"    > {v['estratto']}")
 
 
 if __name__ == '__main__':

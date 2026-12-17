@@ -19,6 +19,8 @@ Alla fine di ogni sessione di manutenzione aggiorna "Cose aperte" e pubblica.
   notizie, prime sei per importanza e poi per giorno (campi "importanza", da tools/classifica.py, e "quando").
 - Schermi larghi (decisione di Marco, 16/12): da 1440 e da 1680 px la pagina si allarga e i caratteri crescono, stessa
   disposizione a due colonne. Le tre colonne sono state provate e scartate: penalizzano l'editoriale.
+- Diritto d'autore (decisioni di Marco, 17/12): nella raccolta dei feed solo titoli e link, niente estratti; nelle letture
+  titolo originale e riga di commento ("perche").
 - Controlli meccanici: tools/salva.py (schema, fonti vietate, formule, limiti: rifiuta i documenti fuori regola).
 - Cruscotto: controlli/metriche.md (tools/metriche.py, aggiornato ogni mattina dalla Verifica quotidiana su GitHub);
   voti del valutatore in controlli/valutazioni.json.

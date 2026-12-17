@@ -3,11 +3,11 @@
 
 Gira su GitHub Actions (.github/workflows/raccolta.yml), non nelle sessioni di Claude.
 Legge tools/feed.json, scarica i feed, tiene le voci delle ultime 36 ore e scrive:
-  raccolta/ultime36h.json   voci {area, testata, titolo, link, data, estratto}
+  raccolta/ultime36h.json   voci {area, testata, titolo, link, data}
   raccolta/rapporto.md      stato di ogni feed (quante voci, errori, feed scoperto in automatico)
 Se un feed indicato non risponde o è vuoto, prova a scoprirlo dalla homepage (<link rel="alternate">).
-Solo libreria standard. Gli estratti (il sommario che il feed stesso pubblica) sono troncati a 600 caratteri:
-servono a scegliere e, secondo le regole di istruzioni/notizie.md, a citare un fatto che il sommario contiene.
+Solo libreria standard. I sommari pubblicati dai feed NON si salvano: il repository è pubblico e sono testi degli
+editori (decisione di Marco, 17/12).
 """
 import json, os, re, sys, html
 import urllib.request, urllib.error
@@ -19,7 +19,6 @@ from urllib.parse import urljoin
 
 RADICE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 ORE = 36
-ESTRATTO = 600  # caratteri del sommario del feed: bastano a confermare un fatto, non sostituiscono l'articolo
 UA = 'Mozilla/5.0 (compatible; SetteQuadranti-raccolta/1.0; +https://settequadranti.it/)'
 
 
@@ -83,8 +82,7 @@ def analizza_grezzo(xml):
         link = campo('link') or (m.group(1) if m else '')
         d = data_di(campo('pubDate', 'published', 'updated', 'dc:date'))
         if titolo and link:
-            voci.append({'titolo': re.sub(r'\s+', ' ', titolo), 'link': link.strip(), 'data': d,
-                         'estratto': re.sub(r'\s+', ' ', campo('description', 'summary'))[:ESTRATTO]})
+            voci.append({'titolo': re.sub(r'\s+', ' ', titolo), 'link': link.strip(), 'data': d})
     return voci
 
 
@@ -110,10 +108,8 @@ def analizza(xml):
             c = figlio(el, nome)
             if c is not None and (d := data_di(c.text)):
                 break
-        estratto = testo(figlio(el, 'description', 'summary'))
         if titolo and link:
-            voci.append({'titolo': re.sub(r'\s+', ' ', titolo), 'link': link.strip(), 'data': d,
-                         'estratto': re.sub(r'\s+', ' ', estratto)[:ESTRATTO]})
+            voci.append({'titolo': re.sub(r'\s+', ' ', titolo), 'link': link.strip(), 'data': d})
     return voci
 
 
@@ -166,7 +162,7 @@ def main():
         senza_data = [v for v in e['voci'] if not v['data']]
         for v in recenti + senza_data[:5]:
             raccolta.append({'area': e['area'], 'testata': e['testata'], 'titolo': v['titolo'], 'link': v['link'],
-                             'data': v['data'].isoformat() if v['data'] else None, 'estratto': v['estratto']})
+                             'data': v['data'].isoformat() if v['data'] else None})
         stato = 'OK' if e['voci'] else 'ERRORE'
         nota = e['errore'] or ''
         if e['voci'] and e['feed'] != e['configurato'] and not e['scoperto']:

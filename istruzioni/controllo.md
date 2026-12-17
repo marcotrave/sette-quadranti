@@ -15,6 +15,7 @@ last_run delle attività il cui nome comincia con "Sette quadranti – 1.", "–
    Le formule vietate le blocca lo script: guarda gli AVVISI di python3 tools/salva.py --controlla.
 3. Letture: tre di quadranti diversi. Apri l'originale: il riassunto dice ciò che l'autore sostiene? autore, data,
    lingua, prospettiva giusti? originale gratuito ed entro 10 giorni (14 per latam)? nessuna citazione oltre 15 parole?
+   Titolo originale esatto? Parafrasi vera, non traduzione frase per frase? "perche" specifico e critico, non un elogio?
    Varietà: stessa istituzione non ripetuta nello stesso quadrante entro 14 giorni; conta quante letture vengono da
    istituzioni del quadrante e quante da centri europei o statunitensi, e quanto spesso compare ciascun quadrante.
 4. Notizie: a campione 5-6 voci di aree diverse. Date (niente oltre 7 giorni, niente doppioni), voci africane senza

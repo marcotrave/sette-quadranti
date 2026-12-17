@@ -21,8 +21,8 @@ raccolta non arriva, annotalo e procedi con la ricerca.
 
 ## Citare "dal feed"
 Un articolo della raccolta che non riesci a leggere in nessun modo si può citare senza aprirlo, se:
-- il fatto sta nel titolo o nel sommario (python3 tools/raccolta.py --sommari <area>) e la sintesi non aggiunge nulla
-  che non vi sia scritto; la data è quella del feed; niente voci senza data o sommari che ripetono solo il titolo;
+- il fatto sta per intero nel titolo (dal 17/12 la raccolta contiene solo titoli e link) e la sintesi non aggiunge nulla
+  che non vi sia scritto; la data è quella del feed; niente voci senza data;
 - la fonte si scrive "Testata (dal feed)" con il link esatto della raccolta;
 - al massimo UNA fonte "dal feed" per voce; le altre vanno cercate e lette. Se resta l'unica fonte, la sintesi comincia
   con "Fonte unica (dal feed): …" (lo script controlla entrambe le cose);

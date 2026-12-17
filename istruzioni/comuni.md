@@ -65,7 +65,8 @@ prosegui, riprova al passo successivo e annotalo.
    ufficiali di governi o leader, come voce ufficiale). Rio Times e Latin Times solo con una seconda conferma.
 5. Solo testi leggibili senza abbonamento: niente NYT, WSJ, FT, Bloomberg, Washington Post, Economist, Foreign Affairs,
    Foreign Policy né articoli per iscritti; se la notizia viene da lì, cita una fonte aperta che la riprende, dicendolo.
-6. Citazioni: al massimo 15 parole, una per fonte, il resto parafrasato. Mai inventare URL: solo link dai risultati di
+6. Citazioni: al massimo 15 parole, una per fonte, il resto parafrasato con struttura e parole proprie (mai una
+   traduzione frase per frase). Nel repository non si salvano brani di articoli altrui: è pubblico. Mai inventare URL: solo link dai risultati di
    ricerca, dalle pagine lette o, per le notizie, dalla raccolta alle condizioni di notizie.md. Il sito è pubblico.
 7. Fonti fuori elenco: ammesse se identificabili (testata, istituzione o autore con nome), con orientamento dichiarato e
    fuori dalle categorie vietate; segnalale nella nota come "fonti nuove".

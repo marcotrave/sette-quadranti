@@ -4,7 +4,8 @@ Scegli e riassumi QUATTRO analisi altrui di quattro quadranti diversi: le più s
 rifiuta la quinta). Non toccare notizie, editoriali, crisi né sommari. Budget: al massimo 120 ricerche.
 
 ## Schema
-letture, id "AAAA-MM-GG_area" = {data (oggi), area, titolo, fonte:{nome, prospettiva, lingua, autore, qualifica, data, url}, testo}
+letture, id "AAAA-MM-GG_area" = {data (oggi), area, titolo, fonte:{nome, titolo, prospettiva, lingua, autore, qualifica, data, url}, testo, perche}
+- fonte.titolo: titolo originale esatto, nella lingua e nell'alfabeto originali, senza nome della testata (obbligo di legge).
 - titolo: al massimo 12 parole, assertivo e analitico, che dica la posta in gioco (non cronachistico).
 - fonte.prospettiva: città o Paese, natura e orientamento dell'istituzione ("Nuova Delhi, think tank vicino al
   governo"); se è europea o statunitense, quindi esterna al quadrante, dichiaralo.
@@ -13,6 +14,11 @@ letture, id "AAAA-MM-GG_area" = {data (oggi), area, titolo, fonte:{nome, prospet
 - testo: 90-130 parole di prosa continua in tre movimenti: il nodo da cui muove l'autore; il suo argomento (perché
   accade, quali vincoli pesano, in che cosa si scosta dalla lettura corrente); lo scenario e i segnali da osservare
   secondo l'autore.
+
+- perche: la riga di commento (decisione di Marco, 17/12), 15-50 parole, una o due frasi, separata dal riassunto. È l'unico
+  punto in cui valuti: che cosa aggiunge l'analisi rispetto alla lettura corrente e dove è debole o discutibile (dato che
+  manca, obiezione non affrontata, interesse di chi scrive). Critica motivata e specifica, mai elogi generici
+  ("interessante", "illuminante") né un secondo riassunto; niente giudizi sulle persone.
 
 ## Scelta
 1. Pubblicata negli ultimi 10 giorni (14 per latam) e leggibile gratis per intero.
@@ -23,10 +29,12 @@ letture, id "AAAA-MM-GG_area" = {data (oggi), area, titolo, fonte:{nome, prospet
 4. Riferimenti: le analisi di fonti.md; altre fonti identificabili ammesse come "fonti nuove". Mai AllAfrica.
 
 ## Scrittura
-- Riassumi solo ciò che l'autore sostiene, senza opinioni tue né informazioni esterne; attribuisci sempre le
+- Nel testo riassumi solo ciò che l'autore sostiene, senza opinioni tue né informazioni esterne; attribuisci sempre le
   valutazioni ("secondo X", "X sostiene").
 - La prima frase enuncia già il nodo o la tesi: niente formule come "In questo articolo l'autore analizza…".
 - Registro sobrio e analitico; niente aggettivi enfatici, punti esclamativi, domande retoriche.
+- Riscrivi davvero: struttura e parole tue, non una traduzione frase per frase. Se seguendo il riassunto si ritrova
+  l'ordine dei paragrafi dell'originale, rifallo.
 - Al massimo una citazione testuale, sotto le 15 parole; il riassunto fa capire l'argomento senza sostituire
   l'originale. URL solo della pagina aperta e letta.
 - Stessa profondità per tutte e quattro: l'ultima non più sbrigativa della prima.

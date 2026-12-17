@@ -43,6 +43,8 @@ STILE_DAL = '2026-12-04'
 FEED_DAL = '2026-12-10'
 # Giorno del fatto ("quando") in ogni notizia e coordinate ("punto") in ogni crisi aperta: decisione di Marco del 16/12.
 QUANDO_DAL = '2026-12-17'
+# Titolo originale e riga di commento nelle letture: decisione di Marco del 17/12 (art. 70 legge sul diritto d'autore).
+COMMENTO_DAL = '2026-12-18'
 GIORNI_LETTURE = {'latam': 14}  # altrimenti 10
 DEITTICI = re.compile(r'\b(oggi|ieri|domani|stamattina|stamane|stasera|stanotte|l\'altro ieri|dopodomani)\b', re.I)
 ANTITESI = re.compile(r'\bnon\b[^.]{0,160}?(:\s|\bbensì\b|\bma\b|;\s*ne\b)|\bha smesso di essere\b|\bpiù che\b', re.I)
@@ -130,6 +132,10 @@ def regole_doc(c, d):
         regole_fonti([d.get('fonte') or {}], i, err, allafrica_ok=False)
         m = FORMULE_META.search(d.get('testo') or '')
         if m: err.append(f'{i}: formula metadiscorsiva "{m.group(0)}"')
+        if str(d.get('data', '')) >= COMMENTO_DAL:
+            if not (d.get('fonte') or {}).get('titolo'): err.append(f'{i}: fonte.titolo mancante (titolo originale, nella lingua originale)')
+            np = len(str(d.get('perche') or '').split())
+            if not 15 <= np <= 50: err.append(f'{i}: "perche" di {np} parole (riga di commento, 15-50)')
         fd, dd = (d.get('fonte') or {}).get('data'), d.get('data')
         if fd and dd and DATA.match(str(fd)) and DATA.match(str(dd)):
             from datetime import date

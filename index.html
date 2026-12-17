@@ -206,6 +206,7 @@ details.ld>summary{cursor:pointer;font:600 14px "Libre Franklin",sans-serif;padd
 @media(min-width:1440px){.wrap{max-width:1340px}}
 @media(min-width:1680px){.wrap{max-width:1480px}.duo.og{grid-template-columns:minmax(0,1.36fr) minmax(0,1fr);gap:52px}.duo.og>aside{padding-left:44px}
 .hero h2{font-size:62px}.hero .lead{font-size:22px}.ed .body p{font-size:19.5px}.col-n .vs{font-size:16.5px}}
+.let .lc{border-left:3px solid var(--ac);padding-left:12px;font-size:.95em}
 </style>
 </head>
 <body>
@@ -318,7 +319,7 @@ const voce=v=>`<li class="v"><p class="vt"><span class="nat n-${esc(NAT[v.natura
 const blocco=(d,conData)=>{const a=A[d.area]||A.globale;return `<section class="blk" style="--ac:${a.c}"><h3><span class="dot"></span>${conData?esc(fmtB(d.data)):esc(a.breve)}</h3><ul>${(d.voci||[]).map(voce).join('')}</ul></section>`};
 const vuoto=t=>`<div class="empty">${t}</div>`;
 const lettura=(l,conArea)=>{const a=A[l.area]||A.globale,f=l.fonte||{},u=safeUrl(f.url);const m=[f.nome,f.prospettiva,f.lingua?'originale in '+f.lingua:'',[f.autore,f.qualifica].filter(Boolean).join(', '),f.data?fmtB(f.data):''].filter(Boolean).map(esc).join(' · ');
- return `<article class="let" style="--ac:${a.c}"><p class="kick"><span class="dot"></span>${conArea?esc(a.breve)+' · ':''}${esc(fmtB(l.data))}</p><h3>${esc(l.titolo)}</h3><p class="lm">${m}</p><p>${esc(l.testo)}</p>${u?`<p class="vf"><a href="${esc(u)}" target="_blank" rel="noopener">Leggi l'analisi originale</a></p>`:''}</article>`};
+ return `<article class="let" style="--ac:${a.c}"><p class="kick"><span class="dot"></span>${conArea?esc(a.breve)+' · ':''}${esc(fmtB(l.data))}</p><h3>${esc(l.titolo)}</h3><p class="lm">${m}</p><p>${esc(l.testo)}</p>${l.perche?`<p class="lc"><strong>Perché leggerla.</strong> ${esc(l.perche)}</p>`:''}${u?`<p class="vf">Leggi l'originale: <a href="${esc(u)}" target="_blank" rel="noopener"><bdi>${esc(f.titolo||f.nome)}</bdi></a></p>`:''}</article>`};
 const caricando=k=>!S.got[k]?(S.lost?vuoto('Dati non raggiungibili per ora. Riprova più tardi.'):'<p class="note">Caricamento…</p>'):null;
 
 function striscia(){const t=oggi(),dom=addDays(t,-dow(t)),hm=/^#area-([a-z]+)$/.exec(location.hash),sel=hm&&A[hm[1]]?hm[1]:null;{const k=dow(t),P=i=>{const a=(-90+i*360/7)*Math.PI/180;return (20+18*Math.cos(a)).toFixed(2)+' '+(20+18*Math.sin(a)).toFixed(2)};$('#embW').setAttribute('d',`M20 20 L${P(k)} A18 18 0 0 1 ${P(k+1)} Z`)}$('#oggiData').textContent=fmt(t);
@@ -391,7 +392,7 @@ function vEditoriali(){return `<div class="wrap"><h2 class="sez">Archivio editor
  <div id="elist">${caricando('ed')||listaEd()}</div></div>`}
 
 function vLetture(){const r=S.le.filter(x=>!S.fa||x.area===S.fa).slice(0,140);
- return `<div class="wrap"><h2 class="sez">Letture dal quadrante <small>${totale('le')} in totale</small></h2><p class="note">Ogni giorno quattro analisi altrui, da quadranti diversi, riassunte in italiano in poche righe. Per ciascuna sono indicati l'autore, la sua prospettiva e la lingua del testo originale. Il riassunto non sostituisce il testo: per le argomentazioni complete vale l'originale.</p>
+ return `<div class="wrap"><h2 class="sez">Letture dal quadrante <small>${totale('le')} in totale</small></h2><p class="note">Ogni giorno quattro analisi altrui, da quadranti diversi, riassunte in italiano in poche righe. Per ciascuna sono indicati il titolo originale, l'autore, la sua prospettiva e la lingua del testo; una riga di commento dice che cosa aggiunge e dove è discutibile. Il riassunto non sostituisce il testo: per le argomentazioni complete vale l'originale.</p>
  <div class="chips" id="lchips">${[['','Tutte'],...AREE.map(a=>[a.id,a.breve])].map(([i,t])=>`<button data-fl="${i}" class="${S.fa===i?'on':''}">${esc(t)}</button>`).join('')}</div>
  ${caricando('le')||(r.length?`<div class="grid">${r.map(x=>lettura(x,true)).join('')}</div>`:vuoto('Nessuna lettura ancora.'))}</div>`}
 
@@ -416,7 +417,7 @@ async function cerca(){const q=(S.cq||'').trim(),box=$('#qres');if(!box)return;c
  const ok=x=>!S.ca||x.area===S.ca,tutti=t=>{const n=norm(t);return terms.every(k=>inizio(n,k)>=0)},MAX=40;
  const ed=S.ed.filter(e=>ok(e)&&tutti([e.titolo,e.sommario,e.testo].join(' ')));
  const nw=[];S.nw.filter(ok).forEach(d=>(d.voci||[]).forEach(v=>{if(tutti([v.titolo,v.sintesi,...(v.fonti||[]).map(f=>f.nome)].join(' ')))nw.push({d,v})}));
- const le=S.le.filter(l=>ok(l)&&tutti([l.titolo,l.testo,(l.fonte||{}).nome,(l.fonte||{}).autore].join(' ')));
+ const le=S.le.filter(l=>ok(l)&&tutti([l.titolo,l.testo,l.perche,(l.fonte||{}).titolo,(l.fonte||{}).nome,(l.fonte||{}).autore].join(' ')));
  const ev=[];S.ev.filter(ok).forEach(c=>(c.cronologia||[]).forEach(x=>{if(tutti(c.titolo+' '+x.testo))ev.push({c,x})}));ev.sort((p,q)=>p.x.data<q.x.data?1:-1);
  const so=S.so.filter(s=>ok(s)&&tutti(s.testo));
  const kick=(a,d)=>`<p class="kick" style="--ac:${(A[a]||A.globale).c}"><span class="dot"></span>${esc((A[a]||A.globale).breve)} · ${esc(fmtB(d))}</p>`;
@@ -435,7 +436,7 @@ function vMetodo(){return `<div class="wrap met"><h2 class="sez">Come lavora Set
 <ul><li><strong>Notizie</strong> (dalle 4:47): per ciascuna delle sette aree, due o tre fatti delle ultime 24-36 ore che cambiano uno stato di cose, spostano rapporti di forza, creano un precedente o segnano un'escalation. La dichiarazione senza conseguenze e la cronaca di costume restano fuori.</li>
 <li><strong>Editoriale</strong> (6:43): un'analisi di 700-850 parole sull'area di turno, con almeno sei fonti, un testo primario quando esiste e un'analisi prodotta nella regione.</li>
 <li><strong>Revisione dell'editoriale</strong> (7:15): una seconda sessione, separata dalla prima, ricontrolla sulle fonti le affermazioni più delicate, la completezza degli elenchi e la struttura, e corregge ciò che è sbagliato.</li>
-<li><strong>Letture dal quadrante</strong> (7:37): quattro analisi altrui da quadranti diversi, riassunte in italiano in modo fedele, con l'indicazione dell'autore, della sua prospettiva e della lingua del testo originale.</li></ul>
+<li><strong>Letture dal quadrante</strong> (7:37): quattro analisi altrui da quadranti diversi, riassunte in italiano in modo fedele, con l'indicazione del titolo originale, dell'autore, della sua prospettiva e della lingua del testo, e una breve riga di commento separata dal riassunto.</li></ul>
 <h3>Le fonti</h3>
 <p>Ogni affermazione rimanda alla sua fonte. Le sessioni partono da un elenco di testate e centri studi per area, con un'attenzione particolare alle fonti prodotte nella regione (africane per l'Africa, latinoamericane per l'America Latina…) e alle ricerche nella lingua locale, prima delle agenzie internazionali. Quando esiste, si cita il testo primario: comunicato, risoluzione, sentenza, dato ufficiale. Le testate statali o allineate a un governo e i centri studi con un orientamento marcato sono citati dichiarandone l'orientamento. Non si citano testi a pagamento, aggregatori o ripubblicazioni, social anonimi o quote di mercati di scommesse. Le citazioni testuali non superano le 15 parole.</p>
 <h3>Le etichette delle notizie</h3>
@@ -496,7 +497,7 @@ async function esporta(kind){const area=$('#xa').value,xs=$('#xs');xs.textConten
   if(kind==='json')data=JSON.stringify({esportato:oggi(),area:area||'tutte',editoriali:ed,letture:le,notizie:nw,sommari:so,evidenza:ev},null,1);
   else{const L=[`# Sette quadranti — ${area?A[area].nome:'archivio completo'}`,`Esportato il ${oggi()}`,''];const F=f=>`${f.nome||''}${f.titolo?' — '+f.titolo:''}${f.url?' <'+f.url+'>':''}`;
    L.push('## Editoriali','');[...ed].sort((x,y)=>x.data<y.data?1:-1).forEach(e=>{L.push(`### ${e.data} · ${(A[e.area]||A.globale).breve} · ${e.titolo}`,'');if(e.sommario)L.push('*'+e.sommario+'*','');L.push(e.testo||'','');(e.fonti||[]).forEach((f,i)=>L.push(`${f.n||i+1}. ${F(f)}`));L.push('')});
-   L.push('## Letture dal quadrante','');[...le].sort((x,y)=>x.data<y.data?1:-1).forEach(l=>{const f=l.fonte||{};L.push(`### ${l.data} · ${(A[l.area]||A.globale).breve} · ${l.titolo}`,'',`${[f.nome,f.prospettiva,f.lingua,f.autore,f.data].filter(Boolean).join(' · ')}${f.url?' <'+f.url+'>':''}`,'',l.testo||'','')});
+   L.push('## Letture dal quadrante','');[...le].sort((x,y)=>x.data<y.data?1:-1).forEach(l=>{const f=l.fonte||{};L.push(`### ${l.data} · ${(A[l.area]||A.globale).breve} · ${l.titolo}`,'',`${[f.titolo?'«'+f.titolo+'»':'',f.nome,f.prospettiva,f.lingua?'originale in '+f.lingua:'',f.autore,f.data].filter(Boolean).join(' · ')}${f.url?' <'+f.url+'>':''}`,'',l.testo||'','');if(l.perche)L.push('*Perché leggerla.* '+l.perche,'')});
    L.push('## Crisi in evidenza','');ev.forEach(c=>{L.push(`### ${c.titolo}`,'');(c.cronologia||[]).forEach(x=>L.push(`- ${x.data}: ${x.testo}`));L.push('')});
    L.push('## Notizie','');[...nw].sort((x,y)=>x.data<y.data?1:-1).forEach(d=>{L.push(`### ${d.data} · ${(A[d.area]||A.globale).breve}`,'');(d.voci||[]).forEach(v=>L.push(`- [${NAT[v.natura]||'Fatto'}] ${v.titolo}. ${v.sintesi||''} (${(v.fonti||[]).map(F).join('; ')})`));L.push('')});
    L.push('## Sommari settimanali','');[...so].sort((x,y)=>x.dal<y.dal?1:-1).forEach(s=>{L.push(`### ${s.dal} – ${s.al} · ${(A[s.area]||A.globale).breve}`,'',s.testo||'','')});

@@ -72,6 +72,110 @@
  },
  {
   "data": "2026-12-17",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Cuba-Stati Uniti: Washington prepara l'invio di centinaia di militari a Guantánamo, L'Avana dice di prepararsi a un attacco",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Secondo funzionari statunitensi anonimi citati da CBS e NBC, nelle prossime settimane centinaia di soldati andranno nella base navale di Guantánamo per esercitazioni; nessuna operazione è stata ordinata, ma il Pentagono non smentisce il rinforzo. Il 16 dicembre il viceministro degli Esteri cubano Carlos Fernández de Cossío dice che il governo prende «molto sul serio» il pericolo e si prepara, ed esclude che sia in corso un dialogo. Dei 709 graziati annunciati il giorno prima, due organizzazioni per i diritti umani contano per ora 23 prigionieri politici usciti dal carcere. Un'analisi di Latinoamérica21 avverte che rimuovere un leader, come insegna il Venezuela, non basta a costruire una transizione.",
+    "fonti": [
+     {
+      "nome": "CBS News",
+      "titolo": "U.S. planning to send hundreds of troops to Guantanamo Bay to conduct training, sources say",
+      "url": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+      "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay"
+     },
+     {
+      "nome": "ANSA Latina",
+      "titolo": "La Habana calificó de \"criminalmente agresiva\" la política de EEUU",
+      "url": "https://www.ansalatina.com/americalatina/noticia/latinoamerica/2026/12/16/la-habana-califico-de-criminalmente-agresiva-la-politica-de-eeuu_ffe1712c-c358-441e-ba51-a79403c6a5aa.html"
+     },
+     {
+      "nome": "Infobae",
+      "titolo": "El régimen cubano anuncia 709 indultos, pero organizaciones civiles confirman solo 23 presos políticos excarcelados",
+      "url": "https://www.infobae.com/cuba/2026/12/16/el-regimen-cubano-anuncia-709-indultos-pero-organizaciones-civiles-confirman-solo-23-presos-politicos-excarcelados"
+     },
+     {
+      "nome": "Latinoamérica21 (via El Espectador)",
+      "titolo": "Washington y La Habana necesitan una salida política para Cuba",
+      "url": "https://www.elespectador.com/mundo/america/washington-habana-politica-cuba/"
+     }
+    ]
+   },
+   {
+    "titolo": "Malvinas: la Camera argentina approva pene fino a 20 anni per chi estrae petrolio senza il permesso di Buenos Aires",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Con 138 voti a 110, poco prima della mezzanotte del 16 dicembre, la Camera approva in generale la legge di «difesa della sovranità nazionale», che passa al Senato: prigione, multe e interdizioni per chi sfrutta risorse naturali attorno alle isole Malvinas/Falkland, amministrate dal Regno Unito e rivendicate dall'Argentina, e per i fornitori consapevoli. Dopo le proteste di Washington sono stati esclusi gli azionisti di minoranza fino al 2%. Il testo risponde al rifiuto del Tribunale internazionale del diritto del mare di fermare il giacimento Sea Lion, ma tocca anche infrastrutture critiche e ingerenze straniere nelle elezioni.",
+    "fonti": [
+     {
+      "nome": "iProfesional (Buenos Aires)",
+      "titolo": "Diputados aprobó la Ley Malvinas que penaliza la explotación petrolera ilegal en las islas",
+      "url": "https://www.iprofesional.com/politica/472317-diputados-aprobo-la-ley-malvinas-que-penaliza-la-explotacion-petrolera-ilegal-en-las-islas"
+     },
+     {
+      "nome": "El Cronista (Buenos Aires, economico)",
+      "titolo": "Ley Malvinas: punto por punto, qué propone el proyecto que tratará Diputados",
+      "url": "https://www.cronista.com/economia-politica/ley-malvinas-las-cinco-claves-del-proyecto-que-debate-diputados-y-los-articulos-mas-polemicos"
+     },
+     {
+      "nome": "Perfil",
+      "titolo": "Diputados busca sancionar la suspensión de las PASO pero tiene dudas con la Ley Malvinas",
+      "url": "https://www.perfil.com/politica/diputados-busca-sancionar-la-suspension-de-las-paso-pero-tiene-dudas-con-la-ley-malvinas-agQpR3v3UtXr"
+     }
+    ]
+   },
+   {
+    "titolo": "Argentina: diventa legge la riforma elettorale di Milei, nel 2027 niente primarie obbligatorie e più denaro privato nelle campagne",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Il 16 dicembre la Camera dà il via libera definitivo con 139 voti a 113; la sospensione delle primarie aperte e obbligatorie (PASO) passa con 133 voti, quattro oltre la maggioranza assoluta richiesta. La legge esclude dalle candidature i condannati in secondo grado per reati dolosi, limita i dibattiti al ballottaggio e allarga gli spazi per i contributi privati. Hanno votato con il presidente argentino Javier Milei quasi tutti i blocchi dei governatori: per gli strateghi del governo, scrive Infobae, togliere le primarie era decisivo per la rielezione.",
+    "fonti": [
+     {
+      "nome": "Infobae",
+      "titolo": "Sin PASO ni veda, modificaciones en el financiamiento y en el debate: los cambios clave que se aprobaron con la Reforma Electoral",
+      "url": "https://www.infobae.com/politica/2026/12/16/sin-paso-ni-veda-modificaciones-en-el-financiamiento-y-en-el-debate-los-cambios-clave-que-se-aprobaron-con-la-reforma-electoral"
+     },
+     {
+      "nome": "Letra P (Argentina)",
+      "titolo": "Es ley: Javier Milei logró su reforma política con apoyo de los gobernadores y no habrá PASO",
+      "url": "https://www.letrap.com.ar/congreso/es-ley-javier-milei-logro-su-reforma-politica-apoyo-los-gobernadores-y-no-habra-paso-n5429066"
+     },
+     {
+      "nome": "Política Argentina",
+      "titolo": "Diputados convirtió en ley la Reforma Electoral y el Gobierno consigue la suspensión de las PASO",
+      "url": "https://www.politicargentina.com/notas/202612/77725-diputados-convirtio-en-ley-la-reforma-electoral-y-el-gobierno-consigue-la-suspension-de-las-paso.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Colombia-Stati Uniti: due giorni dopo la rottura con Cuba e Nicaragua, Bogotá chiude un accordo che taglia i dazi sul suo export",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Il ministro del Commercio colombiano Mauricio Gómez Amín e il rappresentante per il commercio statunitense Jamieson Greer annunciano a Washington la fine dei negoziati: cade la sovrattassa del 12,5% su fiori, tessili, olio di palma e smeraldi, circa 2,1 miliardi di dollari di esportazioni, e scende al 10% per altri beni. L'81% delle vendite colombiane negli Stati Uniti sarebbe esente, contro il 69% di oggi, secondo il governo. L'intesa non è ancora in vigore e il testo resta da formalizzare.",
+    "fonti": [
+     {
+      "nome": "El Espectador (Bogotá)",
+      "titolo": "Colombia y EE. UU. acuerdan eliminar arancel del 12,5 % para exportaciones",
+      "url": "https://www.elespectador.com/economia/macroeconomia/colombia-y-ee-uu-acuerdan-eliminar-arancel-del-125-para-exportaciones/"
+     },
+     {
+      "nome": "DW (in spagnolo)",
+      "titolo": "Colombia anuncia acuerdo comercial con EE.UU.",
+      "url": "https://www.dw.com/es/colombia-anuncia-acuerdo-comercial-con-eeuu-y-fin-de-algunos-aranceles/a-80246478"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-17_latam"
+ },
+ {
+  "data": "2026-12-17",
   "area": "africa",
   "voci": [
    {

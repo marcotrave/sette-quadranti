@@ -24,7 +24,8 @@
       "titolo": "Canada's spy agency says shooting at US consulate in Toronto bears 'hallmarks' of Iran",
       "url": "https://www.straitstimes.com/world/middle-east/canadas-spy-agency-says-shooting-at-us-consulate-in-toronto-bears-hallmarks-of-iran"
      }
-    ]
+    ],
+    "importanza": 9
    },
    {
     "titolo": "Stati Uniti: la Camera boccia per la terza volta la legge della difesa, ma proroga fino a giugno la sorveglianza senza mandato",
@@ -47,7 +48,8 @@
       "titolo": "Top US Senate Republican sees no path for Iran war restrictions in funding talks",
       "url": "https://www.sacbee.com/news/nation-world/world/article318590671.html"
      }
-    ]
+    ],
+    "importanza": 20
    },
    {
     "titolo": "Stati Uniti: il missile nucleare Sentinel costerà fino a 185 miliardi, più del doppio del previsto, ma il Pentagono conferma il programma",
@@ -65,7 +67,8 @@
       "titolo": "Restructured Sentinel program yields $185B expected cost, Minuteman extension",
       "url": "https://defensescoop.com/2026/12/16/restructured-sentinel-program-expected-cost-minuteman-extension/"
      }
-    ]
+    ],
+    "importanza": 19
    }
   ],
   "id": "2026-12-17_nordamerica"
@@ -95,7 +98,8 @@
       "titolo": "Condemnation of the Heinous Attack on Nepali Peacekeepers in Syria",
       "url": "https://www.mofa.gov.np/content/1947/condemnation-of-the-heinous-attack/"
      }
-    ]
+    ],
+    "importanza": 4
    },
    {
     "titolo": "Mar Rosso: affondata al largo di Gibuti una petroliera gestita da una società saudita, colpita anche una centrale a Jazan",
@@ -123,7 +127,8 @@
       "titolo": "The Battle for Taiz and the Struggle for Yemen",
       "url": "https://sanaacenter.org/publications/perspectives-and-analyses/28435"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "Cisgiordania occupata: sotto il nuovo governo Eisenkot avanzano 3.104 alloggi negli insediamenti israeliani",
@@ -146,7 +151,8 @@
       "titolo": "Israel's new government advances thousands of West Bank housing units",
       "url": "http://www.jpost.com/israel-news/article-918458"
      }
-    ]
+    ],
+    "importanza": 16
    },
    {
     "titolo": "Iraq: droni su tre petroliere presso Bassora nel giorno in cui Baghdad affida nuovi giacimenti a Chevron ed ExxonMobil",
@@ -169,7 +175,8 @@
       "titolo": "Iraq signs agreements with Chevron and ExxonMobil to develop major oilfields",
       "url": "https://www.thenationalnews.com/news/mena/2026/12/16/iraq-signs-agreements-with-chevron-and-exxonmobil-to-develop-major-oilfields"
      }
-    ]
+    ],
+    "importanza": 6
    }
   ],
   "id": "2026-12-17_mena"
@@ -209,7 +216,8 @@
       "titolo": "Washington y La Habana necesitan una salida política para Cuba",
       "url": "https://www.elespectador.com/mundo/america/washington-habana-politica-cuba/"
      }
-    ]
+    ],
+    "importanza": 5
    },
    {
     "titolo": "Malvinas: la Camera argentina approva pene fino a 20 anni per chi estrae petrolio senza il permesso di Buenos Aires",
@@ -232,7 +240,8 @@
       "titolo": "Diputados busca sancionar la suspensión de las PASO pero tiene dudas con la Ley Malvinas",
       "url": "https://www.perfil.com/politica/diputados-busca-sancionar-la-suspension-de-las-paso-pero-tiene-dudas-con-la-ley-malvinas-agQpR3v3UtXr"
      }
-    ]
+    ],
+    "importanza": 14
    },
    {
     "titolo": "Argentina: diventa legge la riforma elettorale di Milei, nel 2027 niente primarie obbligatorie e più denaro privato nelle campagne",
@@ -255,7 +264,8 @@
       "titolo": "Diputados convirtió en ley la Reforma Electoral y el Gobierno consigue la suspensión de las PASO",
       "url": "https://www.politicargentina.com/notas/202612/77725-diputados-convirtio-en-ley-la-reforma-electoral-y-el-gobierno-consigue-la-suspension-de-las-paso.html"
      }
-    ]
+    ],
+    "importanza": 25
    },
    {
     "titolo": "Colombia-Stati Uniti: due giorni dopo la rottura con Cuba e Nicaragua, Bogotá chiude un accordo che taglia i dazi sul suo export",
@@ -273,7 +283,8 @@
       "titolo": "Colombia anuncia acuerdo comercial con EE.UU.",
       "url": "https://www.dw.com/es/colombia-anuncia-acuerdo-comercial-con-eeuu-y-fin-de-algunos-aranceles/a-80246478"
      }
-    ]
+    ],
+    "importanza": 24
    }
   ],
   "id": "2026-12-17_latam"
@@ -303,7 +314,8 @@
       "titolo": "North launches short-range ballistic missiles toward Yellow Sea",
       "url": "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729"
      }
-    ]
+    ],
+    "importanza": 7
    },
    {
     "titolo": "Cina-Corea del Sud: otto anni di carcere per spionaggio a un ex ingegnere Samsung, primo caso noto con la legge del 2023",
@@ -321,7 +333,8 @@
       "titolo": "China Jails South Korean Chip Engineer for 8 Years on Espionage Charges, Daughter Says",
       "url": "https://japannews.yomiuri.co.jp/news-services/reuters/20261217-364477/"
      }
-    ]
+    ],
+    "importanza": 23
    },
    {
     "titolo": "Taiwan: firmato a Tokyo l'accordo economico quadro con il Giappone, mentre Kiribati chiude per Costituzione la porta a Taipei",
@@ -344,7 +357,8 @@
       "titolo": "Kiribati closes the constitutional door on Taiwan",
       "url": "https://www.lowyinstitute.org/the-interpreter/kiribati-closes-the-constitutional-door-on-taiwan"
      }
-    ]
+    ],
+    "importanza": 21
    },
    {
     "titolo": "Myanmar: l'esercito brucia villaggi per riaprire la strada Sagaing-Shwebo, ma a Sittwe perde un caposaldo appena conquistato",
@@ -367,7 +381,8 @@
       "titolo": "Intense fighting and airstrikes displace thousands near Katha-Tigyaing border",
       "url": "http://www.bnionline.net/en/news/intense-fighting-and-airstrikes-displace-thousands-near-katha-tigyaing-border"
      }
-    ]
+    ],
+    "importanza": 8
    }
   ],
   "id": "2026-12-17_indopacifico"
@@ -393,11 +408,12 @@
       "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-fails-break-deadlock-over-un-chief"
      },
      {
-      "nome": "The Straits Times",
-      "titolo": "UN faces prospect of having an interim secretary-general with deadlock",
-      "url": "https://www.straitstimes.com/world/un-faces-prospect-of-having-an-interim-secretary-general-with-deadlock"
+      "nome": "AP",
+      "titolo": "UN fails again to agree on a successor to Guterres",
+      "url": "https://apnews.com/c99b2dee827c08803284a4cc6e8f31fc"
      }
-    ]
+    ],
+    "importanza": 12
    },
    {
     "titolo": "UE-India: firmato a Bruxelles l'accordo di libero scambio, il più vasto mai concluso dalle due parti",
@@ -420,7 +436,8 @@
       "titolo": "India, EU Sign Free Trade Deal",
       "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
      }
-    ]
+    ],
+    "importanza": 10
    },
    {
     "titolo": "Attacchi informatici: con una falla di Microsoft colpiti circa 80 enti pubblici americani, l'Australia conta oltre venti grandi vittime",
@@ -443,7 +460,8 @@
       "titolo": "Cyber attacks a 'certain' part of life in age of AI, Tony Burke says",
       "url": "https://www.abc.net.au/news/2026-12-10/tony-burke-ai-cyber-attacks/107482572"
      }
-    ]
+    ],
+    "importanza": 15
    }
   ],
   "id": "2026-12-17_globale"
@@ -473,7 +491,8 @@
       "titolo": "Мадяр і Фіцо розблокували кластери євроінтеграції для України",
       "url": "https://24tv.ua/geopolitics/slovachchina-ugorshhina-rozblokuvali-peregovori-pro-vstup-ukrayini_n3227807"
      }
-    ]
+    ],
+    "importanza": 11
    },
    {
     "titolo": "Ucraina: con altri 502 prigionieri per parte si chiude la seconda giornata dello scambio più grande della guerra, missili su Kharkiv",
@@ -501,7 +520,8 @@
       "titolo": "Россия и Украина провели второй этап обмена пленных",
       "url": "https://www.kommersant.ru/doc/9186795"
      }
-    ]
+    ],
+    "importanza": 3
    },
    {
     "titolo": "Difesa europea: Belgio e Canada entrano in Freyja, lo scudo antibalistico con Kyiv che vuole ridurre la dipendenza dai Patriot",
@@ -524,7 +544,8 @@
       "titolo": "Europe wants an alternative to Patriot. The anti-ballistic missile coalition is expanding",
       "url": "https://defence24.com/defence-policy/europe-wants-an-alternative-to-patriot-the-anti-ballistic-missile-coalition-is-expanding"
      }
-    ]
+    ],
+    "importanza": 17
    },
    {
     "titolo": "Francia: la Cassazione respinge le eccezioni di Marine Le Pen, il ricorso sulla condanna sarà deciso prima delle presidenziali",
@@ -542,7 +563,8 @@
       "titolo": "Coup dur pour Marine Le Pen : la Cour de cassation rejette sa demande, l'audience du 4 mars maintenue",
       "url": "https://www.lalibre.be/international/europe/elections-france/2026/12/16/coup-dur-pour-marine-le-pen-la-cour-de-cassation-rejette-sa-qpc-audience-au-fond-le-4-mars-PLF2DRJPOFDTBBUQ5Q6Y5IOTXU/"
      }
-    ]
+    ],
+    "importanza": 26
    }
   ],
   "id": "2026-12-17_europa"
@@ -577,7 +599,8 @@
       "titolo": "الخرطوم تنتقد موقف مجموعة السبع وتعلن إسقاط 13 مسيّرة",
       "url": "https://www.ajnet.me/news/2026/12/17/%d8%a7%d9%84%d8%ae%d8%b1%d8%b7%d9%88%d9%85-%d8%aa%d9%86%d8%aa%d9%82%d8%af-%d9%85%d9%88%d9%82%d9%81-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b3%d8%a8%d8%b9-%d8%a5%d8%b2%d8%a7%d8%a1"
      }
-    ]
+    ],
+    "importanza": 1
    },
    {
     "titolo": "Uganda: l'esercito arresta l'ex comandante Mugisha Muntu, leader d'opposizione, e il figlio di Museveni minaccia di farlo uccidere",
@@ -605,7 +628,8 @@
       "titolo": "Uganda's military takes centre stage in Museveni succession",
       "url": "https://issafrica.org/iss-today/uganda-s-military-takes-centre-stage-in-museveni-succession"
      }
-    ]
+    ],
+    "importanza": 13
    },
    {
     "titolo": "RD Congo: il regolatore sospende TV5 Monde per 78 giorni dopo un servizio sull'inchiesta belga che tocca la famiglia Tshisekedi",
@@ -628,7 +652,8 @@
       "titolo": "Perquisitions chez les Tshisekedi: le Parquet fédéral dément les montants saisis",
       "url": "https://www.lalibre.be/belgique/judiciaire/2026/12/16/perquisitions-chez-les-tshisekedi-le-parquet-federal-dement-les-montants-saisis-DHKHHYMDHRGNRMUMQNQO2MRZGU/"
      }
-    ]
+    ],
+    "importanza": 22
    },
    {
     "titolo": "Centrafrica: la Corte penale speciale condanna tre uomini a 30-40 anni per i massacri di Guen del 2014",
@@ -646,7 +671,8 @@
       "titolo": "Affaire Guen : Beina, Boybanda et Bahara, reconnus coupables crimes de guerre et de crimes contre l'humanité",
       "url": "https://www.radiondekeluka.org/109855-affaire-guen-beina-boybanda-et-bahara-reconnus-coupables-crimes-de-guerre-et-de-crimes-contre-lhumanite"
      }
-    ]
+    ],
+    "importanza": 18
    }
   ],
   "id": "2026-12-17_africa"

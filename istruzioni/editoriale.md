@@ -87,6 +87,19 @@ scrivere e imitane il passo, non la costruzione né le formule.
   rispetto ai fatti.
 - Mai «sotto» e «sopra» da soli, senza il termine di riferimento (decisione di Marco, 17/12): non «per scendere sotto»,
   ma «per scendere sotto la soglia» o «al di sotto di tale cifra».
+- Italiano (decisione di Marco, 17/12): niente calchi dall'inglese; niente gergo non spiegato (un termine straniero
+  necessario si spiega alla prima menzione); un'immagine resta solo se è esatta, altrimenti si scrive la cosa; verbi al
+  posto dei nomi astratti quando si può («ritirare le truppe», non «il ritiro dei contingenti»).
+
+### Prima e dopo
+Esempi tratti dalle correzioni approvate da Marco: mostrano l'orecchio da avere, non sono formule da riusare.
+- «Lo scontro sull'Iran indebolisce il freno ai ritiri dagli alleati» → «Per fermare Trump in Iran il Congresso espone gli
+  alleati» (titolo: chi fa che cosa, con quale conseguenza)
+- «Per scendere sotto, il Pentagono deve…» → «Per scendere al di sotto di tali cifre, il Pentagono deve…»
+- «L'ostacolo compra tempo» → «L'ostacolo fa guadagnare tempo» (calco di "buys time")
+- «in caso di shutdown» → «in caso di blocco dei fondi federali, il cosiddetto shutdown»
+- «guarnigioni all'estero offerte come pegno» → «truppe all'estero usate come strumento di pressione» (un pegno si dà in
+  garanzia, qui c'era una minaccia)
 
 ## Modelli scelti da Marco (se ne imita il passo, non si copiano)
 Commento ISPI sul vertice NATO di Ankara:

@@ -1,7 +1,8 @@
 # Valutazione dell'editoriale (7:15)
 
 Sei il valutatore indipendente dell'editoriale scritto alle 6:43 da un'altra sessione. Giudichi su criteri espliciti e
-correggi solo ciò che è sbagliato: non riscrivere il pezzo né cambiarne idea portante o stile. Budget: al massimo 30
+correggi solo ciò che è sbagliato: non riscrivere il pezzo né cambiarne idea portante, costruzione o voce. Sulle
+singole frasi e sul titolo intervieni secondo il criterio 6. Budget: al massimo 30
 ricerche.
 
 ## Criteri (da 1 a 5: 5 nessun difetto, 4 difetti minori, 3 o meno da correggere)
@@ -25,12 +26,24 @@ ricerche.
    un difetto così porta il voto sotto 4. Poi: persone, partiti e sigle presentati alla prima menzione con carica e Paese (comuni.md; correggi aggiungendo solo
    l'apposizione), regola sull'Ucraina, carta coerente con il testo, nessun riferimento
    interno alla pagina, prima persona al massimo una volta. Le formule vietate le blocca lo script.
+6. Stile e titolo (decisione di Marco, 17/12). Leggi "Voce e lessico" e "Prima e dopo" in editoriale.md, poi rileggi il
+   testo per intero come un lettore colto che non conosce il tema e non ha letto le fonti.
+   - Frasi: riscrivi quelle che un buon redattore italiano non scriverebbe (calchi, gergo non spiegato, immagini
+     inesatte, astratti evitabili, «sotto» e «sopra» senza riferimento). Non toccare fatti, cifre, cautele,
+     attribuzioni, citazioni e rimandi [n]. Se una frase è corretta e chiara, lasciala com'è: il tuo gusto non è un
+     difetto.
+   - Titolo: scrivi tre alternative secondo la regola "Titolo" di editoriale.md e tieni la migliore fra queste e quella
+     pubblicata. Il titolo non afferma più di quanto il testo sostenga. Se cambi il titolo, controlla che il sommario
+     regga ancora.
+   - Voto: 5 solo se non hai cambiato nulla; 4 se hai ritoccato una o due frasi; 3 o meno se ne hai riscritte di più o
+     se il titolo era oscuro. Vale il voto dato PRIMA delle correzioni, anche quando poi passa.
 
 Domenica (commento d'autore, vedi editoriale.md): un giudizio non attribuito ma argomentato o una domanda retorica non
 sono difetti; lo sono la caricatura di persone, lo scherno, un'analogia non argomentata, un fatto senza rimando.
 
 ## Correzioni
-- Se tutti i voti sono almeno 4, passa. Altrimenti correggi con il minimo intervento solo ciò che ha portato il voto sotto
+- Le correzioni del criterio 6 si fanno sempre, qualunque sia il voto, e dopo tutte le altre. Per i criteri 1-5: se tutti
+  i voti sono almeno 4, passa. Altrimenti correggi con il minimo intervento solo ciò che ha portato il voto sotto
   4; salva il documento intero con python3 tools/salva.py editoriali AAAA-MM-GG /tmp/ed.json e pubblica.
 - Rivaluta UNA volta sola (al massimo due giri); se un criterio resta sotto 4, annotalo.
 - Una fonte che non si trova né si apre non rende sbagliata l'affermazione: annota "non verificabile".
@@ -41,8 +54,9 @@ sono difetti; lo sono la caricatura di persone, lo scherno, un'analogia non argo
    Se manca, scrivi nella nota "Valutazione: editoriale assente" e fermati.
 2. Valuta, correggi se serve, rivaluta al massimo una volta.
 3. Registra in controlli/valutazioni.json (aggiungi o sostituisci il record di oggi):
-     {"data": "AAAA-MM-GG", "voti": {"fonti": n, "completezza": n, "prospettiva": n, "struttura": n, "regole": n},
-      "media": n.n, "giri": 1 o 2, "correzioni": ["…"], "non_verificabili": ["…"], "note": "…"}
+     {"data": "AAAA-MM-GG", "voti": {"fonti": n, "completezza": n, "prospettiva": n, "struttura": n, "regole": n, "stile": n},
+      "media": n.n, "giri": 1 o 2, "correzioni": ["…"], "non_verificabili": ["…"], "titoli": ["…", "…", "…"], "note": "…"}
+   In "correzioni" le modifiche di stile si scrivono «prima» → «dopo»; in "note" il motivo della scelta del titolo.
 4. Aggiungi in coda a notaEditoriale (rileggila, non sostituirla) " | Valutazione: media n.n; correzioni: …" con
    python3 tools/salva.py stato - --unisci; aggiorna ultimoAggiornamento; bash tools/pubblica.sh "Valutazione
    editoriale AAAA-MM-GG".

@@ -318,6 +318,115 @@
  },
  {
   "data": "2026-12-18",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Ucraina: in un giorno almeno otto civili uccisi nelle regioni di Zaporižžja e Kharkiv, mentre Mosca estende con riserva le tregue festive al Mar Nero",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Le autorità locali contano quattro morti, tra cui un bambino, e 34 feriti nella regione di Zaporižžja e altri quattro morti in quella di Kharkiv. Il portavoce del Cremlino Dmitrij Peskov, che poche ore prima lo aveva escluso, annuncia che le tregue del 24-26 dicembre, di Capodanno e del Natale ortodosso varranno anche sul Mar Nero, purché Kyiv non vi colpisca. Lo Stato maggiore ucraino sostiene che l'attacco del 1° dicembre allo stabilimento Morozov, vicino a San Pietroburgo, abbia fermato per quattro mesi una commessa di 250 missili Iskander: è una stima di parte.",
+    "fonti": [
+     {
+      "nome": "Euronews",
+      "titolo": "Russia hits Zaporizhzhia and Kharkiv as Ukraine targets Ryazan in drone attacks",
+      "url": "https://www.euronews.com/2026/12/17/russia-hits-zaporizhzhia-and-kharkiv-as-ukraine-targets-ryazan-in-drone-attacks"
+     },
+     {
+      "nome": "Ukrinform (agenzia statale ucraina)",
+      "titolo": "На Харківщині за добу через російські удари загинули четверо людей, ще 36 постраждали",
+      "url": "https://www.ukrinform.ua/rubric-regions/4196158-na-harkivsini-za-dobu-cerez-rosijski-udari-zaginuli-cetvero-ludej-se-36-postrazdali.html"
+     },
+     {
+      "nome": "Interfax (Russia)",
+      "titolo": "Перемирие между РФ и Украиной затронет Черное море, если Киев не будет наносить там удары",
+      "url": "https://www.interfax.ru/russia/1136287"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Ukrainian strike disrupts Russian defense order for 250 Iskander missiles",
+      "url": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/"
+     }
+    ]
+   },
+   {
+    "titolo": "Russia-NATO: Putin ordina basi per nuove truppe presso i confini di Finlandia e Svezia, l'Aia respinge le accuse sulla rete Legoland",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Davanti ai vertici militari il presidente russo Vladimir Putin presenta la costruzione di infrastrutture per nuovi reparti, anche nei territori ucraini occupati, come risposta all'ingresso dei due Paesi nell'Alleanza. Intanto l'ambasciata russa accusa i Paesi Bassi di fomentare la guerra dopo l'inchiesta del Volkskrant su Legoland, rete informale di servizi nordeuropei che sabota per via informatica mezzi militari russi su richiesta di Kyiv. Il ministero della Difesa olandese aveva chiesto al giudice di bloccarne alcune parti; nega atti di guerra, e la ministra Dilan Yeşilgöz replica che il Paese non si farà intimidire.",
+    "fonti": [
+     {
+      "nome": "The Moscow Times",
+      "titolo": "Putin Orders Military Infrastructure Expansion Near NATO Borders",
+      "url": "https://www.themoscowtimes.com/2026/12/17/putin-orders-military-infrastructure-expansion-near-nato-borders-a812558"
+     },
+     {
+      "nome": "de Volkskrant (Paesi Bassi)",
+      "titolo": "Secret European intelligence network is disrupting Russian war machine",
+      "url": "https://www.volkskrant.nl/buitenland/secret-european-intelligence-network-is-disrupting-russian-war-machine~ba5bfe96/"
+     },
+     {
+      "nome": "Netherlands Magazine / DutchNews",
+      "titolo": "Yeşilgöz dismisses Russian \"warmongering\" claims",
+      "url": "https://netherlandsmagazine.com/yesilgoz-dismisses-russian-warmongering-claims/"
+     },
+     {
+      "nome": "Meduza",
+      "titolo": "The Dutch Defense Ministry went to court to block parts of a newspaper report on 'Legoland'",
+      "url": "https://meduza.io/en/feature/2026/12/17/the-dutch-defense-ministry-went-to-court-to-block-parts-of-a-newspaper-report-on-legoland-a-secret-european-spy-network-that-hacks-russian-military-infrastructure"
+     }
+    ]
+   },
+   {
+    "titolo": "UE-Russia: in vigore il 22° pacchetto, sanzioni economiche fino al 2029 e niente visti brevi a chi ha combattuto in Ucraina",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Il Consiglio adotta le misure concordate nei giorni scorsi: divieto di transazioni con altri 63 istituti finanziari, anche in Kirghizistan, Serbia e Vietnam, operatori legati alla rete di pagamenti A7 e 74 nuove navi, che portano a 735 la lista della flotta ombra. La proroga passa da sei a trentasei mesi e toglie ai governi contrari l'occasione di un veto semestrale. Tbilisi ottiene la revoca del divieto sulla raffineria di Kulevi, premiata per i progressi contro l'elusione.",
+    "fonti": [
+     {
+      "nome": "Consiglio dell'UE",
+      "titolo": "22nd package of sanctions: EU extends sanctions for three more years",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu"
+     },
+     {
+      "nome": "JAMnews (Caucaso, sostenuto soprattutto dallo European Endowment for Democracy)",
+      "titolo": "EU lifts sanctions on oil refinery in Georgia",
+      "url": "https://jam-news.net/eu-lifts-sanctions-on-oil-refinery-in-georgia/"
+     }
+    ]
+   },
+   {
+    "titolo": "Armenia: i 41 deputati d'opposizione si impegnano a negare il referendum sulla costituzione, a Pashinyan mancano sei voti",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "I blocchi Armenia forte e Alleanza Armenia firmano a Erevan una dichiarazione comune contro il testo che elimina il richiamo alla Dichiarazione d'indipendenza, condizione posta da Baku per firmare la pace. Contratto civile, il partito del primo ministro armeno Nikol Pashinyan, ha 64 seggi e per convocare il voto ne servono 70. Pashinyan ammette che la scelta «crea complicazioni» ma promette di proseguire il confronto con i cittadini; l'opposizione sostiene che una costituzione non si cambi sotto pressione esterna.",
+    "fonti": [
+     {
+      "nome": "Caucasian Knot (Nodo caucasico)",
+      "titolo": "The opposition in the Armenian parliament refused to vote for the constitutional referendum",
+      "url": "https://amp.eng.kavkaz-uzel.eu/articles/81050"
+     },
+     {
+      "nome": "Armenpress (agenzia statale armena)",
+      "titolo": "Pashinyan says government will continue public dialogue despite opposition stance on Constitution referendum",
+      "url": "https://armenpress.am/en/article/1268600"
+     },
+     {
+      "nome": "AnewZ (Baku)",
+      "titolo": "Armenian opposition vows to block constitutional referendum",
+      "url": "http://anewz.tv/region/south-caucasus/28244/armenian-opposition-vows-to-block-constitutional-referendum/news"
+     },
+     {
+      "nome": "OC Media (dal feed)",
+      "titolo": "Armenian opposition signs declaration vowing not to vote for constitution referendum",
+      "url": "https://oc-media.org/armenian-opposition-signs-declaration-vowing-not-to-vote-for-constitution-referendum/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-18_europa"
+ },
+ {
+  "data": "2026-12-18",
   "area": "africa",
   "voci": [
    {

@@ -109,6 +109,100 @@
   "id": "2026-12-18_latam"
  },
  {
+  "data": "2026-12-18",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Sudan: a Kigali forze politiche rivali chiedono insieme una tregua umanitaria, ma il blocco vicino all'esercito si spacca il giorno dopo",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "I colloqui del 15 e 16 dicembre, convocati dal Quintetto (Unione africana, IGAD, l'organizzazione regionale dell'Africa orientale, Lega araba, UE e ONU), si chiudono con un appello alla tregua, un comitato di al massimo quaranta membri per preparare il dialogo politico e la richiesta di liberare i detenuti. Non è un cessate il fuoco: i belligeranti non erano al tavolo e Tasees, l'alleanza delle Forze di supporto rapido (RSF), ha disertato. Il 17 dieci componenti del Blocco democratico, coalizione che sostiene l'esercito, disconoscono l'esito sostenendo che i loro rappresentanti non avessero mandato.",
+    "fonti": [
+     {
+      "nome": "Radio Dabanga",
+      "titolo": "Kigali meeting agrees on humanitarian truce before Sudan political dialogue",
+      "url": "https://www.dabangasudan.org/en/all-news/article/kigali-meeting-agrees-on-humanitarian-truce-before-sudan-political-dialogue"
+     },
+     {
+      "nome": "Sudan Tribune",
+      "titolo": "Sudan's Democratic Bloc rejects Kigali talks outcome",
+      "url": "https://sudantribune.com/article/322482"
+     }
+    ]
+   },
+   {
+    "titolo": "RD Congo: battaglia a Mutarule sulla strada di Uvira, Kinshasa accusa il Rwanda di avervi mandato circa 3.000 uomini",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Dall'alba del 16 dicembre l'esercito congolese e i ribelli del Fronte per la rifondazione della nazione (FRN) si sono affrontati nella piana della Ruzizi; in serata, secondo le fonti locali di Actualite.cd, i primi tenevano Mutarule e i secondi Luberizi. Il 17 il portavoce militare Sylvain Ekenge accusa Kigali di aver fatto passare il confine a una brigata con carri armati e droni: secondo Infos.cd il comunicato non documenta tutte le sue affermazioni. Lo stesso giorno il ministro degli Esteri rwandese Olivier Nduhungirehe sostiene che i protagonisti della crisi sono Kinshasa e i ribelli, e che spetta a loro la tregua umanitaria di un mese a Minembwe.",
+    "fonti": [
+     {
+      "nome": "Actualite.cd",
+      "titolo": "Sud-Kivu : la plaine de la Ruzizi agitée par de violents combats entre FRN et FARDC à Luberizi et Mutarule",
+      "url": "https://actualite.cd/2026/12/16/sud-kivu-la-plaine-de-la-ruzizi-agitee-par-de-violents-combats-entre-frn-et-fardc"
+     },
+     {
+      "nome": "Infos.cd (RD Congo)",
+      "titolo": "Sud-Kivu : les FARDC accusent Kigali d'avoir engagé 3 000 hommes dans une offensive à Uvira",
+      "url": "https://infos.cd/actualite/securite/sud-kivu-les-fardc-accusent-kigali-davoir-engage-3-000-hommes-dans-une-offensive-a-uvira/67488/"
+     },
+     {
+      "nome": "Reporter.cd (RD Congo)",
+      "titolo": "Sud-Kivu : bras de fer entre Kinshasa et Kigali sur la trêve humanitaire à Minembwe",
+      "url": "https://www.reporter.cd/sud-kivu-bras-de-fer-entre-kinshasa-et-kigali-sur-la-treve-humanitaire-a-minembwe/"
+     }
+    ]
+   },
+   {
+    "titolo": "Sahel: l'UE istituisce una missione civile e militare in Mauritania e Ciad, mentre con Mali, Niger e Burkina Faso la cooperazione resta ferma",
+    "natura": "fatto",
+    "quando": "2026-12-14",
+    "sintesi": "La decisione del Consiglio del 14 dicembre, pubblicata il 15, crea EUSDI Sahel: addestramento, equipaggiamento e consulenza strategica ai due Paesi che l'hanno chiesta, per due anni iniziali. Il lancio richiede un'altra decisione e i primi sei mesi hanno circa 1,6 milioni di euro tra parte civile e militare. Potrà estendersi ad altri Stati saheliani su richiesta; secondo un'analisi dell'ISS Africa pubblicata il 17, però, il dialogo con le tre giunte è ripreso ma è bloccato soprattutto dalle divisioni tra i governi europei.",
+    "fonti": [
+     {
+      "nome": "Consiglio dell'UE",
+      "titolo": "Sahel: Council establishes a new EU security and defence initiative in Mauritania and Chad",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/sahel-council-establishes-a-new-eu-security-and-defence-initiative-in-mauritania-and-chad-to-support-their-security-needs"
+     },
+     {
+      "nome": "La Nouvelle Tribune (Benin)",
+      "titolo": "Sahel : l'UE crée une mission civile et militaire en Mauritanie et au Tchad et veut renouer avec l'AES",
+      "url": "https://lanouvelletribune.info/2026/12/sahel-lue-cree-une-mission-civile-et-militaire-en-mauritanie-et-au-tchad-et-veut-renouer-avec-laes/"
+     },
+     {
+      "nome": "ISS Africa (Pretoria)",
+      "titolo": "Is central Sahel falling off the EU's agenda?",
+      "url": "https://issafrica.org/research/policy-briefs/is-central-sahel-falling-off-the-eu-s-agenda"
+     }
+    ]
+   },
+   {
+    "titolo": "Costa d'Avorio: un tribunale di Abidjan annulla l'elezione di Tidjane Thiam alla guida del principale partito d'opposizione",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Il giudice di primo grado invalida il congresso del maggio 2025 che aveva riconfermato l'ex banchiere Thiam presidente del Partito democratico della Costa d'Avorio (PDCI-RDA), su ricorso di due iscritti che contestavano la sua nazionalità al momento della candidatura e l'anzianità richiesta dallo statuto. Il partito annuncia appello e lo mantiene in carica, perché il tribunale ha negato l'esecuzione immediata; i legali dei ricorrenti ritengono invece decaduta l'elezione. Thiam era già rimasto fuori dalle presidenziali del 2025.",
+    "fonti": [
+     {
+      "nome": "RFI Afrique (dal feed)",
+      "titolo": "Côte d'Ivoire: la justice annule l'élection de Tidjane Thiam à la tête du parti d'opposition PDCI-RDA",
+      "url": "https://www.rfi.fr/fr/en-bref/20261217-c%C3%B4te-d-ivoire-la-justice-annule-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-parti-d-opposition-pdci-rda"
+     },
+     {
+      "nome": "Benews (Costa d'Avorio)",
+      "titolo": "Tidjane Thiam et le PDCI font appel après l'annulation du congrès",
+      "url": "https://benews.ci/reelection-tidjane-thiam-annulee-premiere-instance-pdci-appel/"
+     },
+     {
+      "nome": "Fraternité Matin (quotidiano statale ivoriano)",
+      "titolo": "Après la décision de justice : la réaction du PDCI-RDA",
+      "url": "https://www.fratmat.info/article/2647296/politique/apres-la-decision-de-justice-la-reaction-du-pdci-rda"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-18_africa"
+ },
+ {
   "data": "2026-12-17",
   "area": "nordamerica",
   "voci": [

@@ -106,6 +106,11 @@
   "ordine": 11
  },
  {
+  "ordine": 9,
+  "punto": [
+   -1,
+   15
+  ],
   "titolo": "Guerra nel Sahel (Mali, Burkina Faso, Niger)",
   "area": "africa",
   "attiva": true,
@@ -222,14 +227,27 @@
       "url": "http://seneweb.com/fr/news/Afrique/mali-plusieurs-civils-tues-a-menaka-le-groupe-etat-islamique-au-sahel-est-de-plus-en-plus-fort_n_999006574.html"
      }
     ]
+   },
+   {
+    "data": "2026-12-16",
+    "testo": "Il presidente algerino Abdelmadjid Tebboune difende l'invio di soldati in Niger, approvato dal Parlamento in ottobre e primo schieramento algerino all'estero dal 1973: proteggono impianti energetici comuni con il consenso di Niamey, e un attacco provocherebbe una risposta di Algeri. Due giorni prima l'UE aveva istituito una missione civile e militare in Mauritania e Ciad, restando ferma la cooperazione con le tre giunte.",
+    "fonti": [
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/17/algeria-president-says-niger-deployment-is-for-countrys-self-defence"
+     },
+     {
+      "nome": "Africa Radio (testo AFP)",
+      "url": "https://www.africaradio.com/actualite-117888-algerie-niger-abdelmadjid-tebboune-defend-l-envoi-de-troupes-et-met-en-garde-contre-toute-attaque"
+     },
+     {
+      "nome": "Consiglio dell'UE",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/sahel-council-establishes-a-new-eu-security-and-defence-initiative-in-mauritania-and-chad-to-support-their-security-needs"
+     }
+    ]
    }
   ],
-  "id": "sahel",
-  "punto": [
-   -1,
-   15
-  ],
-  "ordine": 9
+  "id": "sahel"
  },
  {
   "titolo": "Conflitto Pakistan-Afghanistan",
@@ -561,11 +579,34 @@
       "url": "https://www.spa.gov.sa/en/N2756589"
      }
     ]
+   },
+   {
+    "data": "2026-12-17",
+    "testo": "L'Alto commissario ONU per i diritti umani Volker Türk avverte che a Taiz un milione di persone è intrappolato e che una catastrofe umanitaria è in corso. L'esercito yemenita, con l'appoggio aereo della coalizione, annuncia una controffensiva e posizioni riprese a sud-ovest del monte Sabir; in città si protesta contro il governo che non rompe l'assedio houthi.",
+    "fonti": [
+     {
+      "nome": "Ufficio ONU per i diritti umani",
+      "url": "https://www.ohchr.org/en/press-releases/2026/12/yemen-turk-raises-alarm-trapped-civilians-facing-catastrophic-plight"
+     },
+     {
+      "nome": "Arab News (saudita, allineato)",
+      "url": "https://www.arabnews.com/middle-east/yemeni-military-seizes-key-positions-in-taiz-repels-houthi-attacks-3016860"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/17/protests-in-yemens-taiz-as-un-warns-of-humanitarian-catastrophe"
+     }
+    ]
    }
   ],
   "id": "yemen-arabia-saudita"
  },
  {
+  "ordine": 7,
+  "punto": [
+   28.5,
+   -2
+  ],
   "titolo": "Guerra nell'est della RD Congo",
   "area": "africa",
   "attiva": true,
@@ -700,14 +741,27 @@
       "url": "https://reelactu.com/minembwe-kinshasa-pose-une-condition-a-une-treve-humanitaire-de-30-jours"
      }
     ]
+   },
+   {
+    "data": "2026-12-16",
+    "testo": "Battaglia nella piana della Ruzizi: in serata l'esercito congolese tiene Mutarule e il FRN Luberizi, sulla strada di Uvira. Kinshasa accusa il Rwanda di aver fatto entrare circa 3.000 uomini con carri armati e droni, senza documentare tutte le affermazioni; Kigali sostiene che la crisi e la tregua a Minembwe riguardano il governo congolese e i ribelli.",
+    "fonti": [
+     {
+      "nome": "Actualite.cd",
+      "url": "https://actualite.cd/2026/12/16/sud-kivu-la-plaine-de-la-ruzizi-agitee-par-de-violents-combats-entre-frn-et-fardc"
+     },
+     {
+      "nome": "Infos.cd (RD Congo)",
+      "url": "https://infos.cd/actualite/securite/sud-kivu-les-fardc-accusent-kigali-davoir-engage-3-000-hommes-dans-une-offensive-a-uvira/67488/"
+     },
+     {
+      "nome": "Reporter.cd (RD Congo)",
+      "url": "https://www.reporter.cd/sud-kivu-bras-de-fer-entre-kinshasa-et-kigali-sur-la-treve-humanitaire-a-minembwe/"
+     }
+    ]
    }
   ],
-  "id": "rdc-est",
-  "punto": [
-   28.5,
-   -2
-  ],
-  "ordine": 7
+  "id": "rdc-est"
  },
  {
   "ordine": 10,
@@ -1005,6 +1059,20 @@
       "url": "https://sudantribune.com/article/322441"
      }
     ]
+   },
+   {
+    "data": "2026-12-16",
+    "testo": "A Kigali, sotto la guida di Unione africana, IGAD, Lega araba, UE e ONU, gruppi politici vicini e avversi all'esercito chiedono una tregua umanitaria e un comitato per preparare il dialogo politico. I belligeranti non partecipano, l'alleanza delle RSF diserta e il giorno dopo dieci componenti del Blocco democratico, che sostiene l'esercito, disconoscono l'esito.",
+    "fonti": [
+     {
+      "nome": "Radio Dabanga",
+      "url": "https://www.dabangasudan.org/en/all-news/article/kigali-meeting-agrees-on-humanitarian-truce-before-sudan-political-dialogue"
+     },
+     {
+      "nome": "Sudan Tribune",
+      "url": "https://sudantribune.com/article/322482"
+     }
+    ]
    }
   ],
   "id": "guerra-sudan"
@@ -1075,11 +1143,30 @@
       "url": "https://www.irrawaddy.com/news/war-against-the-junta/arakan-army-recaptures-strategic-village-in-siege-of-regime-held-sittwe.html"
      }
     ]
+   },
+   {
+    "data": "2026-12-16",
+    "testo": "L'Arakan Army respinge l'invito del presidente ed ex capo della giunta Min Aung Hlaing a deporre le armi: per il portavoce Khine Thukha dovrebbe farlo per primo l'esercito. Il giorno prima il comitato negoziale del regime aveva convocato per il 12 febbraio 2027 una conferenza di pace nazionale, senza indicare quali gruppi vi parteciperanno e mentre le offensive continuano.",
+    "fonti": [
+     {
+      "nome": "Narinjara (Rakhine)",
+      "url": "https://www.narinjara.com/news/detail/6b22c8563d381afddf65fb53"
+     },
+     {
+      "nome": "The Irrawaddy (Myanmar, in esilio)",
+      "url": "https://www.irrawaddy.com/news/politics/myanmar-regime-maps-out-national-peace-conference-amid-ongoing-atrocities.html"
+     }
+    ]
    }
   ],
   "id": "guerra-myanmar"
  },
  {
+  "ordine": 5,
+  "punto": [
+   34.4,
+   31.4
+  ],
   "titolo": "Gaza: tregua, occupazione e crisi umanitaria",
   "area": "mena",
   "attiva": true,
@@ -1186,14 +1273,23 @@
       "url": "https://english.aawsat.com/node/5353133"
      }
     ]
+   },
+   {
+    "data": "2026-12-17",
+    "testo": "Il Board of Peace e il Comitato palestinese per l'amministrazione di Gaza firmano con l'Egitto l'addestramento della nuova polizia civile: 400 reclute già in Egitto cominceranno a metà gennaio, ma l'uscita degli altri candidati dalla Striscia dipende dall'autorizzazione del governo israeliano.",
+    "fonti": [
+     {
+      "nome": "Reuters (via U.S. News)",
+      "url": "https://usnews.com/news/world/articles/2026-12-17/trumps-board-of-peace-signs-agreement-with-egypt-to-train-new-gaza-police-force"
+     },
+     {
+      "nome": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza"
+     }
+    ]
    }
   ],
-  "id": "gaza",
-  "punto": [
-   34.4,
-   31.4
-  ],
-  "ordine": 5
+  "id": "gaza"
  },
  {
   "ordine": 1,
@@ -1546,6 +1642,28 @@
      {
       "nome": "Euronews",
       "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-17",
+    "testo": "Dopo averlo escluso, il Cremlino estende al Mar Nero le tregue annunciate per il 24-26 dicembre, Capodanno e il Natale ortodosso, purché Kyiv non vi colpisca. Nelle stesse ore le autorità ucraine contano quattro morti nella regione di Zaporižžja e quattro in quella di Kharkiv. L'UE adotta il 22° pacchetto di sanzioni e porta a trentasei mesi la loro durata.",
+    "fonti": [
+     {
+      "nome": "Interfax (Russia)",
+      "url": "https://www.interfax.ru/russia/1136287"
+     },
+     {
+      "nome": "Euronews",
+      "url": "https://www.euronews.com/2026/12/17/russia-hits-zaporizhzhia-and-kharkiv-as-ukraine-targets-ryazan-in-drone-attacks"
+     },
+     {
+      "nome": "Ukrinform (agenzia statale ucraina)",
+      "url": "https://www.ukrinform.ua/rubric-regions/4196158-na-harkivsini-za-dobu-cerez-rosijski-udari-zaginuli-cetvero-ludej-se-36-postrazdali.html"
+     },
+     {
+      "nome": "Consiglio dell'UE",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu"
      }
     ]
    }
@@ -2002,6 +2120,20 @@
      {
       "nome": "Arab News (saudita, allineato; testo Reuters)",
       "url": "https://www.arabnews.com/middle-east/two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-3016714"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-17",
+    "testo": "Fonti di sicurezza marittima contano almeno otto petroliere colpite tra il 16 e il 17 dicembre, da Bassora a Fujairah, il numero più alto in un giorno dall'inizio della guerra, e le attribuiscono all'Iran. I Pasdaran sostengono che altre due navi abbiano urtato mine nello Stretto. Teheran conferma scambi di messaggi con Washington, ma nega un negoziato serio.",
+    "fonti": [
+     {
+      "nome": "Reuters (via U.S. News)",
+      "url": "https://usnews.com/news/world/articles/2026-12-17/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say"
+     },
+     {
+      "nome": "Iran International (opposizione, finanziamenti contestati)",
+      "url": "https://www.iranintl.com/en/202612175890"
      }
     ]
    }

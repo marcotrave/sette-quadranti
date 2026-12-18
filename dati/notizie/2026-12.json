@@ -1,6 +1,110 @@
 [
  {
   "data": "2026-12-18",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Golfo: almeno otto petroliere colpite in ventiquattr'ore, il numero più alto dall'inizio della guerra; i Pasdaran parlano ancora di mine",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Fonti di sicurezza marittima sentite da Reuters attribuiscono all'Iran gli attacchi del 16 e 17 dicembre, da Bassora all'area dei trasbordi davanti a Fujairah, negli Emirati; sei navi trasportavano greggio. I Pasdaran sostengono invece che altre due petroliere, in transito con copertura aerea americana, abbiano urtato mine nello Stretto di Hormuz. Con il blocco petrolifero statunitense ancora in vigore, il ministro degli Esteri iraniano Abbas Araghchi conferma scambi di messaggi con Washington, ma nega che vi sia un negoziato serio.",
+    "fonti": [
+     {
+      "nome": "Reuters (via U.S. News)",
+      "titolo": "Iran Hits at Least Eight Oil Tankers in a Day, Sources Say",
+      "url": "https://usnews.com/news/world/articles/2026-12-17/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Iran attacks most tankers in single day since start of war",
+      "url": "https://aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+     },
+     {
+      "nome": "Iran International (opposizione, finanziamenti contestati)",
+      "titolo": "IRGC says four tankers hit by explosions in Strait of Hormuz",
+      "url": "https://www.iranintl.com/en/202612175890"
+     }
+    ]
+   },
+   {
+    "titolo": "Iraq: dopo dodici anni Kataib Hezbollah lascia Jurf al-Sakhar, la polizia federale ne prende il controllo senza scontri",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Due giorni dopo l'ordine del premier iracheno Ali al-Zaidi di sciogliere tre brigate della milizia filoiraniana, il ministero dell'Interno annuncia il passaggio di consegne nella roccaforte a sud di Baghdad, tenuta dal 2014. Il consigliere per la sicurezza nazionale Qasim al-Aboudi riferisce di trattative difficili con Teheran, che alla fine ha accettato la linea di Baghdad; il portavoce militare del gruppo definisce «impulsiva» la decisione. Circa 6.000 famiglie sfollate, in gran parte sunnite, attendono ancora di tornare, ricorda il Middle East Council on Global Affairs di Doha, che avverte: senza un accordo politico le armi si spostano soltanto.",
+    "fonti": [
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Kataib Hezbollah withdrawal from Jurf Al Sakhar ends 'smoothly' as security forces take over",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/17/kataib-hezbollah-starts-withdrawal-after-iraqi-pms-order-to-dissolve-brigades/"
+     },
+     {
+      "nome": "Rudaw (Kurdistan iracheno, vicino al partito di governo KDP)",
+      "titolo": "Iraqi security forces say they have taken control of Jurf al-Sakhr",
+      "url": "https://www.rudaw.net/english/categories/iraq/1080656/iraqi-security-forces-say-they-have-taken-control-of-jurf-al-sakhr"
+     },
+     {
+      "nome": "Iran International in arabo (opposizione iraniana, finanziamenti contestati)",
+      "titolo": "طهران تتراجع أمام بغداد في جرف الصخر",
+      "url": "https://www.iranintl.com/ar/202612181544"
+     },
+     {
+      "nome": "Middle East Council on Global Affairs (Doha)",
+      "titolo": "Arab Governments' Fleeting Opportunity to Tackle Non-State Actors",
+      "url": "https://mecouncil.org/blog_posts/arab-governments-fleeting-opportunity-to-tackle-non-state-actors/"
+     }
+    ]
+   },
+   {
+    "titolo": "Yemen: l'ONU teme una catastrofe a Taiz, un milione di persone intrappolate mentre l'esercito contrattacca sul monte Sabir",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "L'Alto commissario ONU per i diritti umani Volker Türk denuncia l'assedio imposto dalle forze houthi e la mancanza di cibo, carburante, acqua e medicine; il suo ufficio ha contato 45 morti e 172 feriti nel governatorato tra agosto e novembre. L'esercito yemenita annuncia posizioni riprese a sud-ovest del monte e centinaia di combattenti nemici uccisi, cifre non verificate. Un dirigente houthi accusa le forze sostenute da Riad di trincerarsi nei quartieri abitati. In città si protesta contro il governo, che non riesce a rompere il blocco.",
+    "fonti": [
+     {
+      "nome": "Ufficio ONU per i diritti umani",
+      "titolo": "Yemen: Türk raises alarm for trapped civilians facing catastrophic plight in besieged Taiz",
+      "url": "https://www.ohchr.org/en/press-releases/2026/12/yemen-turk-raises-alarm-trapped-civilians-facing-catastrophic-plight"
+     },
+     {
+      "nome": "Arab News (saudita, allineato)",
+      "titolo": "Yemeni military seizes key positions in Taiz, repels Houthi attacks",
+      "url": "https://www.arabnews.com/middle-east/yemeni-military-seizes-key-positions-in-taiz-repels-houthi-attacks-3016860"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Protests in Yemen's Taiz as UN warns of humanitarian catastrophe",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/17/protests-in-yemens-taiz-as-un-warns-of-humanitarian-catastrophe"
+     },
+     {
+      "nome": "Yemen Press Agency (Sanaa, vicina agli Houthi)",
+      "titolo": "Sanaa officials warn Saudi-backed groups against using Taiz's residential areas as battlefields",
+      "url": "https://en.ypagency.net/414166"
+     }
+    ]
+   },
+   {
+    "titolo": "Gaza: il Board of Peace firma con l'Egitto l'addestramento della nuova polizia, ma per far uscire le reclute serve il sì di Eisenkot",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Il memorandum del 17 dicembre tra il Board of Peace, l'organismo voluto dal presidente statunitense Donald Trump, il Comitato nazionale palestinese per l'amministrazione di Gaza e il Cairo avvia a metà gennaio un corso per 400 palestinesi già in Egitto. Secondo il Times of Israel circa 5.000 candidati sono stati vagliati, ma quasi tutti si trovano ancora nella Striscia e il governo del premier israeliano Gadi Eisenkot deve autorizzarne uscita e rientro. Resta aperta la richiesta di Hamas di conservare i dipendenti pubblici da essa nominati, agenti compresi.",
+    "fonti": [
+     {
+      "nome": "Reuters (via U.S. News)",
+      "titolo": "Trump's Board of Peace Signs Egypt Deal to Train New Gaza Police Force",
+      "url": "https://usnews.com/news/world/articles/2026-12-17/trumps-board-of-peace-signs-agreement-with-egypt-to-train-new-gaza-police-force"
+     },
+     {
+      "nome": "The Times of Israel",
+      "titolo": "Board of Peace inks deal with Egypt to start training new Gaza police force",
+      "url": "https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-18_mena"
+ },
+ {
+  "data": "2026-12-18",
   "area": "latam",
   "voci": [
    {

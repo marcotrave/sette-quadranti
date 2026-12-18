@@ -24,7 +24,8 @@
       "titolo": "GOP chairman: Trump needs to accept Iran restrictions in NDAA",
       "url": "http://www.rollcall.com/2026/12/17/gop-chairman-trump-needs-to-accept-iran-restrictions-in-ndaa"
      }
-    ]
+    ],
+    "importanza": 22
    },
    {
     "titolo": "Stati Uniti-Cina: il Congresso vieta per almeno quindici anni i veicoli cinesi, la legge va alla firma di Trump dopo la cena con Xi",
@@ -47,10 +48,11 @@
       "titolo": "US lawmakers vote to ban Chinese car imports, pending Trump's signature",
       "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump"
      }
-    ]
+    ],
+    "importanza": 19
    },
    {
-    "titolo": "Stati Uniti: per la prima volta dal 1954 escono più migranti di quanti ne entrino, e ai sudanesi viene tolta la protezione temporanea",
+    "titolo": "Stati Uniti: per la prima volta da decenni escono più migranti di quanti ne entrino, e ai sudanesi viene tolta la protezione temporanea",
     "natura": "fatto",
     "quando": "2026-12-17",
     "sintesi": "Il Census Bureau stima tra luglio 2025 e luglio 2026 un saldo migratorio negativo di 28.344 persone, contro i 2,7 milioni in più del 2024: la popolazione cresce solo dello 0,15%, grazie alle nascite. Il giorno prima il segretario alla Sicurezza interna Markwayne Mullin ha annunciato la fine dello status che tutelava circa 2.000 sudanesi, dal 16 febbraio 2027, ritenendo che il Paese in guerra non soddisfi più i requisiti; le organizzazioni per i rifugiati si oppongono.",
@@ -75,7 +77,8 @@
       "titolo": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
       "url": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals"
      }
-    ]
+    ],
+    "importanza": 21
    },
    {
     "titolo": "Caso Nvidia: al Senato il segretario al Commercio Lutnick respinge ogni colpa sui chip finiti in Cina, la commissione convoca l'azienda",
@@ -98,7 +101,8 @@
       "titolo": "4 key takeaways from Howard Lutnick's testimony about Nvidia, AI and China",
       "url": "https://www.pbs.org/newshour/politics/4-key-takeaways-from-howard-lutnicks-testimony-about-nvidia-ai-and-china"
      }
-    ]
+    ],
+    "importanza": 24
    }
   ],
   "id": "2026-12-18_nordamerica"
@@ -128,7 +132,8 @@
       "titolo": "IRGC says four tankers hit by explosions in Strait of Hormuz",
       "url": "https://www.iranintl.com/en/202612175890"
      }
-    ]
+    ],
+    "importanza": 5
    },
    {
     "titolo": "Iraq: dopo dodici anni Kataib Hezbollah lascia Jurf al-Sakhar, la polizia federale ne prende il controllo senza scontri",
@@ -156,7 +161,8 @@
       "titolo": "Arab Governments' Fleeting Opportunity to Tackle Non-State Actors",
       "url": "https://mecouncil.org/blog_posts/arab-governments-fleeting-opportunity-to-tackle-non-state-actors/"
      }
-    ]
+    ],
+    "importanza": 7
    },
    {
     "titolo": "Yemen: l'ONU teme una catastrofe a Taiz, un milione di persone intrappolate mentre l'esercito contrattacca sul monte Sabir",
@@ -184,7 +190,8 @@
       "titolo": "Sanaa officials warn Saudi-backed groups against using Taiz's residential areas as battlefields",
       "url": "https://en.ypagency.net/414166"
      }
-    ]
+    ],
+    "importanza": 1
    },
    {
     "titolo": "Gaza: il Board of Peace firma con l'Egitto l'addestramento della nuova polizia, ma per far uscire le reclute serve il sì di Eisenkot",
@@ -202,7 +209,8 @@
       "titolo": "Board of Peace inks deal with Egypt to start training new Gaza police force",
       "url": "https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza"
      }
-    ]
+    ],
+    "importanza": 9
    }
   ],
   "id": "2026-12-18_mena"
@@ -212,7 +220,7 @@
   "area": "latam",
   "voci": [
    {
-    "titolo": "Venezuela: la Corte penale internazionale rende pubblici i primi due mandati d'arresto, contro capi del controspionaggio militare ancora in carica",
+    "titolo": "Venezuela: la Corte penale internazionale rende pubblici i primi due mandati d'arresto, contro due uomini del controspionaggio di Maduro che conservano incarichi",
     "natura": "fatto",
     "quando": "2026-12-17",
     "sintesi": "I mandati, emessi in segreto il 20 ottobre 2025, riguardano il generale Iván Hernández Dala, ex direttore del controspionaggio militare (DGCIM), e il colonnello Alexander Granko Arteaga, capo della sua unità Affari speciali: secondo i giudici vi sono motivi ragionevoli per ritenerli corresponsabili di tortura, stupro e persecuzione di oppositori tra il 2017 e il 2020. Sono ricercati, non condannati. Secondo El País entrambi conservano incarichi nel governo della presidente incaricata Delcy Rodríguez, che nell'agosto 2025 aveva negato davanti alla Corte l'esistenza di crimini contro l'umanità. Caracas ha notificato l'uscita dallo Statuto di Roma, efficace solo dal 24 luglio 2027, e resta tenuta a cooperare.",
@@ -237,7 +245,8 @@
       "titolo": "Delcy Rodríguez negó en la CPI los crímenes de lesa humanidad semanas antes de las órdenes de captura",
       "url": "https://lapatilla.com/2026/12/17/delcy-rodriguez-nego-en-la-cpi-los-crimenes-de-lesa-humanidad-semanas-antes-de-las-ordenes-de-captura/"
      }
-    ]
+    ],
+    "importanza": 14
    },
    {
     "titolo": "Cuba-Stati Uniti: il Pentagono pianifica ad alto livello una possibile operazione, L'Avana prepara i riservisti e ridistribuisce le armi",
@@ -265,7 +274,8 @@
       "titolo": "Washington and Havana need a political off-ramp on Cuba",
       "url": "https://latinoamerica21.com/en/washington-and-havana-need-a-political-off-ramp-on-cuba/"
      }
-    ]
+    ],
+    "importanza": 6
    },
    {
     "titolo": "Guatemala: il Congresso ratifica con 107 voti lo stato d'assedio allargato, ma toglie il divieto di portare armi con licenza",
@@ -288,13 +298,14 @@
       "titolo": "Congreso de Guatemala ratifica la ampliación del estado de sitio en cinco territorios",
       "url": "https://www.infobae.com/guatemala/2026/12/17/congreso-de-guatemala-ratifica-la-ampliacion-del-estado-de-sitio-en-cinco-territorios/"
      }
-    ]
+    ],
+    "importanza": 23
    },
    {
-    "titolo": "Nicaragua: quinta riforma costituzionale dell'anno, e un colonnello perde gli aeroporti mentre Ortega non compare dal 9 novembre",
+    "titolo": "Nicaragua: quinta riforma costituzionale dell'anno, e due uomini di esercito e polizia perdono gli aeroporti mentre si apre la successione a Ortega",
     "natura": "fatto",
     "quando": "2026-12-17",
-    "sintesi": "I 91 deputati dell'Assemblea nazionale cancellano all'unanimità dalla Costituzione l'elezione dei rappresentanti al Parlamento centroamericano, da cui i copresidenti Daniel Ortega e Rosario Murillo hanno ritirato il Paese in ottobre; serve un secondo voto nel 2027. In tre giorni sono stati rimossi, senza spiegazioni, il colonnello in congedo Walner Molina dall'aviazione civile e il commissario generale Iván Escobar dalla società degli aeroporti. Secondo La Prensa è il secondo colpo di dicembre all'esercito, già privato del trasporto fluviale, mentre gli oppositori discutono della successione.",
+    "sintesi": "I 91 deputati dell'Assemblea nazionale cancellano all'unanimità dalla Costituzione l'elezione dei rappresentanti al Parlamento centroamericano, da cui i copresidenti Daniel Ortega e Rosario Murillo hanno ritirato il Paese in ottobre; serve un secondo voto nel 2027. In tre giorni sono stati rimossi, senza spiegazioni, il colonnello in congedo Walner Molina dall'aviazione civile e il commissario generale Iván Escobar dalla società degli aeroporti. Secondo La Prensa è il secondo colpo di dicembre all'esercito, già privato della gestione del trasporto per via d'acqua; Ortega, scrive il giornale, non appare in pubblico dal 9 novembre.",
     "fonti": [
      {
       "nome": "Confidencial (Nicaragua, in esilio)",
@@ -311,7 +322,8 @@
       "titolo": "Nicaragua aprueba reforma constitucional que elimina la elección de diputados al Parlacen",
       "url": "https://www.infobae.com/america/agencias/2026/12/17/nicaragua-aprueba-reforma-constitucional-que-elimina-la-eleccion-de-diputados-al-parlacen"
      }
-    ]
+    ],
+    "importanza": 28
    }
   ],
   "id": "2026-12-18_latam"
@@ -346,7 +358,8 @@
       "titolo": "Nothing Lasts Forever: The Conviction of Sara Duterte and the Future of Philippine Politics",
       "url": "https://www.csis.org/analysis/nothing-lasts-forever-conviction-sara-duterte-and-future-philippine-politics"
      }
-    ]
+    ],
+    "importanza": 20
    },
    {
     "titolo": "Taiwan: il Congresso americano dimezza i tempi per le vendite di armi all'isola, e Washington smentisce la frase attribuita a Trump da Pechino",
@@ -369,10 +382,11 @@
       "titolo": "Beijing 'distorting' US position on Taiwan after Trump-Xi meeting, Taipei claims",
       "url": "http://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims"
      }
-    ]
+    ],
+    "importanza": 11
    },
    {
-    "titolo": "Giappone: la maggioranza approva la nuova strategia di sicurezza, entro il 2027 la scelta sui sottomarini a propulsione nucleare",
+    "titolo": "Giappone: la maggioranza approva la nuova strategia di sicurezza, nell'anno fiscale 2027 la scelta sui sottomarini a propulsione nucleare",
     "natura": "fatto",
     "quando": "2026-12-17",
     "sintesi": "Liberaldemocratici e Partito dell'innovazione danno il via libera alla revisione dei tre documenti di sicurezza, attesa in consiglio dei ministri il 18 dicembre: capacità di contrattacco con sottomarini lanciamissili, droni, scorte per una guerra lunga. I tre principi antinucleari restano, senza l'eccezione sull'introduzione di armi americane chiesta dal partito alleato, rinviata a un tavolo comune. Pyongyang parla di «azzardo di guerra» e minaccia di allargare i bersagli in Giappone.",
@@ -392,7 +406,8 @@
       "titolo": "N. Korea slams Japan's push to review introducing nuclear-powered subs",
       "url": "https://en.yna.co.kr/view/AEN20261218003000315"
      }
-    ]
+    ],
+    "importanza": 12
    },
    {
     "titolo": "Figi: il Parlamento riscrive la Costituzione del 2013 senza un voto di scarto, a febbraio il primo referendum della storia",
@@ -415,7 +430,8 @@
       "titolo": "Constitution Bill fails to curb executive power, says CDD chief",
       "url": "https://fijisun.com.fj/news/nation/constitution-bill-fails-to-curb-executive-power-says-cdd-chief"
      }
-    ]
+    ],
+    "importanza": 27
    }
   ],
   "id": "2026-12-18_indopacifico"
@@ -450,7 +466,8 @@
       "titolo": "Post-UNIFIL period draft resolution",
       "url": "https://today.lorientlejour.com/article/1557905/draft-resolution-for-post-unifil-period-includes-terms-of-withdrawal-future-international-mechanism-expected-by-march-31-and-direct-dialogue-with-isra.html"
      }
-    ]
+    ],
+    "importanza": 8
    },
    {
     "titolo": "Guerra all'Iran ed energia: BCE e Banca del Giappone alzano i tassi a un giorno di distanza, il carbone segna un nuovo record",
@@ -478,7 +495,8 @@
       "titolo": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices",
       "url": "https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices"
      }
-    ]
+    ],
+    "importanza": 16
    },
    {
     "titolo": "Criptovalute: due società d'analisi attribuiscono alla Corea del Nord furti record per oltre 7 miliardi di dollari nel 2026, Pyongyang nega",
@@ -501,7 +519,8 @@
       "titolo": "North Korea denies Binance accusation, refuses dialogue with Washington",
       "url": "https://www.reuters.com/world/asia-pacific/north-korea-denies-binance-accusation-refuses-dialogue-with-washington-2026-11-03"
      }
-    ]
+    ],
+    "importanza": 17
    },
    {
     "titolo": "Clima: il fondo ONU per perdite e danni approva i primi 83,6 milioni di dollari, quattro anni dopo la sua nascita",
@@ -524,7 +543,8 @@
       "titolo": "New climate fund approves first tranche of $84m for five countries",
       "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
      }
-    ]
+    ],
+    "importanza": 25
    }
   ],
   "id": "2026-12-18_globale"
@@ -559,7 +579,8 @@
       "titolo": "Ukrainian strike disrupts Russian defense order for 250 Iskander missiles",
       "url": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/"
      }
-    ]
+    ],
+    "importanza": 3
    },
    {
     "titolo": "Russia-NATO: Putin ordina basi per nuove truppe presso i confini di Finlandia e Svezia, l'Aia respinge le accuse sulla rete Legoland",
@@ -587,7 +608,8 @@
       "titolo": "The Dutch Defense Ministry went to court to block parts of a newspaper report on 'Legoland'",
       "url": "https://meduza.io/en/feature/2026/12/17/the-dutch-defense-ministry-went-to-court-to-block-parts-of-a-newspaper-report-on-legoland-a-secret-european-spy-network-that-hacks-russian-military-infrastructure"
      }
-    ]
+    ],
+    "importanza": 10
    },
    {
     "titolo": "UE-Russia: in vigore il 22° pacchetto, sanzioni economiche fino al 2029 e niente visti brevi a chi ha combattuto in Ucraina",
@@ -605,7 +627,8 @@
       "titolo": "EU lifts sanctions on oil refinery in Georgia",
       "url": "https://jam-news.net/eu-lifts-sanctions-on-oil-refinery-in-georgia/"
      }
-    ]
+    ],
+    "importanza": 15
    },
    {
     "titolo": "Armenia: i 41 deputati d'opposizione si impegnano a negare il referendum sulla costituzione, a Pashinyan mancano sei voti",
@@ -633,7 +656,8 @@
       "titolo": "Armenian opposition signs declaration vowing not to vote for constitution referendum",
       "url": "https://oc-media.org/armenian-opposition-signs-declaration-vowing-not-to-vote-for-constitution-referendum/"
      }
-    ]
+    ],
+    "importanza": 13
    }
   ],
   "id": "2026-12-18_europa"
@@ -658,7 +682,8 @@
       "titolo": "Sudan's Democratic Bloc rejects Kigali talks outcome",
       "url": "https://sudantribune.com/article/322482"
      }
-    ]
+    ],
+    "importanza": 4
    },
    {
     "titolo": "RD Congo: battaglia a Mutarule sulla strada di Uvira, Kinshasa accusa il Rwanda di avervi mandato circa 3.000 uomini",
@@ -681,7 +706,8 @@
       "titolo": "Sud-Kivu : bras de fer entre Kinshasa et Kigali sur la trêve humanitaire à Minembwe",
       "url": "https://www.reporter.cd/sud-kivu-bras-de-fer-entre-kinshasa-et-kigali-sur-la-treve-humanitaire-a-minembwe/"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "Sahel: l'UE istituisce una missione civile e militare in Mauritania e Ciad, mentre con Mali, Niger e Burkina Faso la cooperazione resta ferma",
@@ -704,7 +730,8 @@
       "titolo": "Is central Sahel falling off the EU's agenda?",
       "url": "https://issafrica.org/research/policy-briefs/is-central-sahel-falling-off-the-eu-s-agenda"
      }
-    ]
+    ],
+    "importanza": 18
    },
    {
     "titolo": "Costa d'Avorio: un tribunale di Abidjan annulla l'elezione di Tidjane Thiam alla guida del principale partito d'opposizione",
@@ -727,7 +754,8 @@
       "titolo": "Après la décision de justice : la réaction du PDCI-RDA",
       "url": "https://www.fratmat.info/article/2647296/politique/apres-la-decision-de-justice-la-reaction-du-pdci-rda"
      }
-    ]
+    ],
+    "importanza": 26
    }
   ],
   "id": "2026-12-18_africa"

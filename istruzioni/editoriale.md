@@ -45,7 +45,8 @@ Niente AllAfrica. Le analisi di contesto possono essere vecchie di mesi, purché
   "In prospettiva", "In conclusione".
 - Titolo: 6-10 parole, un solo enunciato, senza due punti, asciutto e assertivo. Dice chi fa che cosa e con quale
   conseguenza, senza formule astratte (decisione di Marco, 17/12): «Per fermare Trump in Iran il Congresso espone gli
-  alleati», non «Lo scontro sull'Iran indebolisce il freno ai ritiri dagli alleati». Sommario: 1-2 frasi sulla conseguenza o
+  alleati», non «Lo scontro sull'Iran indebolisce il freno ai ritiri dagli alleati». Un titolo
+  con il «ma» va bene solo se i due termini si oppongono davvero e se dice la conseguenza (decisione di Marco, 18/12). Sommario: 1-2 frasi sulla conseguenza o
   la posta in gioco, senza ripetere il primo paragrafo (lo script rifiuta il 50% di parole in comune).
 - Collega, se utile, all'editoriale precedente sulla stessa area.
 
@@ -95,6 +96,8 @@ scrivere e imitane il passo, non la costruzione né le formule.
 Esempi tratti dalle correzioni approvate da Marco: mostrano l'orecchio da avere, non sono formule da riusare.
 - «Lo scontro sull'Iran indebolisce il freno ai ritiri dagli alleati» → «Per fermare Trump in Iran il Congresso espone gli
   alleati» (titolo: chi fa che cosa, con quale conseguenza)
+- «Trump può minacciare L'Avana ma non toglierle l'embargo» → «Vincolato dalla legge sull'embargo, Trump ha poco da
+  offrire all'Avana» (titolo: minacciare e togliere l'embargo non si oppongono, e mancava la conseguenza)
 - «Per scendere sotto, il Pentagono deve…» → «Per scendere al di sotto di tali cifre, il Pentagono deve…»
 - «L'ostacolo compra tempo» → «L'ostacolo fa guadagnare tempo» (calco di "buys time")
 - «in caso di shutdown» → «in caso di blocco dei fondi federali, il cosiddetto shutdown»

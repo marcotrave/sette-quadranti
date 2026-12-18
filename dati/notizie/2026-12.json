@@ -214,6 +214,110 @@
  },
  {
   "data": "2026-12-18",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Filippine: il Senato condanna e destituisce la vicepresidente Sara Duterte, che era favorita per le presidenziali del 2028",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Con 15 voti contro 4 e un'astensione, uno in più del necessario, il Senato riunito come corte d'impeachment la riconosce colpevole di arricchimento ingiustificato e la esclude per sempre dalle cariche pubbliche: è la prima vicepresidente in carica rimossa nella storia del Paese. È un verdetto politico-costituzionale, non penale; l'Ombudsman indaga a parte. La difesa, che contestava come infondata la stima di 817 milioni di pesos, rispetta la decisione e valuta i prossimi passi. Per il CSIS la corsa alla successione del presidente Ferdinand Marcos Jr. resta senza favoriti.",
+    "fonti": [
+     {
+      "nome": "VERA Files (Filippine)",
+      "titolo": "Vice President Sara Duterte convicted; The Senate's historic 15-4-1 vote",
+      "url": "https://verafiles.org/articles/vice-president-sara-duterte-convicted"
+     },
+     {
+      "nome": "BBC",
+      "titolo": "Philippines VP Sara Duterte barred from politics forever as Senate convicts her of holding unexplained wealth",
+      "url": "https://bbc.co.uk/news/live/cq4gny03l7xxt"
+     },
+     {
+      "nome": "Daily Tribune (Manila)",
+      "titolo": "Sara defense: Prosecution failed to prove alleged unexplained wealth",
+      "url": "http://tribune.net.ph/2026/12/16/sara-defense-prosecution-failed-to-prove-alleged-unexplained-wealth"
+     },
+     {
+      "nome": "CSIS",
+      "titolo": "Nothing Lasts Forever: The Conviction of Sara Duterte and the Future of Philippine Politics",
+      "url": "https://www.csis.org/analysis/nothing-lasts-forever-conviction-sara-duterte-and-future-philippine-politics"
+     }
+    ]
+   },
+   {
+    "titolo": "Taiwan: il Congresso americano dimezza i tempi per le vendite di armi all'isola, e Washington smentisce la frase attribuita a Trump da Pechino",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "La Camera approva per acclamazione il PORCUPINE Act, già passato al Senato nel 2025: l'esame parlamentare delle forniture scende a 15 giorni, come per la NATO e il Giappone, e gli alleati potranno cedere più facilmente a Taipei materiale americano. Manca la firma del presidente statunitense Donald Trump. Secondo il ministero degli Esteri cinese, alla cena con Xi Jinping Trump avrebbe detto di non sostenere le azioni del leader taiwanese; il Dipartimento di Stato definisce la citazione inesatta e la politica immutata, Taipei accusa Pechino di distorcere i fatti.",
+    "fonti": [
+     {
+      "nome": "Taipei Times (Taiwan, vicino al campo verde)",
+      "titolo": "US House passes bill designating Taiwan 'NATO Plus'",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869640"
+     },
+     {
+      "nome": "Nikkei Asia (testo Reuters)",
+      "titolo": "US says Trump quote on Taiwan attributed to him by China is inaccurate",
+      "url": "https://asia.nikkei.com/politics/international-relations/us-says-trump-quote-on-taiwan-attributed-to-him-by-china-is-inaccurate"
+     },
+     {
+      "nome": "The Guardian",
+      "titolo": "Beijing 'distorting' US position on Taiwan after Trump-Xi meeting, Taipei claims",
+      "url": "http://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims"
+     }
+    ]
+   },
+   {
+    "titolo": "Giappone: la maggioranza approva la nuova strategia di sicurezza, entro il 2027 la scelta sui sottomarini a propulsione nucleare",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Liberaldemocratici e Partito dell'innovazione danno il via libera alla revisione dei tre documenti di sicurezza, attesa in consiglio dei ministri il 18 dicembre: capacità di contrattacco con sottomarini lanciamissili, droni, scorte per una guerra lunga. I tre principi antinucleari restano, senza l'eccezione sull'introduzione di armi americane chiesta dal partito alleato, rinviata a un tavolo comune. Pyongyang parla di «azzardo di guerra» e minaccia di allargare i bersagli in Giappone.",
+    "fonti": [
+     {
+      "nome": "Kyodo",
+      "titolo": "Japan gov't to decide on necessity of nuclear subs in FY 2027: draft policy",
+      "url": "https://english.kyodonews.net/articles/-/94837"
+     },
+     {
+      "nome": "Jiji Press (via nippon.com, in giapponese)",
+      "titolo": "米拡大抑止「実効性強化」＝安保3文書原案",
+      "url": "https://www.nippon.com/ja/articles/-/59055"
+     },
+     {
+      "nome": "Yonhap",
+      "titolo": "N. Korea slams Japan's push to review introducing nuclear-powered subs",
+      "url": "https://en.yna.co.kr/view/AEN20261218003000315"
+     }
+    ]
+   },
+   {
+    "titolo": "Figi: il Parlamento riscrive la Costituzione del 2013 senza un voto di scarto, a febbraio il primo referendum della storia",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "La riforma del premier figiano Sitiveni Rabuka ottiene 35 voti contro 17, esattamente i due terzi dei presenti, grazie ai voti decisivi di due ministri del Partito della federazione nazionale. Il testo emendato cancella le clausole di immunità costituzionale; il referendum è previsto il 3 febbraio 2027 insieme alle elezioni. Per il Centro per la democrazia e il dialogo di Suva la riforma non limita il potere dell'esecutivo e in parte lo rafforza; Rabuka risponde che il mandato viene dagli elettori.",
+    "fonti": [
+     {
+      "nome": "Islands Business / PACNEWS (Figi)",
+      "titolo": "Fiji Parliament passes Constitution Amendment Bill 2026",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-one-18-december-2026/"
+     },
+     {
+      "nome": "Fiji Political Review (Figi)",
+      "titolo": "Parliament Passes Bill 32 as Amended, Referendum to Follow",
+      "url": "https://fijipoliticalreview.com/parliament-passes-bill-32-as-amended-referendum-to-follow/"
+     },
+     {
+      "nome": "Fiji Sun (Figi)",
+      "titolo": "Constitution Bill fails to curb executive power, says CDD chief",
+      "url": "https://fijisun.com.fj/news/nation/constitution-bill-fails-to-curb-executive-power-says-cdd-chief"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-18_indopacifico"
+ },
+ {
+  "data": "2026-12-18",
   "area": "africa",
   "voci": [
    {

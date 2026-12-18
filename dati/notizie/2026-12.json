@@ -1,6 +1,110 @@
 [
  {
   "data": "2026-12-18",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti: il Congresso supera per la prima volta in questo mandato un veto di Trump, mentre la legge della difesa resta bloccata sull'Iran",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Con 415 voti a 5 alla Camera e 98 a 1 al Senato, entrambi a maggioranza repubblicana, diventa legge il testo che impone al Dipartimento di Giustizia di pubblicare altri documenti sul caso Epstein; il procuratore generale Todd Blanche lascia intravedere battaglie legali. Il Senato cerca intanto di salvare la legge della difesa da 1.150 miliardi di dollari, bocciata tre volte dalla Camera: il presidente della commissione Difesa Mike Rogers, repubblicano, sostiene che il presidente debba accettare limiti alla guerra contro l'Iran.",
+    "fonti": [
+     {
+      "nome": "BBC",
+      "titolo": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "url": "https://bbc.co.uk/news/articles/cqj9mmre7v1mo"
+     },
+     {
+      "nome": "NPR",
+      "titolo": "Congress overrides Trump veto, passes second Epstein bill",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein"
+     },
+     {
+      "nome": "Roll Call (Washington)",
+      "titolo": "GOP chairman: Trump needs to accept Iran restrictions in NDAA",
+      "url": "http://www.rollcall.com/2026/12/17/gop-chairman-trump-needs-to-accept-iran-restrictions-in-ndaa"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-Cina: il Congresso vieta per almeno quindici anni i veicoli cinesi, la legge va alla firma di Trump dopo la cena con Xi",
+    "natura": "fatto",
+    "quando": "2026-12-16",
+    "sintesi": "Il Connected Vehicle Security Act esclude fino al 2042 importazione, produzione e vendita di auto e software di bordo legati a Cina, Russia, Iran e Corea del Nord, anche attraverso società miste; il Dipartimento del Commercio può concedere deroghe o prolungare il divieto. Il testo, bipartisan, è presentato come misura di sicurezza sui dati e di difesa dell'industria nazionale. Arriva mentre Washington e Pechino trattano la proroga della tregua commerciale.",
+    "fonti": [
+     {
+      "nome": "CNBC",
+      "titolo": "Congress passes bill banning Chinese automakers in U.S.",
+      "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+     },
+     {
+      "nome": "Camera dei rappresentanti, ufficio della deputata Debbie Dingell",
+      "titolo": "Bipartisan Bill to Ban Chinese Vehicles from U.S. Market",
+      "url": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7669"
+     },
+     {
+      "nome": "South China Morning Post (dal feed)",
+      "titolo": "US lawmakers vote to ban Chinese car imports, pending Trump's signature",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: per la prima volta dal 1954 escono più migranti di quanti ne entrino, e ai sudanesi viene tolta la protezione temporanea",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Il Census Bureau stima tra luglio 2025 e luglio 2026 un saldo migratorio negativo di 28.344 persone, contro i 2,7 milioni in più del 2024: la popolazione cresce solo dello 0,15%, grazie alle nascite. Il giorno prima il segretario alla Sicurezza interna Markwayne Mullin ha annunciato la fine dello status che tutelava circa 2.000 sudanesi, dal 16 febbraio 2027, ritenendo che il Paese in guerra non soddisfi più i requisiti; le organizzazioni per i rifugiati si oppongono.",
+    "fonti": [
+     {
+      "nome": "U.S. Census Bureau",
+      "titolo": "Nation's Net International Migration Hits Historic Low",
+      "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html"
+     },
+     {
+      "nome": "Federal Register",
+      "titolo": "Termination of the Designation of Sudan for Temporary Protected Status",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25758/termination-of-the-designation-of-sudan-for-temporary-protected-status"
+     },
+     {
+      "nome": "The Guardian",
+      "titolo": "More people leaving US than arriving in reversal of historical immigration trend",
+      "url": "http://www.theguardian.com/us-news/2026/dec/17/us-immigration-negative-flow-population"
+     },
+     {
+      "nome": "PBS NewsHour (testo AP)",
+      "titolo": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
+      "url": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals"
+     }
+    ]
+   },
+   {
+    "titolo": "Caso Nvidia: al Senato il segretario al Commercio Lutnick respinge ogni colpa sui chip finiti in Cina, la commissione convoca l'azienda",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Davanti alla commissione Banche Howard Lutnick difende la scelta di non inserire nella lista nera la società di Singapore al centro dell'indagine sul dirottamento di processori avanzati: sostiene che lo chiesero i responsabili dei negoziati con Pechino. Le inchieste sono in corso. Il presidente della commissione, il repubblicano Tim Scott, chiede ai vertici di Nvidia e al sottosegretario Jeffrey Kessler di comparire entro il 29 gennaio, minacciando citazioni obbligatorie; i senatori vogliono controlli più severi.",
+    "fonti": [
+     {
+      "nome": "Roll Call (Washington)",
+      "titolo": "Senators drill in on Lutnick over Nvidia chip smuggling",
+      "url": "http://www.rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling"
+     },
+     {
+      "nome": "CBS News",
+      "titolo": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing",
+      "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+     },
+     {
+      "nome": "PBS NewsHour",
+      "titolo": "4 key takeaways from Howard Lutnick's testimony about Nvidia, AI and China",
+      "url": "https://www.pbs.org/newshour/politics/4-key-takeaways-from-howard-lutnicks-testimony-about-nvidia-ai-and-china"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-18_nordamerica"
+ },
+ {
+  "data": "2026-12-18",
   "area": "mena",
   "voci": [
    {

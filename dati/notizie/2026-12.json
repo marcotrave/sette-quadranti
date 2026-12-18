@@ -318,6 +318,115 @@
  },
  {
   "data": "2026-12-18",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "ONU: il Consiglio di sicurezza proroga all'unanimità la missione sul Golan il giorno dopo i quattro caschi blu uccisi, oggi atteso il voto sul Libano",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "La risoluzione 2842, presentata da Stati Uniti e Russia, rinnova fino al 30 giugno 2027 la forza che sorveglia la linea tra Siria e alture del Golan occupate da Israele, e ricorda che nella zona di separazione non sono ammesse attività militari. Diversi ambasciatori chiedono a Israele di ritirarsi; il rappresentante israeliano Danny Danon esprime rammarico per un colpo definito involontario e annuncia un'inchiesta. Per il Libano un testo francese rinvierebbe al 31 marzo la scelta su che cosa sostituirà UNIFIL, il cui mandato scade a fine dicembre.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+      "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "UN Security Council votes to renew Golan peacekeeping force",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/17/un-vote-peacekeeping-israel-golan"
+     },
+     {
+      "nome": "Xinhua (agenzia statale cinese)",
+      "titolo": "UN Security Council extends mandate of peacekeeping force in Golan Heights",
+      "url": "https://english.news.cn/20261218/031f213aab37425cbcd9233c10bf92be/c.html"
+     },
+     {
+      "nome": "L'Orient Today (Beirut)",
+      "titolo": "Post-UNIFIL period draft resolution",
+      "url": "https://today.lorientlejour.com/article/1557905/draft-resolution-for-post-unifil-period-includes-terms-of-withdrawal-future-international-mechanism-expected-by-march-31-and-direct-dialogue-with-isra.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Guerra all'Iran ed energia: BCE e Banca del Giappone alzano i tassi a un giorno di distanza, il carbone segna un nuovo record",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "La Banca centrale europea porta il tasso di riferimento al 2,75%, terzo rialzo dell'anno, perché lo shock energetico iniziato in marzo «si è dimostrato più persistente»: prevede un'inflazione media del 3,1% sia quest'anno sia nel 2027. Il 18 dicembre Tokyo porta i propri al livello più alto da 31 anni. Secondo l'Agenzia internazionale dell'energia la crisi di Hormuz ha rincarato il gas e spinto diversi Paesi a bruciare più carbone: la domanda mondiale, che prima della guerra era attesa in lieve calo, nel 2026 sale ancora.",
+    "fonti": [
+     {
+      "nome": "Banca centrale europea",
+      "titolo": "Monetary policy decisions",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+     },
+     {
+      "nome": "AFP",
+      "titolo": "ECB lifts interest rates again amid 'persistent' energy shock",
+      "url": "https://www.afp.com/en/ecb-lifts-interest-rates-again-amid-persistent-energy-shock"
+     },
+     {
+      "nome": "CNA Singapore (dal feed)",
+      "titolo": "Bank of Japan hikes interest rates to 31-year high",
+      "url": "https://www.channelnewsasia.com/east-asia/bank-japan-hikes-interest-rates-31-year-high-6724716"
+     },
+     {
+      "nome": "Agenzia internazionale dell'energia",
+      "titolo": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices",
+      "url": "https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices"
+     }
+    ]
+   },
+   {
+    "titolo": "Criptovalute: due società d'analisi attribuiscono alla Corea del Nord furti record per oltre 7 miliardi di dollari nel 2026, Pyongyang nega",
+    "natura": "valutazione",
+    "quando": "2026-12-17",
+    "sintesi": "Chainalysis stima quasi 8 miliardi in più di quaranta attacchi, TRM Labs 7,41 miliardi, l'83% del totale mondiale: gran parte viene dal colpo da 6,3 miliardi alla piattaforma Binance in ottobre, che l'FBI ha attribuito a Pyongyang. A novembre Kim Yo Jong, sorella del leader nordcoreano Kim Jong Un, ha definito assurda l'accusa. Per le sanzioni è un problema crescente, ma rubare non equivale a spendere: quasi 3 miliardi sarebbero già stati recuperati.",
+    "fonti": [
+     {
+      "nome": "BBC",
+      "titolo": "Crypto thefts soar past $9bn to new high, researchers say",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o"
+     },
+     {
+      "nome": "Yonhap",
+      "titolo": "N. Korea accounts for 83 pct of global crypto theft by value in 2026: report",
+      "url": "https://en.yna.co.kr/view/AEN20261216000200315?section=news"
+     },
+     {
+      "nome": "Reuters",
+      "titolo": "North Korea denies Binance accusation, refuses dialogue with Washington",
+      "url": "https://www.reuters.com/world/asia-pacific/north-korea-denies-binance-accusation-refuses-dialogue-with-washington-2026-11-03"
+     }
+    ]
+   },
+   {
+    "titolo": "Clima: il fondo ONU per perdite e danni approva i primi 83,6 milioni di dollari, quattro anni dopo la sua nascita",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Riunito a Manila, il consiglio approva cinque richieste: Giamaica e Somalia 20 milioni ciascuna, Costa d'Avorio 19, Vanuatu 18,2 e Armenia 6,4, per alluvioni, uragani e siccità; il 70% va a piccoli Stati insulari e Paesi meno avanzati. La fase iniziale dispone in tutto di 342 milioni. Le proposte arrivavano da 119 Paesi: campagne e governi del Sud globale giudicano somme e tempi molto inferiori al bisogno, il fondo risponde che le basi vanno poste con prudenza.",
+    "fonti": [
+     {
+      "nome": "Fondo per perdite e danni (FRLD)",
+      "titolo": "First Funding Requests Approved",
+      "url": "https://www.frld.org/sites/default/files/FRLD_Press_Release_First_Funding_Requests_17Dec2026.pdf"
+     },
+     {
+      "nome": "BBC",
+      "titolo": "Five countries first to receive cash from UN loss and damage climate fund",
+      "url": "http://www.bbc.co.uk/news/articles/c699eeg377vgo"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "New climate fund approves first tranche of $84m for five countries",
+      "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-18_globale"
+ },
+ {
+  "data": "2026-12-18",
   "area": "europa",
   "voci": [
    {

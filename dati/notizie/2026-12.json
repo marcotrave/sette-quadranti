@@ -1,5 +1,114 @@
 [
  {
+  "data": "2026-12-18",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Venezuela: la Corte penale internazionale rende pubblici i primi due mandati d'arresto, contro capi del controspionaggio militare ancora in carica",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "I mandati, emessi in segreto il 20 ottobre 2025, riguardano il generale Iván Hernández Dala, ex direttore del controspionaggio militare (DGCIM), e il colonnello Alexander Granko Arteaga, capo della sua unità Affari speciali: secondo i giudici vi sono motivi ragionevoli per ritenerli corresponsabili di tortura, stupro e persecuzione di oppositori tra il 2017 e il 2020. Sono ricercati, non condannati. Secondo El País entrambi conservano incarichi nel governo della presidente incaricata Delcy Rodríguez, che nell'agosto 2025 aveva negato davanti alla Corte l'esistenza di crimini contro l'umanità. Caracas ha notificato l'uscita dallo Statuto di Roma, efficace solo dal 24 luglio 2027, e resta tenuta a cooperare.",
+    "fonti": [
+     {
+      "nome": "Corte penale internazionale",
+      "titolo": "ICC judges unseal arrest warrants against Alexander Enrique Granko Arteaga and Iván Rafael Hernández Dala",
+      "url": "https://www.icc-cpi.int/news/situation-venezuela-i-icc-judges-unseal-arrest-warrants-against-alexander-enrique-granko"
+     },
+     {
+      "nome": "El País América",
+      "titolo": "Los dos jefes de la inteligencia chavista señalados por torturas resisten en el Gobierno de Delcy Rodríguez en Venezuela",
+      "url": "https://elpais.com/america/2026-12-17/los-dos-jefes-de-la-inteligencia-chavista-senalados-por-torturas-resisten-en-el-gobierno-de-delcy-rodriguez-en-venezuela.html"
+     },
+     {
+      "nome": "EFE (via Caracol Radio)",
+      "titolo": "La CPI emitió dos órdenes de arresto contra mandos militares por crímenes en Venezuela",
+      "url": "https://caracol.com.co/2026/12/17/la-cpi-emitio-dos-ordenes-de-arresto-contra-mandos-militares-por-crimenes-en-venezuela/"
+     },
+     {
+      "nome": "La Patilla (Venezuela, critica del chavismo)",
+      "titolo": "Delcy Rodríguez negó en la CPI los crímenes de lesa humanidad semanas antes de las órdenes de captura",
+      "url": "https://lapatilla.com/2026/12/17/delcy-rodriguez-nego-en-la-cpi-los-crimenes-de-lesa-humanidad-semanas-antes-de-las-ordenes-de-captura/"
+     }
+    ]
+   },
+   {
+    "titolo": "Cuba-Stati Uniti: il Pentagono pianifica ad alto livello una possibile operazione, L'Avana prepara i riservisti e ridistribuisce le armi",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Secondo quattro fonti citate dalla CNN, questa settimana il capo di gabinetto del segretario alla Difesa statunitense Pete Hegseth ha riunito i comandanti del Comando Sud e delle forze speciali per preparare opzioni su Cuba; obiettivi e tempi restano incerti e il Pentagono non commenta. Lo stesso giorno il generale Roberto Legra, primo viceministro cubano delle Forze armate, riferisce al parlamento di piani di difesa aggiornati, riservisti pronti e voli di ricognizione americani in aumento da febbraio. Dei 709 graziati, l'organizzazione Prisoners Defenders conta finora 33 prigionieri politici usciti. Per Latinoamérica21 serve uno scambio graduale tra alleggerimento delle sanzioni e riforme verificabili.",
+    "fonti": [
+     {
+      "nome": "CNN",
+      "titolo": "High-level military planning is underway for a potential US operation in Cuba, sources say",
+      "url": "https://www.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation"
+     },
+     {
+      "nome": "Reuters (via KELO)",
+      "titolo": "Cuba bolsters defenses as US military surveillance intensifies",
+      "url": "https://kelo.com/2026/12/17/cuba-bolsters-defenses-as-us-military-surveillance-intensifies"
+     },
+     {
+      "nome": "EFE (via Diario Libre, Santo Domingo)",
+      "titolo": "ONG eleva a 33 los presos políticos excarcelados en Cuba tras el indulto",
+      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/17/ong-33-los-presos-politicos-excarcelados-en-cuba-tras-el-indulto/3752536"
+     },
+     {
+      "nome": "Latinoamérica21",
+      "titolo": "Washington and Havana need a political off-ramp on Cuba",
+      "url": "https://latinoamerica21.com/en/washington-and-havana-need-a-political-off-ramp-on-cuba/"
+     }
+    ]
+   },
+   {
+    "titolo": "Guatemala: il Congresso ratifica con 107 voti lo stato d'assedio allargato, ma toglie il divieto di portare armi con licenza",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Il decreto 33-2026 proroga di trenta giorni la misura in vigore dal 15 novembre a Zacapa e Izabal e la estende al dipartimento di Escuintla e a due municipi di San Marcos, Ixchiguán e Tajumulco, vicino al Messico. I deputati correggono il testo del presidente guatemalteco Bernardo Arévalo lasciando il porto d'armi a chi ha la licenza, ed esortano la presidenza a riprendere il controllo delle carceri. Il governo motiva la misura con la violenza del narcotraffico.",
+    "fonti": [
+     {
+      "nome": "Congresso del Guatemala",
+      "titolo": "Congreso ratifica y amplía estado de sitio",
+      "url": "https://www.congreso.gob.gt/noticias_congreso/17709/2026/4"
+     },
+     {
+      "nome": "Prensa Libre (Guatemala)",
+      "titolo": "Congreso avala implementación del estado de sitio, manteniendo el derecho de portación de armas",
+      "url": "https://www.prensalibre.com/guatemala/politica/congreso-avala-implementacion-del-estado-de-sitio-manteniendo-el-derecho-de-portacion-de-armas/"
+     },
+     {
+      "nome": "Infobae",
+      "titolo": "Congreso de Guatemala ratifica la ampliación del estado de sitio en cinco territorios",
+      "url": "https://www.infobae.com/guatemala/2026/12/17/congreso-de-guatemala-ratifica-la-ampliacion-del-estado-de-sitio-en-cinco-territorios/"
+     }
+    ]
+   },
+   {
+    "titolo": "Nicaragua: quinta riforma costituzionale dell'anno, e un colonnello perde gli aeroporti mentre Ortega non compare dal 9 novembre",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "I 91 deputati dell'Assemblea nazionale cancellano all'unanimità dalla Costituzione l'elezione dei rappresentanti al Parlamento centroamericano, da cui i copresidenti Daniel Ortega e Rosario Murillo hanno ritirato il Paese in ottobre; serve un secondo voto nel 2027. In tre giorni sono stati rimossi, senza spiegazioni, il colonnello in congedo Walner Molina dall'aviazione civile e il commissario generale Iván Escobar dalla società degli aeroporti. Secondo La Prensa è il secondo colpo di dicembre all'esercito, già privato del trasporto fluviale, mentre gli oppositori discutono della successione.",
+    "fonti": [
+     {
+      "nome": "Confidencial (Nicaragua, in esilio)",
+      "titolo": "Eliminan Enabas, Parlacen borrado de la Constitución y crean nuevo ministerio",
+      "url": "https://confidencial.digital/noticias/eliminan-enabas-parlacen-borrado-de-la-constitucion-y-crean-nuevo-ministerio/"
+     },
+     {
+      "nome": "La Prensa (Nicaragua, in esilio)",
+      "titolo": "Dictadura saca a ficha militar de Aeronáutica, segundo golpe a Ejército en diciembre",
+      "url": "https://laprensani.com/2026/12/16/politica/3824334-dictadura-saca-ficha-militar-de-aeronautica-segundo-golpe-ejercito-nicaragua"
+     },
+     {
+      "nome": "EFE (via Infobae)",
+      "titolo": "Nicaragua aprueba reforma constitucional que elimina la elección de diputados al Parlacen",
+      "url": "https://www.infobae.com/america/agencias/2026/12/17/nicaragua-aprueba-reforma-constitucional-que-elimina-la-eleccion-de-diputados-al-parlacen"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-18_latam"
+ },
+ {
   "data": "2026-12-17",
   "area": "nordamerica",
   "voci": [

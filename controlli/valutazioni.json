@@ -287,5 +287,37 @@
    "Voto del 16/12, 205 a 216 [2]: articolo di The Hill non restituito da 2 ricerche mirate; coincide con le notizie del 17/12, che citano la stessa fonte"
   ],
   "note": "Primo giro: fonti 4, completezza 4, prospettiva 4, struttura 3, regole 3. Verificati aprendo la pagina (WebFetch, spesso in parafrasi): legge 119-60 [1], sezioni 1249 e 1268 (76.000, 28.500, certificazione, consultazione, 60 giorni, fondi 2026, scadenza 31/12/2027 solo per l'Europa); Stars and Stripes [3] [4] [6]; Reuters [7] [12]; FDD [8]; Al Jazeera [9]; Defense Post [10]; Gulf News [11]; Casa Bianca [13]; Korea Herald [14]; Korea Times [15]; Chung [16]; Rathke [17]; Cato [18]; OSW [19]; CBS [20]; sintesi della legge ponte [5]. Difetti minori non corretti: il testo non dice che la soglia europea vale solo per riduzioni oltre i 45 giorni [1][3]; non riporta che il 9/12 il segretario di Stato Rubio ha detto che i ritiri non dipendono solo dallo shutdown (Fox News, 10/12); la maggioranza democratica dal 3/1 è senza rimando (confermata dalle notizie del 14/12); la Polonia è sulla carta ma nel testo compare solo come fianco orientale e sede dell'OSW; l'attacco con una data e un'istituzione somiglia a quello del 15/12, ma la sequenza è diversa. Nessuna accusa di reato. Nessun fatto successivo trovato che cambi la conclusione. 22 ricerche web (tutte standard)."
+ },
+ {
+  "data": "2026-12-18",
+  "voti": {
+   "fonti": 4,
+   "completezza": 4,
+   "prospettiva": 4,
+   "struttura": 4,
+   "regole": 4,
+   "stile": 4
+  },
+  "media": 4.0,
+  "giri": 2,
+  "correzioni": [
+   "Struttura (frase che annuncia il contenuto): §4 «Un margine, certo, esiste. Secondo il servizio di ricerca del Congresso il presidente conserva un'ampia facoltà» → «Secondo il servizio di ricerca del Congresso il presidente conserva, certo, un'ampia facoltà»",
+   "Regole (carica e Paese alla prima menzione): §1 «Raúl Castro ha novantacinque anni» → «L'ex presidente cubano Raúl Castro ha novantacinque anni»",
+   "Regole (riferimento poco chiaro): §2 «l'ombra dell'ex presidente» → «l'ombra di Raúl Castro»",
+   "Regole (termine improprio, l'offerta è statunitense): §8 «l'offerta turca» → «l'offerta di esilio»",
+   "Stile: §4 «Una licenza, del resto, si revoca» → «Un'autorizzazione del genere, del resto, si revoca» (la licenza non era stata introdotta)",
+   "Stile: §8 «Il 3 gennaio si insedia» → «Il 3 gennaio 2027 si insedia» (si confondeva con il 3 gennaio della cattura di Maduro, §2)"
+  ],
+  "non_verificabili": [
+   "CNN [19], riunione al Pentagono: articolo non restituito da 2 ricerche; coincide con le notizie del 18/12, che citano la stessa fonte",
+   "BBC News Mundo [15], 709 indultati e 1.360 prigionieri politici: non restituito da 3 ricerche; coincide con le notizie del 16/12",
+   "EFE via Diario Libre [16], 33 prigionieri politici usciti: non restituito da 2 ricerche; coincide con le notizie del 18/12"
+  ],
+  "titoli": [
+   "Trump offre l'esilio ai Castro ma non può togliere l'embargo",
+   "Trump minaccia L'Avana ma non può prometterle la fine dell'embargo",
+   "La legge del 1996 impedisce a Trump di premiare L'Avana"
+  ],
+  "note": "Primo giro: fonti 4, completezza 4, prospettiva 4, struttura 3, regole 3, stile 4 (due ritocchi; voto precedente alle correzioni). Titolo: tenuto quello pubblicato, chiaro, di 8 parole e sostenuto dal testo; la seconda alternativa è più vicina al §1 ma non abbastanza migliore da giustificare il cambio, la terza dice troppo (la certificazione spetta al presidente). Verificati aprendo la pagina (WebFetch, spesso in parafrasi): Helms-Burton, 22 USC 6065 [3] (otto condizioni, esclusione di Fidel e Raúl Castro), 6064 [6] (sospensione e risoluzione congiunta), 6034 [7]; EFE/El Diario [1]; Al Jazeera [2]; PBS/AP [4]; Díaz Rodríguez [5]; Telemundo [8]; CRS [9], salvo le ultime pagine; National Desk [10]; Elcano [11]; Primicias [13]; Le Grand Continent [14]; Diario de Cuba [17]; Peña Barrios [18]; DW [20]; Hendrix [22]. Di Wyden [21] visto solo il risultato di ricerca; Casa Bianca [12] non riaperta. Accuse: l'incriminazione di Castro è attribuita e datata, con la replica di Díaz-Canel; confermata da CRS e Primicias. Difetti minori non corretti: secondo EFE [1] l'esilio sarebbe stato offerto anche al nipote Rodríguez Castro e tra i possibili sostituti figurava anche Óscar Pérez-Oliva Fraga, entrambi omessi; per Elcano [11] la legge ha limitato molto il potere del presidente di modificare l'embargo, mentre il testo riporta solo il giudizio più largo del CRS; «otto condizioni» (§7) senza rimando, è in [3]; di Hendrix e Peña Barrios non è detto da dove scrivono; la chiusura sull'insediamento del Congresso somiglia a quella del 17/12. Nessun fatto successivo trovato che cambi la conclusione. 29 ricerche web (tutte standard)."
  }
 ]

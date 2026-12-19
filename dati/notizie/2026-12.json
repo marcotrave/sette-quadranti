@@ -1,5 +1,109 @@
 [
  {
+  "data": "2026-12-19",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Sudan: in tre giorni almeno 25 morti in raid di droni attribuiti all'esercito, dal Kordofan occidentale al valico con il Ciad",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Il 15 dicembre due droni colpiscono veicoli civili nel Kordofan occidentale: sedici morti secondo fonti locali e l'Osservatorio del Kordofan. Il 17, secondo un funzionario dell'amministrazione di Adikong, territorio controllato dalle Forze di supporto rapido (RSF), altri nove muoiono in due attacchi presso il passaggio da cui entrano gli aiuti per il Darfur. Le fonti locali e il gruppo di avvocati Emergency Lawyers li attribuiscono all'esercito sudanese; una fonte militare citata da Ultra Sudan sostiene che ad Adikong l'obiettivo erano postazioni delle RSF. Non c'è una verifica indipendente dei bilanci.",
+    "fonti": [
+     {
+      "nome": "Radio Dabanga",
+      "titolo": "'SAF drone strikes kill 16 civilians in West Kordofan'",
+      "url": "https://www.dabangasudan.org/en/all-news/article/saf-drone-strikes-kill-16-civilians-in-west-kordofan"
+     },
+     {
+      "nome": "Radio Tamazuj",
+      "titolo": "Nine killed in drone strikes in West Darfur",
+      "url": "https://www.radiotamazuj.org/en/news/article/nine-killed-in-drone-strikes-in-west-darfur"
+     },
+     {
+      "nome": "Sudan Tribune",
+      "titolo": "Sudanese army drone strike hits Chad border market in Darfur",
+      "url": "https://sudantribune.com/article/322485"
+     },
+     {
+      "nome": "Elhasel (Sudan), che riprende Ultra Sudan",
+      "titolo": "Drone attack on Adikong crossing in West Darfur with conflicting accounts of casualties",
+      "url": "https://elhasel.com/en/news/story/382"
+     }
+    ]
+   },
+   {
+    "titolo": "RD Congo: l'ONU proroga la MONUSCO fino a dicembre 2027 e apre a un ritorno condizionato dei caschi blu nel Sud Kivu",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "Con la risoluzione 2845, approvata all'unanimità, il Consiglio di sicurezza rende prioritaria la verifica del cessate il fuoco e autorizza una piccola base nel Sud Kivu, lasciato nel giugno 2024: la presenza potrà crescere solo se la sicurezza lo consente e il Consiglio potrà opporsi. La missione aiuterà anche a disarmare le FDLR, milizia di origine ruandese. La Russia obietta che non esiste una tregua da sorvegliare; già in settembre l'ISS Africa, centro studi di Pretoria, avvertiva che la verifica copre solo due delle parti in guerra. Contrari al rinnovo i ribelli del Fronte per la rifondazione della nazione, l'ex AFC/M23, appoggiati dal Rwanda secondo l'ONU.",
+    "fonti": [
+     {
+      "nome": "Actualite.cd",
+      "titolo": "RDC : le Conseil de sécurité de l'ONU renouvelle d'une année le mandat de la MONUSCO",
+      "url": "https://actualite.cd/2026/12/18/rdc-le-conseil-de-securite-de-lonu-renouvelle-dune-annee-le-mandat-de-la-monusco"
+     },
+     {
+      "nome": "AP (via ABC News)",
+      "titolo": "UN extends peacekeeping mission in Congo for a year",
+      "url": "https://abcnews.com/US/wireStory/extends-peacekeeping-mission-congo-year-139051886"
+     },
+     {
+      "nome": "KivuMedia (RD Congo)",
+      "titolo": "South Kivu: UN renews MONUSCO for a year and opens way to conditional return of peacekeepers",
+      "url": "https://kivumedia.com/en/south-kivu-un-renews-monusco-for-a-year-and-opens-way-to-conditional-return-of-peacekeepers/"
+     },
+     {
+      "nome": "ISS Africa (Pretoria)",
+      "titolo": "Will monitoring of eastern DRC's 'ceasefire' improve compliance?",
+      "url": "https://issafrica.org/iss-today/will-monitoring-of-eastern-drc-s-ceasefire-improve-compliance"
+     }
+    ]
+   },
+   {
+    "titolo": "Somalia: Laftagareen dà sette giorni all'Unione africana per consegnargli il palazzo di Baidoa e far uscire i soldati federali",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "Abdiaziz Laftagareen, il presidente deposto dello Stato del Sud-Ovest le cui forze controllano gran parte di Baidoa, chiede in una lettera al presidente della Commissione dell'Unione africana che la missione AUSSOM disarmi pacificamente le truppe di Mogadiscio e il rivale Aden Madobe e ne garantisca la partenza. Il palazzo è dentro il perimetro dell'aeroporto protetto dai soldati etiopi della missione; secondo un rapporto dello stesso comando AUSSOM del 12 dicembre, i circa 1.500-2.000 militari federali nell'area si preparano a un possibile scontro.",
+    "fonti": [
+     {
+      "nome": "Hiiraan Online (in somalo)",
+      "titolo": "Laftagareen oo Midowga Afrika ka dalbaday in toddoba maalmood gudahood lagu wareejiyo xarunta madaxtooyada Baydhabo",
+      "url": "https://hiiraan.com/news/2026/Dec/wararka_maanta18-195876.htm"
+     },
+     {
+      "nome": "Garowe Online (Puntland)",
+      "titolo": "Somalia: AUSSOM Warns of Possible Clashes in Baidoa",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-aussom-warns-of-possible-clashes-in-baidoa"
+     }
+    ]
+   },
+   {
+    "titolo": "Rwanda-UE: Kigali prevede di firmare a gennaio con cinque Paesi europei e di ricevere i primi espulsi entro metà 2027",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-17",
+    "sintesi": "Il ministro dell'Interno ruandese Vincent Biruta annuncia un protocollo con Germania, Austria, Danimarca, Grecia e Paesi Bassi, seguito da accordi bilaterali con ciascuno: sarebbe il primo centro di rimpatrio fuori dall'UE per chi ha ricevuto un ordine di espulsione. Biruta non indica quante persone saranno accolte né in cambio di quali fondi. A novembre i relatori sulle migrazioni dell'Assemblea parlamentare del Consiglio d'Europa avevano chiesto di rinunciare al progetto per i rischi sui diritti umani.",
+    "fonti": [
+     {
+      "nome": "RFI Afrique",
+      "titolo": "Rwanda: Kigali attend «d'ici la mi-2027» les premiers migrants expulsés par cinq pays européens",
+      "url": "https://www.rfi.fr/fr/europe/20261217-rwanda-kigali-attend-d-ici-la-mi-2027-les-premiers-migrants-expuls%C3%A9s-par-cinq-pays-europ%C3%A9ens"
+     },
+     {
+      "nome": "AP",
+      "titolo": "Rwanda could take migrants from EU mid-2027",
+      "url": "https://apnews.com/article/rwanda-migration-eu-return-hub-asylum-f90a629b1ae0afc6758aa23d878f6ac4"
+     },
+     {
+      "nome": "Assemblea parlamentare del Consiglio d'Europa",
+      "titolo": "PACE rapporteurs call for the Rwanda 'return hub' not to be pursued",
+      "url": "https://pace.coe.int/en/news/10500"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-19_africa"
+ },
+ {
   "data": "2026-12-18",
   "area": "nordamerica",
   "voci": [

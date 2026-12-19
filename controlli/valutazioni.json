@@ -319,5 +319,39 @@
    "La legge del 1996 impedisce a Trump di premiare L'Avana"
   ],
   "note": "Primo giro: fonti 4, completezza 4, prospettiva 4, struttura 3, regole 3, stile 4 (due ritocchi; voto precedente alle correzioni). Titolo: tenuto quello pubblicato, chiaro, di 8 parole e sostenuto dal testo; la seconda alternativa è più vicina al §1 ma non abbastanza migliore da giustificare il cambio, la terza dice troppo (la certificazione spetta al presidente). Verificati aprendo la pagina (WebFetch, spesso in parafrasi): Helms-Burton, 22 USC 6065 [3] (otto condizioni, esclusione di Fidel e Raúl Castro), 6064 [6] (sospensione e risoluzione congiunta), 6034 [7]; EFE/El Diario [1]; Al Jazeera [2]; PBS/AP [4]; Díaz Rodríguez [5]; Telemundo [8]; CRS [9], salvo le ultime pagine; National Desk [10]; Elcano [11]; Primicias [13]; Le Grand Continent [14]; Diario de Cuba [17]; Peña Barrios [18]; DW [20]; Hendrix [22]. Di Wyden [21] visto solo il risultato di ricerca; Casa Bianca [12] non riaperta. Accuse: l'incriminazione di Castro è attribuita e datata, con la replica di Díaz-Canel; confermata da CRS e Primicias. Difetti minori non corretti: secondo EFE [1] l'esilio sarebbe stato offerto anche al nipote Rodríguez Castro e tra i possibili sostituti figurava anche Óscar Pérez-Oliva Fraga, entrambi omessi; per Elcano [11] la legge ha limitato molto il potere del presidente di modificare l'embargo, mentre il testo riporta solo il giudizio più largo del CRS; «otto condizioni» (§7) senza rimando, è in [3]; di Hendrix e Peña Barrios non è detto da dove scrivono; la chiusura sull'insediamento del Congresso somiglia a quella del 17/12. Nessun fatto successivo trovato che cambi la conclusione. 29 ricerche web (tutte standard)."
+ },
+ {
+  "data": "2026-12-19",
+  "voti": {
+   "fonti": 4,
+   "completezza": 4,
+   "prospettiva": 4,
+   "struttura": 4,
+   "regole": 4,
+   "stile": 4
+  },
+  "media": 4.0,
+  "giri": 2,
+  "correzioni": [
+   "Fonti: §6 «Nsengiyumva respinge l'idea di uno scambio» → «nega che l'intesa abbia fini commerciali» (in [17] parla di denaro, non di sanzioni né di Congo)",
+   "Fonti: §6 «La ministra degli Esteri congolese Thérèse Kayikwamba Wagner ricorda» → «Il ministero degli Esteri congolese, guidato da Thérèse Kayikwamba Wagner, ricorda» (in [19] il richiamo al voto e la richiesta di garanzie sono del comunicato, non della ministra)",
+   "Completezza: §2 «La lista europea comprende 23 persone» → «La lista autonoma dell'UE, distinta da quella dell'ONU, comprende 23 persone» (le 61 voci dell'ONU valgono anche nell'UE)",
+   "Struttura: §2 «I critici vanno oltre.» → «Secondo i critici il condizionamento è già in atto.» (frase d'apertura che annunciava il contenuto)",
+   "Regole: §3 «una decisione fondata sull'articolo 29 del trattato sull'UE [9], che in politica estera richiede l'unanimità» → «una decisione di politica estera, fondata sull'articolo 29 del trattato sull'UE [9] e soggetta all'unanimità» (antecedente ambiguo; l'unanimità non viene dall'articolo 29)",
+   "Regole: §4 «Un anno dopo, colpito dalle sanzioni statunitensi, ha minacciato» → «Un anno dopo, colpita dalle sanzioni statunitensi, Kigali ha minacciato» (soggetto mancante)",
+   "Regole: §1 «ribelli dell'M23» → «ribelli del Movimento 23 marzo (M23)» (sigla non sciolta)",
+   "Stile: §3 «Un governo che si è esposto tanto difficilmente rischierà» → «Un governo che si è tanto esposto difficilmente rischierà» (lettura ambigua)"
+  ],
+  "non_verificabili": [
+   "RFI [3], protocollo a gennaio, numeri e fondi non indicati da Biruta: articolo non restituito da 2 ricerche; coincide con le notizie del 19/12",
+   "Infos.cd [20], circa 3.000 uomini: articolo non restituito da 2 ricerche; coincide con le notizie del 18/12, che citano la stessa fonte",
+   "Che nessuno dei cinque governi si sia opposto alla proroga è dedotto dalla regola dell'unanimità: nessuna fonte aperta lo riporta"
+  ],
+  "titoli": [
+   "Il centro per gli espulsi rende più difficile sanzionare Kigali",
+   "Cinque governi europei legano a Kigali la loro politica migratoria",
+   "Con i rimpatri in Rwanda Kigali condiziona cinque governi europei"
+  ],
+  "note": "Primo giro: fonti 3, completezza 4, prospettiva 4, struttura 3, regole 3, stile 4 (un ritocco; voto precedente alle correzioni). Titolo: tenuto quello pubblicato; la prima alternativa è più concreta ma dà per avvenuto un effetto che il testo presenta come possibile, la seconda perde le sanzioni, la terza afferma troppo. Verificati aprendo la pagina (WebFetch, spesso in parafrasi): Reuters/TimesLIVE [1] e [13]; regolamento 2026/2730 [2]; Al Jazeera [4]; HRW [5]; Brussels Times [6]; Tesoro USA [7]; Egmont [8]; Toute l'Europe [10]; ISS [11] e [14]; Cancelleria austriaca [12]; Jurist [15]; Polity [16]; New Times [17]; Echo24 [18]; Actualite.cd [19]. La proroga fino al 12/12/2027, con base nell'articolo 29 TUE, trova conferma in una scheda sulla decisione 2026/2731; il testo [9] del 2025 non è stato riaperto. Accuse: quella a Uwase poggia su un atto ufficiale, è attribuita al Consiglio e ha la replica di Kagame; quelle di Washington e dell'esercito congolese sono attribuite, con la smentita rwandese al §6. Difetti minori non corretti: l'interesse di Italia e Cipro per il progetto [10] è omesso; i cento espulsi del §3 sono una stima di parte europea e la chiusa dice che Biruta non dà numeri, senza collegare le due cose; l'orientamento filogovernativo di The New Times è dichiarato solo nell'elenco delle fonti. Nessun fatto successivo trovato che cambi la conclusione. 23 ricerche web (tutte standard)."
  }
 ]

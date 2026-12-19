@@ -19,7 +19,8 @@
       "titolo": "Judge strikes down Trump policy to hold ICE detainees in Guantanamo",
       "url": "https://us.cnn.com/2026/12/18/politics/judge-trump-cant-use-gitmo-detention-migrants-removal"
      }
-    ]
+    ],
+    "importanza": 22
    },
    {
     "titolo": "Stati Uniti: Rubio apre all'espulsione dei rifugiati somali senza residenza permanente",
@@ -37,7 +38,8 @@
       "titolo": "Rubio opens door to deporting Somali refugees without green cards",
       "url": "https://sjvsun.com/u-s/rubio-opens-door-to-deporting-somali-refugees-without-green-cards/"
      }
-    ]
+    ],
+    "importanza": 21
    },
    {
     "titolo": "Canada: la Corte suprema cancella i controlli stradali casuali del Quebec perché favoriscono la profilazione razziale",
@@ -55,7 +57,8 @@
       "titolo": "SCC strikes down Quebec law that allows police to randomly stop drivers",
       "url": "https://www.canadianlawyermag.com/news/general/scc-strikes-down-quebec-law-that-allows-police-to-randomly-stop-drivers/395045"
      }
-    ]
+    ],
+    "importanza": 27
    },
    {
     "titolo": "Caraibi: un attacco statunitense su un'imbarcazione uccide tre persone, almeno 253 morti dall'inizio della campagna",
@@ -73,7 +76,8 @@
       "titolo": "US military strike on boat in the Caribbean kills three people",
       "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people"
      }
-    ]
+    ],
+    "importanza": 13
    }
   ],
   "id": "2026-12-19_nordamerica"
@@ -108,7 +112,8 @@
       "titolo": "UN Security Council adopts resolution on phased UNIFIL withdrawal from Lebanon in 2027",
       "url": "https://today.lorientlejour.com/article/1558270/un-security-council-adopts-resolution-on-phased-unifil-withdrawal-from-lebanon-in-2027.html"
      }
-    ]
+    ],
+    "importanza": 10
    },
    {
     "titolo": "Guerra Houthi-Arabia Saudita: gli Houthi rivendicano attacchi a raffinerie e centrali da Riad alla Provincia orientale, Riad ne conferma uno a Jazan",
@@ -131,7 +136,8 @@
       "titolo": "From Taiz's Mountains to Riyadh's Skyline: Yemen's War in Numbers",
       "url": "https://south24.net/news/newse.php?nid=5942"
      }
-    ]
+    ],
+    "importanza": 6
    },
    {
     "titolo": "Hormuz: otto marittimi uccisi in una settimana secondo l'agenzia marittima dell'ONU, i Pasdaran minacciano i travasi di greggio tra navi",
@@ -159,7 +165,8 @@
       "titolo": "عقوبات على 4 أفراد و12 شركة بـ 7 دول",
       "url": "https://www.iranintl.com/ar/202612187538"
      }
-    ]
+    ],
+    "importanza": 5
    },
    {
     "titolo": "Gaza: Eisenkot esclude un ritiro in tempi prevedibili e si dà diciotto mesi per smantellare Hamas, i mediatori provano a riaprire l'accordo",
@@ -187,7 +194,8 @@
       "titolo": "Aid groups say Gaza aid curbs persist under new Israeli government",
       "url": "https://www.charlotteobserver.com/news/nation-world/world/article318624320.html"
      }
-    ]
+    ],
+    "importanza": 9
    }
   ],
   "id": "2026-12-19_mena"
@@ -222,7 +230,8 @@
       "titolo": "Cuba's GDP collapses, US imposes new sanctions: What we know",
       "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know"
      }
-    ]
+    ],
+    "importanza": 17
    },
    {
     "titolo": "Haiti: dopo sei morti Bukele lascia liberi i soldati salvadoregni di rientrare, la polizia haitiana cerca di tenere i quartieri ripresi",
@@ -245,7 +254,8 @@
       "titolo": "Haití, laboratorio de la paz tercerizada",
       "url": "https://www.lanacion.com.ar/opinion/haiti-laboratorio-de-la-paz-tercerizada-nid18122026"
      }
-    ]
+    ],
+    "importanza": 4
    },
    {
     "titolo": "Bolivia: il presidente Paz promulga la legge sugli investimenti, garanzie contro gli espropri dopo vent'anni di nazionalizzazioni",
@@ -268,7 +278,8 @@
       "titolo": "Bolivia aprueba una ley de inversiones y recibe el respaldo de Estados Unidos",
       "url": "https://www.infobae.com/america/america-latina/2026/12/18/bolivia-aprueba-una-ley-de-inversiones-y-recibe-el-respaldo-de-estados-unidos-es-una-victoria-historica/"
      }
-    ]
+    ],
+    "importanza": 26
    }
   ],
   "id": "2026-12-19_latam"
@@ -298,7 +309,8 @@
       "titolo": "靑 \"한미 정상, 핵잠·원자력 협의 가속…트럼프는 무역적자 방점\"",
       "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02027046645680160"
      }
-    ]
+    ],
+    "importanza": 14
    },
    {
     "titolo": "Giappone: il governo adotta la strategia del riarmo, Pechino protesta e Seul convoca i diplomatici giapponesi per le isole contese",
@@ -321,7 +333,8 @@
       "titolo": "Korea lodges protest over Japan's repeated territorial claims over Dokdo",
       "url": "https://www.koreatimes.co.kr/foreignaffairs/20261218/korea-lodges-protest-over-japans-repeated-territorial-claims-over-dokdo"
      }
-    ]
+    ],
+    "importanza": 15
    },
    {
     "titolo": "Pakistan: il governo esclude il ritorno dell'esecutivo del PTI nel Khyber Pakhtunkhwa anche dopo il commissariamento",
@@ -339,7 +352,8 @@
       "titolo": "Senate Tables KP Ordinances Stripping Speaker, Deputy Speaker of Arrest Immunity",
       "url": "https://www.pakistantoday.com.pk/2026/12/18/senate-tables-kp-ordinances-stripping-speaker-deputy-speaker-of-arrest-immunity"
      }
-    ]
+    ],
+    "importanza": 20
    },
    {
     "titolo": "Myanmar: 249 civili uccisi dai raid dell'esercito in undici settimane, mentre il governo prepara per febbraio la sua conferenza di pace",
@@ -362,7 +376,8 @@
       "titolo": "Seen from Myanmar: ASEAN at 60, Myanmar at 30",
       "url": "https://fulcrum.sg/article/aseanfocus/seen-from-myanmar-asean-at-60-myanmar-at-30/"
      }
-    ]
+    ],
+    "importanza": 3
    }
   ],
   "id": "2026-12-19_indopacifico"
@@ -392,7 +407,8 @@
       "titolo": "With More Than 6,700 Dead, Health Officials Race to Keep Ebola From Reaching Kinshasa's 17 Million Residents",
       "url": "https://www.latintimes.com/ebola-outbreak-kisangani-kinshasa-congo-603079"
      }
-    ]
+    ],
+    "importanza": 1
    },
    {
     "titolo": "ONU: il Consiglio di sicurezza rinuncia a scegliere il segretario generale entro l'anno, verso una reggente per due mesi",
@@ -415,7 +431,8 @@
       "titolo": "UN Security Council to meet Monday to seek appointment of interim secretary-general: Panama's envoy",
       "url": "https://u.aa.com.tr/en/world/un-security-council-to-meet-monday-to-seek-appointment-of-interim-secretary-general-panamas-envoy/4164355"
      }
-    ]
+    ],
+    "importanza": 16
    },
    {
     "titolo": "Commercio: l'OMC apre un giudizio sui dazi statunitensi contro il Brasile dopo un primo no di Washington",
@@ -438,7 +455,8 @@
       "titolo": "Statements by the United States at the WTO Dispute Settlement Body Meeting, December 17, 2026",
       "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Trade%20Organizations/WTO%20Remarks%20and%20Mentions/Dec17.DSB.Stmt.%28as.delivered%29.pdf"
      }
-    ]
+    ],
+    "importanza": 24
    },
    {
     "titolo": "Chip: gli Stati Uniti aggiungono 47 nomi alla lista nera dell'export, da Taiwan al Brasile, e colpiscono anche chi affitta capacità di calcolo",
@@ -456,7 +474,8 @@
       "titolo": "US adds 47 entities, individuals to export blacklist",
       "url": "https://u.aa.com.tr/en/economy/us-adds-47-entities-individuals-to-export-blacklist/4164195"
      }
-    ]
+    ],
+    "importanza": 18
    }
   ],
   "id": "2026-12-19_globale"
@@ -486,7 +505,8 @@
       "titolo": "Drones strike 3 ships off Romania's Black Sea coast",
       "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
      }
-    ]
+    ],
+    "importanza": 8
    },
    {
     "titolo": "Ucraina: colpito di nuovo il ponte di Kerč verso la Crimea occupata, Zelensky propone una tregua continua dal 24 dicembre all'8 gennaio",
@@ -504,7 +524,8 @@
       "titolo": "Zelensky calls for an uninterrupted ceasefire from December 24 to January 8",
       "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
      }
-    ]
+    ],
+    "importanza": 12
    },
    {
     "titolo": "Germania: dodici Länder su sedici votano per studiare la messa al bando dell'AfD, il primo capo di governo regionale del partito si oppone in aula",
@@ -527,7 +548,8 @@
       "titolo": "Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren",
       "url": "https://www.dw.com/de/bundesrat-beschliesst-arbeitsgruppe-fuer-afd-pruefverfahren/a-80262308"
      }
-    ]
+    ],
+    "importanza": 25
    },
    {
     "titolo": "Difesa europea: Berlino compra metà di KNDS, il costruttore dei Leopard diventa per intero franco-tedesco e statale",
@@ -550,7 +572,8 @@
       "titolo": "Bund steigt mit 50 Prozent beim Rüstungskonzern KNDS ein",
       "url": "https://www.berliner-zeitung.de/article/bund-steigt-mit-50-prozent-bei-knds-ein-10717439"
      }
-    ]
+    ],
+    "importanza": 23
    }
   ],
   "id": "2026-12-19_europa"
@@ -585,7 +608,8 @@
       "titolo": "Drone attack on Adikong crossing in West Darfur with conflicting accounts of casualties",
       "url": "https://elhasel.com/en/news/story/382"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "RD Congo: l'ONU proroga la MONUSCO fino a dicembre 2027 e apre a un ritorno condizionato dei caschi blu nel Sud Kivu",
@@ -613,7 +637,8 @@
       "titolo": "Will monitoring of eastern DRC's 'ceasefire' improve compliance?",
       "url": "https://issafrica.org/iss-today/will-monitoring-of-eastern-drc-s-ceasefire-improve-compliance"
      }
-    ]
+    ],
+    "importanza": 7
    },
    {
     "titolo": "Somalia: Laftagareen dà sette giorni all'Unione africana per consegnargli il palazzo di Baidoa e far uscire i soldati federali",
@@ -631,7 +656,8 @@
       "titolo": "Somalia: AUSSOM Warns of Possible Clashes in Baidoa",
       "url": "https://www.garoweonline.com/en/news/somalia/somalia-aussom-warns-of-possible-clashes-in-baidoa"
      }
-    ]
+    ],
+    "importanza": 11
    },
    {
     "titolo": "Rwanda-UE: Kigali prevede di firmare a gennaio con cinque Paesi europei e di ricevere i primi espulsi entro metà 2027",
@@ -654,7 +680,8 @@
       "titolo": "PACE rapporteurs call for the Rwanda 'return hub' not to be pursued",
       "url": "https://pace.coe.int/en/news/10500"
      }
-    ]
+    ],
+    "importanza": 19
    }
   ],
   "id": "2026-12-19_africa"

@@ -290,6 +290,100 @@
  },
  {
   "data": "2026-12-19",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "Ebola: per l'OMS i morti nella RD Congo superano 6.700, il virus arretra solo dove non si combatte",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "Il bollettino dell'Organizzazione mondiale della sanità (OMS) conta 13.392 casi confermati e 6.710 decessi al 15 dicembre, 501 in più del rapporto precedente. Il Nord Kivu ha superato l'Ituri per nuovi casi; la trasmissione si è interrotta in quattro province su otto, quelle risparmiate dal conflitto. Il direttore Tedros Adhanom Ghebreyesus, in visita nel Paese, indica nell'insicurezza l'ostacolo principale: 119 attacchi a strutture sanitarie da maggio. Il virus è arrivato anche a Kisangani, porto sul fiume che scende fino a Kinshasa.",
+    "fonti": [
+     {
+      "nome": "OMS (ONU), Disease Outbreak News",
+      "titolo": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+     },
+     {
+      "nome": "UN News (via AllAfrica)",
+      "titolo": "Ebola recule dans les provinces épargnées par l'insécurité, mais persiste dans les zones de violences",
+      "url": "https://fr.allafrica.com/stories/202612180343.html"
+     },
+     {
+      "nome": "Latin Times (riprende il New York Times)",
+      "titolo": "With More Than 6,700 Dead, Health Officials Race to Keep Ebola From Reaching Kinshasa's 17 Million Residents",
+      "url": "https://www.latintimes.com/ebola-outbreak-kisangani-kinshasa-congo-603079"
+     }
+    ]
+   },
+   {
+    "titolo": "ONU: il Consiglio di sicurezza rinuncia a scegliere il segretario generale entro l'anno, verso una reggente per due mesi",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "È la prima volta dal 1961 che l'incarico resterà senza un successore scelto. Secondo diplomatici citati da AP e Reuters i quindici membri convergono sulla guyanese Catherine Pollard, sottosegretaria generale, che dal 1° gennaio sostituirebbe António Guterres; lunedì 21 il Consiglio si riunisce per formalizzare, poi serve l'Assemblea generale. L'ambasciatore di Panama Eloy Alfaro de Alba, senza fare nomi, attribuisce lo stallo ai cinque membri permanenti. Restano in corsa la costaricana Rebeca Grynspan e l'emiratina Lana Nusseibeh.",
+    "fonti": [
+     {
+      "nome": "AP (via The Independent)",
+      "titolo": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader",
+      "url": "https://www.independent.co.uk/news/un-security-council-antonio-guterres-panama-latin-america-costa-rica-b3105577.html"
+     },
+     {
+      "nome": "Reuters (via Internazionale)",
+      "titolo": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/19/un-to-pick-caretaker-chief-after-no-deal-on-secretary-general-diplomat-says"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "UN Security Council to meet Monday to seek appointment of interim secretary-general: Panama's envoy",
+      "url": "https://u.aa.com.tr/en/world/un-security-council-to-meet-monday-to-seek-appointment-of-interim-secretary-general-panamas-envoy/4164355"
+     }
+    ]
+   },
+   {
+    "titolo": "Commercio: l'OMC apre un giudizio sui dazi statunitensi contro il Brasile dopo un primo no di Washington",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "L'organo per la soluzione delle controversie dell'Organizzazione mondiale del commercio istituisce un collegio sui dazi aggiuntivi del 25 e del 12,5% decisi con due indagini unilaterali; la seconda richiesta brasiliana non poteva più essere bloccata dai soli Stati Uniti. Brasilia sostiene che violano gli accordi del 1994, Washington risponde che le accuse sono infondate e che il Brasile prepara a sua volta ritorsioni unilaterali. Il ministro delle Finanze brasiliano Dario Durigan definisce i dazi una scelta politica.",
+    "fonti": [
+     {
+      "nome": "OMC",
+      "titolo": "Panel to review additional duties imposed by the United States on products from Brazil",
+      "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm"
+     },
+     {
+      "nome": "Agência Brasil (pubblica)",
+      "titolo": "Brazil praises WTO decision on US tariffs on Brazil",
+      "url": "http://agenciabrasil.ebc.com.br/en/economia/noticia/2026-12/brazil-praises-wto-decision-us-tariffs-brazil"
+     },
+     {
+      "nome": "Ufficio del rappresentante USA per il commercio (governo statunitense)",
+      "titolo": "Statements by the United States at the WTO Dispute Settlement Body Meeting, December 17, 2026",
+      "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Trade%20Organizations/WTO%20Remarks%20and%20Mentions/Dec17.DSB.Stmt.%28as.delivered%29.pdf"
+     }
+    ]
+   },
+   {
+    "titolo": "Chip: gli Stati Uniti aggiungono 47 nomi alla lista nera dell'export, da Taiwan al Brasile, e colpiscono anche chi affitta capacità di calcolo",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "La norma del Dipartimento del Commercio, in vigore dallo stesso giorno, impone una licenza, di regola negata, a società e persone di dodici destinazioni, tra cui alleati come Giappone e Corea del Sud. Secondo Washington diciannove entità rischiano di far arrivare tecnologia avanzata alla ricerca cinese sulla superintelligenza; altre voci riguardano l'accesso a distanza ai processori, pezzi di aereo per la Russia e legami con le forze armate pakistane. Sono provvedimenti amministrativi, non condanne.",
+    "fonti": [
+     {
+      "nome": "Federal Register",
+      "titolo": "Additions and Revisions to the Entity List",
+      "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "US adds 47 entities, individuals to export blacklist",
+      "url": "https://u.aa.com.tr/en/economy/us-adds-47-entities-individuals-to-export-blacklist/4164195"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-19_globale"
+ },
+ {
+  "data": "2026-12-19",
   "area": "europa",
   "voci": [
    {

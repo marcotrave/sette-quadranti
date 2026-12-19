@@ -1,6 +1,87 @@
 [
  {
   "data": "2026-12-19",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Cuba: Washington sanziona la banca londinese dell'Avana e imprese dell'energia, lo stesso giorno il governo cubano ammette un crollo del PIL del 12%",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "Il governo statunitense colpisce undici entità e cinque persone, accusate di sostenere finanziariamente le autorità cubane: tra queste Havin Bank, istituto con sede nel Regno Unito controllato dalla banca centrale dell'isola e già in lista dal 1989, aziende petrolifere statali e, per la prima volta, una piccola impresa privata. Davanti all'Assemblea nazionale il ministro dell'Economia Joaquín Alonso Vázquez stima per il 2026 una contrazione peggiore di quella della pandemia, la quarta consecutiva, e la attribuisce al blocco energetico e all'embargo statunitense. Un anno fa prevedeva una crescita dell'1%.",
+    "fonti": [
+     {
+      "nome": "Infobae",
+      "titolo": "Estados Unidos sancionó a diez entidades y cinco personas vinculadas a Cuba",
+      "url": "https://www.infobae.com/cuba/2026/12/18/estados-unidos-amplia-la-presion-sobre-cuba-sanciono-a-diez-entidades-y-cinco-personas-vinculadas-con-la-economia-de-la-dictadura"
+     },
+     {
+      "nome": "La Jornada (Città del Messico, di sinistra)",
+      "titolo": "EU aplica más sanciones contra Cuba; designa a 11 entidades y cinco personas",
+      "url": "https://www.jornada.com.mx/noticia/2026/12/18/mundo/eu-aplica-mas-sanciones-contra-cuba-designa-a-11-entidades-y-cinco-personas"
+     },
+     {
+      "nome": "14ymedio (L'Avana, indipendente, critico del governo)",
+      "titolo": "El régimen cubano admite una caída del PIB del 12% en 2026",
+      "url": "https://www.14ymedio.com/cuba/regimen-cubano-admite-caida-pib_1_1134685.html"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Cuba's GDP collapses, US imposes new sanctions: What we know",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know"
+     }
+    ]
+   },
+   {
+    "titolo": "Haiti: dopo sei morti Bukele lascia liberi i soldati salvadoregni di rientrare, la polizia haitiana cerca di tenere i quartieri ripresi",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Il presidente salvadoregno Nayib Bukele annuncia che i militari dispiegati ad Haiti, circa 2.500, possono tornare senza sanzioni e saranno sostituiti da volontari; dopo le prime tre vittime lo avevano chiesto in 96. Lo stesso giorno la polizia haitiana sostiene di fare il possibile per impedire il ritorno delle bande nelle zone riconquistate, mentre l'ONU conta oltre 30.000 persone in fuga dalla capitale dal 30 novembre. Un'analisi del quotidiano argentino La Nación legge l'operazione come una pace appaltata, con uno Stato ospite, un esercito straniero e una società privata senza un comando comune.",
+    "fonti": [
+     {
+      "nome": "AFP (via Swissinfo)",
+      "titolo": "Bukele ofrece el regreso voluntario de los militares salvadoreños en Haití tras la muerte de tres compañeros",
+      "url": "https://www.swissinfo.ch/spa/bukele-ofrece-el-regreso-voluntario-de-los-militares-salvadore%C3%B1os-en-hait%C3%AD-tras-la-muerte-de-tres-compa%C3%B1eros/92567656"
+     },
+     {
+      "nome": "AP (via Listín Diario, Santo Domingo)",
+      "titolo": "Policía trata de controlar comunidad de Carrefour",
+      "url": "https://listindiario.com/las-mundiales/20261218/policia-trata-controlar-comunidad-carrefour_934219.html"
+     },
+     {
+      "nome": "La Nación (Buenos Aires, analisi)",
+      "titolo": "Haití, laboratorio de la paz tercerizada",
+      "url": "https://www.lanacion.com.ar/opinion/haiti-laboratorio-de-la-paz-tercerizada-nid18122026"
+     }
+    ]
+   },
+   {
+    "titolo": "Bolivia: il presidente Paz promulga la legge sugli investimenti, garanzie contro gli espropri dopo vent'anni di nazionalizzazioni",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "Approvata dal Senato il 16 dicembre, la legge del presidente centrista Rodrigo Paz consente di bloccare per un massimo di trent'anni gli incentivi concessi per contratto, offre crediti d'imposta dal 25 al 50% e apre all'arbitrato all'estero nelle liti con lo Stato; l'esproprio resta possibile solo per necessità o utilità pubblica e con indennizzo. È la prima di dieci leggi di riforma annunciate dal governo, che le affianca al programma da 1,9 miliardi di dollari del Fondo monetario internazionale. Resta l'imposta sui grandi patrimoni, di cui parte delle imprese chiedeva l'abolizione, e il settore industriale avverte che molto dipenderà dai regolamenti.",
+    "fonti": [
+     {
+      "nome": "Reuters (via U.S. News)",
+      "titolo": "Bolivia Passes Investment Law Aimed at Attracting Private Capital",
+      "url": "https://money.usnews.com/investing/news/articles/2026-12-18/bolivia-passes-investment-law-aimed-at-attracting-private-capital"
+     },
+     {
+      "nome": "La Razón (La Paz)",
+      "titolo": "Paz promulga la Ley de Inversiones, 'paraguas' de reformas económicas",
+      "url": "https://larazon.bo/economia-y-empresa/2026/12/18/paz-promulga-la-ley-de-inversiones-paraguas-de-reformas-economicas"
+     },
+     {
+      "nome": "Infobae",
+      "titolo": "Bolivia aprueba una ley de inversiones y recibe el respaldo de Estados Unidos",
+      "url": "https://www.infobae.com/america/america-latina/2026/12/18/bolivia-aprueba-una-ley-de-inversiones-y-recibe-el-respaldo-de-estados-unidos-es-una-victoria-historica/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-19_latam"
+ },
+ {
+  "data": "2026-12-19",
   "area": "africa",
   "voci": [
    {

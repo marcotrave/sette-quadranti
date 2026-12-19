@@ -972,7 +972,7 @@
    },
    {
     "data": "2026-12-17",
-    "testo": "Dopo il sesto militare ucciso Bukele autorizza i circa 2.500 soldati salvadoregni a rientrare senza sanzioni, con volontari pronti a sostituirli: in novembre lo avevano chiesto in 96. La tenuta dei quartieri ripresi alle bande dipende in larga parte da questo contingente, mentre la polizia haitiana ammette di dover ancora consolidare le zone riconquistate.",
+    "testo": "Dopo il sesto militare ucciso Bukele autorizza i circa 2.500 soldati salvadoregni a rientrare senza sanzioni, con volontari pronti a sostituirli: in novembre lo avevano chiesto in 96. Secondo la società di sicurezza Global Guardian un ritiro potrebbe far perdere le zone riprese, perché la polizia haitiana non ha abbastanza agenti per tenerle; la polizia sostiene di lavorare per consolidarle.",
     "fonti": [
      {
       "nome": "AFP (via Swissinfo)",
@@ -981,6 +981,10 @@
      {
       "nome": "AP (via Listín Diario, Santo Domingo)",
       "url": "https://listindiario.com/las-mundiales/20261218/policia-trata-controlar-comunidad-carrefour_934219.html"
+     },
+     {
+      "nome": "La Noticia de Hoy (riprende Bloomberg Línea)",
+      "url": "https://lanoticiadehoy.com/tropas-salvadorenas-en-haiti-pandillas"
      }
     ]
    }
@@ -2313,7 +2317,7 @@
    },
    {
     "data": "2026-12-18",
-    "testo": "L'Organizzazione marittima internazionale conta in una settimana quindici navi attaccate e otto marittimi uccisi. I Pasdaran annunciano controlli senza limitazioni sui travasi di greggio da nave a nave nello Stretto, il metodo con cui parte del petrolio aggira le loro restrizioni; Washington sanziona dodici società di sette Paesi per il commercio di petrolio iraniano.",
+    "testo": "L'Organizzazione marittima internazionale conta in una settimana quindici navi attaccate e otto marittimi uccisi. I Pasdaran annunciano controlli senza limitazioni sui travasi di greggio da nave a nave nello Stretto; Washington sanziona dodici società di sette Paesi per il commercio di petrolio iraniano.",
     "fonti": [
      {
       "nome": "United Against Nuclear Iran (New York, ostile al governo iraniano), che riporta i dati dell'IMO",

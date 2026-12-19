@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-19 08:08 UTC
+# Raccolta feed — 2026-12-19 08:40 UTC
 
-Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1432.
+Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1419.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1432.
 | europa | Le Grand Continent | OK | 5 | 10 |  |
 | europa | Meduza | OK | 27 | 30 |  |
 | europa | Notes from Poland | OK | 3 | 12 |  |
-| europa | Novaya Gazeta Europe | OK | 32 | 100 |  |
+| europa | Novaya Gazeta Europe | OK | 33 | 100 |  |
 | europa | OC Media | OK | 8 | 16 |  |
 | europa | OSW | OK | 0 | 10 |  |
 | europa | RFE/RL | OK | 9 | 20 | (feed scoperto: https://www.rferl.org/api/) |
@@ -53,9 +53,9 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1432.
 | globale | UN News | OK | 4 | 30 |  |
 | indopacifico | Asia Pacific Report | OK | 6 | 50 |  |
 | indopacifico | CNA Singapore | OK | 20 | 20 |  |
-| indopacifico | Dawn | OK | 27 | 27 |  |
+| indopacifico | Dawn | OK | 26 | 26 |  |
 | indopacifico | East Asia Forum | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
-| indopacifico | Focus Taiwan (agenzia statale) | OK | 20 | 45 |  |
+| indopacifico | Focus Taiwan (agenzia statale) | OK | 21 | 46 |  |
 | indopacifico | ISEAS Fulcrum | OK | 3 | 10 |  |
 | indopacifico | Islands Business | OK | 5 | 12 |  |
 | indopacifico | Kyodo | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
@@ -75,7 +75,7 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1432.
 | latam | Animal Político | ERRORE | 0 | 0 | HTTPError: HTTP Error 504: Gateway Timeout |
 | latam | CIPER | OK | 8 | 16 |  |
 | latam | Confidencial | OK | 9 | 60 |  |
-| latam | Efecto Cocuyo | OK | 10 | 10 |  |
+| latam | Efecto Cocuyo | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | latam | El Faro | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | latam | El País América | OK | 76 | 104 |  |
 | latam | InSight Crime | OK | 0 | 11 |  |
@@ -91,27 +91,27 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1432.
 | mena | Al-Monitor | OK | 20 | 20 |  |
 | mena | Amwaj.media | OK | 5 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 61 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 63 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | Enab Baladi | OK | 6 | 20 |  |
 | mena | Mada Masr | OK | 0 | 10 |  |
 | mena | Middle East Eye | OK | 20 | 20 |  |
 | mena | Nawaat | OK | 0 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
-| mena | The National (Abu Dhabi, filogovernativo) | OK | 63 | 100 |  |
-| mena | The New Arab | OK | 35 | 110 |  |
+| mena | The National (Abu Dhabi, filogovernativo) | OK | 64 | 100 |  |
+| mena | The New Arab | OK | 34 | 109 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
-| nordamerica | Breaking Defense | OK | 11 | 15 |  |
+| nordamerica | Breaking Defense | OK | 9 | 15 |  |
 | nordamerica | CBC Politics | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
 | nordamerica | CBC World | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
-| nordamerica | Defense One | OK | 3 | 22 |  |
+| nordamerica | Defense One | OK | 2 | 22 |  |
 | nordamerica | Lawfare | OK | 3 | 3 |  |
 | nordamerica | NPR Politics | OK | 10 | 10 |  |
 | nordamerica | PBS NewsHour Politics | OK | 20 | 20 |  |
 | nordamerica | Politico | OK | 3 | 30 |  |
 | nordamerica | Responsible Statecraft (Quincy) | OK | 2 | 30 |  |
-| nordamerica | The Hill | OK | 97 | 100 |  |
+| nordamerica | The Hill | OK | 93 | 100 |  |
 | nordamerica | War on the Rocks | OK | 3 | 100 |  |
 | trasversale | BBC World | OK | 20 | 22 |  |
 | trasversale | DW | OK | 8 | 11 |  |
@@ -120,5 +120,5 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1432.
 | trasversale | Il Post Esteri | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | trasversale | NPR World | OK | 6 | 10 |  |
 | trasversale | PBS NewsHour | OK | 20 | 20 |  |
-| trasversale | RFI (en) | OK | 9 | 21 |  |
+| trasversale | RFI (en) | OK | 10 | 22 |  |
 | trasversale | The Guardian World | OK | 35 | 45 |  |

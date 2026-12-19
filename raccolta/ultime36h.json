@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-19T08:08:58.209534+00:00",
+ "generato": "2026-12-19T08:40:54.683495+00:00",
  "ore": 36,
  "voci": [
   {
@@ -410,13 +410,6 @@
   },
   {
    "area": "africa",
-   "testata": "RFI Afrique",
-   "titolo": "La Gambie, nouveau point de départ de la migration irrégulière en Afrique de l’Ouest?",
-   "link": "https://www.rfi.fr/fr/afrique/20261218-la-gambie-nouveau-point-de-d%C3%A9part-de-la-migration-irr%C3%A9guli%C3%A8re-en-afrique-de-l-ouest",
-   "data": "2026-12-18T04:02:51+00:00"
-  },
-  {
-   "area": "africa",
    "testata": "Daily Maverick",
    "titolo": "Defying Trump, Republican Congress quickly overrides his Epstein veto",
    "link": "https://www.dailymaverick.co.za/article/2026-12-18-defying-trump-republican-congress-quickly-overrides-his-epstein-veto/",
@@ -810,13 +803,6 @@
   {
    "area": "africa",
    "testata": "Premium Times",
-   "titolo": "Nigeria votes ₦40.76 bilion health fund, plans sickle cell intervention",
-   "link": "https://www.premiumtimesng.com/health/health-news/933483-nigeria-votes-%e2%82%a640-76-bilion-health-fund-plans-sickle-cell-intervention.html",
-   "data": "2026-12-18T21:13:57+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Premium Times",
    "titolo": "Ebonyi Assembly reinstates impeached speaker less than 24 hours",
    "link": "https://www.premiumtimesng.com/news/top-news/933488-ebonyi-assembly-reinstates-impeached-speaker-less-than-24-hours.html",
    "data": "2026-12-18T21:45:42+00:00"
@@ -1100,6 +1086,20 @@
    "titolo": "Two years after Tinubu endorsed JBS’ $2.5 billion agribusiness deal, questions remain unanswered",
    "link": "https://www.premiumtimesng.com/agriculture/agric-features/933536-two-years-after-tinubu-endorsed-jbs-2-5-billion-agribusiness-deal-questions-remain-unanswered.html",
    "data": "2026-12-19T08:03:05+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Premium Times",
+   "titolo": "Adeleke promises support for families of kidnapped Osun travellers",
+   "link": "https://www.premiumtimesng.com/news/top-news/933551-adeleke-promises-support-for-families-of-kidnapped-osun-travellers.html",
+   "data": "2026-12-19T08:18:20+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "RFI Afrique",
+   "titolo": "Tchad: le comité d'autodéfense de Miski rompt les communications avec Ndjamena",
+   "link": "https://www.rfi.fr/fr/afrique/20261219-tchad-le-comit%C3%A9-d-autod%C3%A9fense-de-miski-rompt-les-communications-avec-ndjamena",
+   "data": "2026-12-19T08:19:25+00:00"
   },
   {
    "area": "europa",
@@ -2055,13 +2055,6 @@
   },
   {
    "area": "europa",
-   "testata": "Ukrainska Pravda",
-   "titolo": "Ukraine to purchase entire fleet to export grain",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068422/",
-   "data": "2026-12-18T17:37:00+00:00"
-  },
-  {
-   "area": "europa",
    "testata": "Novaya Gazeta Europe",
    "titolo": "Россиян обязали сообщать о неучастии в войне с Украиной при подаче на шенгенскую визу",
    "link": "https://novayagazeta.eu/articles/2026/12/18/rossiian-obiazali-soobshchat-o-neuchastii-v-voine-s-ukrainoi-pri-podache-na-shengenskuiu-vizu-news",
@@ -2440,6 +2433,13 @@
   },
   {
    "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "No part of Ukraine is safe: Council of Europe commissioner urges continued protection for refugees",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068482/",
+   "data": "2026-12-19T07:49:00+00:00"
+  },
+  {
+   "area": "europa",
    "testata": "Kyiv Independent",
    "titolo": "General Staff: Russia has lost 1,694,757 troops in Ukraine since Feb. 24, 2022",
    "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-694-757-troops-in-ukraine-since-feb-24-2022/",
@@ -2451,6 +2451,13 @@
    "titolo": "Бундесрат ФРГ предложил проверить основания для полного запрета АдГ и одобрил расширение полномочий спецслужб",
    "link": "https://novayagazeta.eu/articles/2026/12/19/bundesrat-frg-predlozhil-proverit-osnovaniia-dlia-polnogo-zapreta-adg-i-odobril-rasshirenie-polnomochii-spetssluzhb-news",
    "data": "2026-12-19T08:08:13+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "Novaya Gazeta Europe",
+   "titolo": "Бывшего внештатного корреспондента «Радио Свобода» приговорили к 13 годам колонии по делу о «госизмене»",
+   "link": "https://novayagazeta.eu/articles/2026/12/19/byvshego-vneshtatnogo-korrespondenta-radio-svoboda-prigovorili-k-13-godam-kolonii-po-delu-o-gosizmene-news",
+   "data": "2026-12-19T08:25:56+00:00"
   },
   {
    "area": "globale",
@@ -3483,20 +3490,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "KP Assembly to be restored after governor’s rule, but not PTI government: minister",
-   "link": "https://www.dawn.com/news/2052133/kp-assembly-to-be-restored-after-governors-rule-but-not-pti-government-minister",
-   "data": "2026-12-18T12:24:49+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "South China Morning Post",
-   "titolo": "Chinese idiom ‘people mountain people sea’ enters Oxford dictionary",
-   "link": "https://www.scmp.com/news/china/article/3378570/chinese-idiom-people-mountain-people-sea-enters-oxford-dictionary",
-   "data": "2026-12-18T12:30:11+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "Hong Kong opens tender for green mass transit system in Northern Metropolis",
    "link": "https://www.scmp.com/news/hong-kong/transport/article/3378654/hong-kong-opens-tender-green-mass-transit-system-northern-metropolis",
@@ -3732,13 +3725,6 @@
    "titolo": "The Significance of China-Vietnam Counterterrorism Exercises",
    "link": "https://thediplomat.com/2026/12/the-significance-of-china-vietnam-counterterrorism-exercises/",
    "data": "2026-12-18T16:05:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Senate erupts over Fazl's alleged detention as JUI-F seeks report from govt",
-   "link": "https://www.dawn.com/news/2052160/senate-erupts-over-fazls-alleged-detention-as-jui-f-seeks-report-from-govt",
-   "data": "2026-12-18T16:25:29+00:00"
   },
   {
    "area": "indopacifico",
@@ -4054,20 +4040,6 @@
    "titolo": "Top headlines in major S. Korean newspapers",
    "link": "https://en.yna.co.kr/view/AEN20261219001800315",
    "data": "2026-12-19T00:14:58+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Rappler",
-   "titolo": "Betting on art: Jowee Aguinaldo’s path to sustaining Filipina creatives",
-   "link": "https://www.rappler.com/people/artists/jowee-aguinaldo-path-sustaining-filipina-creatives/",
-   "data": "2026-12-19T01:00:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Rappler",
-   "titolo": "Post-impeachment: No backlash, just a reshaped political landscape",
-   "link": "https://www.rappler.com/voices/thought-leaders/sara-duterte-impeachment-no-backlash-just-reshaped-political-landscape/",
-   "data": "2026-12-19T01:00:00+00:00"
   },
   {
    "area": "indopacifico",
@@ -4499,7 +4471,7 @@
   {
    "area": "indopacifico",
    "testata": "South China Morning Post",
-   "titolo": "Possible HK$50 to HK$60 charge at Po Pin Chau to deter no-shows, official says",
+   "titolo": "Hong Kong considers HK$50 to HK$60 fee at Po Pin Chau to deter no-shows",
    "link": "https://www.scmp.com/news/hong-kong/society/article/3378695/possible-hk50-hk60-charge-po-pin-chau-deter-no-shows-official-says",
    "data": "2026-12-19T04:32:28+00:00"
   },
@@ -4704,7 +4676,7 @@
    "testata": "CNA Singapore",
    "titolo": "Seedly hit by data breach, affecting some users’ bank account details and transaction records",
    "link": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886",
-   "data": "2026-12-19T07:01:23+00:00"
+   "data": "2026-12-19T07:01:00+00:00"
   },
   {
    "area": "indopacifico",
@@ -4724,7 +4696,7 @@
    "area": "indopacifico",
    "testata": "CNA Singapore",
    "titolo": "India watchdog proposes social media curbs, not ban, for children",
-   "link": "https://www.channelnewsasia.com/asia/india-watchdog-social-media-curbs-children-6726906",
+   "link": "https://www.channelnewsasia.com/business/india-watchdog-social-media-curbs-children-6726906",
    "data": "2026-12-19T07:17:00+00:00"
   },
   {
@@ -4740,6 +4712,13 @@
    "titolo": "Hopes fade for missing Indian miners after blast kills 42",
    "link": "https://www.scmp.com/news/asia/south-asia/article/3378700/hopes-fade-missing-indian-miners-after-blast-kills-42",
    "data": "2026-12-19T07:27:06+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Focus Taiwan (agenzia statale)",
+   "titolo": "U.S. adds 10 Taiwan firms, 2 individuals to Entity List",
+   "link": "https://focustaiwan.tw/business/202612190006",
+   "data": "2026-12-19T07:27:13+00:00"
   },
   {
    "area": "indopacifico",
@@ -4788,7 +4767,35 @@
    "testata": "Dawn",
    "titolo": "Islamabad, Riyadh hail ‘special bond’ as Dar meets Saudi, British, French FMs in Berlin",
    "link": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-as-dar-meets-saudi-british-french-fms-in-berlin",
-   "data": "2026-12-19T08:02:28+00:00"
+   "data": "2026-12-19T08:09:17+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Rappler",
+   "titolo": "The Philippines’ journey to the Oscars, then and now",
+   "link": "https://www.rappler.com/people/human-interest/philippines-oscars-journey-fiipinana-agapito-2027/",
+   "data": "2026-12-19T08:15:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Dawn",
+   "titolo": "Spanish hunter pays $52,500 for Markhor trophy hunt in Chitral",
+   "link": "https://www.dawn.com/news/2052338/spanish-hunter-pays-52500-for-markhor-trophy-hunt-in-chitral",
+   "data": "2026-12-19T08:22:55+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "South China Morning Post",
+   "titolo": "Is China’s meme culture doomed to be lost in translation?",
+   "link": "https://www.scmp.com/opinion/china-opinion/article/3378542/chinas-meme-culture-doomed-be-lost-translation",
+   "data": "2026-12-19T08:30:05+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Rappler",
+   "titolo": "COMELEC sets September 2027 schedule for 2028 election COC filing, nominations",
+   "link": "https://www.rappler.com/philippines/elections/comelec-coc-filing-nominations-date-elections-2028/",
+   "data": "2026-12-19T08:36:28+00:00"
   },
   {
    "area": "latam",
@@ -5506,13 +5513,6 @@
   },
   {
    "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Tribunal decreta sobreseimiento de la causa iniciada por Alex Saab contra cuatro periodistas de Armando.info",
-   "link": "https://efectococuyo.com/la-humanidad/tribunal-decreta-sobreseimiento-de-la-causa-iniciada-por-alex-saab-contra-cuatro-periodistas-de-armando-info/",
-   "data": "2026-12-18T15:07:37+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Infobae América",
    "titolo": "El alga que mantiene en alerta a los arrecifes de Hawái",
    "link": "https://www.infobae.com/america/ciencia-america/2026/12/18/el-alga-que-mantiene-en-alerta-a-los-arrecifes-de-hawai/",
@@ -5559,13 +5559,6 @@
    "titolo": "Capturan a un costarricense en Panamá por su presunta vinculación con el homicidio de un adulto mayor",
    "link": "https://www.infobae.com/panama/2026/12/18/capturan-a-un-costarricense-en-panama-por-su-presunta-vinculacion-con-el-homicidio-de-un-adulto-mayor/",
    "data": "2026-12-18T15:29:24+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Así se vio a Nicolás Maduro en su reciente audiencia ante la corte de Nueva York",
-   "link": "https://efectococuyo.com/internacionales/asi-se-vio-a-nicolas-maduro-en-su-reciente-audiencia-ante-la-corte-de-nueva-york/",
-   "data": "2026-12-18T15:29:43+00:00"
   },
   {
    "area": "latam",
@@ -5657,13 +5650,6 @@
    "titolo": "¿Pensabas que “Barbenheimer” fue un éxito? “Dunesday” podría generar el fin de semana de mayor recaudación cinematográfica de la historia",
    "link": "https://www.infobae.com/cultura/2026/12/18/pensabas-que-barbenheimer-fue-un-exito-dunesday-podria-generar-el-fin-de-semana-de-mayor-recaudacion-cinematografica-de-la-historia/",
    "data": "2026-12-18T16:15:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Encuestadora que da 47% de intención de voto a Delcy Rodríguez no tiene ficha técnica ni estudios de opinión previos",
-   "link": "https://efectococuyo.com/cocuyo-chequea/encuesta-dudosa-delcy-machado/",
-   "data": "2026-12-18T16:29:54+00:00"
   },
   {
    "area": "latam",
@@ -5762,13 +5748,6 @@
    "titolo": "Condenan a más de 49 años de prisión al conductor que mató a una familia en un choque a 132 km/h",
    "link": "https://www.infobae.com/estados-unidos/2026/12/18/condenan-a-mas-de-49-anos-de-prision-al-conductor-que-mato-a-una-familia-en-un-choque-a-132-kmh/",
    "data": "2026-12-18T18:02:08+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Excarcelan con medidas cautelares a Brenda Velásquez, tras casi 11 meses detenida en La Crisálida",
-   "link": "https://efectococuyo.com/la-humanidad/excarcelan-con-medidas-cautelares-a-brenda-velasquez-tras-casi-11-meses-detenida-en-la-crisalida/",
-   "data": "2026-12-18T18:06:58+00:00"
   },
   {
    "area": "latam",
@@ -6122,31 +6101,10 @@
   },
   {
    "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Gaceta Oficial publica lista de 1.007 indultados: estos son los nombres y casos más emblemáticos",
-   "link": "https://efectococuyo.com/politica/gaceta-oficial-publica-lista-de-1-007-indultados-estos-son-los-nombres-y-casos-mas-emblematicos/",
-   "data": "2026-12-18T22:28:56+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "AN descarta a 128 candidatos de 274 impugnaciones recibidas por el Comité de Postulaciones Judiciales",
-   "link": "https://efectococuyo.com/politica/an-descarta-a-128-candidatos-de-274-impugnaciones-recibidas-por-el-comite-de-postulaciones-judiciales/",
-   "data": "2026-12-18T22:37:09+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Agência Brasil",
    "titolo": "BC limita repasses de dinheiro à noite e nos fins de semana",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
    "data": "2026-12-18T22:46:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Foro Penal contabiliza la liberación de 238 presos políticos tras indulto en Venezuela",
-   "link": "https://efectococuyo.com/la-humanidad/foro-penal-contabiliza-la-liberacion-de-238-presos-politicos-tras-indulto-en-venezuela/",
-   "data": "2026-12-18T22:47:00+00:00"
   },
   {
    "area": "latam",
@@ -6171,13 +6129,6 @@
   },
   {
    "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Delcy Rodríguez obtiene inmunidad soberana en EEUU mientras Maduro intenta probarla en juicio",
-   "link": "https://efectococuyo.com/internacionales/delcy-rodriguez-obtiene-inmunidad-soberana-en-eeuu-mientras-maduro-intenta-probarla-en-juicio/",
-   "data": "2026-12-18T23:07:04+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Agência Brasil",
    "titolo": "AGU processa Meta e TikTok por lucros com anúncios de bets",
    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets",
@@ -6199,13 +6150,6 @@
   },
   {
    "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Laboratorio de Paz exige cooperación con la CPI tras órdenes de arresto contra Hernández Dala y Granko Arteaga",
-   "link": "https://efectococuyo.com/la-humanidad/laboratorio-de-paz-exige-cooperacion-con-la-cpi-tras-ordenes-de-arresto-contra-hernandez-dala-y-granko-arteaga/",
-   "data": "2026-12-18T23:17:02+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "El País América",
    "titolo": "Un juez español suspende temporalmente la investigación contra Alejandro Betancourt",
    "link": "https://elpais.com/america/2026-12-18/un-juez-espanol-suspende-temporalmente-la-investigacion-contra-alejandro-betancourt.html",
@@ -6217,13 +6161,6 @@
    "titolo": "Governo lança projeto para ampliar cidadania digital em favelas",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
    "data": "2026-12-18T23:23:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Efecto Cocuyo",
-   "titolo": "Luis Carlos Díaz: CPI abre etapa inédita en América Latina con órdenes de captura contra Granko y Hernández Dala #EfectoPaz",
-   "link": "https://efectococuyo.com/la-humanidad/luis-carlos-diaz-cpi-abre-etapa-inedita-en-america-latina-con-ordenes-de-captura-contra-granko-y-hernandez-dala-efectopaz/",
-   "data": "2026-12-18T23:29:44+00:00"
   },
   {
    "area": "latam",
@@ -6437,13 +6374,6 @@
   },
   {
    "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Francia moviliza 70.000 agentes y unidades de elite para afrontar nuevas protestas antes de Navidad",
-   "link": "https://www.infobae.com/america/mundo/2026/12/19/francia-moviliza-70000-agentes-y-unidades-de-elite-para-afrontar-nuevas-protestas-antes-de-navidad/",
-   "data": "2026-12-19T07:10:00+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Confidencial",
    "titolo": "Soberanías transaccionales",
    "link": "https://confidencial.digital/opinion/soberanias-transaccionales/",
@@ -6464,11 +6394,11 @@
    "data": "2026-12-19T08:00:40+00:00"
   },
   {
-   "area": "mena",
-   "testata": "The New Arab",
-   "titolo": "UK PM Burnham sets out 10-year plan, replace House of Lords",
-   "link": "https://www.newarab.com/news/uk-pm-burnham-sets-out-10-year-plan-replace-house-lords",
-   "data": "2026-12-17T20:38:49+00:00"
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Francia moviliza 70.000 agentes y unidades de elite para afrontar nuevas protestas antes de Navidad",
+   "link": "https://www.infobae.com/america/mundo/2026/12/19/francia-moviliza-70000-agentes-y-unidades-de-elite-para-afrontar-nuevas-protestas-antes-de-navidad/",
+   "data": "2026-12-19T08:14:54+00:00"
   },
   {
    "area": "mena",
@@ -6550,15 +6480,15 @@
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Micah Richards: Manchester City star Nico O’Reilly has everything to become a club legend",
-   "link": "https://www.thenationalnews.com/sport/football/2026/12/18/micah-richards-manchester-city-star-nico-oreilly-has-everything-to-become-one-of-the-greats/",
+   "titolo": "Worth a try, Andy, as UK yearns for change",
+   "link": "https://www.thenationalnews.com/news/uk/2026/12/18/worth-a-try-andy-as-uk-yearns-for-change/",
    "data": "2026-12-18T03:00:00+00:00"
   },
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Worth a try, Andy, as UK yearns for change",
-   "link": "https://www.thenationalnews.com/news/uk/2026/12/18/worth-a-try-andy-as-uk-yearns-for-change/",
+   "titolo": "Why Gulf's economic rebound in 2027 will not be plain sailing",
+   "link": "https://www.thenationalnews.com/business/economy/2026/12/17/why-the-gulfs-economic-rebound-in-2027-will-not-be-plain-sailing/",
    "data": "2026-12-18T03:00:00+00:00"
   },
   {
@@ -6571,8 +6501,8 @@
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Why Gulf's economic rebound in 2027 will not be plain sailing",
-   "link": "https://www.thenationalnews.com/business/economy/2026/12/17/why-the-gulfs-economic-rebound-in-2027-will-not-be-plain-sailing/",
+   "titolo": "Micah Richards: Manchester City star Nico O’Reilly has everything to become a club legend",
+   "link": "https://www.thenationalnews.com/sport/football/2026/12/18/micah-richards-manchester-city-star-nico-oreilly-has-everything-to-become-one-of-the-greats/",
    "data": "2026-12-18T03:00:00+00:00"
   },
   {
@@ -7404,6 +7334,13 @@
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
+   "titolo": "Why Egyptian indie pioneers Wust El Balad want you to hear the mistakes on their new album",
+   "link": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/18/wust-el-balad-mistakes-new-album-trauma/",
+   "data": "2026-12-18T17:45:00+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Ten new UAE laws in 2027 that everybody should know about",
    "link": "https://www.thenationalnews.com/news/uae/2026/12/18/ten-new-uae-laws-in-2027-that-everybody-should-know-about/",
    "data": "2026-12-18T17:45:00+00:00"
@@ -7424,13 +7361,6 @@
   },
   {
    "area": "mena",
-   "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Why Egyptian indie pioneers Wust El Balad want you to hear the mistakes on their new album",
-   "link": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/18/wust-el-balad-mistakes-new-album-trauma/",
-   "data": "2026-12-18T17:45:00+00:00"
-  },
-  {
-   "area": "mena",
    "testata": "The New Arab",
    "titolo": "UN backs UNIFIL Lebanon withdrawal; Iran steps up tanker attacks",
    "link": "https://www.newarab.com/news/un-backs-unifil-lebanon-withdrawal-iran-steps-tanker-attacks",
@@ -7446,15 +7376,15 @@
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "From Nakoa-Wolf Momoa to Romeo Beckham: 10 celebrity children stepping into acting",
-   "link": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/18/celebrity-children-acting-nakoa-wolf-momoa-romeo-beckham-mcconaughey-apple-martin/",
+   "titolo": "Birch Dubai review: Inventive cooking meets culinary theatre at Michelin-starred restaurant",
+   "link": "https://www.thenationalnews.com/lifestyle/food/2026/12/18/birch-dubai-review-difc-michelin/",
    "data": "2026-12-18T17:46:00+00:00"
   },
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Birch Dubai review: Inventive cooking meets culinary theatre at Michelin-starred restaurant",
-   "link": "https://www.thenationalnews.com/lifestyle/food/2026/12/18/birch-dubai-review-difc-michelin/",
+   "titolo": "From Nakoa-Wolf Momoa to Romeo Beckham: 10 celebrity children stepping into acting",
+   "link": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/18/celebrity-children-acting-nakoa-wolf-momoa-romeo-beckham-mcconaughey-apple-martin/",
    "data": "2026-12-18T17:46:00+00:00"
   },
   {
@@ -7474,13 +7404,6 @@
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "AI Explained: Will OpenAI's Skydive change computing forever?",
-   "link": "https://www.thenationalnews.com/future/2026/12/18/ai-explained-will-openais-skydive-change-computing-forever/",
-   "data": "2026-12-18T17:47:00+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Pictures of the week: From ice sculptures in China to protests in Beirut",
    "link": "https://www.thenationalnews.com/news/2026/12/18/pictures-of-the-week-from-ice-sculptures-in-china-to-protests-in-beirut/",
    "data": "2026-12-18T17:47:00+00:00"
@@ -7490,6 +7413,13 @@
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "'Should I invest in a studio or a one-bedroom property unit in Dubai?'",
    "link": "https://www.thenationalnews.com/business/money/2026/12/18/dubai-property-buy-studio-one-bedroom/",
+   "data": "2026-12-18T17:47:00+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "The National (Abu Dhabi, filogovernativo)",
+   "titolo": "AI Explained: Will OpenAI's Skydive change computing forever?",
+   "link": "https://www.thenationalnews.com/future/2026/12/18/ai-explained-will-openais-skydive-change-computing-forever/",
    "data": "2026-12-18T17:47:00+00:00"
   },
   {
@@ -7676,20 +7606,6 @@
   },
   {
    "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "Canada’s commitment to international law stops at Palestine",
-   "link": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
-   "data": "2026-12-18T23:55:31+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "Iran war live: IRGC says 2 tankers on fire in Hormuz after hitting mines",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-   "data": "2026-12-19T00:00:00+00:00"
-  },
-  {
-   "area": "mena",
    "testata": "The New Arab",
    "titolo": "Yemen's Houthis say they targeted energy facilities across Saudi",
    "link": "https://www.newarab.com/news/yemens-houthis-say-they-targeted-energy-facilities-across-saudi",
@@ -7701,13 +7617,6 @@
    "titolo": "Need Congress to pass defence bill to finish 'the job with Iran', Trump says",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/need-congress-pass-defence-bill-finish-job-iran-trump-says",
    "data": "2026-12-19T00:16:55+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-   "data": "2026-12-19T00:22:17+00:00"
   },
   {
    "area": "mena",
@@ -8109,53 +8018,46 @@
    "data": "2026-12-19T08:05:40+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "Pallone sets hearing with AI CEOs once Democrats control House",
-   "link": "https://thehill.com/homenews/house/6288799-frank-pallone-ai-ceos-hearing-120th-congress/",
-   "data": "2026-12-17T20:12:00+00:00"
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+   "link": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+   "data": "2026-12-19T08:11:10+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "Venezuelan man shot by ICE officer pleads guilty to assault in Texas",
-   "link": "https://thehill.com/regulation/court-battles/6288683-venezuelan-man-pleads-guilty-ice/",
-   "data": "2026-12-17T20:14:03+00:00"
+   "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "Trump Administration Reportedly Moves to Send Israel $7 Billion in Arms",
+   "link": "https://english.aawsat.com/node/5354460",
+   "data": "2026-12-19T08:17:17+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Breaking Defense",
-   "titolo": "Powering America’s drone dominance starts with domestic battery manufacturing",
-   "link": "https://breakingdefense.com/2026/12/powering-americas-drone-dominance-starts-with-domestic-battery-manufacturing/",
-   "data": "2026-12-17T20:16:26+00:00"
+   "area": "mena",
+   "testata": "The National (Abu Dhabi, filogovernativo)",
+   "titolo": "Trump administration notifies Congress of more than $6 billion in arms sales to Israel",
+   "link": "https://www.thenationalnews.com/news/us/2026/12/19/trump-administration-notifies-congress-of-more-than-6-billion-in-arms-sales-to-israel/",
+   "data": "2026-12-19T08:17:46+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "Trump blames ‘Epstein yips’ for GOP revolt on veto override",
-   "link": "https://thehill.com/homenews/administration/6288967-congressional-gop-votes-epstein-transparency/",
-   "data": "2026-12-17T20:25:33+00:00"
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Somali refugees in the US face deportation under new plans",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+   "data": "2026-12-19T08:27:11+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Defense One",
-   "titolo": "Inside a deceptive, global, AI-powered Russian recruiting campaign",
-   "link": "https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/",
-   "data": "2026-12-17T20:32:11+00:00"
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+   "link": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+   "data": "2026-12-19T08:31:49+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Breaking Defense",
-   "titolo": "From Taurus to Leopards: Germany splashes $22 billion on major defense programs",
-   "link": "https://breakingdefense.com/2026/12/from-taurus-to-leopards-germany-splashes-22-billion-on-major-defense-programs/",
-   "data": "2026-12-17T20:34:46+00:00"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "Push to cap insulin costs stalls in Senate amid end-of-year scramble",
-   "link": "https://thehill.com/policy/healthcare/6289000-bipartisan-senate-insulin-cap-stalls/",
-   "data": "2026-12-17T20:40:19+00:00"
+   "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "Second Google Engineer Resigns Publicly Amid AI Concerns",
+   "link": "https://english.aawsat.com/node/5354467",
+   "data": "2026-12-19T08:38:22+00:00"
   },
   {
    "area": "nordamerica",
@@ -9349,31 +9251,10 @@
   },
   {
    "area": "trasversale",
-   "testata": "BBC World",
-   "titolo": "Justin Timberlake tells documentary he was abused as a toddler",
-   "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-   "data": "2026-12-18T12:49:23+00:00"
-  },
-  {
-   "area": "trasversale",
    "testata": "The Guardian World",
    "titolo": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
    "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
    "data": "2026-12-18T13:22:23+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "FRANCE 24 speaks to Prajakta Koli on the end of 'Emily in Paris'",
-   "link": "https://www.france24.com/en/video/20261218-france-24-speaks-to-prajakta-koli-on-the-end-of-emily-in-paris",
-   "data": "2026-12-18T13:29:37+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "UN races to replace Guterres as deadline to appoint new leader looms",
-   "link": "https://www.france24.com/en/americas/20261218-un-races-to-replace-guterres-as-deadline-to-appoint-new-leader-looms",
-   "data": "2026-12-18T13:31:18+00:00"
   },
   {
    "area": "trasversale",
@@ -9493,13 +9374,6 @@
    "titolo": "Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing",
    "link": "https://www.france24.com/en/video/20261218-water-crisis-in-namibia-dwindling-dams-and-el-nino-push-toward-stricter-rationing",
    "data": "2026-12-18T15:50:58+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "BBC World",
-   "titolo": "German states back commission to assess possible ban on far-right AfD",
-   "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-   "data": "2026-12-18T15:51:58+00:00"
   },
   {
    "area": "trasversale",
@@ -9980,7 +9854,7 @@
   {
    "area": "trasversale",
    "testata": "The Guardian World",
-   "titolo": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+   "titolo": "Will Russia attack Europe? Spy agencies on what could happen next",
    "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
    "data": "2026-12-19T05:00:28+00:00"
   },
@@ -10021,10 +9895,45 @@
   },
   {
    "area": "trasversale",
+   "testata": "BBC World",
+   "titolo": "US says thousands of Somali refugees could be deported",
+   "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+   "data": "2026-12-19T07:27:23+00:00"
+  },
+  {
+   "area": "trasversale",
    "testata": "France 24",
    "titolo": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
    "link": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
    "data": "2026-12-19T07:29:50+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "BBC World",
+   "titolo": "Chinese premiere of Dune: Part Three cancelled",
+   "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+   "data": "2026-12-19T08:04:25+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "RFI (en)",
+   "titolo": "France tightens security in crackdown on final pre-Christmas protests",
+   "link": "https://www.rfi.fr/en/france/20261219-france-tightens-security-in-crackdown-on-final-pre-christmas-protests",
+   "data": "2026-12-19T08:25:57+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
+   "link": "https://www.france24.com/en/france/20261219-music-can-bring-joy-to-the-struggle-the-paris-orchestra-powering-france-s-student-protests",
+   "data": "2026-12-19T08:32:07+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "In Ukraine, raving to survive the war",
+   "link": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+   "data": "2026-12-19T08:33:13+00:00"
   }
  ]
 }

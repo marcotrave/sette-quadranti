@@ -1,5 +1,10 @@
 [
  {
+  "ordine": 11,
+  "punto": [
+   43.6,
+   3.1
+  ],
   "titolo": "Guerra in Somalia (Baidoa e al-Shabaab)",
   "area": "africa",
   "attiva": true,
@@ -96,14 +101,23 @@
       "url": "https://africa.dailynewsegypt.com/baidoa-palace-aussom/"
      }
     ]
+   },
+   {
+    "data": "2026-12-18",
+    "testo": "Con una lettera al presidente della Commissione dell'Unione africana, Laftagareen dà sette giorni per ottenere il palazzo presidenziale di Baidoa e l'uscita pacifica, previo disarmo, dei soldati federali e del rivale Aden Madobe; chiede anche garanzie sulla neutralità di AUSSOM. È il primo termine esplicito posto alla missione, che protegge il perimetro con i suoi soldati etiopi.",
+    "fonti": [
+     {
+      "nome": "Hiiraan Online (in somalo)",
+      "url": "https://hiiraan.com/news/2026/Dec/wararka_maanta18-195876.htm"
+     },
+     {
+      "nome": "Garowe Online (Puntland)",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-aussom-warns-of-possible-clashes-in-baidoa"
+     }
+    ]
    }
   ],
-  "id": "somalia",
-  "punto": [
-   43.6,
-   3.1
-  ],
-  "ordine": 11
+  "id": "somalia"
  },
  {
   "ordine": 9,
@@ -245,6 +259,24 @@
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/sahel-council-establishes-a-new-eu-security-and-defence-initiative-in-mauritania-and-chad-to-support-their-security-needs"
      }
     ]
+   },
+   {
+    "data": "2026-12-17",
+    "testo": "Nella notte droni e colpi d'arma pesante investono il campo di Gao, nel nord del Mali, che ospita anche i russi dell'Africa Corps: il JNIM, gruppo legato ad al-Qaeda, rivendica l'attacco. Media regionali parlano di un Su-24 russo e due elicotteri distrutti, senza conferme da Bamako o Mosca. Lo stesso giorno Washington avverte Mali, Niger e Burkina Faso che l'intesa con l'Iran può esporli a sanzioni.",
+    "fonti": [
+     {
+      "nome": "News.mr (Mauritania)",
+      "url": "https://news.mr/article/mali-jnim-revendique-une-attaque-contre-867d"
+     },
+     {
+      "nome": "Malijet (Bamako)",
+      "url": "https://malijet.com/flash-info/313304-gao-larmee-abat-un-drone-a-proximite-de-son-camp-selon-d.html"
+     },
+     {
+      "nome": "Madar (Mauritania)",
+      "url": "https://eng.madar.mr/sahel/us-state-department-warns-mali-niger-burkina-iran-partnership-sanctions-isolation-20261218"
+     }
+    ]
    }
   ],
   "id": "sahel"
@@ -292,6 +324,11 @@
   "ordine": 12
  },
  {
+  "ordine": 8,
+  "punto": [
+   38.5,
+   12.5
+  ],
   "titolo": "Guerra in Etiopia (Tigray, Amhara) e tensione con l'Eritrea",
   "area": "africa",
   "attiva": true,
@@ -346,14 +383,23 @@
       "url": "https://addisstandard.com/hrw-says-ethiopian-forces-tplf-shelling-killed-and-wounded-at-least-62-civilians-in-two-tigray-towns-calls-attacks-possible-war-crimes"
      }
     ]
+   },
+   {
+    "data": "2026-12-17",
+    "testo": "Human Rights Watch attribuisce con ogni apparenza all'esercito federale il drone che il 30 ottobre ha ucciso 14 civili e ne ha feriti almeno 18 a Rama, presso il confine eritreo, mentre raccoglievano cereali da un camion già colpito; chiede un'indagine per possibile crimine di guerra. Il ministero della Difesa etiope, interpellato il 14 dicembre, non ha risposto all'organizzazione.",
+    "fonti": [
+     {
+      "nome": "Human Rights Watch",
+      "url": "http://www.hrw.org/news/2026/12/17/ethiopia-drone-strike-in-tigray-kills-civilians"
+     },
+     {
+      "nome": "Africa Radio (con AFP)",
+      "url": "https://www.africaradio.com/actualite-117892-ethiopie-hrw-reclame-une-enquete-sur-une-frappe-de-drone-meurtriere-au-tigre"
+     }
+    ]
    }
   ],
-  "id": "guerra-etiopia",
-  "punto": [
-   38.5,
-   12.5
-  ],
-  "ordine": 8
+  "id": "guerra-etiopia"
  },
  {
   "ordine": 4,
@@ -597,6 +643,24 @@
       "url": "https://www.thenationalnews.com/news/mena/2026/12/17/protests-in-yemens-taiz-as-un-warns-of-humanitarian-catastrophe"
      }
     ]
+   },
+   {
+    "data": "2026-12-18",
+    "testo": "Gli Houthi rivendicano cinque operazioni contro raffinerie, centrali e un impianto del gas a Riad, Jazan e nella Provincia orientale, in risposta ai raid sul porto di Ras Isa; la coalizione conferma soltanto il colpo a una stazione elettrica di Jazan, senza feriti, e l'intercettazione di missili e droni il giorno prima. Il centro studi South24 conta 159 raid aerei nella prima metà di dicembre, più del doppio che a inizio novembre.",
+    "fonti": [
+     {
+      "nome": "Reuters (via U.S. News)",
+      "url": "https://usnews.com/news/world/articles/2026-12-18/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia"
+     },
+     {
+      "nome": "Al Arabiya English (saudita, allineata)",
+      "url": "https://english.alarabiya.net/News/middle-east/2026/12/18/houthis-attacked-power-distribution-station-in-jazan-saudiled-coalition-says"
+     },
+     {
+      "nome": "South24 Center (Yemen, vicino alle istanze del Sud; analisi)",
+      "url": "https://south24.net/news/newse.php?nid=5942"
+     }
+    ]
    }
   ],
   "id": "yemen-arabia-saudita"
@@ -759,6 +823,28 @@
       "url": "https://www.reporter.cd/sud-kivu-bras-de-fer-entre-kinshasa-et-kigali-sur-la-treve-humanitaire-a-minembwe/"
      }
     ]
+   },
+   {
+    "data": "2026-12-18",
+    "testo": "Il Consiglio di sicurezza proroga all'unanimità la MONUSCO fino al 20 dicembre 2027 (risoluzione 2845): la verifica del cessate il fuoco diventa prioritaria e i caschi blu potranno tornare per gradi nel Sud Kivu, lasciato nel 2024, se la sicurezza lo consente. La Russia obietta che non c'è tregua da sorvegliare; il FRN era contrario al rinnovo. Intanto i morti di Ebola superano 6.700 e nelle zone di conflitto il contagio continua.",
+    "fonti": [
+     {
+      "nome": "Actualite.cd",
+      "url": "https://actualite.cd/2026/12/18/rdc-le-conseil-de-securite-de-lonu-renouvelle-dune-annee-le-mandat-de-la-monusco"
+     },
+     {
+      "nome": "AP (via ABC News)",
+      "url": "https://abcnews.com/US/wireStory/extends-peacekeeping-mission-congo-year-139051886"
+     },
+     {
+      "nome": "KivuMedia (RD Congo)",
+      "url": "https://kivumedia.com/en/south-kivu-un-renews-monusco-for-a-year-and-opens-way-to-conditional-return-of-peacekeepers/"
+     },
+     {
+      "nome": "OMS (ONU), Disease Outbreak News",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+     }
+    ]
    }
   ],
   "id": "rdc-est"
@@ -881,6 +967,20 @@
      {
       "nome": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169018"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-17",
+    "testo": "Dopo il sesto militare ucciso Bukele autorizza i circa 2.500 soldati salvadoregni a rientrare senza sanzioni, con volontari pronti a sostituirli: in novembre lo avevano chiesto in 96. La tenuta dei quartieri ripresi alle bande dipende in larga parte da questo contingente, mentre la polizia haitiana ammette di dover ancora consolidare le zone riconquistate.",
+    "fonti": [
+     {
+      "nome": "AFP (via Swissinfo)",
+      "url": "https://www.swissinfo.ch/spa/bukele-ofrece-el-regreso-voluntario-de-los-militares-salvadore%C3%B1os-en-hait%C3%AD-tras-la-muerte-de-tres-compa%C3%B1eros/92567656"
+     },
+     {
+      "nome": "AP (via Listín Diario, Santo Domingo)",
+      "url": "https://listindiario.com/las-mundiales/20261218/policia-trata-controlar-comunidad-carrefour_934219.html"
      }
     ]
    }
@@ -1071,6 +1171,32 @@
      {
       "nome": "Sudan Tribune",
       "url": "https://sudantribune.com/article/322482"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-18",
+    "testo": "Nel Nilo Azzurro l'esercito annuncia di aver respinto un attacco delle RSF e dell'SPLM-N, il movimento ribelle loro alleato, e di aver ripreso Yarda; militari delle RSF ne avevano rivendicato la conquista e manca un riscontro indipendente. Nei tre giorni precedenti raid di droni attribuiti all'esercito uccidono almeno 25 persone tra il Kordofan occidentale e Adikong, presso il valico degli aiuti con il Ciad; una fonte militare sostiene che lì l'obiettivo erano postazioni delle RSF.",
+    "fonti": [
+     {
+      "nome": "Sudan Tribune (in arabo)",
+      "url": "https://sudantribune.net/article/322493"
+     },
+     {
+      "nome": "Radio Dabanga (in arabo)",
+      "url": "https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b3%d9%84%d8%ad%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d8%b5%d8%af-%d9%87%d8%ac%d9%88%d9%85-%d8%b9%d9%84%d9%89-%d9%85%d9%86%d8%b7%d9%82%d8%a9-%d9%8a"
+     },
+     {
+      "nome": "Radio Dabanga",
+      "url": "https://www.dabangasudan.org/en/all-news/article/saf-drone-strikes-kill-16-civilians-in-west-kordofan"
+     },
+     {
+      "nome": "Radio Tamazuj",
+      "url": "https://www.radiotamazuj.org/en/news/article/nine-killed-in-drone-strikes-in-west-darfur"
+     },
+     {
+      "nome": "Elhasel (Sudan), che riprende Ultra Sudan",
+      "url": "https://elhasel.com/en/news/story/382"
      }
     ]
    }
@@ -1285,6 +1411,28 @@
      {
       "nome": "The Times of Israel",
       "url": "https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-18",
+    "testo": "Il premier israeliano Gadi Eisenkot esclude il ritiro in tempi prevedibili: le truppe resteranno sulla linea gialla e Hamas dovrà essere smantellato entro diciotto mesi, anche con la forza. Conferma però l'adesione al piano statunitense in venti punti, di cui discuterà con Trump il 22 dicembre, mentre i mediatori cercano di avviare la seconda fase. Sei organizzazioni ONU e umanitarie non vedono allentamenti sugli aiuti.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar, Paese mediatore)",
+      "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot"
+     },
+     {
+      "nome": "Xinhua (agenzia di Stato cinese)",
+      "url": "https://english.news.cn/20261218/2597d674367344dc8dad1d63f9995181/c.html"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "url": "https://english.aawsat.com/arab-world/5354292-gaza-mediators-step-efforts-revive-stalled-peace-deal"
+     },
+     {
+      "nome": "Reuters (via Charlotte Observer)",
+      "url": "https://www.charlotteobserver.com/news/nation-world/world/article318624320.html"
      }
     ]
    }
@@ -1664,6 +1812,32 @@
      {
       "nome": "Consiglio dell'UE",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-18",
+    "testo": "Droni colpiscono tre mercantili davanti al delta romeno del Danubio, sulla rotta dell'export ucraino e a pochi chilometri da un Paese NATO; Bucarest chiama in causa la guerra russa senza indicare da dove siano partiti. L'Ucraina colpisce di nuovo il ponte di Kerč, che collega la Russia alla Crimea occupata. Zelensky propone di unire le tre tregue festive in un solo cessate il fuoco dal 24 dicembre all'8 gennaio, ma non ha segnali da Mosca.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+     },
+     {
+      "nome": "Ministero degli Esteri romeno (via Agerpres)",
+      "url": "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---ministerul-afacerilor-externe--1623993"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
+     },
+     {
+      "nome": "Reuters (via U.S. News)",
+      "url": "https://usnews.com/news/world/articles/2026-12-18/ukraine-attacks-crimean-bridge-moscow-installed-official-says"
+     },
+     {
+      "nome": "Meduza (russa, indipendente)",
+      "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
      }
     ]
    }
@@ -2134,6 +2308,24 @@
      {
       "nome": "Iran International (opposizione, finanziamenti contestati)",
       "url": "https://www.iranintl.com/en/202612175890"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-18",
+    "testo": "L'Organizzazione marittima internazionale conta in una settimana quindici navi attaccate e otto marittimi uccisi. I Pasdaran annunciano controlli senza limitazioni sui travasi di greggio da nave a nave nello Stretto, il metodo con cui parte del petrolio aggira le loro restrizioni; Washington sanziona dodici società di sette Paesi per il commercio di petrolio iraniano.",
+    "fonti": [
+     {
+      "nome": "United Against Nuclear Iran (New York, ostile al governo iraniano), che riporta i dati dell'IMO",
+      "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-18-2026"
+     },
+     {
+      "nome": "Xinhua (agenzia di Stato cinese)",
+      "url": "http://english.news.cn/20261218/05ec8b0bec7948e18fe7788819534e5b/c.html"
+     },
+     {
+      "nome": "Iran International (in arabo; opposizione, finanziamenti contestati)",
+      "url": "https://www.iranintl.com/ar/202612187538"
      }
     ]
    }

@@ -290,6 +290,100 @@
  },
  {
   "data": "2026-12-19",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Romania: droni colpiscono tre mercantili davanti al delta del Danubio, Bucarest parla di escalation irresponsabile e accusa la guerra russa",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "In due ondate sono state centrate la cisterna Oris Sofi, diretta al porto ucraino di Izmail, e altre due navi, queste ultime a meno di nove chilometri dalla costa di un Paese NATO. Il comandante della prima, dato per disperso, è stato poi ritrovato ferito secondo il Kyiv Independent. Le autorità romene non indicano da dove siano partiti i droni; il ministero degli Esteri collega gli attacchi alle azioni destabilizzanti di Mosca. Caccia romeni e alleati si sono alzati in volo più volte; sei giorni prima delle tregue annunciate è colpita la rotta danubiana dell'export ucraino.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Drones hit three ships off Romania, leaving one captain missing",
+      "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+     },
+     {
+      "nome": "Ministero degli Esteri romeno (via Agerpres)",
+      "titolo": "Comunicat de presă - Ministerul Afacerilor Externe",
+      "url": "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---ministerul-afacerilor-externe--1623993"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Drones strike 3 ships off Romania's Black Sea coast",
+      "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina: colpito di nuovo il ponte di Kerč verso la Crimea occupata, Zelensky propone una tregua continua dal 24 dicembre all'8 gennaio",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "L'attacco ucraino ferma per alcune ore il traffico ferroviario sul ponte costruito da Mosca dopo l'annessione illegale del 2014; il Cremlino promette riparazioni rapide. Lo stesso giorno il presidente ucraino Volodymyr Zelensky riferisce di aver discusso con l'inviato statunitense Steve Witkoff l'unione delle tre pause di 48 ore già concordate in un solo cessate il fuoco, esteso al Mar Nero, ma di non aver ricevuto segnali da Mosca.",
+    "fonti": [
+     {
+      "nome": "Reuters (via U.S. News)",
+      "titolo": "Ukraine Attacks Crimean Bridge a Week Before US-Negotiated Holiday Ceasefire",
+      "url": "https://usnews.com/news/world/articles/2026-12-18/ukraine-attacks-crimean-bridge-moscow-installed-official-says"
+     },
+     {
+      "nome": "Meduza (russa, indipendente)",
+      "titolo": "Zelensky calls for an uninterrupted ceasefire from December 24 to January 8",
+      "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+     }
+    ]
+   },
+   {
+    "titolo": "Germania: dodici Länder su sedici votano per studiare la messa al bando dell'AfD, il primo capo di governo regionale del partito si oppone in aula",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "Il Bundesrat, la camera dei Länder, chiede un gruppo di lavoro con lo Stato federale che valuti entro novembre 2027, senza esito prestabilito, se ci siano le basi per un divieto dell'Alternativa per la Germania (AfD), il partito di estrema destra, o per toglierle i fondi pubblici. Non è un ricorso alla Corte costituzionale. Contrarie Baviera e Sassonia-Anhalt, il cui ministro-presidente Ulrich Siegmund, dell'AfD, lo definisce un tentativo disperato di eliminare un concorrente; astenute Sassonia e Assia. Il ministro dell'Interno Alexander Dobrindt, cristiano-sociale, preferirebbe un collegio di giudici indipendenti.",
+    "fonti": [
+     {
+      "nome": "Tagesschau (ARD, TV pubblica tedesca)",
+      "titolo": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
+      "url": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html"
+     },
+     {
+      "nome": "ORF (TV pubblica austriaca)",
+      "titolo": "Verbotsverfahren gegen AfD wird geprüft",
+      "url": "https://orf.at/stories/3451403"
+     },
+     {
+      "nome": "DW",
+      "titolo": "Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren",
+      "url": "https://www.dw.com/de/bundesrat-beschliesst-arbeitsgruppe-fuer-afd-pruefverfahren/a-80262308"
+     }
+    ]
+   },
+   {
+    "titolo": "Difesa europea: Berlino compra metà di KNDS, il costruttore dei Leopard diventa per intero franco-tedesco e statale",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "La banca pubblica KfW firma per conto del governo tedesco l'acquisto del 50% del gruppo nato nel 2015 dalla fusione tra la tedesca Krauss-Maffei Wegmann e la francese Nexter; l'altra metà resta allo Stato francese. Il prezzo, secondo la stampa tedesca, è di 6,6 miliardi di euro. L'ingresso, deciso dopo lo stallo della quotazione in borsa, arriva nell'anno in cui è fallito il progetto comune per il caccia di nuova generazione.",
+    "fonti": [
+     {
+      "nome": "KfW (banca pubblica tedesca, comunicato)",
+      "titolo": "KfW acquires 50 percent of KNDS N.V. on behalf of the Federal Government",
+      "url": "https://www.kfw.de/About-KfW/Newsroom/Latest-News/News-Details_917952.html"
+     },
+     {
+      "nome": "AFP (via France 24)",
+      "titolo": "Berlin acquires half of Franco-German defence group KNDS",
+      "url": "https://www.france24.com/en/live-news/20261218-berlin-acquires-half-of-franco-german-defence-group-knds"
+     },
+     {
+      "nome": "Berliner Zeitung",
+      "titolo": "Bund steigt mit 50 Prozent beim Rüstungskonzern KNDS ein",
+      "url": "https://www.berliner-zeitung.de/article/bund-steigt-mit-50-prozent-bei-knds-ein-10717439"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-19_europa"
+ },
+ {
+  "data": "2026-12-19",
   "area": "africa",
   "voci": [
    {

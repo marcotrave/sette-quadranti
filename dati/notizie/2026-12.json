@@ -1,6 +1,120 @@
 [
  {
   "data": "2026-12-19",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Libano: il Consiglio di sicurezza regola l'uscita dell'UNIFIL entro il 2027 e le toglie la sorveglianza della tregua con Israele",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "La risoluzione 2844, scritta dalla Francia, passa con 13 voti e le astensioni di Russia e Cina. Il mandato della missione, nata nel 1978, finisce comunque il 31 dicembre: i circa 7.500 caschi blu avranno tutto il 2027 per ritirarsi e nel frattempo potranno sminare, scortare convogli umanitari e aiutare l'esercito libanese, non più riferire sul rispetto della risoluzione 1701. Entro il 31 marzo il Consiglio deciderà quale sostegno dare dopo. Il premier libanese Nawaf Salam approva pur lamentando che manca la richiesta di un cessate il fuoco permanente; Hezbollah obietta che il testo ignora l'occupazione israeliana di parte del sud.",
+    "fonti": [
+     {
+      "nome": "Arab News (Riad, saudita, allineato)",
+      "titolo": "Security Council sets terms for UN peacekeepers' exit from Lebanon, strips them of monitoring role",
+      "url": "https://www.arabnews.com/middle-east/security-council-sets-terms-for-un-peacekeepers-exit-from-lebanon-strips-them-of-monitoring-role-3016962"
+     },
+     {
+      "nome": "Al-Monitor (testo AFP)",
+      "titolo": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council",
+      "url": "https://www.al-monitor.com/originals/2026/12/lebanon-peacekeepers-continue-missions-during-2027-drawdown-un-security-council"
+     },
+     {
+      "nome": "Reuters (via U.S. News)",
+      "titolo": "UN Security Council Backs Phased UNIFIL Exit From Lebanon",
+      "url": "https://usnews.com/news/world/articles/2026-12-18/un-security-council-backs-phased-unifil-exit-from-lebanon"
+     },
+     {
+      "nome": "L'Orient Today (Beirut)",
+      "titolo": "UN Security Council adopts resolution on phased UNIFIL withdrawal from Lebanon in 2027",
+      "url": "https://today.lorientlejour.com/article/1558270/un-security-council-adopts-resolution-on-phased-unifil-withdrawal-from-lebanon-in-2027.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Guerra Houthi-Arabia Saudita: gli Houthi rivendicano attacchi a raffinerie e centrali da Riad alla Provincia orientale, Riad ne conferma uno a Jazan",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "Il portavoce militare degli Houthi, Yahya Saree, parla di cinque operazioni contro impianti energetici e truppe saudite, in risposta ai raid sul porto yemenita di Ras Isa. La coalizione a guida saudita riconosce solo il colpo a una stazione elettrica nella regione di Jazan, il secondo in tre giorni, senza feriti e con interruzioni limitate, e il giorno prima l'intercettazione di missili e droni. Il centro studi yemenita South24 registra 159 raid aerei nella prima metà di dicembre, più del doppio che a inizio novembre, e ne attribuisce 155 all'Arabia Saudita.",
+    "fonti": [
+     {
+      "nome": "Reuters (via U.S. News)",
+      "titolo": "Yemen's Houthis Say They Targeted Energy Facilities Across Saudi Arabia",
+      "url": "https://usnews.com/news/world/articles/2026-12-18/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia"
+     },
+     {
+      "nome": "Al Arabiya English (saudita, allineata)",
+      "titolo": "Houthis attacked power distribution station in Jazan, Saudi-led coalition says",
+      "url": "https://english.alarabiya.net/News/middle-east/2026/12/18/houthis-attacked-power-distribution-station-in-jazan-saudiled-coalition-says"
+     },
+     {
+      "nome": "South24 Center (Yemen, vicino alle istanze del Sud; analisi)",
+      "titolo": "From Taiz's Mountains to Riyadh's Skyline: Yemen's War in Numbers",
+      "url": "https://south24.net/news/newse.php?nid=5942"
+     }
+    ]
+   },
+   {
+    "titolo": "Hormuz: otto marittimi uccisi in una settimana secondo l'agenzia marittima dell'ONU, i Pasdaran minacciano i travasi di greggio tra navi",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "Chiudendo a Londra il comitato per la sicurezza marittima, il segretario generale dell'Organizzazione marittima internazionale Arsenio Dominguez conta quindici navi attaccate in sette giorni e chiede agli Stati misure concrete. Lo stesso giorno la marina dei Guardiani della rivoluzione iraniani annuncia una sorveglianza senza limitazioni sui trasferimenti non autorizzati di petrolio da nave a nave; attribuisce a mine gli incendi di quattro petroliere, versione che Washington respinge. Gli Stati Uniti sanzionano altre dodici società di sette Paesi per il commercio di greggio e petrolchimici iraniani.",
+    "fonti": [
+     {
+      "nome": "United Against Nuclear Iran (New York, ostile al governo iraniano), che riporta i dati dell'IMO",
+      "titolo": "Iran Shipping Update – December 18, 2026",
+      "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-18-2026"
+     },
+     {
+      "nome": "Xinhua (agenzia di Stato cinese)",
+      "titolo": "Iran's IRGC warns of \"greater seriousness\" against vessels involved in STS oil transfer in Hormuz Strait",
+      "url": "http://english.news.cn/20261218/05ec8b0bec7948e18fe7788819534e5b/c.html"
+     },
+     {
+      "nome": "Euronews",
+      "titolo": "At least six tankers hit near Hormuz as IRGC announces 'new phase' of control",
+      "url": "http://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+     },
+     {
+      "nome": "Iran International (in arabo; opposizione, finanziamenti contestati)",
+      "titolo": "عقوبات على 4 أفراد و12 شركة بـ 7 دول",
+      "url": "https://www.iranintl.com/ar/202612187538"
+     }
+    ]
+   },
+   {
+    "titolo": "Gaza: Eisenkot esclude un ritiro in tempi prevedibili e si dà diciotto mesi per smantellare Hamas, i mediatori provano a riaprire l'accordo",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-18",
+    "sintesi": "Il premier israeliano Gadi Eisenkot, in carica dal 10 dicembre, dichiara che le truppe non arretreranno dalla linea gialla che divide la Striscia e che resta fedele al piano statunitense in venti punti; martedì 22 incontrerà in Florida il presidente statunitense Donald Trump. Fonti egiziane e palestinesi riferiscono invece di nuovi sforzi per passare alla seconda fase della tregua, dopo l'intesa sulla polizia. Sei organizzazioni ONU e umanitarie sentite da Reuters non vedono alcun allentamento dei limiti agli aiuti con il nuovo governo.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar, Paese mediatore)",
+      "titolo": "Israeli military to remain in Gaza 'a very long time': Eisenkot",
+      "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot"
+     },
+     {
+      "nome": "Xinhua (agenzia di Stato cinese)",
+      "titolo": "New Israeli PM vows to dismantle Hamas' military, governing capabilities within 18 months",
+      "url": "https://english.news.cn/20261218/2597d674367344dc8dad1d63f9995181/c.html"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "titolo": "Gaza Mediators Step Up Efforts to Revive Stalled Peace Deal",
+      "url": "https://english.aawsat.com/arab-world/5354292-gaza-mediators-step-efforts-revive-stalled-peace-deal"
+     },
+     {
+      "nome": "Reuters (via Charlotte Observer)",
+      "titolo": "Aid groups say Gaza aid curbs persist under new Israeli government",
+      "url": "https://www.charlotteobserver.com/news/nation-world/world/article318624320.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-19_mena"
+ },
+ {
+  "data": "2026-12-19",
   "area": "latam",
   "voci": [
    {

@@ -1,5 +1,76 @@
 [
  {
+  "data": "2026-12-20",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "Petrolio: con gli attacchi estesi oltre Hormuz si restringe la rotta dei travasi, parte del traffico si sposta verso l'Oman e l'India",
+    "natura": "fatto",
+    "quando": "2026-12-19",
+    "sintesi": "Le navi navetta portano il greggio fuori dallo stretto e lo travasano su altre petroliere nel golfo di Oman: secondo la società di dati Vortexa circa una su cinque, sulle 174 impiegate, è stata colpita almeno una volta. I flussi attraverso Hormuz sono scesi al 60% circa del livello prebellico nella prima settimana di dicembre, dall'85% di ottobre, e alcuni operatori hanno trasferito i travasi al largo dell'India occidentale. Le stime divergono: un analista sentito da Reuters vede i travasi già in ripresa. Il Brent ha chiuso venerdì 18 a 90,02 dollari, oltre il 5% in più in una settimana.",
+    "fonti": [
+     {
+      "nome": "CNN",
+      "titolo": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
+      "url": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+      "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Oil prices post 5 per cent weekly gain as Iran escalates Hormuz attacks",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+     }
+    ]
+   },
+   {
+    "titolo": "Intelligenza artificiale: l'Assemblea generale ONU approva con 80 voti contro 58 una risoluzione scritta dalla Russia, l'Occidente vota contro",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Il testo, con 39 astensioni, sostiene il gruppo scientifico internazionale sull'intelligenza artificiale e il dialogo globale sulla sua regolazione, due organismi ONU già esistenti, e chiede trasferimento di tecnologia ai Paesi meno avanzati. Tra i promotori figurano Bielorussia, Iran, Corea del Nord e Cuba; Mosca lo presenta come una vittoria del Sud globale. Già in commissione l'Unione europea aveva motivato il no: la bozza anticipa negoziati ancora aperti e si discosta dagli impegni presi. Nella stessa seduta gli Stati Uniti sono stati i soli a votare contro i testi su flussi finanziari illeciti e riduzione dei disastri.",
+    "fonti": [
+     {
+      "nome": "Nazioni Unite, resoconto di seduta GA/12820",
+      "titolo": "General Assembly Adopts 36 Resolutions, 3 Decisions, including on Palestinian Natural Resources, AI Governance",
+      "url": "https://press.un.org/en/2026/ga12820.doc.htm"
+     },
+     {
+      "nome": "Nazioni Unite, resoconto della Seconda commissione",
+      "titolo": "Second Committee Approves 13 Resolutions, amid Divisions over AI Governance, International Trade",
+      "url": "https://press.un.org/en/2026/gaef3632.doc.htm"
+     },
+     {
+      "nome": "Missione russa all'ONU (voce ufficiale)",
+      "titolo": "Press Release on the Adoption of a Russian-sponsored UNGA Resolution on AI",
+      "url": "https://russiaun.ru/en/news/517122026"
+     },
+     {
+      "nome": "Interfax (agenzia privata russa)",
+      "titolo": "ГА ООН приняла инициированную РФ резолюцию в поддержку независимой международной научной группы по ИИ",
+      "url": "https://www.interfax.ru/russia/1137681"
+     }
+    ]
+   },
+   {
+    "titolo": "Sicurezza nucleare: droni e attacchi ai veicoli isolano la centrale occupata di Zaporižžja, l'AIEA chiede un accordo sulle consegne di gasolio",
+    "natura": "fatto",
+    "quando": "2026-12-17",
+    "sintesi": "Fonte unica: l'Agenzia internazionale per l'energia atomica (AIEA), in parte sulla base di quanto riferito dall'amministrazione dell'impianto ucraino sotto occupazione russa. Sospesi gli spostamenti del personale tra la centrale ed Enerhodar; il 15 dicembre è stata attaccata un'autocisterna di gasolio a circa due chilometri dal sito, il 16 un drone ha bucato il tetto del centro di addestramento. Il gasolio alimenta i generatori d'emergenza, accesi il 9 dicembre per la ventinovesima perdita di corrente esterna. Il direttore generale Rafael Grossi condanna l'attacco senza indicarne l'autore e chiede a entrambe le parti condizioni concordate per i rifornimenti.",
+    "fonti": [
+     {
+      "nome": "AIEA",
+      "titolo": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-380-iaea-director-general-statement-on-situation-in-ukraine"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-20_globale"
+ },
+ {
   "data": "2026-12-19",
   "area": "nordamerica",
   "voci": [

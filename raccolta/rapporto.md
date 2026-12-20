@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-20 08:26 UTC
+# Raccolta feed — 2026-12-20 08:46 UTC
 
-Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 965.
+Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 970.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 965.
 | europa | RFE/RL | OK | 7 | 20 | (feed scoperto: https://www.rferl.org/api/) |
 | europa | Rapporteur (ex Euractiv) | OK | 4 | 100 |  |
 | europa | SEAE (Servizio europeo per l'azione esterna) | ERRORE | 0 | 0 |  |
-| europa | The Moscow Times | OK | 4 | 50 |  |
+| europa | The Moscow Times | OK | 5 | 50 |  |
 | europa | The Times of Central Asia | OK | 0 | 10 |  |
 | europa | Ukrainska Pravda | OK | 20 | 20 |  |
 | globale | AIEA (dichiarazioni del Direttore generale) | OK | 0 | 15 |  |
@@ -62,13 +62,13 @@ Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 965.
 | indopacifico | Lowy Interpreter | OK | 0 | 50 |  |
 | indopacifico | Observer Research Foundation | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | indopacifico | Rappler | OK | 10 | 10 |  |
-| indopacifico | Scroll | OK | 32 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
+| indopacifico | Scroll | OK | 34 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
 | indopacifico | South China Morning Post | OK | 50 | 50 |  |
 | indopacifico | The Daily Star | OK | 0 | 10 |  |
 | indopacifico | The Diplomat | OK | 0 | 96 |  |
 | indopacifico | The Irrawaddy | OK | 2 | 10 |  |
 | indopacifico | The Wire | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| indopacifico | Yonhap | OK | 46 | 102 |  |
+| indopacifico | Yonhap | OK | 47 | 102 |  |
 | latam | Agência Brasil | OK | 10 | 10 |  |
 | latam | Agência Pública | OK | 1 | 10 |  |
 | latam | Americas Quarterly | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
@@ -88,10 +88,10 @@ Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 965.
 | latam | Razón Pública | OK | 0 | 10 |  |
 | mena | +972 Magazine | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Al Jazeera | OK | 25 | 25 |  |
-| mena | Al-Monitor | OK | 15 | 20 |  |
+| mena | Al-Monitor | OK | 13 | 20 |  |
 | mena | Amwaj.media | OK | 1 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 70 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 73 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | Enab Baladi | OK | 4 | 20 |  |
 | mena | Mada Masr | OK | 1 | 10 |  |
@@ -99,7 +99,7 @@ Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 965.
 | mena | Nawaat | OK | 1 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
 | mena | The National (Abu Dhabi, filogovernativo) | OK | 26 | 100 |  |
-| mena | The New Arab | OK | 34 | 105 |  |
+| mena | The New Arab | OK | 33 | 103 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 0 | 15 |  |
@@ -120,5 +120,5 @@ Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 965.
 | trasversale | Il Post Esteri | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | trasversale | NPR World | OK | 4 | 10 |  |
 | trasversale | PBS NewsHour | OK | 20 | 20 |  |
-| trasversale | RFI (en) | OK | 8 | 22 |  |
+| trasversale | RFI (en) | OK | 9 | 22 |  |
 | trasversale | The Guardian World | OK | 28 | 45 |  |

@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-20T08:26:28.239110+00:00",
+ "generato": "2026-12-20T08:46:20.176076+00:00",
  "ore": 36,
  "voci": [
   {
@@ -99,13 +99,6 @@
    "titolo": "Zimbabwe: inquiétude après la mort de douze hippopotames, l'hypothèse de l'anthrax écartée",
    "link": "https://www.rfi.fr/fr/afrique/20261219-zimbabwe-inqui%C3%A9tude-apr%C3%A8s-la-mort-de-douze-hippopotames-l-hypoth%C3%A8se-de-l-anthrax-%C3%A9cart%C3%A9e",
    "data": "2026-12-19T14:49:15+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Actualite.cd",
-   "titolo": "Ebola en RDC:auprès de Judith Suminwa, le DG de l’OMS insiste sur la sécurité et l’accès sans entrave des équipes sanitaires aux populations touchées",
-   "link": "https://actualite.cd/2026/12/19/ebola-en-rdcaupres-de-judith-suminwa-le-dg-de-loms-insiste-sur-la-securite-et-lacces",
-   "data": "2026-12-19T15:45:10+00:00"
   },
   {
    "area": "africa",
@@ -375,6 +368,13 @@
   },
   {
    "area": "africa",
+   "testata": "Actualite.cd",
+   "titolo": "RDC : Félix Tshisekedi exige des éclaircissements sur la présence présumée d’uranium dans les minerais exportés",
+   "link": "https://actualite.cd/2026/12/20/rdc-felix-tshisekedi-exige-des-eclaircissements-sur-la-presence-presumee-duranium-dans",
+   "data": "2026-12-20T07:53:33+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "The Africa Report",
    "titolo": "Africa’s power brokers: The top 10 networks that shaped 2026",
    "link": "https://www.theafricareport.com/440017/africas-power-brokers-the-top-10-networks-that-shaped-2026/",
@@ -638,13 +638,6 @@
    "titolo": "РПЦ продолжает разорять древнерусскую коллекцию Третьяковки",
    "link": "https://novayagazeta.eu/articles/2026/12/19/rpts-prodolzhaet-razoriat-drevnerusskuiu-kollektsiiu-tretiakovki",
    "data": "2026-12-19T13:19:14+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "Ukrainska Pravda",
-   "titolo": "Zaporizhzhia's air defence strengthened – Ukrainian military",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068513/",
-   "data": "2026-12-19T13:25:00+00:00"
   },
   {
    "area": "europa",
@@ -991,6 +984,13 @@
   },
   {
    "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "Zelenskyy struggles to appoint new ambassador to US – Financial Times",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068574/",
+   "data": "2026-12-20T07:15:00+00:00"
+  },
+  {
+   "area": "europa",
    "testata": "Novaya Gazeta Europe",
    "titolo": "Сербия привлечет международных экспертов к расследованию взрывов на оборонном заводе",
    "link": "https://novayagazeta.eu/articles/2026/12/20/serbiia-privlechet-mezhdunarodnykh-ekspertov-k-rassledovaniiu-vzryvov-na-oboronnom-zavode-news",
@@ -1030,6 +1030,13 @@
    "titolo": "U.S. Links Russia's GRU Military Intelligence to Serbia Plant Blasts, NYT Reports",
    "link": "https://www.themoscowtimes.com/2026/12/20/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports-a812577",
    "data": "2026-12-20T08:22:32+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "The Moscow Times",
+   "titolo": "Ukraine Says It Hit Oil Refinery in Southern Russia’s Krasnodar Region",
+   "link": "https://www.themoscowtimes.com/2026/12/20/ukraine-says-it-hit-oil-refinery-in-southern-russias-krasnodar-region-a812578",
+   "data": "2026-12-20T08:39:51+00:00"
   },
   {
    "area": "globale",
@@ -1475,13 +1482,6 @@
   {
    "area": "indopacifico",
    "testata": "South China Morning Post",
-   "titolo": "China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan",
-   "link": "https://www.scmp.com/business/china-business/article/3378655/chinas-blingiest-car-zeekr-turns-heads-diamond-studded-us200000-minivan",
-   "data": "2026-12-19T08:00:11+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "South China Morning Post",
    "titolo": "Why Turkey and Central Asia are joining a US-backed route around Russia and Iran",
    "link": "https://www.scmp.com/week-asia/politics/article/3378694/why-turkey-and-central-asia-are-joining-us-backed-route-around-russia-and-iran",
    "data": "2026-12-19T08:00:13+00:00"
@@ -1775,13 +1775,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "£190m corruption case: Dec 23 hearing unlikely to proceed as Imran's counsel goes abroad",
-   "link": "https://www.dawn.com/news/2052368/ps190m-corruption-case-dec-23-hearing-unlikely-to-proceed-as-imrans-counsel-goes-abroad",
-   "data": "2026-12-19T14:54:22+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Scroll",
    "titolo": "‘A sharp flash of light’: The lost memoir of a Hiroshima survivor vividly recalls the blast",
    "link": "https://scroll.in/article/1097766/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast?utm_source=rss&utm_medium=public",
@@ -1828,13 +1821,6 @@
    "titolo": "Bilawal says 'conspiracies' afoot to divide Sindh",
    "link": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh",
    "data": "2026-12-19T17:32:19+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "CNA Singapore",
-   "titolo": "South Africa's Pretorius ruled out of England series with broken thumb",
-   "link": "https://www.channelnewsasia.com/sport/south-africas-pretorius-ruled-out-england-series-broken-thumb-6727466",
-   "data": "2026-12-19T20:16:57+00:00"
   },
   {
    "area": "indopacifico",
@@ -2559,10 +2545,24 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Scroll",
+   "titolo": "Ensure Sikh, non-Christian students are not forced to join Christmas celebrations, NHRC tells states",
+   "link": "https://scroll.in/latest/1097869/ensure-sikh-non-christian-students-are-not-forced-to-join-christmas-celebrations-nhrc-tells-states?utm_source=rss&utm_medium=public",
+   "data": "2026-12-20T07:53:59+00:00"
+  },
+  {
+   "area": "indopacifico",
    "testata": "Dawn",
    "titolo": "FO summons New Delhi diplomat to lodge protest over Pakistani farmer's killing by Indian force",
    "link": "https://www.dawn.com/news/2052559/fo-summons-new-delhi-diplomat-to-lodge-protest-over-pakistani-farmers-killing-by-indian-force",
    "data": "2026-12-20T07:56:21+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Scroll",
+   "titolo": "‘Everything is a miracle of contrast’: Read Syed Mujtaba Ali’s short story about Christmas parties",
+   "link": "https://scroll.in/article/1097764/everything-is-a-miracle-of-contrast-read-syed-mujtaba-alis-short-story-about-christmas-parties?utm_source=rss&utm_medium=public",
+   "data": "2026-12-20T08:00:00+00:00"
   },
   {
    "area": "indopacifico",
@@ -2580,10 +2580,38 @@
   },
   {
    "area": "indopacifico",
+   "testata": "South China Morning Post",
+   "titolo": "How many more data breaches before companies in Hong Kong act?",
+   "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378500/how-many-more-data-breaches-companies-hong-kong-act",
+   "data": "2026-12-20T08:30:07+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Yonhap",
+   "titolo": "Heroes sign free agent outfielder Kim Ho-ryung",
+   "link": "https://en.yna.co.kr/view/AEN20261220002800315",
+   "data": "2026-12-20T08:34:47+00:00"
+  },
+  {
+   "area": "indopacifico",
    "testata": "Dawn",
-   "titolo": "Cyber attacks hit Australia's Home Affairs department, Canada's Alberta govt systems",
-   "link": "https://www.dawn.com/news/2052561/cyber-attacks-hit-australias-home-affairs-department-canadas-alberta-govt-systems",
-   "data": "2026-12-20T08:23:59+00:00"
+   "titolo": "PIA privatisation being developed into academic case study by Karachi's IBA: PM's adviser",
+   "link": "https://www.dawn.com/news/2052553/pia-privatisation-being-developed-into-academic-case-study-by-karachis-iba-pms-adviser",
+   "data": "2026-12-20T08:35:04+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Dawn",
+   "titolo": "Cyber attacks hit Australia's Home Affairs department, govt systems in Canada's Alberta",
+   "link": "https://www.dawn.com/news/2052561/cyber-attacks-hit-australias-home-affairs-department-govt-systems-in-canadas-alberta",
+   "data": "2026-12-20T08:37:34+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "CNA Singapore",
+   "titolo": "Canada's Alberta province says cyberattack on government systems may affect 350,000 people",
+   "link": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821",
+   "data": "2026-12-20T08:39:27+00:00"
   },
   {
    "area": "latam",
@@ -2997,13 +3025,6 @@
    "titolo": "“No vamos a perder ninguna pelea”: en la mente del agente de la Patrulla Fronteriza que disparó a una mujer de Chicago",
    "link": "https://elpais.com/us/migracion/2026-12-19/no-vamos-a-perder-ninguna-pelea-en-la-mente-del-agente-de-la-patrulla-fronteriza-que-disparo-a-una-mujer-de-chicago.html",
    "data": "2026-12-19T10:05:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Los tres hombres son asesinados en la Sierra del Lacandón durante una emboscada armada",
-   "link": "https://www.infobae.com/guatemala/2026/12/19/los-tres-hombres-son-asesinados-en-la-sierra-del-lacandon-durante-una-emboscada-armada/",
-   "data": "2026-12-19T10:07:14+00:00"
   },
   {
    "area": "latam",
@@ -3932,7 +3953,7 @@
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "El año terrible de los cubanos, entre el cerco de Trump y la incertidumbre: “Tengo 80 años y nunca vi nada parecido”",
+   "titolo": "El año terrible de los cubanos: “Tengo 80 años y nunca vi nada parecido”",
    "link": "https://elpais.com/america/2026-12-20/el-ano-terrible-de-los-cubanos-entre-el-cerco-de-trump-y-la-incertidumbre-tengo-80-anos-y-nunca-vi-nada-parecido.html",
    "data": "2026-12-20T04:40:00+00:00"
   },
@@ -4016,15 +4037,15 @@
   {
    "area": "latam",
    "testata": "Infobae América",
-   "titolo": "Uruguay prevé un leve repunte para la temporada de verano: las “turbulencias” que inquietan a los operadores",
-   "link": "https://www.infobae.com/america/america-latina/2026/12/20/uruguay-preve-un-leve-repunte-para-la-temporada-de-verano-las-turbulencias-que-inquietan-a-los-operadores/",
+   "titolo": "La tecnología que convirtió a Tom Hanks en cinco figuras de “El expreso polar”",
+   "link": "https://www.infobae.com/entretenimiento/2026/12/20/la-tecnologia-que-convirtio-a-tom-hanks-en-cinco-figuras-de-el-expreso-polar/",
    "data": "2026-12-20T07:00:00+00:00"
   },
   {
    "area": "latam",
    "testata": "Infobae América",
-   "titolo": "La tecnología que convirtió a Tom Hanks en cinco figuras de “El expreso polar”",
-   "link": "https://www.infobae.com/entretenimiento/2026/12/20/la-tecnologia-que-convirtio-a-tom-hanks-en-cinco-figuras-de-el-expreso-polar/",
+   "titolo": "Uruguay prevé un leve repunte para la temporada de verano: las “turbulencias” que inquietan a los operadores",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/20/uruguay-preve-un-leve-repunte-para-la-temporada-de-verano-las-turbulencias-que-inquietan-a-los-operadores/",
    "data": "2026-12-20T07:00:00+00:00"
   },
   {
@@ -4049,25 +4070,11 @@
    "data": "2026-12-20T07:34:16+00:00"
   },
   {
-   "area": "mena",
-   "testata": "Al-Monitor",
-   "titolo": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council",
-   "link": "https://www.al-monitor.com/originals/2026/12/lebanon-peacekeepers-continue-missions-during-2027-drawdown-un-security-council",
-   "data": "2026-12-18T20:30:19+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al-Monitor",
-   "titolo": "Israel's Eisenkot urges calm after violent protests",
-   "link": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-urges-calm-after-violent-protests",
-   "data": "2026-12-18T20:30:19+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "The New Arab",
-   "titolo": "A new Middle East security architecture must derisk from the US",
-   "link": "https://www.newarab.com/opinion/new-middle-east-security-architecture-must-derisk-us",
-   "data": "2026-12-18T20:43:05+00:00"
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Ucrania lanzó un segundo bombardeo contra el puente de Crimea en menos de tres días: suspendieron el tráfico ferroviario",
+   "link": "https://www.infobae.com/america/mundo/2026/12/20/ucrania-lanzo-un-segundo-bombardeo-contra-el-puente-de-crimea-en-menos-de-tres-dias-suspendieron-el-trafico-ferroviario/",
+   "data": "2026-12-20T08:37:19+00:00"
   },
   {
    "area": "mena",
@@ -5422,17 +5429,31 @@
   },
   {
    "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "Israel PM Calls on Opposition to 'Act Responsibly' after Violent Protests",
+   "link": "https://english.aawsat.com/node/5354791",
+   "data": "2026-12-20T08:27:50+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "Report: US Believes Russia Was Behind Serbia Explosives Factory Blast",
+   "link": "https://english.aawsat.com/node/5354793",
+   "data": "2026-12-20T08:33:42+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "SpaceX Aims Again for Double Catch on Starship Rocket Launch",
+   "link": "https://english.aawsat.com/node/5354794",
+   "data": "2026-12-20T08:38:11+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "UAE weather warning: Rain in northern emirates, high winds to cause sharp drop in temperature",
    "link": "https://www.thenationalnews.com/news/uae/2026/12/20/uae-weather-warning-rain-in-northern-emirates-high-winds-to-cause-sharp-drop-in-temperature/",
    "data": "2026-12-20T09:12:00+00:00"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "Latest US military boat strike kills 3 in Caribbean",
-   "link": "https://thehill.com/policy/defense/6291697-us-military-caribbean-strike/",
-   "data": "2026-12-18T20:45:06+00:00"
   },
   {
    "area": "nordamerica",
@@ -5724,15 +5745,15 @@
   {
    "area": "nordamerica",
    "testata": "The Hill",
-   "titolo": "Live updates: Senate works past planned adjournment with Protect College Sports Act, FISA pending",
-   "link": "https://thehill.com/homenews/senate/6292455-live-senate-voting-bills-trump-tpusa/",
+   "titolo": "Will the AI companion era make us better or worse people?",
+   "link": "https://thehill.com/opinion/technology/6289007-ai-impact-humanity-relationships/",
    "data": "2026-12-19T14:00:00+00:00"
   },
   {
    "area": "nordamerica",
    "testata": "The Hill",
-   "titolo": "Will the AI companion era make us better or worse people?",
-   "link": "https://thehill.com/opinion/technology/6289007-ai-impact-humanity-relationships/",
+   "titolo": "Live updates: Senate works past planned adjournment with Protect College Sports Act, FISA pending",
+   "link": "https://thehill.com/homenews/senate/6292455-live-senate-voting-bills-trump-tpusa/",
    "data": "2026-12-19T14:00:00+00:00"
   },
   {
@@ -6002,18 +6023,18 @@
    "data": "2026-12-20T08:15:19+00:00"
   },
   {
+   "area": "nordamerica",
+   "testata": "The Hill",
+   "titolo": "Senate passes bipartisan health care package",
+   "link": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/",
+   "data": "2026-12-20T08:19:38+00:00"
+  },
+  {
    "area": "trasversale",
    "testata": "The Guardian World",
    "titolo": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
    "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
    "data": "2026-12-18T20:48:02+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "BBC World",
-   "titolo": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
-   "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-   "data": "2026-12-18T23:01:59+00:00"
   },
   {
    "area": "trasversale",
@@ -6091,6 +6112,13 @@
    "titolo": "Somali refugees without permanent residence can be deported, Rubio determines",
    "link": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
    "data": "2026-12-19T00:31:58+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "BBC World",
+   "titolo": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+   "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+   "data": "2026-12-19T01:13:58+00:00"
   },
   {
    "area": "trasversale",
@@ -6175,13 +6203,6 @@
    "titolo": "Israel's ties with Somaliland test hopes of improving relations with Turkey",
    "link": "https://www.rfi.fr/en/podcasts/international-report/20261219-israel-ties-with-somaliland-test-hopes-of-improving-relations-with-turkey",
    "data": "2026-12-19T11:11:10+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "French protests: 70,000 officers deployed amid fears of violence",
-   "link": "https://www.france24.com/en/french-protests-70-000-officers-deployed-amid-fears-of-violence",
-   "data": "2026-12-19T11:44:13+00:00"
   },
   {
    "area": "trasversale",
@@ -6486,6 +6507,13 @@
   },
   {
    "area": "trasversale",
+   "testata": "RFI (en)",
+   "titolo": "Several injured as protests against new Israeli government turn violent",
+   "link": "https://www.rfi.fr/en/international/20261219-several-injured-as-protests-against-new-israeli-government-turn-violent",
+   "data": "2026-12-19T20:17:54+00:00"
+  },
+  {
+   "area": "trasversale",
    "testata": "PBS NewsHour",
    "titolo": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
    "link": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
@@ -6756,6 +6784,13 @@
    "titolo": "Russian drones turn Ukrainian city into kill zone",
    "link": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
    "data": "2026-12-20T08:11:49+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "Hezbollah steps up Beirut protests with rally near Lebanese PM's office",
+   "link": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+   "data": "2026-12-20T08:30:52+00:00"
   }
  ]
 }

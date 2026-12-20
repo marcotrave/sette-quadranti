@@ -1,6 +1,110 @@
 [
  {
   "data": "2026-12-20",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Ecuador: 74 morti per El Niño dopo la frana di San Vicente, il governo chiede aiuti da Pechino a Washington",
+    "natura": "fatto",
+    "quando": "2026-12-19",
+    "sintesi": "Il bilancio ufficiale, aggiornato sabato, conta anche 18 dispersi e oltre 288.000 persone colpite a partire dall'allerta del 29 agosto; dodici vittime sono di venerdì, nella provincia costiera di Manabí. Il presidente Daniel Noboa ha mandato militari, polizia e vigili del fuoco. Il ministero degli Esteri annuncia aiuti a fondo perduto: 700.000 dollari dalla Cina, che ne sta trattando altri 3,9 milioni, un milione di euro dall'Unione europea, dodici canotti di soccorso dagli Stati Uniti.",
+    "fonti": [
+     {
+      "nome": "AP",
+      "titolo": "Lluvias por El Niño dejan 74 muertos en Ecuador; continúa búsqueda de desaparecidos",
+      "url": "http://apnews.com/article/ecuador-lluvias-fenomeno-el-nino-muertos-a9235e40cdf7977a97f079d56b7c998a"
+     },
+     {
+      "nome": "El Universo (Guayaquil)",
+      "titolo": "Cancillería confirma ayuda internacional para afectaciones por el fenómeno de El Niño en Ecuador",
+      "url": "https://www.eluniverso.com/politica/ejecutivo/cancilleria-confirma-ayuda-internacional-afectaciones-fenomeno-el-nino-ecuador-nota/"
+     },
+     {
+      "nome": "Infobae",
+      "titolo": "Ecuador gestiona ayuda internacional para hacer frente a los daños de El Niño",
+      "url": "https://www.infobae.com/america/america-latina/2026/12/20/ecuador-gestiona-ayuda-internacional-para-hacer-frente-a-los-danos-de-el-nino-que-ya-dejo-74-muertos-y-18-desaparecidos/"
+     }
+    ]
+   },
+   {
+    "titolo": "Colombia: il Congresso concede a De la Espriella sei mesi di poteri per sopprimere ministeri per decreto, il testo finale si vota entro lunedì",
+    "natura": "fatto",
+    "quando": "2026-12-19",
+    "sintesi": "La Camera ha approvato all'alba di sabato, con 102 voti contro 40, la legge di bilancio e austerità del presidente Abelardo de la Espriella, già passata al Senato. I due testi divergono su almeno trenta articoli, ma entrambi contengono la delega a fondere o abolire enti e a tagliare organici; restano fuori giustizia, Congresso e organi di controllo. La deputata colombiana María Fernanda Carrascal, del Patto storico (sinistra, all'opposizione), sostiene che il vero scopo era concentrare il potere. La Camera ha reintrodotto la patrimoniale, il Senato no.",
+    "fonti": [
+     {
+      "nome": "EFE (via Swissinfo)",
+      "titolo": "Ley de Rescate Económico de Colombia pasa a conciliación tras su aprobación en la Cámara",
+      "url": "https://www.swissinfo.ch/spa/ley-de-rescate-econ%C3%B3mico-de-colombia-pasa-a-conciliaci%C3%B3n-tras-su-aprobaci%C3%B3n-en-la-c%C3%A1mara/92572211"
+     },
+     {
+      "nome": "La Silla Vacía",
+      "titolo": "Oposición cuestiona poderes extra de Abelardo para recortar el Estado",
+      "url": "https://www.lasillavacia.com/en-vivo/oposicion-cuestiona-poderes-extra-de-abelardo-para-recortar-el-estado/"
+     }
+    ]
+   },
+   {
+    "titolo": "Venezuela: pubblicati i nomi dei 1.007 graziati, mancano Machado e González Urrutia e almeno 88 detenuti politici restano in carcere",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "L'elenco in Gazzetta ufficiale comprende collaboratori stretti della leader dell'opposizione María Corina Machado e Dinorah Figuera, capo della delegazione che tratta con il governo della presidente incaricata Delcy Rodríguez. L'ONG Foro Penal ha verificato 238 scarcerazioni; un'altra, Giustizia, incontro e perdono, conta almeno 148 persone ancora detenute e avverte che molti sono usciti con misure cautelari o umanitarie, non per effetto del decreto. Per Juanita Goebertus di Human Rights Watch le liberazioni, ancora parziali, rientrano in un negoziato sotto tutela di Washington.",
+    "fonti": [
+     {
+      "nome": "Efecto Cocuyo",
+      "titolo": "Ni Machado ni González Urrutia figuran entre los indultados por Delcy Rodríguez",
+      "url": "https://efectococuyo.com/politica/ni-machado-ni-gonzalez-urrutia-figuran-entre-los-indultados-por-delcy-rodriguez"
+     },
+     {
+      "nome": "El Diario (Venezuela)",
+      "titolo": "Justicia, Encuentro y Perdón exigió la libertad plena de al menos 148 presos políticos que siguen detenidos",
+      "url": "https://eldiario.com/2026/12/19/jep-libertad-presos-politicos/"
+     },
+     {
+      "nome": "DW",
+      "titolo": "Gobierno de Venezuela publica lista de las 1.007 personas indultadas",
+      "url": "https://www.dw.com/es/gobierno-de-venezuela-publica-lista-de-las-1007-personas-indultadas/a-80265421"
+     },
+     {
+      "nome": "DW (via Confidencial)",
+      "titolo": "Cuba y Venezuela: ¿qué hay detrás de la liberación de presos?",
+      "url": "https://confidencial.digital/mundo/cuba-y-venezuela-que-hay-detras-de-la-liberacion-de-presos/"
+     }
+    ]
+   },
+   {
+    "titolo": "Cuba: Pechino promette misure dopo le sanzioni americane ai fornitori di pannelli solari cinesi, Díaz-Canel nega ogni base per un attacco",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-19",
+    "sintesi": "Tra le undici entità che Washington ha sanzionato venerdì ci sono Albus e Sumai, società con sede a Cuba e in Cina che importano impianti fotovoltaici. L'ambasciatore cinese Hua Xin parla di abuso della giurisdizione extraterritoriale, senza precisare le contromisure. Lo stesso giorno il presidente cubano Miguel Díaz-Canel dichiara in Parlamento che un intervento militare sarebbe illegale e che un'intesa resta possibile. Per un'analisi di Latinoamérica21 l'appoggio di Pechino dà all'Avana soprattutto legittimazione internazionale.",
+    "fonti": [
+     {
+      "nome": "EFE (via Infobae)",
+      "titolo": "China dice que \"adoptará medidas\" tras las sanciones de EEUU a empresas vinculadas a Cuba",
+      "url": "https://www.infobae.com/america/agencias/2026/12/19/china-dice-que-adoptara-medidas-tras-las-sanciones-de-eeuu-a-empresas-vinculadas-a-cuba"
+     },
+     {
+      "nome": "Infobae",
+      "titolo": "China amenaza con represalias por sanciones de Estados Unidos a empresas vinculadas con Cuba",
+      "url": "https://www.infobae.com/cuba/2026/12/19/china-amenazo-con-represalias-tras-las-sanciones-de-estados-unidos-a-empresas-vinculadas-con-la-dictadura-cubana/"
+     },
+     {
+      "nome": "EFE (via Infobae)",
+      "titolo": "Díaz-Canel dice que EE.UU. no tiene \"fundamento militar o de seguridad\" para una invasión",
+      "url": "https://www.infobae.com/america/agencias/2026/12/19/diaz-canel-dice-que-eeuu-no-tiene-fundamento-militar-o-de-seguridad-para-una-invasion"
+     },
+     {
+      "nome": "Latinoamérica21",
+      "titolo": "Cuba: la paradoja de un poder debilitado con aliados",
+      "url": "https://latinoamerica21.com/es/cuba-la-paradoja-de-un-poder-debilitado-con-aliados"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-20_latam"
+ },
+ {
+  "data": "2026-12-20",
   "area": "globale",
   "voci": [
    {

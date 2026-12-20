@@ -1,6 +1,77 @@
 [
  {
   "data": "2026-12-20",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti: tre superstiti nell'attacco a un'imbarcazione nel Pacifico, salvati da un mercantile e diretti in Colombia",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "Il Comando sud statunitense rivendica il colpo contro un natante a basso profilo e cita informazioni sul suo ruolo nel traffico di droga, senza renderle pubbliche. Il mercantile Polar Chile ha recuperato i tre, poi passati alla Guardia costiera, che concorda con Bogotá la loro destinazione; identità e posizione giuridica non sono note. È il quinto attacco in tre settimane: dal settembre 2025 i morti sono almeno 253 e i critici contestano la legalità della campagna.",
+    "fonti": [
+     {
+      "nome": "AP",
+      "titolo": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
+      "url": "https://apnews.com/article/boat-strike-survivors-drugs-pacific-ocean-trump-9d7dab04c8464eff230a96249c904351"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Three survivors rescued after US boat strike in Pacific",
+      "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific"
+     },
+     {
+      "nome": "The Guardian",
+      "titolo": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-Iran: il futuro presidente della commissione Esteri del Senato annuncia un'indagine sull'origine della guerra, sulla legge della difesa si tratta ancora",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-19",
+    "sintesi": "Il democratico Chris Coons, che guiderà la commissione dal 3 gennaio con la nuova maggioranza, dice a Reuters di volere presto un'udienza su chi consigliò il presidente Donald Trump e sul mancato avviso ad alleati NATO e Paesi del Golfo. Frena invece su destituzioni immediate, come quella del segretario alla Difesa Pete Hegseth. Intanto il Senato, riunito nel fine settimana, valuta una versione ridotta della legge della difesa, limitata a stipendi e cantieri militari: il testo da 1.150 miliardi è fermo sui limiti alle operazioni contro l'Iran.",
+    "fonti": [
+     {
+      "nome": "Reuters (via Al-Monitor)",
+      "titolo": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+      "url": "https://www.al-monitor.com/originals/2026/12/exclusive-us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says"
+     },
+     {
+      "nome": "The Hill",
+      "titolo": "'Skinny NDAA' gains traction, but key senators demand vote on full $1.15T defense bill",
+      "url": "https://thehill.com/homenews/senate/6292324-senate-skinny-ndaa-traction/"
+     }
+    ]
+   },
+   {
+    "titolo": "Canada-Stati Uniti: Carney vede l'accordo sui dazi «quasi» fatto, ma la scadenza del 1° gennaio per il 50% sulle auto resta",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-18",
+    "sintesi": "Il primo ministro canadese Mark Carney dice a Radio-Canada che la firma potrebbe slittare al nuovo anno e che lavorerà durante le feste; tre giorni prima parlava di nessun progresso al G20. L'ambasciatore statunitense Pete Hoekstra invita a prendere molto sul serio la minaccia del presidente Donald Trump, ma ammette una breve proroga se i negoziati avanzano. L'ordine esecutivo che porterebbe i dazi dal 25 al 50% non è stato ancora emanato.",
+    "fonti": [
+     {
+      "nome": "CBC",
+      "titolo": "Canada should take Trump's Jan. 1 tariff threat on autos 'very seriously': U.S. ambassador",
+      "url": "https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697"
+     },
+     {
+      "nome": "AP",
+      "titolo": "Trump may delay 50% tariffs on Canadian vehicles, US ambassador says",
+      "url": "https://apnews.com/article/57c004fc44ca5a58f0564d2affa5fac6"
+     },
+     {
+      "nome": "Canadian Business News",
+      "titolo": "Carney Says Canada 'Almost There' on U.S. Tariff Deal",
+      "url": "https://canadianbusinessnews.org/politics/carney-says-canada-almost-there-on-u-s-tariff-deal-will-work-through-holidays/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-20_nordamerica"
+ },
+ {
+  "data": "2026-12-20",
   "area": "mena",
   "voci": [
    {

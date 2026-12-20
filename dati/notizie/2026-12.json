@@ -1,6 +1,110 @@
 [
  {
   "data": "2026-12-20",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Guerra Houthi-Arabia Saudita: la coalizione colpisce il porto di Ras Isa, gli Houthi dichiarano bersagli Gedda e tutti gli scali sauditi sul Mar Rosso",
+    "natura": "fatto",
+    "quando": "2026-12-19",
+    "sintesi": "La coalizione a guida saudita conferma di aver centrato i depositi degli Houthi, il movimento yemenita alleato dell'Iran, e di aver agito contro tre navi non identificate che accusa di contrabbando aggirando i controlli ONU. Secondo il ministero della Sanità houthi altri raid su Sanaa hanno ucciso dieci persone e ne hanno ferite 33; la coalizione non ne dà notizia. Il portavoce houthi Yahya Saree intima alle compagnie di ritirare le navi e rivendica attacchi a tre centrali elettriche di Jazan. Per il Sana'a Center nel Mar Rosso si scontrano il controllo coercitivo degli Houthi e una coalizione guidata da Riad, con Washington in disparte.",
+    "fonti": [
+     {
+      "nome": "Reuters (via CNA)",
+      "titolo": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+      "url": "https://www.channelnewsasia.com/world/yemen-houthi-threaten-saudi-port-ras-isa-6727426"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+     },
+     {
+      "nome": "The New Arab (proprietà qatariota)",
+      "titolo": "Yemen's Houthis say Saudi strikes kill 10 in Sanaa",
+      "url": "https://www.newarab.com/news/yemens-houthis-say-saudi-strikes-kill-10-sanaa"
+     },
+     {
+      "nome": "Sana'a Center (Yemen)",
+      "titolo": "Who Will Shape the New Order in the Red Sea?",
+      "url": "https://sanaacenter.org/publications/perspectives-and-analyses/28289"
+     }
+    ]
+   },
+   {
+    "titolo": "Gaza: undici uccisi in un giorno, per i media israeliani Hamas avrà quattro mesi per disarmare; Washington sblocca quasi 7 miliardi di armi",
+    "natura": "fatto",
+    "quando": "2026-12-19",
+    "sintesi": "Le vittime di sabato sono contate dalle autorità palestinesi; l'esercito israeliano dice di aver colpito un membro di Hamas. Secondo l'emittente Channel 12 il premier israeliano Gadi Eisenkot vuole imporre una scadenza per il piano di disarmo del Board of Peace e in caso contrario rioccupare la città di Gaza: un'intenzione non annunciata ufficialmente. L'amministrazione statunitense ha notificato al Congresso vendite per 7,775 miliardi a quattro Paesi, quasi tutte per Israele, malgrado il no della senatrice democratica Jeanne Shaheen. Martedì Eisenkot incontra il presidente Donald Trump in Florida.",
+    "fonti": [
+     {
+      "nome": "The Straits Times",
+      "titolo": "Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
+      "url": "https://www.straitstimes.com/world/middle-east/israeli-forces-kill-11-as-hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire"
+     },
+     {
+      "nome": "The Times of Israel",
+      "titolo": "Eisenkot said planing to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza",
+      "url": "https://www.timesofisrael.com/eisenkot-said-planing-to-give-hamas-4-months-to-disarm-or-risk-renewed-israeli-campaign-in-gaza"
+     },
+     {
+      "nome": "Reuters (via Al-Monitor)",
+      "titolo": "Trump administration moves to send Israel nearly $7 billion in arms, officials say",
+      "url": "https://www.al-monitor.com/originals/2026/12/trump-administration-moves-send-israel-nearly-7-billion-arms-officials-say"
+     }
+    ]
+   },
+   {
+    "titolo": "Hormuz: un'analisi dell'AFP su circa 200 attacchi non trova una sola mina, otto ministri da Berlino a Riad chiedono di fermare i raid sulle navi",
+    "natura": "valutazione",
+    "quando": "2026-12-19",
+    "sintesi": "Negli ultimi tre mesi i Guardiani della rivoluzione iraniani hanno attribuito a mine navali più di quaranta incidenti; per gli esperti sentiti dall'agenzia i danni indicano invece droni e missili, e la tesi servirebbe a scoraggiare la rotta lungo l'Oman protetta dagli Stati Uniti. Sabato i Pasdaran hanno ripetuto la loro versione per altre due petroliere. Il giorno prima i ministri degli Esteri di Germania, Francia, Italia, Regno Unito, Turchia, Egitto, Pakistan e Arabia Saudita avevano chiesto la fine degli attacchi, mentre Washington varava nuove sanzioni sul petrolio iraniano.",
+    "fonti": [
+     {
+      "nome": "AFP (via The New Arab, proprietà qatariota)",
+      "titolo": "Ships in Hormuz hit by strikes, not mines: sources, AFP analysis",
+      "url": "https://www.newarab.com/news/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
+     },
+     {
+      "nome": "Ministero degli Esteri turco",
+      "titolo": "Joint statement of R4-E4, Berlin, 18 December 2026",
+      "url": "http://www.mfa.gov.tr/joint-statement-of-r4-e4-berlin-18-december-2026.en.mfa"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "titolo": "Iran Warns of Offensive Operations to Counter US Naval Blockade",
+      "url": "https://english.aawsat.com/world/5354522-iran-warns-offensive-operations-counter-us-naval-blockade"
+     },
+     {
+      "nome": "Rudaw (Kurdistan iracheno)",
+      "titolo": "US imposes fresh sanctions targeting Iran's energy trade",
+      "url": "https://rudaw.net/english/categories/world/1080671/us-imposes-fresh-sanctions-targeting-iran-s-energy-trade"
+     }
+    ]
+   },
+   {
+    "titolo": "Libia: la Federal Reserve sospende le operazioni in dollari della banca centrale, a rischio il pagamento delle importazioni",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "Lo riferiscono a Reuters tre funzionari libici e uno statunitense: la misura, presa in autunno e finora ignota, toglie a Tripoli l'accesso ai conti che custodiscono circa due terzi delle riserve disponibili. La causa, secondo la fonte americana, è il modo in cui il Parlamento dell'est ha nominato a novembre il governatore Fawzi Abu Khazam al posto di Naji Issa. Sul mercato parallelo il dollaro è passato da 9 a quasi 12 dinari. La banca centrale non ha commentato; Asharq Al-Awsat ricorda che New York chiedeva più controlli già dal 2024.",
+    "fonti": [
+     {
+      "nome": "Reuters (via U.S. News)",
+      "titolo": "Libya Faces Import-Financing Squeeze After US Suspends Central Bank Transfers",
+      "url": "https://usnews.com/news/top-news/articles/2026-12-18/libya-faces-import-financing-squeeze-after-us-suspends-central-bank-transfers"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "titolo": "قلق في ليبيا عقب تعليق أميركا التعاملات مع «المصرف المركزي»",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5354604-%D9%82%D9%84%D9%82-%D9%81%D9%8A-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%B9%D9%82%D8%A8-%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-20_mena"
+ },
+ {
+  "data": "2026-12-20",
   "area": "latam",
   "voci": [
    {

@@ -209,6 +209,100 @@
  },
  {
   "data": "2026-12-20",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Bangladesh: sette uccisi negli scontri tra forze di sicurezza e sostenitori di Hasina, che promette di rientrare dall'India entro fine mese",
+    "natura": "fatto",
+    "quando": "2026-12-19",
+    "sintesi": "Le vittime sono legate alla Lega Awami, il partito dell'ex premier Sheikh Hasina deposta nel 2024, le cui attività sono vietate; quasi tutti i 75 feriti hanno ferite da arma da fuoco. Tutto è cominciato con i blocchi stradali a Gopalganj, sua terra d'origine, e nella vicina Madaripur. Testimoni sentiti da Prothom Alo raccontano di sassi contro polizia e guardie di frontiera, che hanno poi sparato. Per Crisis Group il rientro è improbabile, perché Dacca accetta solo un'estradizione, ma la campagna allontana il partito dalle elezioni locali di gennaio e guasta i rapporti con l'India.",
+    "fonti": [
+     {
+      "nome": "Prothom Alo (Dacca)",
+      "titolo": "Gopalganj and Madaripur clashes: Death toll rises to 7",
+      "url": "https://en.prothomalo.com/bangladesh/local-news/e80c0ic6nn"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Seven killed as Hasina's supporters clash with Bangladeshi security forces",
+      "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
+     },
+     {
+      "nome": "The Daily Star (Bangladesh)",
+      "titolo": "Hasina's return campaign fuelling dangerous wave of unrest: Crisis Group",
+      "url": "https://www.thedailystar.net/news/news/hasinas-return-campaign-fuelling-dangerous-wave-unrest-crisis-group-4358306"
+     }
+    ]
+   },
+   {
+    "titolo": "Myanmar: raid su quattro comuni in mano all'Arakan Army, escluso dalla conferenza di pace che il governo prepara per febbraio",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "Caccia, un aereo da trasporto e autogiri hanno bombardato Paletwa, Mrauk-U, Ponnagyun e Kyaukphyu, nell'ovest del Paese; secondo abitanti del villaggio di Leiktin tre civili sono stati uccisi. Il gruppo armato dell'etnia rakhine controlla quattordici dei diciassette comuni dello Stato Rakhine, ma non ha ricevuto inviti per la conferenza del 12 febbraio, annunciata come aperta a tutti. Le notizie vengono da testate rakhine, vicine alla causa locale; non c'è una verifica indipendente.",
+    "fonti": [
+     {
+      "nome": "Development Media Group (testata rakhine)",
+      "titolo": "Junta launches airstrikes across four Arakan Army-held townships in one day",
+      "url": "https://dmediag.com/news/jbefo.html"
+     },
+     {
+      "nome": "Narinjara (testata rakhine, via Burma News International)",
+      "titolo": "Myanmar junta pledges inclusive peace talks, yet Arakan Army remains uninvited",
+      "url": "https://www.bnionline.net/en/news/myanmar-junta-pledges-inclusive-peace-talks-yet-arakan-army-remains-uninvited"
+     }
+    ]
+   },
+   {
+    "titolo": "Figi: stato di calamità prorogato fino al 16 gennaio, due terzi delle fonti d'acqua sono a livelli critici",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "sintesi": "Il primo ministro Sitiveni Rabuka estende di trenta giorni la misura in vigore dal 18 novembre: 29 dei 44 bacini controllati dall'azienda idrica sono in condizioni critiche e le piogge resteranno scarse per mesi. El Niño, il più forte mai registrato, colpisce l'intero Pacifico insulare: secondo l'agenzia regionale PINA quindici Paesi hanno dichiarato emergenze e un milione di persone è esposto alla siccità.",
+    "fonti": [
+     {
+      "nome": "AFP (via RNZ, radio pubblica neozelandese)",
+      "titolo": "Drought-hit Fiji extends state of disaster by 30 days",
+      "url": "https://www.rnz.co.nz/news/pacific_fiji/3274636/drought-hit-fiji-extends-state-of-disaster-by-30-days"
+     },
+     {
+      "nome": "BBC",
+      "titolo": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "url": "http://www.bbc.co.uk/news/articles/cknv4v5pg1leo"
+     },
+     {
+      "nome": "PINA (agenzia delle testate del Pacifico)",
+      "titolo": "Amplified by ocean warming, record El Niño pushes Pacific Islands into region-wide emergency",
+      "url": "https://pina.com.fj/2026/12/17/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/"
+     }
+    ]
+   },
+   {
+    "titolo": "Cina: Xi firma le prime norme organiche sulle esercitazioni con eserciti stranieri, in vigore dal 1° gennaio",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-18",
+    "sintesi": "Gli 82 articoli regolano pianificazione, svolgimento e valutazione delle attività comuni, con l'obiettivo dichiarato di avvicinarle alle condizioni di combattimento; il testo è noto solo dai riassunti dell'agenzia di Stato Xinhua. Arrivano dopo l'apertura, a settembre, di un centro militare congiunto in Laos: per Ian Storey dell'ISEAS di Singapore, istituto legato al governo, un guadagno notevole per la diplomazia militare cinese e una preoccupazione per il Vietnam.",
+    "fonti": [
+     {
+      "nome": "Xinhua (agenzia di Stato cinese)",
+      "titolo": "Xi signs order to promulgate regulations on Chinese-foreign joint military training",
+      "url": "https://english.news.cn/20261218/40ce744dfe7f4a1bb3289bcc14fdabf1/c.html"
+     },
+     {
+      "nome": "Lianhe Zaobao (Singapore)",
+      "titolo": "China issues regulations to tighten oversight of all stages of joint drills with foreign militaries",
+      "url": "https://www.zaobao.com.sg/en/news/china/china-issues-regulations-tighten-oversight-all-stages-joint-drills-foreign-militaries"
+     },
+     {
+      "nome": "ISEAS Fulcrum (Singapore, istituto legato al governo)",
+      "titolo": "The Strategic Implications of the New China-Laos Military Facility",
+      "url": "https://fulcrum.sg/article/commentaries/the-strategic-implications-of-the-new-china-laos-military-facility/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-20_indopacifico"
+ },
+ {
+  "data": "2026-12-20",
   "area": "globale",
   "voci": [
    {

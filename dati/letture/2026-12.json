@@ -1,6 +1,24 @@
 [
  {
   "data": "2026-12-20",
+  "area": "nordamerica",
+  "titolo": "Canada, tre impegni militari superano le forze di cui dispone",
+  "fonte": {
+   "nome": "Macdonald-Laurier Institute – Inside Policy",
+   "titolo": "Rebalance or resource—Canada’s Arctic-Baltic military overextension problem",
+   "prospettiva": "Ottawa, think tank canadese di orientamento conservatore, favorevole a maggiori spese per la difesa",
+   "lingua": "inglese",
+   "autore": "Justin Massie e Christopher Coates",
+   "qualifica": "professore di scienza politica all'Università del Québec a Montréal; direttore per la politica estera e la difesa dell'istituto, generale a riposo ed ex vicecomandante del NORAD, il comando di difesa aerospaziale nordamericano",
+   "data": "2026-12-11",
+   "url": "https://macdonaldlaurier.ca/rebalance-or-resource-canadas-arctic-baltic-military-overextension-problem-justin-massie-and-christopher-coates"
+  },
+  "testo": "Difendere il Nord America, presidiare la Lettonia e sostenere l'Ucraina sono tre impegni che il Canada può giustificare uno per uno, ma non reggere insieme. Secondo Justin Massie e Christopher Coates il limite decisivo è il personale: la sola missione lettone, fino a 2.600 militari e le rotazioni necessarie, assorbe da un terzo a quasi metà dell'esercito regolare. Artico e Baltico richiedono inoltre gli stessi specialisti, mentre Washington riduce il proprio contributo in Europa e chiede di più a Nord. Gli autori vedono due vie coerenti: dare la precedenza alla difesa continentale, limitando la Lettonia a una brigata completa e l'aiuto a Kiev a industria e addestramento, oppure mantenere tutto e finanziare organici e mezzi. La prossima politica di difesa, sostengono, dovrà dichiarare quale sceglie.",
+  "perche": "Sposta il dibattito dalla quota di PIL agli uomini disponibili, con cifre verificabili. Ma non stima il costo di nessuna delle due vie e lascia in ombra quello politico: ridimensionare il ruolo in Lettonia proprio mentre Washington si ritira avrebbe conseguenze sugli alleati baltici a cui il testo accenna appena.",
+  "id": "2026-12-20_nordamerica"
+ },
+ {
+  "data": "2026-12-20",
   "area": "globale",
   "titolo": "Hormuz, la libertà di navigazione va sostituita con regole condivise",
   "fonte": {

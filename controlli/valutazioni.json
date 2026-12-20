@@ -353,5 +353,36 @@
    "Con i rimpatri in Rwanda Kigali condiziona cinque governi europei"
   ],
   "note": "Primo giro: fonti 3, completezza 4, prospettiva 4, struttura 3, regole 3, stile 4 (un ritocco; voto precedente alle correzioni). Titolo: tenuto quello pubblicato; la prima alternativa è più concreta ma dà per avvenuto un effetto che il testo presenta come possibile, la seconda perde le sanzioni, la terza afferma troppo. Verificati aprendo la pagina (WebFetch, spesso in parafrasi): Reuters/TimesLIVE [1] e [13]; regolamento 2026/2730 [2]; Al Jazeera [4]; HRW [5]; Brussels Times [6]; Tesoro USA [7]; Egmont [8]; Toute l'Europe [10]; ISS [11] e [14]; Cancelleria austriaca [12]; Jurist [15]; Polity [16]; New Times [17]; Echo24 [18]; Actualite.cd [19]. La proroga fino al 12/12/2027, con base nell'articolo 29 TUE, trova conferma in una scheda sulla decisione 2026/2731; il testo [9] del 2025 non è stato riaperto. Accuse: quella a Uwase poggia su un atto ufficiale, è attribuita al Consiglio e ha la replica di Kagame; quelle di Washington e dell'esercito congolese sono attribuite, con la smentita rwandese al §6. Difetti minori non corretti: l'interesse di Italia e Cipro per il progetto [10] è omesso; i cento espulsi del §3 sono una stima di parte europea e la chiusa dice che Biruta non dà numeri, senza collegare le due cose; l'orientamento filogovernativo di The New Times è dichiarato solo nell'elenco delle fonti. Nessun fatto successivo trovato che cambi la conclusione. 23 ricerche web (tutte standard)."
+ },
+ {
+  "data": "2026-12-20",
+  "voti": {
+   "fonti": 4,
+   "completezza": 4,
+   "prospettiva": 4,
+   "struttura": 4,
+   "regole": 4,
+   "stile": 4
+  },
+  "media": 4.0,
+  "giri": 2,
+  "correzioni": [
+   "Struttura (frase che annuncia il contenuto): §4 «Il proponente, del resto, si espone a obiezioni ben più serie. Dmitrij Čumakov […] accusa gli occidentali» → «Dmitrij Čumakov […] accusa invece gli occidentali»",
+   "Struttura (frase che annuncia il contenuto): §6 «Il precedente del 2019 suggerisce un'altra strada. Sconfitti nel voto, i governi occidentali» → «Sconfitti nel voto del 2019 sulla criminalità informatica, i governi occidentali»",
+   "Regole (termine improprio rispetto ai fatti): §2 «difende una loro creatura» → «difende organismi che loro stessi avevano sostenuto» (i due organismi sono nati per consenso dell'Assemblea)",
+   "Regole (pronome senza antecedente nella frase): §4 «limitano l'accesso a quelle più avanzate» → «limitano l'accesso ai sistemi più avanzati»",
+   "Stile: §4 «per l'intera vita dei sistemi» → «lungo l'intero ciclo di vita dei sistemi»",
+   "Stile: §7 «il patto digitale del 2024» → «il Patto digitale globale del 2024»"
+  ],
+  "non_verificabili": [
+   "Voto contrario degli Stati Uniti in commissione: lo riporta solo Kod.ru [7], come il testo dichiara; il resoconto ONU [10], letto in sintesi, riferisce le loro obiezioni ma non il voto",
+   "Nomi dei contrari in plenaria: nessuna fonte trovata (due ricerche)"
+  ],
+  "titoli": [
+   "All'ONU l'Europa lascia a Mosca la causa dei Paesi poveri",
+   "Con il no all'ONU l'Europa cede a Mosca l'iniziativa sull'IA",
+   "L'Europa vota no all'ONU e Mosca raccoglie il Sud"
+  ],
+  "note": "Primo giro: fonti 4, completezza 4, prospettiva 4, struttura 3, regole 3, stile 4 (due ritocchi; voto precedente alle correzioni). Titolo: tenuto quello pubblicato, chiaro e sostenuto dai voti; la prima alternativa dice meglio la conseguenza ma perde l'intelligenza artificiale, la seconda usa una sigla, la terza afferma troppo (Messico e Zambia mostrano un Sud diviso). Pagine aperte con WebFetch, lette spesso in parafrasi: [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12], [13], [14], [15], [16], [17], [18], [19], [20]; numeri dei voti, date e citazione di Tennant confermati. Accuse: quella di Čumakov agli occidentali è politica e attribuita, con le ragioni europee al §3; nessun reato contestato. Difetti minori non corretti: l'organizzazione cinese, 29 Paesi a luglio come scrive il testo, il 19 agosto era salita a 38 secondo The Next Web; in [3] i timori sono delle «potenze europee», non dell'UE come tale; la partecipazione occidentale al negoziato sulla criminalità informatica (§6) non è descritta in [16]; di Orembo non è detto da dove scrive; la seconda sessione «il 3 maggio» è senza anno (2027); l'orientamento di Brookings e la dipendenza di Expert da RIA Novosti sono dichiarati solo nell'elenco delle fonti. Sugli astenuti in commissione le fonti divergono (47 per ONU e Kod.ru, 42 per Expert), ma il testo non usa il dato. Nessun fatto successivo trovato che cambi la conclusione. 21 ricerche web (tutte standard)."
  }
 ]

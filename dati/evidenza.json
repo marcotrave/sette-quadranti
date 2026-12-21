@@ -129,6 +129,24 @@
       "url": "https://www.garoweonline.com/en/news/somalia/security/daily-sniper-fire-heard-at-uk-camp-in-somalias-baidoa"
      }
     ]
+   },
+   {
+    "data": "2026-12-20",
+    "testo": "Le milizie Darawish fedeli a Laftagareen prendono Wajid, nella regione di Bakool: prima città importante fuori dalla regione di Bay a cadere dall'inizio degli scontri del 6 dicembre. Parte dei soldati federali ripara nella base etiope dell'AUSSOM all'aeroporto, altri ripiegano su Hudur, indicata come prossimo obiettivo. Laftagareen accusa il governo di aver fatto colpire la città con droni turchi; Ankara smentisce soltanto l'impiego di suoi F-16.",
+    "fonti": [
+     {
+      "nome": "Garowe Online (Puntland)",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-roundup-laftagareens-forces-take-wajid-some-reports-say-troops-withdraw-toward-hudur-madoobes-stronghold"
+     },
+     {
+      "nome": "EFE (via Swissinfo)",
+      "url": "https://www.swissinfo.ch/spa/fuerzas-leales-a-exl%c3%adder-regional-enfrentado-al-gobierno-somal%c3%ad-toman-la-ciudad-de-wajid/92575102"
+     },
+     {
+      "nome": "Somalia Today (Mogadiscio)",
+      "url": "https://somaliatoday.com/security/ousted-regional-leaders-forces-seize-somali-town-of-wajid-2026-12-20/"
+     }
+    ]
    }
   ],
   "id": "somalia"
@@ -289,6 +307,20 @@
      {
       "nome": "Madar (Mauritania)",
       "url": "https://eng.madar.mr/sahel/us-state-department-warns-mali-niger-burkina-iran-partnership-sanctions-isolation-20261218"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-19",
+    "testo": "Un drone colpisce nella regione di Taoudénit, presso la frontiera mauritana, il veicolo di una famiglia in fuga dal nord del Mali: dieci morti, tra cui un neonato e diversi bambini. Sopravvissuti ed eletti locali accusano l'esercito maliano e l'Africa Corps russo; una fonte dello stato maggiore ammette che sono stati «trattati obiettivi» nella zona e un'altra parla di un'inchiesta aperta, senza confermare vittime civili.",
+    "fonti": [
+     {
+      "nome": "RFI Afrique",
+      "url": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause"
+     },
+     {
+      "nome": "AFP (via La Croix)",
+      "url": "https://www.la-croix.com/international/mali-l-armee-soupconnee-davoir-tue-dix-civils-dont-des-enfants-20261220"
      }
     ]
    }
@@ -693,6 +725,20 @@
       "url": "https://www.newarab.com/news/yemens-houthis-say-saudi-strikes-kill-10-sanaa"
      }
     ]
+   },
+   {
+    "data": "2026-12-20",
+    "testo": "Secondo la coalizione a guida saudita un drone houthi colpisce a Gedda la Khazeen Gas, controllata della compagnia nazionale GASCO per lo stoccaggio di gas liquefatto, senza bilancio di danni o vittime; in serata gli Houthi rivendicano anche attacchi al porto di Gedda e all'oleodotto Est-Ovest, non confermati da Riad. È il primo colpo dichiarato sulla città dopo l'avviso di evacuazione degli scali sauditi sul Mar Rosso.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+     },
+     {
+      "nome": "AFP (via Geo News)",
+      "url": "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline"
+     }
+    ]
    }
   ],
   "id": "yemen-arabia-saudita"
@@ -895,6 +941,24 @@
       "url": "https://congointer.info/2026/12/19/minembwe-rugezi-burundi-dement-accusations-frn/"
      }
     ]
+   },
+   {
+    "data": "2026-12-20",
+    "testo": "Dopo circa sei ore di combattimenti il capo dell'amministrazione locale di Sange riferisce che le truppe governative si sono ritirate e che il FRN avanza verso Kiliba, a ridosso di Uvira; l'esercito congolese smentisce la caduta della cittadina, ammette attacchi con droni ribelli e, secondo RFI, combatte con un battaglione burundese. Molti abitanti fuggono verso Uvira e il Burundi, che respinge l'accusa del FRN di ospitare le basi dei droni.",
+    "fonti": [
+     {
+      "nome": "Actualite.cd",
+      "url": "https://actualite.cd/2026/12/20/sud-kivu-ce-que-lon-sait-de-la-situation-sange"
+     },
+     {
+      "nome": "RFI Afrique",
+      "url": "https://www.rfi.fr/fr/afrique/20261220-rdc-intenses-combats-%C3%A0-sange-au-nord-d-uvira-entre-l-arm%C3%A9e-et-les-rebelles-du-frn"
+     },
+     {
+      "nome": "AP (via ABC News)",
+      "url": "https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126"
+     }
+    ]
    }
   ],
   "id": "rdc-est"
@@ -1049,6 +1113,20 @@
      {
       "nome": "Infobae",
       "url": "https://www.infobae.com/el-salvador/2026/12/19/haiti-medicos-sin-fronteras-reporto-al-menos-300-muertos-por-la-violencia-armada-en-carrefour"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-18",
+    "testo": "Bangladesh e Haiti firmano a New York l'accordo su status, privilegi e immunità di oltre 1.500 militari e poliziotti bangladesi destinati alla Gang Suppression Force, che resta lontana dal tetto di 5.550 uomini; secondo Dhaka servirà ad accelerarne l'arrivo, dopo i primi contingenti partiti a ottobre e a metà dicembre.",
+    "fonti": [
+     {
+      "nome": "BSS (agenzia di Stato del Bangladesh)",
+      "url": "https://www.bssnews.net/news-flash/458232"
+     },
+     {
+      "nome": "InfoNation (Port-au-Prince)",
+      "url": "https://infonation.net/haiti-et-le-bangladesh-signent-un-accord-pour-le-deploiement-de-plus-de-1-500-militaires-et-policiers/"
      }
     ]
    }
@@ -1543,6 +1621,24 @@
       "url": "https://www.al-monitor.com/originals/2026/12/trump-administration-moves-send-israel-nearly-7-billion-arms-officials-say"
      }
     ]
+   },
+   {
+    "data": "2026-12-20",
+    "testo": "Il ministro della Difesa israeliano Avigdor Liberman dice agli inviati del Board of Peace Nickolay Mladenov e Tony Blair che, se Hamas non sarà disarmato entro tre mesi, Israele lo farà «con tutti i mezzi», e che la ricostruzione non partirà prima del disarmo; il termine è più stretto dei diciotto mesi indicati dal primo ministro Gadi Eisenkot.",
+    "fonti": [
+     {
+      "nome": "Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/liberman-to-board-of-peace-if-hamas-not-disarmed-in-3-months-israel-will-do-so-by-all-means"
+     },
+     {
+      "nome": "Ynet",
+      "url": "https://www.ynetnews.com/article/jgij2x0s0"
+     },
+     {
+      "nome": "Roya News (Amman)",
+      "url": "https://en.royanews.tv/news/77462"
+     }
+    ]
    }
   ],
   "id": "gaza"
@@ -1964,6 +2060,24 @@
      {
       "nome": "Kyiv Independent",
       "url": "https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-20",
+    "testo": "Nella notte oltre 200 tra droni e missili, secondo l'amministrazione insediata da Mosca, colpiscono il ponte di Kerč: lo Stato maggiore ucraino rivendica più di venti impatti sulla sezione ferroviaria, unico collegamento rimasto dopo il crollo della carreggiata a novembre, e la dichiara inservibile; il ministero dei Trasporti russo la tiene chiusa fino al termine delle verifiche. In giornata tutta la Crimea occupata è soggetta a limiti di elettricità. Lo stesso giorno il Senato americano blocca la legge sulla difesa che conteneva gli aiuti a Kyiv, mentre Zelensky annuncia 9,85 miliardi di euro dall'UE entro fine anno.",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula"
+     },
+     {
+      "nome": "RFE/RL (finanziata dal governo USA)",
+      "url": "https://www.rferl.org/a/ukraine-crimea-bridge-russia-strikes/33924407.html"
+     },
+     {
+      "nome": "The Moscow Times (russa, indipendente)",
+      "url": "https://www.themoscowtimes.com/2026/12/20/new-ukrainian-strikes-halt-transport-across-crimean-bridge-kyiv-says-a812579"
      }
     ]
    }
@@ -2474,6 +2588,24 @@
      {
       "nome": "Ministero degli Esteri turco",
       "url": "http://www.mfa.gov.tr/joint-statement-of-r4-e4-berlin-18-december-2026.en.mfa"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-20",
+    "testo": "In serata l'agenzia marittima britannica UKMTO segnala due navi, un portarinfuse e una petroliera, colpite da proiettili non identificati nello Stretto di Hormuz, con incendi a bordo; i Pasdaran sostengono che due petroliere hanno urtato mine, versione finora non confermata. Lo stesso giorno un drone colpisce una petroliera nell'area di travaso al largo di Bassora e Teheran conferma il ministro del Petrolio Bovard, che ammette i limiti all'export imposti dal blocco navale americano, e chiude gli uffici pubblici per la carenza di gas.",
+    "fonti": [
+     {
+      "nome": "Le Temps (con AFP)",
+      "url": "https://www.letemps.ch/en/world/middle-east/live-middle-east-two-ships-report-fires-in-the-strait-of-hormuz"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "url": "https://aa.com.tr/en/middle-east/oil-tanker-targeted-by-unidentified-drone-in-iraqi-territorial-waters/4165242"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard"
      }
     ]
    }

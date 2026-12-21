@@ -131,10 +131,14 @@ fonti), poi cancella quei documenti con --cancella. Editoriali, letture e crisi 
    salvataggio (id oggi_area), tools/fuori_elenco.py, bash tools/pubblica.sh "Notizie AAAA-MM-GG: area"; la successiva
    solo dopo PUBBLICATO.
 3. Classifica per importanza (sopra), poi crisi, poi conservazione; pubblica dopo ciascuna.
-4. Nota di stato (SEMPRE): notaNotizie = "GG/MM: …" con voci per area (e aree vuote), ricerche per area, fonti regionali
-   e lingue, analisi regionali trovate (o perché mancano), fonti nuove, citazioni "dal feed" e "via AllAfrica", fonti
-   "non raggiungibili" e "non trovate dalla ricerca" (distinte), raccolta (arrivata o no, quante voci), crisi
-   aggiornate, aperte o chiuse, ciò che hai saltato. Aggiorna ultimoAggiornamento. Pubblica.
+4. Nota di stato (SEMPRE), compatta: al massimo 900 caratteri, solo numeri e anomalie, niente spiegazioni né elenchi
+   di ciò che è andato bene. Formato fisso (decisione di Marco, 21/12; la cifra dopo "Ricerche" la legge metriche.py):
+   "GG/MM: voci N (eu N, af N, la N, me N, ip N, gl N, na N). Ricerche N (Parallel N, WebSearch N, extended N): eu N,
+   af N, la N, me N, ip N, gl N, na N, crisi N. Parallel: pagine N, errori N, poveri N. Fuori elenco N%. Accuse:
+   rilette N, corrette N, tolte N. Dal feed N, via AllAfrica N. Raccolta: N voci (o: non arrivata). Prime sei: 6 parole
+   chiave; prima per <una parola>. Crisi aggiornate: id…; aperte/chiuse: … . Analisi regionali: mancano in <aree> (o:
+   presenti). Fonti nuove: nomi. Non raggiungibili: … Non trovate: … Minimi non raggiunti: … Saltato: … Problemi: …"
+   Le ultime sei voci si scrivono solo se non vuote. Aggiorna ultimoAggiornamento. Pubblica.
 5. Verifica: python3 tools/salva.py --controlla (gli AVVISI sui documenti vecchi non bloccano, gli ERRORI sì); rileggi
    due voci a campione (URL, date, natura, orientamento dichiarato, regola sull'Ucraina). Correggi e pubblica.
 

@@ -252,6 +252,41 @@
  },
  {
   "data": "2026-12-21",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "Chip: il Senato americano approva all'unanimità i controlli sull'export di AI verso la Cina e obbliga gli alleati ad allinearsi su ASML e Tokyo Electron",
+    "sintesi": "Nella notte del 20 dicembre il Senato degli Stati Uniti approva senza obiezioni un pacchetto che riunisce l'AI OVERWATCH Act, il Chip Security Act e il MATCH Act, finiti fuori dalla legge sulla difesa bloccata: licenza obbligatoria per i chip avanzati destinati alla Cina e ad altri «Paesi di interesse», con le licenze sottoposte al Congresso, tracciamento della posizione dei chip esportati e pressione sugli alleati perché limitino vendita e manutenzione di macchinari come gli impianti di litografia a immersione dell'olandese ASML e i prodotti della giapponese Tokyo Electron. La Camera dovrebbe votarlo il 21 dicembre con procedura rapida, a maggioranza dei due terzi, prima che il Congresso decada il 3 gennaio. Il voto arriva sull'onda del caso Nvidia e va contro la linea del presidente Donald Trump, favorevole a vendere chip a Pechino; il 10 dicembre il ministero del Commercio cinese aveva minacciato contromisure se le norme fossero andate avanti.",
+    "natura": "fatto",
+    "quando": "2026-12-20",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "US Senate passes chip export controls amid Nvidia scandal",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+     },
+     {
+      "nome": "The Guardian",
+      "titolo": "US Senate passes export-control bill amid Nvidia concerns",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+     },
+     {
+      "nome": "RFI (servizio in cinese)",
+      "titolo": "美国参议院通过三项芯片出口管制法案 众议院料于21日表决",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261220-%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E4%B8%89%E9%A1%B9%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E4%BC%97%E8%AE%AE%E9%99%A2%E6%96%99%E4%BA%8E21%E6%97%A5%E8%A1%A8%E5%86%B3?source=bluesky"
+     },
+     {
+      "nome": "The Hill",
+      "titolo": "Senate passes chip export bills to block China's AI access",
+      "url": "http://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-21_globale"
+ },
+ {
+  "data": "2026-12-21",
   "area": "europa",
   "voci": [
    {

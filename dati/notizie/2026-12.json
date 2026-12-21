@@ -29,7 +29,8 @@
       "titolo": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding",
       "url": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/"
      }
-    ]
+    ],
+    "importanza": 7
    },
    {
     "titolo": "Stati Uniti: terzo attacco in tre giorni su un'imbarcazione nei Caraibi, quattro morti; la campagna supera i 250 morti",
@@ -52,7 +53,8 @@
       "titolo": "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
       "url": "http://www.cnn.com/2026/12/20/politics/democrats-trump-congress-military-cuba"
      }
-    ]
+    ],
+    "importanza": 8
    }
   ],
   "id": "2026-12-21_nordamerica"
@@ -82,7 +84,8 @@
       "titolo": "Two killed as gunmen open fire on Hezbollah supporters after mass Beirut rally",
       "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/"
      }
-    ]
+    ],
+    "importanza": 6
    },
    {
     "titolo": "Guerra Houthi-Arabia Saudita: un drone colpisce un deposito di gas a Gedda, il giorno dopo la minaccia agli scali sauditi sul Mar Rosso",
@@ -105,7 +108,8 @@
       "titolo": "Houthis target Saudi LPG company in Jeddah, claim strikes on ports, East-West oil pipeline",
       "url": "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline"
      }
-    ]
+    ],
+    "importanza": 4
    },
    {
     "titolo": "Iraq: Baghdad ed Erbil si accordano, l'esercito federale guiderà la sicurezza dei confini con Turchia e Iran anche nel Kurdistan",
@@ -128,7 +132,8 @@
       "titolo": "بعد أسابيع من التوتر.. بغداد وأربيل تتوصلان إلى اتفاق يقضي بتشكيل غرفة عمليات مشتركة لإدارة الحدود",
       "url": "http://arabic.euronews.com/2026/12/20/iraq-baghdad-erbil-kurdistan-army-borders-security"
      }
-    ]
+    ],
+    "importanza": 12
    },
    {
     "titolo": "Iran: il Parlamento conferma il ministro del Petrolio Bovard, il governo chiude gli uffici pubblici per risparmiare gas sotto il blocco americano",
@@ -151,7 +156,8 @@
       "titolo": "Iran to shut government on Tuesday to conserve fuel: state TV",
       "url": "https://www.channelnewsasia.com/world/iran-shut-government-tuesday-conserve-fuel-6728246"
      }
-    ]
+    ],
+    "importanza": 10
    }
   ],
   "id": "2026-12-21_mena"
@@ -186,7 +192,8 @@
       "titolo": "Lula da Silva llama a crear un \"bloque fuerte\" en Sudamérica",
       "url": "https://www.pagina12.com.ar/2026/12/20/lula-da-silva-llama-a-crear-un-bloque-fuerte-en-sudamerica/"
      }
-    ]
+    ],
+    "importanza": 17
    },
    {
     "titolo": "Cile-Argentina: la disputa sul cargo Danstar diretto alle Falkland/Malvinas fa saltare il vertice energetico su Vaca Muerta",
@@ -209,7 +216,8 @@
       "titolo": "El buque Danstar posterga su viaje a Malvinas y el gobierno de Chile ratifica que no tiene que pedir permiso a la Argentina",
       "url": "https://www.lanacion.com.ar/politica/el-buque-danstar-posterga-su-viaje-a-malvinas-y-el-gobierno-de-chile-ratifica-que-no-tiene-que-pedir-nid12122026/"
      }
-    ]
+    ],
+    "importanza": 16
    },
    {
     "titolo": "Haiti: firmato a New York l'accordo sullo status di oltre 1.500 militari e poliziotti del Bangladesh per la forza contro le bande",
@@ -227,7 +235,8 @@
       "titolo": "Haïti et le Bangladesh signent un accord pour le déploiement de plus de 1 500 militaires et policiers",
       "url": "https://infonation.net/haiti-et-le-bangladesh-signent-un-accord-pour-le-deploiement-de-plus-de-1-500-militaires-et-policiers/"
      }
-    ]
+    ],
+    "importanza": 13
    }
   ],
   "id": "2026-12-21_latam"
@@ -257,7 +266,8 @@
       "titolo": "国阵退出团结政府　安华仍掌126席简单多数支持",
       "url": "https://www.orientaldaily.com.my/news/nation/2026/12/21/871835"
      }
-    ]
+    ],
+    "importanza": 15
    },
    {
     "titolo": "Filippine: Marcos indica il senatore Vicente Sotto come vicepresidente al posto della destituita Sara Duterte, il Congresso dovrebbe votare il 23 dicembre",
@@ -280,7 +290,8 @@
       "titolo": "Marcos nominates Sotto as next vice president",
       "url": "https://www.pna.gov.ph/article/marcos-nominates-sotto-as-next-vice-president"
      }
-    ]
+    ],
+    "importanza": 19
    },
    {
     "titolo": "India-Pakistan: i due governi convocano a vicenda i diplomatici per un uomo ucciso sul confine del Punjab, versioni opposte",
@@ -303,7 +314,8 @@
       "titolo": "Pakistan lodges 'strong protest' with India",
       "url": "https://leadpakistan.com.pk/news/pakistan-lodges-strong-protest-with-india-2"
      }
-    ]
+    ],
+    "importanza": 11
    }
   ],
   "id": "2026-12-21_indopacifico"
@@ -338,7 +350,8 @@
       "titolo": "Senate passes chip export bills to block China's AI access",
       "url": "http://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls"
      }
-    ]
+    ],
+    "importanza": 9
    }
   ],
   "id": "2026-12-21_globale"
@@ -368,7 +381,8 @@
       "titolo": "Crimea Bridge Hit Again As Russia Strikes Ukrainian Regions",
       "url": "https://www.rferl.org/a/ukraine-crimea-bridge-russia-strikes/33924407.html"
      }
-    ]
+    ],
+    "importanza": 5
    },
    {
     "titolo": "Montenegro: in custodia cautelare il ministro dell'Urbanistica Radunović, sospettato di corruzione per i parchi eolici; si dimette e respinge le accuse",
@@ -396,7 +410,8 @@
       "titolo": "Enlargement: EU and Montenegro provisionally close accession negotiations on financial services and transport policy",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-montenegro-provisionally-close-accession-negotiations-on-financial-services-and-transport-policy"
      }
-    ]
+    ],
+    "importanza": 18
    },
    {
     "titolo": "Ucraina: in settimana 9,85 miliardi di euro dall'UE coprono il bilancio della difesa 2026, il Canada mette 3,15 miliardi di dollari sul 2027",
@@ -419,7 +434,8 @@
       "titolo": "Зеленський: наступного тижня Україна отримає майже 10 млрд євро допомоги від ЄС",
       "url": "https://www.eurointegration.com.ua/news/2026/12/20/7252554/"
      }
-    ]
+    ],
+    "importanza": 14
    }
   ],
   "id": "2026-12-21_europa"
@@ -449,7 +465,8 @@
       "titolo": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
       "url": "https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126"
      }
-    ]
+    ],
+    "importanza": 1
    },
    {
     "titolo": "Mali: un drone uccide dieci civili di una famiglia in fuga verso la Mauritania; sopravvissuti ed eletti locali accusano l'esercito e l'Africa Corps russo",
@@ -467,7 +484,8 @@
       "titolo": "Mali : l'armée soupçonnée d'avoir tué dix civils, dont des enfants",
       "url": "https://www.la-croix.com/international/mali-l-armee-soupconnee-davoir-tue-dix-civils-dont-des-enfants-20261220"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "Somalia: le forze di Laftagareen prendono Wajid e portano la guerra del Sud-Ovest nella regione di Bakool, puntano su Hudur",
@@ -490,7 +508,8 @@
       "titolo": "Ousted regional leader's forces seize Somali town of Wajid",
       "url": "https://somaliatoday.com/security/ousted-regional-leaders-forces-seize-somali-town-of-wajid-2026-12-20/"
      }
-    ]
+    ],
+    "importanza": 3
    }
   ],
   "id": "2026-12-21_africa"

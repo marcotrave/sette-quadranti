@@ -176,6 +176,82 @@
  },
  {
   "data": "2026-12-21",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Malaysia: il Barisan Nasional dell'UMNO esce dal governo di Anwar e ritira i ministri, il premier conserva una maggioranza semplice ma perde i due terzi",
+    "sintesi": "Il 21 dicembre il presidente dell'UMNO e vicepremier Ahmad Zahid Hamidi annuncia che la coalizione Barisan Nasional (BN), perno del vecchio regime e alleata dal 2022, non sostiene più il governo di unità del primo ministro Anwar Ibrahim e che tutti i suoi ministri e viceministri si dimettono. Zahid sostiene che Anwar abbia telefonato a un altro dirigente dell'UMNO per nominarlo vicepremier al suo posto, con giuramento fissato per il 22 dicembre, in violazione dell'accordo di coalizione, e chiede lo scioglimento immediato del Parlamento; l'ufficio del premier non ha ancora risposto. Senza i 30 deputati del BN, Anwar conta secondo i calcoli della stampa malese 126 seggi su 218 occupati, sopra i 110 necessari ma sotto i due terzi per le riforme costituzionali; decisivi restano i partiti di Sarawak e Sabah.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "CNA Singapore",
+      "titolo": "Malaysia's BN pulls support for PM Anwar, citing loss of confidence in his leadership",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-barisan-nasional-umno-quits-pm-anwar-unity-government-6728701"
+     },
+     {
+      "nome": "Free Malaysia Today (Kuala Lumpur)",
+      "titolo": "BN pulls out of unity govt",
+      "url": "http://www.freemalaysiatoday.com/category/nation/2026/12/21/bn-pulls-out-of-unity-government"
+     },
+     {
+      "nome": "Oriental Daily (Kuala Lumpur, in cinese)",
+      "titolo": "国阵退出团结政府　安华仍掌126席简单多数支持",
+      "url": "https://www.orientaldaily.com.my/news/nation/2026/12/21/871835"
+     }
+    ]
+   },
+   {
+    "titolo": "Filippine: Marcos indica il senatore Vicente Sotto come vicepresidente al posto della destituita Sara Duterte, il Congresso dovrebbe votare il 23 dicembre",
+    "sintesi": "Il 21 dicembre il presidente Ferdinand Marcos Jr. nomina il senatore Vicente «Tito» Sotto III, 78 anni, ex presidente del Senato e tra i quindici giudici che il 17 dicembre hanno condannato Sara Duterte nel processo di impeachment per ricchezza non giustificata, accusa che lei ha sempre respinto. Secondo la Costituzione del 1987 la nomina deve essere confermata dalla maggioranza assoluta di ciascuna Camera, con voto separato; il senatore Panfilo Lacson prevede il voto il 23 dicembre, insieme al bilancio 2027. Sotto, sconfitto da Duterte nella corsa alla vicepresidenza del 2022, resterebbe in carica fino al 30 giugno 2028; la condanna esclude Duterte dalle presidenziali di quell'anno.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "CNA Singapore",
+      "titolo": "Philippines' Marcos nominates Vicente Sotto as vice president after Duterte's impeachment",
+      "url": "https://www.channelnewsasia.com/asia/philippines-marcos-nominates-vicente-sotto-vice-president-duterte-impeached-6728861"
+     },
+     {
+      "nome": "Philippine Daily Inquirer (Manila)",
+      "titolo": "Marcos nominates Tito Sotto as next Vice President",
+      "url": "https://newsinfo.inquirer.net/2360813/marcos-nominates-tito-sotto-as-next-vice-president"
+     },
+     {
+      "nome": "Philippine News Agency (agenzia governativa)",
+      "titolo": "Marcos nominates Sotto as next vice president",
+      "url": "https://www.pna.gov.ph/article/marcos-nominates-sotto-as-next-vice-president"
+     }
+    ]
+   },
+   {
+    "titolo": "India-Pakistan: i due governi convocano a vicenda i diplomatici per un uomo ucciso sul confine del Punjab, versioni opposte",
+    "sintesi": "Il 20 dicembre il ministero degli Esteri indiano convoca un diplomatico pakistano: secondo New Delhi il 17 dicembre un pakistano armato è entrato per 180 metri nel distretto di Ferozepur e ha sparato su una pattuglia della Border Security Force (BSF), che ha risposto uccidendolo, e i Rangers pakistani rifiutano di identificarne il corpo. Lo stesso giorno Islamabad convoca il vicealto commissario indiano: per il ministero degli Esteri pakistano la vittima era un contadino disarmato del distretto di Kasur che non aveva varcato il confine, e chiede un'inchiesta imparziale; la BSF definisce falsa questa versione. Per il Pakistan è il secondo episodio nella stessa zona in meno di tre mesi, dopo i due civili uccisi a ottobre; nessuna inchiesta congiunta è stata annunciata.",
+    "natura": "fatto",
+    "quando": "2026-12-20",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Pakistan and India summon diplomats over border incident",
+      "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident"
+     },
+     {
+      "nome": "PTI (via Business Standard)",
+      "titolo": "India, Pakistan summon each other's diplomats over BSF killing of intruder",
+      "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-pakistan-summon-each-other-s-diplomats-over-bsf-killing-of-intruder-126122000491_1.html"
+     },
+     {
+      "nome": "Lead Pakistan (Islamabad)",
+      "titolo": "Pakistan lodges 'strong protest' with India",
+      "url": "https://leadpakistan.com.pk/news/pakistan-lodges-strong-protest-with-india-2"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-21_indopacifico"
+ },
+ {
+  "data": "2026-12-21",
   "area": "europa",
   "voci": [
    {

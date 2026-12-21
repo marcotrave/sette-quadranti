@@ -1,6 +1,64 @@
 [
  {
   "data": "2026-12-21",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti: per la prima volta in 65 anni il Congresso non approva la legge sulla difesa, i democratici la bloccano al Senato per l'Iran",
+    "sintesi": "All'alba del 20 dicembre il voto procedurale sul National Defense Authorization Act da 1.150 miliardi di dollari si ferma a 56 sì contro 42, sotto la soglia di 60: con i 51 repubblicani votano solo quattro democratici, tra cui il futuro presidente della commissione Forze armate Jack Reed, e l'indipendente Angus King. I democratici chiedevano di vietare i fondi per nuove operazioni offensive contro l'Iran senza autorizzazione del Congresso; il presidente Donald Trump aveva minacciato il veto e la trattativa con la Casa Bianca si era arenata sulle spese aggiuntive. Restano sospesi l'aumento della paga militare, il rifornimento delle munizioni e 400 milioni per armi all'Ucraina. Nella stessa notte il Senato proroga fino al 17 giugno 2027 la sorveglianza senza mandato sugli stranieri (Sezione 702) e conferma in blocco 103 nomine prima che il 3 gennaio i democratici prendano la maggioranza di entrambe le Camere.",
+    "natura": "fatto",
+    "quando": "2026-12-20",
+    "fonti": [
+     {
+      "nome": "The Hill",
+      "titolo": "Senate rejects $1.15 trillion defense bill",
+      "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails?lv=true"
+     },
+     {
+      "nome": "PBS NewsHour",
+      "titolo": "Defense bill fails to advance despite a six-decade streak of passage in Congress",
+      "url": "https://pbs.org/newshour/politics/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress"
+     },
+     {
+      "nome": "Politico",
+      "titolo": "Senate approves 6-month spy power renewal",
+      "url": "http://www.politico.com/news/2026/12/20/senate-approves-6-month-spy-power-renewal-01222167"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding",
+      "url": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: terzo attacco in tre giorni su un'imbarcazione nei Caraibi, quattro morti; la campagna arriva ad almeno 257 vittime",
+    "sintesi": "Il 19 dicembre il Comando Sud statunitense annuncia un «attacco cinetico letale» contro un motoscafo su una rotta del narcotraffico nei Caraibi, con quattro uccisi che definisce «narcoterroristi»; non diffonde nomi, posizione né prove sul carico. È il terzo attacco in tre giorni dopo quello del 17 dicembre nei Caraibi (tre morti) e quello del 18 nel Pacifico orientale, dopo il quale una nave mercantile ha soccorso tre superstiti. Secondo il conteggio dell'AP la campagna avviata nel settembre 2025 ha ucciso almeno 257 persone. Lo stesso 20 dicembre Reed, futuro presidente della commissione Forze armate del Senato, avverte che qualunque azione militare contro Cuba richiede l'autorizzazione del Congresso.",
+    "natura": "fatto",
+    "quando": "2026-12-19",
+    "fonti": [
+     {
+      "nome": "The Hill",
+      "titolo": "Third US military strike in three days kills four in Caribbean",
+      "url": "https://thehill.com/policy/defense/6293173-us-military-strike-drug-boat?lv=true"
+     },
+     {
+      "nome": "Europa Press (Madrid)",
+      "titolo": "Al menos cuatro muertos en un nuevo bombardeo de EEUU contra una presunta narcolancha en el Caribe",
+      "url": "https://www.europapress.es/internacional/noticia-menos-cuatro-muertos-nuevo-bombardeo-eeuu-contra-presunta-narcolancha-caribe-20261220052826.html"
+     },
+     {
+      "nome": "CNN",
+      "titolo": "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
+      "url": "http://www.cnn.com/2026/12/20/politics/democrats-trump-congress-military-cuba"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-21_nordamerica"
+ },
+ {
+  "data": "2026-12-21",
   "area": "mena",
   "voci": [
    {

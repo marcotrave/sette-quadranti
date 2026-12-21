@@ -1,6 +1,105 @@
 [
  {
   "data": "2026-12-21",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Libano: Hezbollah porta circa 200.000 persone davanti al governo, Qassem accusa il presidente Aoun e chiede l'espulsione dell'ambasciatore USA; spari sul corteo, un morto",
+    "sintesi": "Il 20 dicembre, ventesimo giorno di proteste contro il rinvio al Consiglio giudiziario, la corte suprema per i reati contro la sicurezza dello Stato, del caso dell'esplosivo sequestrato a Dahr al-Baidar e rivendicato dal partito, il segretario generale Naim Qassem annuncia mobilitazioni «senza limiti», accusa il presidente Joseph Aoun di cedere a pressioni statunitensi e israeliane e chiede di espellere l'ambasciatore americano Michel Issa. La presidenza replica che Aoun non esegue la volontà di nessuno Stato straniero e respinge la «retorica del tradimento». Al termine del raduno, la più grande manifestazione contro il governo dall'inizio delle proteste, uomini armati sparano sui partecipanti che rientrano: secondo l'esercito un morto, almeno undici feriti secondo LBC, un tiratore arrestato. Il primo ministro Nawaf Salam promette pene esemplari e invita a evitare la discordia; Hezbollah dice che non si farà trascinare in uno scontro interno.",
+    "natura": "fatto",
+    "quando": "2026-12-20",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Lebanon's president hits back at Hezbollah as power struggle intensifies",
+      "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "titolo": "Lebanese Presidency Responds to Qassem, Rejects 'Rhetoric of Treason'",
+      "url": "https://english.aawsat.com/arab-world/5354931-lebanese-presidency-responds-qassem-rejects-%E2%80%98rhetoric-treason%E2%80%99-insisting-state"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Two killed as gunmen open fire on Hezbollah supporters after mass Beirut rally",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/"
+     }
+    ]
+   },
+   {
+    "titolo": "Guerra Houthi-Arabia Saudita: un drone colpisce un deposito di gas a Gedda, il giorno dopo la minaccia agli scali sauditi sul Mar Rosso",
+    "sintesi": "Secondo il portavoce della coalizione a guida saudita Turki al-Maliki, il 20 dicembre un drone lanciato dagli Houthi ha colpito la Khazeen Gas, controllata della società nazionale GASCO che gestisce stoccaggio e imbottigliamento di gas liquefatto; non sono stati comunicati vittime né danni e Riad promette una risposta ferma. In serata il portavoce militare houthi Yahya Saree rivendica tre operazioni, contro la GASCO, il porto di Gedda e l'oleodotto Est-Ovest che porta il greggio saudita al Mar Rosso aggirando Hormuz, con «danni e incendi»: le ultime due non sono confermate da Riad. È il primo colpo dichiarato sulla seconda città saudita dopo l'avviso di evacuazione dei porti del 19 dicembre.",
+    "natura": "fatto",
+    "quando": "2026-12-20",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+     },
+     {
+      "nome": "Reuters (via Internazionale)",
+      "titolo": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/20/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah"
+     },
+     {
+      "nome": "AFP (via Geo News)",
+      "titolo": "Houthis target Saudi LPG company in Jeddah, claim strikes on ports, East-West oil pipeline",
+      "url": "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline"
+     }
+    ]
+   },
+   {
+    "titolo": "Iraq: Baghdad ed Erbil si accordano, l'esercito federale guiderà la sicurezza dei confini con Turchia e Iran anche nel Kurdistan",
+    "sintesi": "Al vertice convocato il 20 dicembre dal primo ministro Ali al-Zaidi con il presidente del Parlamento, il capo del Consiglio giudiziario supremo e Bafel Talabani dell'Unione patriottica del Kurdistan, i partecipanti concordano una sala operativa congiunta per i confini internazionali sotto il comando del capo del governo, con l'esercito alla guida sul terreno e la partecipazione dei ministeri dell'Interno federale e regionale e delle Guardie del Kurdistan (peshmerga). Una commissione tecnica fisserà modalità e compiti: mancano numeri e calendario. Era l'ultimo nodo della crisi aperta il 24 novembre, quando al-Zaidi aveva ordinato di prendere il controllo di valichi e giacimenti curdi dopo un'indagine sul contrabbando di petrolio; per i partiti curdi lo schieramento dell'esercito era finora una linea rossa.",
+    "natura": "fatto",
+    "quando": "2026-12-20",
+    "fonti": [
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Baghdad and Erbil agree Iraqi army deployment on international borders",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/20/baghdad-and-erbil-agree-iraqi-army-deployment-on-international-borders/"
+     },
+     {
+      "nome": "Rudaw (Erbil, vicina al Partito democratico del Kurdistan)",
+      "titolo": "Erbil, Baghdad agree on joint border security under Iraqi army command",
+      "url": "https://rudaw.net/english/categories/iraq/1080690/erbil-baghdad-agree-on-joint-border-security-under-iraqi-army-command"
+     },
+     {
+      "nome": "Euronews (edizione araba)",
+      "titolo": "بعد أسابيع من التوتر.. بغداد وأربيل تتوصلان إلى اتفاق يقضي بتشكيل غرفة عمليات مشتركة لإدارة الحدود",
+      "url": "http://arabic.euronews.com/2026/12/20/iraq-baghdad-erbil-kurdistan-army-borders-security"
+     }
+    ]
+   },
+   {
+    "titolo": "Iran: il Parlamento conferma il ministro del Petrolio Bovard, il governo chiude gli uffici pubblici per risparmiare gas sotto il blocco americano",
+    "sintesi": "Il 20 dicembre il Majlis approva con 246 voti su 281 presenti Hamid Bovard, ministro ad interim da ottobre ed ex capo della compagnia petrolifera nazionale; Bovard ammette limiti all'export imposti dal blocco navale statunitense, sostiene che quasi un quarto della capacità di trattamento del gas è stato colpito nella guerra e promette di raffinare in patria e passare all'export di prodotti, mentre il presidente Masoud Pezeshkian parla di rotte alternative se le vie marittime restano chiuse. Poche ore dopo il governo dispone la chiusura di tutti gli uffici pubblici per il 22 dicembre, la terza giornata di fermo del mese: secondo il ministero dell'Interno il deficit di gas è di 130 milioni di metri cubi al giorno.",
+    "natura": "fatto",
+    "quando": "2026-12-20",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Who is Iran's new oil minister, Hamid Bovard?",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard"
+     },
+     {
+      "nome": "Tehran Times (governativo iraniano)",
+      "titolo": "Iran's parliament confirms Hamid Bovard as oil minister",
+      "url": "https://www.tehrantimes.com/news/533340/Iran-s-parliament-confirms-Hamid-Bovard-as-oil-minister"
+     },
+     {
+      "nome": "AFP (via CNA Singapore)",
+      "titolo": "Iran to shut government on Tuesday to conserve fuel: state TV",
+      "url": "https://www.channelnewsasia.com/world/iran-shut-government-tuesday-conserve-fuel-6728246"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-21_mena"
+ },
+ {
+  "data": "2026-12-21",
   "area": "latam",
   "voci": [
    {

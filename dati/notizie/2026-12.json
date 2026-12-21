@@ -1,6 +1,82 @@
 [
  {
   "data": "2026-12-21",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Brasile: Lula sceglie Audo Faleiro, braccio destro di Celso Amorim, come ministro degli Esteri del quarto mandato e rilancia un blocco sudamericano",
+    "sintesi": "Il 20 dicembre il presidente brasiliano Luiz Inácio Lula da Silva annuncia in diretta che dal 5 gennaio 2027 l'Itamaraty passerà dal ministro uscente Mauro Vieira all'ambasciatore Audo Faleiro, 61 anni, vice di Celso Amorim nell'ufficio di consiglieri della presidenza, che ha seguito i negoziati con Washington sui dazi e al G20 di Miami ha sostenuto la scelta di non firmare la dichiarazione finale; non ha mai guidato un'ambasciata. Nella stessa diretta Lula critica lo «Scudo delle Americhe», la coalizione anticartelli promossa dagli Stati Uniti con oltre dieci governi latinoamericani, e propone un blocco sudamericano coeso per trattare alla pari con Europa e Asia, in un momento di attrito con l'Argentina di Javier Milei dentro il Mercosur.",
+    "natura": "fatto",
+    "quando": "2026-12-20",
+    "fonti": [
+     {
+      "nome": "Agência Brasil (agenzia pubblica brasiliana)",
+      "titolo": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
+      "url": "http://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros"
+     },
+     {
+      "nome": "Agência Brasil (agenzia pubblica brasiliana)",
+      "titolo": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
+      "url": "http://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional"
+     },
+     {
+      "nome": "G1 (Globo)",
+      "titolo": "Lula decide que Audo Faleiro assumirá o comando do Itamaraty no lugar de Mauro Vieira",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/18/audo-faleiro-deve-assumir-comando-do-itamaraty-no-lugar-de-mauro-vieira-no-novo-mandato-de-lula.ghtml"
+     },
+     {
+      "nome": "Página/12 (Buenos Aires, sinistra)",
+      "titolo": "Lula da Silva llama a crear un \"bloque fuerte\" en Sudamérica",
+      "url": "https://www.pagina12.com.ar/2026/12/20/lula-da-silva-llama-a-crear-un-bloque-fuerte-en-sudamerica/"
+     }
+    ]
+   },
+   {
+    "titolo": "Cile-Argentina: la disputa sul cargo Danstar diretto alle Falkland/Malvinas fa saltare il vertice energetico su Vaca Muerta",
+    "sintesi": "Secondo La Tercera, ripresa da MercoPress, l'incontro di integrazione energetica convocato dal Cile per il 18 dicembre con Argentina, Perù e Bolivia, sull'export di gas e petrolio di Vaca Muerta attraverso porti cileni, è stato sospeso dopo che il 14 dicembre Buenos Aires ha ritirato la propria delegazione. Il governo di Javier Milei pretende che la nave cilena, che vuole riaprire la rotta tra Punta Arenas e le isole interrotta dal 2011, chieda il permesso argentino per attraccare; il ministro degli Esteri cileno Francisco Pérez Mackenna risponde che «i Paesi non chiedono permesso» e invoca la libera navigazione dei trattati del 1881 e del 1984. La partenza è slittata a fine dicembre o inizio gennaio e intanto Buenos Aires ha sostituito il suo ambasciatore a Santiago: la crisi più seria tra due governi di destra politicamente vicini. Il Cile mantiene il sostegno alla rivendicazione argentina sull'arcipelago, amministrato dal Regno Unito.",
+    "natura": "fatto",
+    "quando": "2026-12-20",
+    "fonti": [
+     {
+      "nome": "MercoPress (Montevideo)",
+      "titolo": "Falklands ship row derails Chile-Argentina energy summit",
+      "url": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit"
+     },
+     {
+      "nome": "Perfil (Buenos Aires)",
+      "titolo": "El viaje del carguero Danstar a Malvinas que desató un conflicto diplomático entre la Argentina y Chile sigue sin fecha concreta",
+      "url": "https://www.perfil.com/internacional/el-viaje-del-carguero-danstar-a-malvinas-que-desato-un-conflicto-diplomatico-entre-la-argentina-y-chile-sigue-sin-fecha-concreta-aTa7a5T1gZgK"
+     },
+     {
+      "nome": "La Nación (Buenos Aires)",
+      "titolo": "El buque Danstar posterga su viaje a Malvinas y el gobierno de Chile ratifica que no tiene que pedir permiso a la Argentina",
+      "url": "https://www.lanacion.com.ar/politica/el-buque-danstar-posterga-su-viaje-a-malvinas-y-el-gobierno-de-chile-ratifica-que-no-tiene-que-pedir-nid12122026/"
+     }
+    ]
+   },
+   {
+    "titolo": "Haiti: firmato a New York l'accordo sullo status di oltre 1.500 militari e poliziotti del Bangladesh per la forza contro le bande",
+    "sintesi": "Il 18 dicembre la rappresentante del Bangladesh all'ONU Shanchita Haque e l'ambasciatore haitiano Pierre Ericq Pierre firmano l'accordo che fissa status giuridico, privilegi e immunità del contingente bangladese nella Gang Suppression Force autorizzata dalla risoluzione 2793 (2025) del Consiglio di sicurezza; secondo Dhaka servirà ad accelerare l'arrivo degli effettivi, di cui 50 sono partiti a ottobre e circa 317 a metà dicembre. La forza resta lontana dal tetto di 5.550 uomini, mentre l'offensiva di polizia haitiana e soldati salvadoregni a Carrefour, con 297 morti contati dall'ONU in nove giorni, ha costretto alla fuga oltre 30.000 persone.",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "fonti": [
+     {
+      "nome": "BSS (agenzia di Stato del Bangladesh)",
+      "titolo": "Bangladesh, Haiti sign deal to facilitate GSF deployment",
+      "url": "https://www.bssnews.net/news-flash/458232"
+     },
+     {
+      "nome": "InfoNation (Port-au-Prince)",
+      "titolo": "Haïti et le Bangladesh signent un accord pour le déploiement de plus de 1 500 militaires et policiers",
+      "url": "https://infonation.net/haiti-et-le-bangladesh-signent-un-accord-pour-le-deploiement-de-plus-de-1-500-militaires-et-policiers/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-21_latam"
+ },
+ {
+  "data": "2026-12-21",
   "area": "europa",
   "voci": [
    {

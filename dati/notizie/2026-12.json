@@ -1,5 +1,86 @@
 [
  {
+  "data": "2026-12-21",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Ucraina: secondo lo Stato maggiore ucraino il nuovo attacco rende inservibile la ferrovia del ponte di Kerč, la Crimea occupata resta al buio",
+    "sintesi": "Nella notte tra il 19 e il 20 dicembre, secondo Sergej Aksënov, capo dell'amministrazione insediata da Mosca in Crimea, sono stati lanciati contro il ponte oltre 200 droni e missili. Lo Stato maggiore ucraino rivendica più di venti impatti sulla sezione ferroviaria, arco compreso, con missili di produzione nazionale Flamingo e Neptune, e sostiene che il collegamento con la penisola è del tutto interrotto; il ministero dei Trasporti russo tiene chiusa la linea fino al termine delle verifiche, senza indicare i danni. La carreggiata stradale è ferma da metà novembre. Lo stesso 20 dicembre le autorità insediate da Mosca hanno imposto limiti all'elettricità in tutta la Crimea occupata, senza collegarli all'attacco.",
+    "natura": "fatto",
+    "quando": "2026-12-20",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula",
+      "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula"
+     },
+     {
+      "nome": "The Moscow Times (russa, indipendente)",
+      "titolo": "New Ukrainian Strikes Halt Transport Across Crimean Bridge, Kyiv Says",
+      "url": "https://www.themoscowtimes.com/2026/12/20/new-ukrainian-strikes-halt-transport-across-crimean-bridge-kyiv-says-a812579"
+     },
+     {
+      "nome": "RFE/RL (finanziata dal governo USA)",
+      "titolo": "Crimea Bridge Hit Again As Russia Strikes Ukrainian Regions",
+      "url": "https://www.rferl.org/a/ukraine-crimea-bridge-russia-strikes/33924407.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Montenegro: in custodia cautelare il ministro dell'Urbanistica Radunović, sospettato di corruzione per i parchi eolici; si dimette e respinge le accuse",
+    "sintesi": "Arrestato il 18 dicembre su ordine della Procura speciale, Slaven Radunović, ministro della Pianificazione territoriale e vicepresidente di Nuova democrazia serba (NSD, partito filoserbo della maggioranza guidato dal presidente del Parlamento Andrija Mandić), è indagato per corruzione passiva e influenza illecita: per i procuratori avrebbe favorito i permessi per i parchi eolici di Sinjajevina, oltre a modifiche urbanistiche a Bar e a Budva. Il 20 dicembre la giudice istruttoria del tribunale superiore di Podgorica ha disposto la custodia fino a 30 giorni per lui e altri tre indagati; Radunović nega di aver ricevuto denaro, si è dimesso da ministro e da ogni incarico di partito e farà ricorso, mentre l'NSD parla di attacco politico. Il caso arriva mentre Podgorica, con 27 capitoli su 33 chiusi, punta a concludere i negoziati di adesione all'UE.",
+    "natura": "fatto",
+    "quando": "2026-12-20",
+    "fonti": [
+     {
+      "nome": "RTCG (radiotelevisione pubblica montenegrina)",
+      "titolo": "Pritvor do 30 dana Radunoviću i ostalima, za Jovovićevu mjere nadzora",
+      "url": "https://rtcg.me/hronika/915370/pritvor-do-30-dana-radunovicu-i-ostalima-za-jovovicevu-mjere-nadzora-.html"
+     },
+     {
+      "nome": "RFE/RL (servizio balcanico, finanziato dal governo USA)",
+      "titolo": "Uhapšen ministar urbanizma Crne Gore Slaven Radunović",
+      "url": "https://www.slobodnaevropa.org/a/crna-gora-uhapsen-ministar-slaven-radunovic/33923431.html"
+     },
+     {
+      "nome": "Vijesti (Podgorica)",
+      "titolo": "Radunović saslušan, negirao da je uzeo mito",
+      "url": "https://www.vijesti.me/vijesti/crna-hronika/842414/radunovic-saslusan-negirao-da-je-uzeo-mito"
+     },
+     {
+      "nome": "Consiglio dell'UE (comunicato)",
+      "titolo": "Enlargement: EU and Montenegro provisionally close accession negotiations on financial services and transport policy",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-montenegro-provisionally-close-accession-negotiations-on-financial-services-and-transport-policy"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina: in settimana 9,85 miliardi di euro dall'UE coprono il bilancio della difesa 2026, il Canada mette 3,15 miliardi di dollari sul 2027",
+    "sintesi": "Il 20 dicembre il presidente ucraino Volodymyr Zelensky annuncia che dal prestito europeo da 90 miliardi arriveranno entro fine anno oltre 8 miliardi per la difesa e 1,45 miliardi di assistenza macrofinanziaria; secondo diplomatici europei sentiti dal Kyiv Independent è la quota 2026 ancora non versata, e una parte pagherà intercettori Patriot già consegnati. Lo stesso giorno Zelensky ringrazia il Canada per circa 3,15 miliardi di dollari a sostegno del bilancio 2027, che ha un ammanco stimato in 70 miliardi di euro: la decisione europea sul finanziamento del prossimo anno è rinviata a un vertice straordinario di gennaio, dopo il no di Ungheria, Slovacchia e Repubblica Ceca.",
+    "natura": "fatto",
+    "quando": "2026-12-20",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Zelensky announces almost 10 billion euros in EU aid to come by end of 2026",
+      "url": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
+      "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says"
+     },
+     {
+      "nome": "Ukrainska Pravda – Evropeiska Pravda",
+      "titolo": "Зеленський: наступного тижня Україна отримає майже 10 млрд євро допомоги від ЄС",
+      "url": "https://www.eurointegration.com.ua/news/2026/12/20/7252554/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-21_europa"
+ },
+ {
   "data": "2026-12-20",
   "area": "nordamerica",
   "voci": [

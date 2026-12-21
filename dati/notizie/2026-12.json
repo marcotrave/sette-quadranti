@@ -326,7 +326,7 @@
   "voci": [
    {
     "titolo": "Chip: il Senato americano approva all'unanimità i controlli sull'export di AI verso la Cina e obbliga gli alleati ad allinearsi su ASML e Tokyo Electron",
-    "sintesi": "Nella notte del 20 dicembre il Senato degli Stati Uniti approva senza obiezioni un pacchetto che riunisce l'AI OVERWATCH Act, il Chip Security Act e il MATCH Act, finiti fuori dalla legge sulla difesa bloccata: licenza obbligatoria per i chip avanzati destinati alla Cina e ad altri «Paesi di interesse», con le licenze sottoposte al Congresso, tracciamento della posizione dei chip esportati e pressione sugli alleati perché limitino vendita e manutenzione di macchinari come gli impianti di litografia a immersione dell'olandese ASML e i prodotti della giapponese Tokyo Electron. La Camera dovrebbe votarlo il 21 dicembre con procedura rapida, a maggioranza dei due terzi, prima che il Congresso decada il 3 gennaio. Il voto arriva sull'onda del caso Nvidia e va contro la linea del presidente Donald Trump, favorevole a vendere chip a Pechino; il 10 dicembre il ministero del Commercio cinese aveva minacciato contromisure se le norme fossero andate avanti.",
+    "sintesi": "Nella notte del 20 dicembre il Senato degli Stati Uniti approva senza obiezioni un pacchetto che riunisce l'AI OVERWATCH Act, il Chip Security Act e il MATCH Act, finiti fuori dalla legge sulla difesa bloccata: licenza obbligatoria per i chip avanzati destinati alla Cina e ad altri «Paesi di interesse», con le licenze sottoposte al Congresso, tracciamento della posizione dei chip esportati e pressione sugli alleati perché limitino vendita e manutenzione di macchinari come gli impianti di litografia a immersione dell'olandese ASML e i prodotti della giapponese Tokyo Electron. La Camera dovrebbe votarlo il 21 dicembre con procedura rapida, a maggioranza dei due terzi, prima che il Congresso decada il 3 gennaio. Governo olandese e Commissione europea si oppongono alla parte sugli alleati, che a Bruxelles definiscono un'imposizione extraterritoriale. Il voto arriva sull'onda del caso Nvidia e va contro la linea del presidente Donald Trump, favorevole a vendere chip a Pechino; il 10 dicembre il ministero del Commercio cinese aveva minacciato contromisure se le norme fossero andate avanti.",
     "natura": "fatto",
     "quando": "2026-12-20",
     "fonti": [
@@ -349,6 +349,11 @@
       "nome": "The Hill",
       "titolo": "Senate passes chip export bills to block China's AI access",
       "url": "http://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls"
+     },
+     {
+      "nome": "Politico Europe",
+      "titolo": "EU lawmakers condemn 'double standards,' 'coercion' in US MATCH Act",
+      "url": "https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act/"
      }
     ],
     "importanza": 9

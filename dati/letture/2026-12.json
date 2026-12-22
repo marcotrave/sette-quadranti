@@ -1,5 +1,23 @@
 [
  {
+  "data": "2026-12-22",
+  "area": "latam",
+  "titolo": "Colombia, la violenza cambia forma mentre lo Stato misura le cose sbagliate",
+  "fonte": {
+   "nome": "Razón Pública",
+   "titolo": "Seguridad en 2027: siete señales para anticipar lo que viene",
+   "prospettiva": "Bogotà, rivista di analisi politica senza scopo di lucro; gli autori dirigono la Fundación Ideas para la Paz (FIP), centro studi colombiano indipendente su sicurezza e costruzione della pace",
+   "lingua": "spagnolo",
+   "autore": "Javier Flórez e María Victoria Llorente",
+   "qualifica": "direttore d'area e direttrice esecutiva della Fundación Ideas para la Paz",
+   "data": "2026-12-20",
+   "url": "https://razonpublica.com/seguridad-en-2027-siete-senales-para-anticipar-lo-que-viene/"
+  },
+  "testo": "Per Javier Flórez e María Victoria Llorente la violenza in Colombia non cala ma muta: meno combattimenti visibili, più controllo criminale della vita quotidiana. Tra gennaio e ottobre gli scontri sono scesi del 51%, ma estorsioni, omicidi di leader sociali e confinamenti di comunità crescono, gli attacchi con droni salgono del 62% e cresce anche l'offensiva contro militari, poliziotti e infrastrutture. Il governo del presidente Abelardo de la Espriella, osservano, misura il successo con catture, uccisi e sequestri, indicatori ciechi verso gruppi che si ricompongono in fretta, mentre il bilancio 2027 taglia giustizia, terre e reinserimento. Gli autori propongono sicurezza differenziata per territorio, una politica criminale contro flussi finanziari e reclutamento e investimenti rurali. Il segnale decisivo saranno le elezioni locali dell'ottobre 2027, con il loro controllo sugli appalti.",
+  "perche": "Sposta lo sguardo dai bombardamenti ai segnali di governo criminale, che il dibattito colombiano trascura. Ma le tre linee proposte non hanno costi né priorità, proprio mentre gli autori denunciano tagli di bilancio, e il calo degli scontri resta in parte inspiegato.",
+  "id": "2026-12-22_latam"
+ },
+ {
   "data": "2026-12-21",
   "area": "nordamerica",
   "titolo": "Iran, al Congresso non basta tagliare i fondi per fermare Trump",

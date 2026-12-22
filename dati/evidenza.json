@@ -328,6 +328,11 @@
   "id": "sahel"
  },
  {
+  "ordine": 12,
+  "punto": [
+   67,
+   32
+  ],
   "titolo": "Conflitto Pakistan-Afghanistan",
   "area": "indopacifico",
   "attiva": true,
@@ -360,14 +365,23 @@
       "url": "https://www.arabnews.pk/world/afghanistan-says-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-3009405"
      }
     ]
+   },
+   {
+    "data": "2026-12-18",
+    "testo": "Barrick, che gestisce il progetto rame-oro di Reko Diq, notifica la forza maggiore ai soci pakistani dopo l'attacco del 4 dicembre rivendicato dal Fronte di liberazione del Belucistan: le attività restano sospese e il personale evacuato; il governo del Belucistan attende una missione della società per una verifica della sicurezza, mentre il portavoce militare assicura che il progetto andrà avanti.",
+    "fonti": [
+     {
+      "nome": "Barrick (comunicato)",
+      "url": "https://www.barrick.com/English/operations/reko-diq/statement-on-reko-diq-operations/default.aspx"
+     },
+     {
+      "nome": "Dawn (Karachi)",
+      "url": "https://www.dawn.com/news/2052970/barrick-invokes-force-majeure-at-reko-diq"
+     }
+    ]
    }
   ],
-  "id": "pakistan-afghanistan",
-  "punto": [
-   67,
-   32
-  ],
-  "ordine": 12
+  "id": "pakistan-afghanistan"
  },
  {
   "ordine": 8,
@@ -737,6 +751,24 @@
      {
       "nome": "AFP (via Geo News)",
       "url": "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-21",
+    "testo": "Secondo il ministero dell'Energia saudita un proiettile colpisce il 20 dicembre un pontile del porto industriale di Jazan: un lavoratore filippino ucciso, due feriti, un incendio limitato senza fermo delle attività; la coalizione a guida saudita attribuisce l'attacco agli Houthi e promette una risposta. Nella notte tra il 21 e il 22 la coalizione dichiara di aver abbattuto due droni houthi diretti verso la regione di Riad.",
+    "fonti": [
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "url": "http://www.aa.com.tr/en/middle-east/1-killed-2-injured-as-projectile-hits-port-in-saudi-arabia-s-jazan-province/4165726"
+     },
+     {
+      "nome": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh"
      }
     ]
    }
@@ -1129,6 +1161,16 @@
       "url": "https://infonation.net/haiti-et-le-bangladesh-signent-un-accord-pour-le-deploiement-de-plus-de-1-500-militaires-et-policiers/"
      }
     ]
+   },
+   {
+    "data": "2026-12-21",
+    "testo": "Oltre 300 militari e poliziotti del Bangladesh arrivano a Port-au-Prince e si uniscono alla Gang Suppression Force, che supera così i 2.200 effettivi di sei Paesi (Ciad, Guatemala, Giamaica, Sri Lanka, El Salvador e Bangladesh) e punta a 5.500 nei primi mesi del 2027.",
+    "fonti": [
+     {
+      "nome": "Infobae (EFE)",
+      "url": "https://www.infobae.com/el-salvador/2026/12/22/mas-de-300-militares-y-policias-de-banglades-llegan-a-haiti-para-reforzar-la-mision-internacional-contra-las-pandillas/"
+     }
+    ]
    }
   ],
   "id": "haiti"
@@ -1365,6 +1407,16 @@
      {
       "nome": "Sudan Tribune",
       "url": "https://sudantribune.com/article/322515"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-21",
+    "testo": "Medici senza frontiere sale ad almeno 43 morti, tra cui dieci bambini, e oltre 150 feriti nel bilancio del drone che il 19 dicembre ha colpito un mercato affollato e un campo da calcio a Nyala, capitale del Sud Darfur in mano alle RSF, il giorno dopo un altro attacco al mercato di Domaya; l'organizzazione non attribuisce l'attacco e chiede a tutte le parti di risparmiare i civili.",
+    "fonti": [
+     {
+      "nome": "Radio Tamazuj (Sud Sudan)",
+      "url": "https://www.radiotamazuj.org/en/news/article/msf-reports-43-killed-in-nyala-drone-strike"
      }
     ]
    }
@@ -2606,6 +2658,34 @@
      {
       "nome": "Al Jazeera (Qatar)",
       "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-21",
+    "testo": "La sera del 21 dicembre un drone colpisce un'auto sull'autostrada Baghdad-Bassora, nel Dhi Qar: muoiono un comandante d'intelligence di Kataib Hezbollah, Abu Saleh al-Halfi, e tre iraniani, due dei quali consiglieri secondo la milizia. Un funzionario statunitense attribuisce il raid alle forze americane, che hanno lasciato formalmente l'Iraq a settembre; il premier iracheno Ali al-Zaidi parla di «violazione flagrante» della sovranità e ordina un'inchiesta.",
+    "fonti": [
+     {
+      "nome": "Reuters (via US News)",
+      "url": "https://usnews.com/news/world/articles/2026-12-21/iraq-opens-probe-after-four-charred-bodies-found-in-burned-vehicle"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-22",
+    "testo": "Nella notte l'esercito kuwaitiano annuncia che la difesa aerea sta intercettando missili e droni ostili, senza indicarne l'origine; i Pasdaran rivendicano missili terra-terra contro una batteria Patriot nella base di Ali al-Salem, già colpita il 14 dicembre, come risposta a una violazione dello spazio aereo e a un «fallito attacco» statunitense presso Jask, nel sud dell'Iran. Danni e vittime non sono stati comunicati.",
+    "fonti": [
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "url": "https://aa.com.tr/en/us-israel-iran-war/iran-says-it-targeted-patriot-missile-defense-system-at-kuwaiti-air-base/4166656"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
      }
     ]
    }

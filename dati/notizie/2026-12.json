@@ -236,6 +236,87 @@
  },
  {
   "data": "2026-12-22",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Serbia: fermato l'ex premier Miloš Vučević, vicepresidente del partito di Vučić, sospettato di corruzione negli espropri di quando era sindaco di Novi Sad",
+    "sintesi": "Il 21 dicembre la Procura superiore di Novi Sad dispone il fermo, per 48 ore, dell'ex primo ministro e deputato Miloš Vučević e di altre otto persone, sospettati di traffico di influenze, abuso d'ufficio, riciclaggio ed evasione fiscale; la procura chiederà la custodia cautelare per il rischio di inquinamento delle prove. Secondo l'accusa, da sindaco (2012-2022) Vučević avrebbe spinto un collaboratore a ottenere fuori procedura e a prezzi gonfiati l'esproprio di terreni di una società privata per una strada mai costruita, con un guadagno illecito per la società di oltre 38 milioni di dinari. Vučević è uno dei dirigenti più importanti del Partito progressista serbo (SNS), sconfitto due mesi fa alle elezioni dal movimento nato dalle proteste studentesche. Aleksandar Vučić, presidente dell'SNS ed ex capo dello Stato, sostiene che Vučević non ha commesso il reato contestato, risalente a quasi dodici anni fa; i suoi avvocati non erano raggiungibili.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "Reuters (via US News)",
+      "titolo": "Serbia's Former PM Vucevic Arrested in Corruption Investigation",
+      "url": "http://www.usnews.com/news/world/articles/2026-12-21/serbias-former-pm-vucevic-arrested-in-corruption-investigation"
+     },
+     {
+      "nome": "DW (servizio in serbo)",
+      "titolo": "Uhapšen bivši premijer Srbije Miloš Vučević",
+      "url": "https://www.dw.com/sr/uhap%C5%A1en-biv%C5%A1i-premijer-srbije-milo%C5%A1-vu%C4%8Devi%C4%87/a-80271102"
+     },
+     {
+      "nome": "B92 (Belgrado)",
+      "titolo": "Vučić speaks out following Vučević's arrest",
+      "url": "https://www.b92.net/english/politics/295386/vucic-speaks-out-following-vucevics-arrest/vest"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina: il ministero degli Esteri conferma le dimissioni di Zaluzhnyi da ambasciatore a Londra, la sua consigliera accusa pressioni di Zelensky; via anche gli ambasciatori in Polonia e Cechia",
+    "sintesi": "Il 21 dicembre il ministro degli Esteri Andrii Sybiha conferma di aver ricevuto la lettera con cui Valerii Zaluzhnyi, ex comandante in capo delle forze armate rimosso da Zelensky nel febbraio 2024, lascia l'ambasciata nel Regno Unito: la decisione spetta al presidente. Secondo la sua consigliera Oksana Torop, Zaluzhnyi ha rifiutato di entrare in un «progetto politico comune» con Zelensky e da allora pressioni e tentativi di screditarlo gli avrebbero reso impossibile il lavoro; il consigliere presidenziale Dmytro Lytvyn aveva detto il 18 dicembre che la lettera non era arrivata al presidente. Lo stesso giorno Zelensky firma i decreti che rimuovono gli ambasciatori in Polonia, Vasyl Bodnar, e in Cechia, Vasyl Zvarych, destinati a diventare viceministri, alla vigilia della riunione dei capi missione a Kyiv.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "Interfax-Ukraine",
+      "titolo": "Sybiha confirms Zaluzhny quits as ambassador",
+      "url": "http://en.interfax.com.ua/news/general/1255517.html"
+     },
+     {
+      "nome": "Meduza (russa indipendente)",
+      "titolo": "Zaluzhnyi resigned as Ukraine's ambassador to the U.K. after 'pressure intensified' over his refusal of a 'joint political project' with Zelensky, adviser says",
+      "url": "https://meduza.io/en/news/2026/12/21/zaluzhnyi-resigned-as-ukraine-s-ambassador-to-the-u-k-after-pressure-intensified-over-his-refusal-of-a-joint-political-project-with-zelensky-adviser-says"
+     },
+     {
+      "nome": "Guardian",
+      "titolo": "Ukraine's 'Iron General' resigns as UK ambassador after topping opinion poll",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador"
+     },
+     {
+      "nome": "Interfax-Ukraine",
+      "titolo": "Zelenskyy dismisses Ukrainian ambassadors to Poland and Czech Republic",
+      "url": "http://en.interfax.com.ua/news/general/1255865.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Polonia: i servizi sventano un incendio ordinato dal GRU russo contro un magazzino di pneumatici per l'esercito ucraino, quattro arresti legati anche a un rogo a Riga",
+    "sintesi": "Il 21 dicembre il ministro coordinatore dei servizi speciali Tomasz Siemoniak rende noto che l'Agenzia per la sicurezza interna (ABW) ha arrestato il 19 novembre quattro cittadini polacchi tra i 30 e i 42 anni, ora in custodia: secondo l'ABW due preparavano l'incendio di un magazzino di Danzica con pneumatici destinati all'esercito ucraino e sono stati fermati in un agguato, gli altri due avrebbero dato fuoco il 19 luglio a Riga a una sede di un'organizzazione che aiuta i profughi ucraini, pagati in criptovalute. Gli ordini, sempre secondo i servizi polacchi, venivano dall'intelligence militare russa (GRU) tramite un intermediario italiano arrestato il 10 novembre dal servizio di sicurezza lettone VDD.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "ABW – Agenzia per la sicurezza interna polacca (governo)",
+      "titolo": "Czterech Polaków zatrzymanych za działania na rzecz Rosji",
+      "url": "https://www.abw.gov.pl/pl/aktualnosci/2861,Czterech-Polakow-zatrzymanych-za-dzialania-na-rzecz-Rosji.html"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Poland detains four suspected of Russia-linked arson plots",
+      "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots"
+     },
+     {
+      "nome": "Polsat News",
+      "titolo": "\"Specjalna zasadzka\". ABW udaremniła spisek w Gdańsku",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-21/specjalna-zasadzka-abw-udaremnila-spisek-w-gdansku/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-22_europa"
+ },
+ {
+  "data": "2026-12-22",
   "area": "africa",
   "voci": [
    {

@@ -1,6 +1,69 @@
 [
  {
   "data": "2026-12-22",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti-Israele: il governo notifica al Congresso armi per circa 6 miliardi a Israele scavalcando i blocchi dei democratici, alla vigilia della visita di Eisenkot",
+    "sintesi": "Il Dipartimento di Stato ha notificato al Congresso il 18 dicembre, alla vigilia della pausa natalizia, 13 vendite di armi per quasi 7,8 miliardi di dollari a Israele, Emirati Arabi Uniti, El Salvador e Georgia: secondo i documenti ottenuti dal New York Times circa 6 miliardi riguardano armi offensive per Israele, tra cui decine di migliaia di bombe pesanti e testate anti-bunker, più un miliardo in intercettori, e 119 milioni vanno agli Emirati. La notifica supera i blocchi informali posti dalla senatrice Jeanne Shaheen e dal deputato Gregory Meeks, i democratici più alti in grado nelle commissioni Esteri; il Dipartimento sostiene di aver «consultato pienamente» il Congresso e che le armi ricostituiscono le scorte israeliane. Il 21 dicembre la senatrice Elissa Slotkin si unisce alle critiche; Meeks, che dal 3 gennaio presiederà la commissione Esteri della Camera a maggioranza democratica, annuncia iniziative nel nuovo anno. La notifica arriva a pochi giorni dal primo incontro del presidente Donald Trump con il nuovo premier israeliano Gadi Eisenkot in Florida.",
+    "natura": "fatto",
+    "quando": "2026-12-18",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "White House accused of 'bypassing Congress' in $6bn arms sale to Israel",
+      "url": "https://aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel"
+     },
+     {
+      "nome": "BBC",
+      "titolo": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "url": "https://www.bbc.com/news/articles/cqy7r713k6m4o"
+     },
+     {
+      "nome": "Middle East Eye",
+      "titolo": "Trump pushes through $7bn Israel arms package despite Democratic opposition",
+      "url": "https://www.middleeasteye.net/news/trump-pushes-through-7bn-israel-arms-package-despite-democratic-opposition"
+     },
+     {
+      "nome": "Hill",
+      "titolo": "Elissa Slotkin denounces $6 billion arms sale to Israel bypassing Congress",
+      "url": "https://thehill.com/policy/defense/6295679-slotkin-opposes-trump-arms-sales?lv=true"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-America centrale e Caraibi: Rubio revoca i visti a nove persone di Belize, Giamaica, Panama e Trinidad e Tobago accusate di favorire l'influenza cinese",
+    "sintesi": "Il 21 dicembre il Dipartimento di Stato annuncia che il segretario di Stato Marco Rubio ha revocato o limitato i visti a nove cittadini di quattro Paesi che Washington definisce partner, accusati di agire per conto del Partito comunista cinese contro gli interessi americani: un ex ministro del Belize, un imprenditore in Giamaica, due ex alti funzionari e tre imprenditori a Panama nei settori di infrastrutture, telecomunicazioni ed energia, e a Trinidad e Tobago l'ex ministro della Sicurezza nazionale Fitzgerald Hinds e il magistrato capo facente funzione, che secondo il Dipartimento avrebbero accettato tangenti da gruppi criminali cinesi. Si tratta di una misura amministrativa, senza procedimento giudiziario; Hinds respinge le accuse e chiede a Rubio di presentare prove. Rubio avverte che userà «ogni strumento» contro chi asseconda la «coercizione» cinese nell'emisfero.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "Dipartimento di Stato",
+      "titolo": "Additional Visa Restrictions to Protect U.S. Interests from CCP Coercion and Corruption in Our Hemisphere",
+      "url": "https://state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/"
+     },
+     {
+      "nome": "AP",
+      "titolo": "US revokes visas of 9 accused of helping China",
+      "url": "https://apnews.com/article/us-latin-america-china-rubio-visa-revocations-d07918131159a310632bc87cfeb375f2"
+     },
+     {
+      "nome": "Hill",
+      "titolo": "U.S. revokes the visas of nine individuals over alleged Chinese influence",
+      "url": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas"
+     },
+     {
+      "nome": "HCH (Honduras)",
+      "titolo": "EEUU revoca visas a nueve latinoamericanos por vínculos con China",
+      "url": "https://hch.tv/revocacion-visas-eeuu-nueve-latinoamericanos-china"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-22_nordamerica"
+ },
+ {
+  "data": "2026-12-22",
   "area": "mena",
   "voci": [
    {

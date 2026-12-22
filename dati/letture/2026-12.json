@@ -19,6 +19,24 @@
  },
  {
   "data": "2026-12-22",
+  "area": "globale",
+  "titolo": "Chip, la legge americana costringe gli alleati a spendere la loro leva",
+  "fonte": {
+   "nome": "CEPA – Center for European Policy Analysis",
+   "titolo": "Lighting the MATCH: US Export Controls Squeeze Allies",
+   "prospettiva": "Washington, think tank transatlantico favorevole all'alleanza con l'Europa, finanziato anche da governi occidentali e aziende della difesa; prospettiva statunitense",
+   "lingua": "inglese",
+   "autore": "Matthew Eitel",
+   "qualifica": "fellow del programma di politica tecnologica del CEPA, direttore per le politiche statunitensi di Minerva Technology Futures",
+   "data": "2026-12-14",
+   "url": "https://cepa.org/article/lighting-the-match-us-export-controls-squeeze-allies"
+  },
+  "testo": "Matthew Eitel legge il MATCH Act, la proposta di legge statunitense sui macchinari per semiconduttori, come un ultimatum a Paesi Bassi e Giappone: adeguarsi ai controlli americani verso la Cina o subire sanzioni. Il testo vieterebbe a ASML e Tokyo Electron di vendere strumenti chiave a Pechino e imporrebbe licenze per l'assistenza nelle fabbriche cinesi, risparmiando quelle sudcoreane. Le aziende restano strette: disobbedire costa multe e componenti americani, obbedire circa un quinto dei ricavi per ASML. Pechino ha già vietato per legge di conformarsi a simili misure e usato gallio, terre rare e il caso Nexperia come ritorsioni. Per Eitel la posta è la leva: Europa e Giappone spenderebbero contro la Cina la loro carta migliore per interessi americani. Propone controlli condivisi sulle vendite nuove, uscita graduale dall'assistenza e acquisti comuni di minerali critici.",
+  "perche": "Inquadra i controlli come scambio di leve tra alleati e non come questione tecnica. Scritta prima che Senato e Camera approvassero il pacchetto, sottovaluta però la rapidità del Congresso e non dice perché Washington dovrebbe accettare un compromesso che ritarda gli effetti.",
+  "id": "2026-12-22_globale"
+ },
+ {
+  "data": "2026-12-22",
   "area": "europa",
   "titolo": "Russia, il 2026 regge sul petrolio e rinvia il conto alle famiglie",
   "fonte": {

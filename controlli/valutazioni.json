@@ -412,5 +412,37 @@
    "Petroliere e porti colpiti spingono Mosca e Kyiv alla tregua navale"
   ],
   "note": "Verificati: Peskov 17/12 (Moscow Times ru, Baird/Interfax), Zelensky (LIGA), OSW (97% agosto, coda Sulina, Montreux, hub 2027), Reuters/Devdiscourse (tre navi, 13 miglia, 18 navi da ottobre; Mosca nega di colpire i vicini), CREA (-83% Novorossijsk), Kallas 60 mln/giorno (EUobserver: grano e fertilizzanti), United24/BlackSeaNews, Dan (Digi24, giugno 2026), tregua di 48 ore dal 24/12 (Meduza). Prospettiva 4: fonti analitiche polacche, romene e ucraine, nessuna voce turca o russa di analisi. Titolo: tenuto quello pubblicato; le alternative o affermano una tregua non ancora iniziata (1, 3) o sono meno precise (2); «Logorate in mare» dice chi, perché e con quale conseguenza senza affermare più del testo. Ricerche: 11 standard, extended 0."
+ },
+ {
+  "data": "2026-12-22",
+  "voti": {
+   "fonti": 3,
+   "completezza": 5,
+   "prospettiva": 5,
+   "struttura": 5,
+   "regole": 3,
+   "stile": 4
+  },
+  "media": 4.2,
+  "giri": 2,
+  "correzioni": [
+   "Fonti/accuse [8]: l'affermazione che il governatore Abu Khazam «avrebbe fermato le verifiche avviate dal predecessore su una banca dell'est» viene solo dal Foglio (non da Africa Intelligence) e non ha una seconda fonte indipendente né atto ufficiale: tolta; «Africa Intelligence, ripresa dal Foglio, aggiunge che il 12 novembre il Tesoro ha annullato…» → «Secondo il Foglio, il 12 novembre il Tesoro ha annullato…»; nome fonte [8] → «Il Foglio (Roma)»",
+   "Fonti [1]: secondo Reuters Abu Khazam è stato nominato il 2 novembre: «A fine ottobre gli è succeduto Fawzi Abu Khazam, che il 4 novembre ha giurato davanti alla Camera di Bengasi [6]» → «Il 2 novembre la Camera di Bengasi ha nominato al suo posto Fawzi Abu Khazam [1], che vi ha giurato il 4 novembre [6]»",
+   "Fonti [14]: Badi scrive che l'esito dell'azzardo si deciderà a Washington e che può rivelare «tanta disperazione quanto acume», non «più disperazione»: «l'ascesa di Saddam si sarebbe decisa a Washington, e che la sua era forse una scommessa dettata più dalla disperazione che dall'acume» → «la scommessa di Saddam si sarebbe decisa a Washington, e che il suo azzardo rivelava forse tanta disperazione quanto acume»",
+   "Fonti [3]: Al Jazeera attribuisce a Saddam la presidenza, senza dire che guiderebbe il Consiglio presidenziale: «Saddam guiderebbe un nuovo Consiglio presidenziale» → «Saddam assumerebbe la presidenza»; la formula di Megerisi è parafrasi della testata, tolte le virgolette: «per «formalizzare un nuovo sistema autoritario»» → «per formalizzare un nuovo sistema autoritario e chiudere la transizione aperta nel 2011»",
+   "Regole (dimostrativo senza antecedente): «ha conosciuto quel metodo» → «ha conosciuto il metodo delle intese tra famiglie»",
+   "Regole (astratto che agisce): «il circuito del dollaro chiede istituzioni economiche sottratte alle famiglie» → «la Fed e il Tesoro, da cui dipende l'accesso al dollaro, chiedono istituzioni economiche sottratte alle famiglie»",
+   "Stile: «a Washington le decisioni sono almeno due» → «a Washington i centri di decisione sono almeno due»"
+  ],
+  "non_verificabili": [
+   "Nomina di Saddam Haftar a comandante generale del 21 dicembre in seduta chiusa, soppressione della carica di vicecomandante e giuramento del 28 dicembre [2]: articolo Al-Monitor/Reuters non trovato dalla ricerca",
+   "Offerta di Saddam nei colloqui in Turchia [10] e dichiarazioni di al-Sallak [11] e al-Koni [12]: non riaperte"
+  ],
+  "titoli": [
+   "Congelando i conti libici alla Fed, Washington frena l'intesa Haftar-Dbeibah",
+   "Il blocco dei dollari libici colpisce l'intesa che Washington promuove",
+   "Washington blocca i dollari libici e indebolisce il suo piano"
+  ],
+  "note": "Tenuto il titolo pubblicato («Bloccando i dollari libici Washington indebolisce il proprio piano»): dice chi fa che cosa e con quale conseguenza, in 9 parole; la prima alternativa afferma più del testo («frena l'intesa»), la seconda perde l'attore, la terza è equivalente ma meno asciutta. Secondo giro: fonti e regole a 4 dopo le correzioni."
  }
 ]

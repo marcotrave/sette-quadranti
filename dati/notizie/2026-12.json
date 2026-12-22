@@ -91,6 +91,77 @@
   "id": "2026-12-22_mena"
  },
  {
+  "data": "2026-12-22",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Sud Sudan: per il comitato dell'IPC la carestia arriverà entro marzo in tre contee dello Jonglei, 7,3 milioni di persone in insicurezza alimentare acuta",
+    "sintesi": "Secondo il rapporto pubblicato il 21 dicembre dal Comitato di revisione sulla carestia dell'IPC, il sistema di classificazione della sicurezza alimentare sostenuto dall'ONU, la carestia (fase 5) è attesa prima della fine di marzo 2027 nelle contee di Nyirol, Uror e Akobo West, nello Stato dello Jonglei, dove a metà dicembre miliziani hanno preso Gumuruk mettendo in fuga oltre 30.000 persone; Akobo East è a rischio da subito, gli sfollati di Nasir e Ulang (Alto Nilo) da aprile. Tra dicembre e marzo 7,3 milioni di persone, il 48% della popolazione analizzata, sono in fase 3 o superiore, oltre 152.000 in condizioni catastrofiche; nella stagione magra di aprile-luglio si sale a 8,7 milioni. Il rapporto indica come cause il conflitto armato, gli sfollamenti, la siccità prolungata, il calo degli aiuti e le restrizioni all'accesso umanitario.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "Radio Tamazuj (Sud Sudan)",
+      "titolo": "IPC warns of famine in three South Sudan counties",
+      "url": "https://www.radiotamazuj.org/en/news/article/ipc-warns-of-famine-in-three-south-sudan-counties-by-march"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Going days without food: Inside South Sudan's hunger crisis",
+      "url": "https://aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis"
+     }
+    ]
+   },
+   {
+    "titolo": "Nigeria-Niger: Tinubu chiude alcuni valichi di confine dopo l'arrivo di circa 20.000 arabi Mahamid espulsi dalla giunta di Niamey",
+    "sintesi": "Il 21 dicembre il ministro dell'Interno nigeriano Olubunmi Tunji-Ojo annuncia che il presidente Bola Tinubu ha ordinato la chiusura immediata di valichi «selezionati» con il Niger e una task force guidata dall'Immigrazione e coordinata dal consigliere per la sicurezza nazionale Nuhu Ribadu; i valichi non vengono nominati e il ministro dell'Informazione Mohammed Idris precisa che la frontiera non è chiusa per intero. Secondo il governo circa 20.000 persone della comunità araba Mahamid, che le autorità militari del Niger hanno ordinato di lasciare il Paese entro il 31 dicembre accusandone membri di legami con gruppi armati, sono state registrate negli Stati di Borno e Yobe e vengono trasferite in centri sorvegliati, mentre per l'intelligence citata dal ministro gruppi criminali e terroristi del Lago Ciad cercano di sfruttare l'afflusso. Abuja avvia consultazioni con Niger e Ciad sulla sorte degli espulsi; HumAngle aveva chiesto di non attribuire a un'intera comunità responsabilità che sono individuali.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "AP",
+      "titolo": "Nigeria closes border crossings with Niger as Arab nomads flee Sahel",
+      "url": "http://apnews.com/article/nigeria-niger-border-closure-nomads-sahel-security-ff8f023560b1520124050f85604036a1"
+     },
+     {
+      "nome": "The Guardian Nigeria",
+      "titolo": "Tinubu orders border closed over influx of 20,000 Arab migrants expelled from Niger",
+      "url": "https://guardian.ng/news/tinubu-orders-border-closed-over-influx-of-20000-arab-migrants-expelled-from-niger/"
+     },
+     {
+      "nome": "ThisDay (Nigeria)",
+      "titolo": "Tinubu Orders Border Shutdown, Sets Up Ribadu-led Task Force Over Niger's Expelled Arabs",
+      "url": "https://www.thisdaylive.com/2026/12/22/tinubu-orders-border-shutdown-sets-up-ribadu-led-task-force-over-nigers-expelled-arabs"
+     },
+     {
+      "nome": "HumAngle (Nigeria) – editoriale",
+      "titolo": "Nigeria Must Not Allow the Mahamid Crisis to Become Another Theatre of Conflict",
+      "url": "https://humanglemedia.com/nigeria-must-not-allow-the-mahamid-crisis-to-become-another-theatre-of-conflict"
+     }
+    ]
+   },
+   {
+    "titolo": "Senegal: il consiglio del FMI approva un programma da 2 miliardi di dollari, una settimana dopo il bilancio 2027 imposto per decreto da Faye",
+    "sintesi": "Fonte unica: RFI. Il 21 dicembre il Fondo monetario internazionale annuncia che il suo consiglio d'amministrazione ha approvato un sostegno di circa 2 miliardi di dollari al Senegal, ultimo passaggio dopo l'accordo tecnico di settembre che aveva chiuso il blocco dei finanziamenti seguito alla scoperta del debito nascosto dal governo dell'ex presidente Macky Sall. L'approvazione arriva una settimana dopo che il presidente Bassirou Diomaye Faye ha messo in vigore per decreto il bilancio 2027 bocciato dal Parlamento controllato dal partito del primo ministro Ousmane Sonko, condizione posta dal Fondo.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "RFI Afrique",
+      "titolo": "Sénégal: le conseil d'administration du FMI valide une aide de 2 milliards de dollars",
+      "url": "https://www.rfi.fr/fr/en-bref/20261222-s%C3%A9n%C3%A9gal-le-conseil-d-administration-du-fmi-valide-une-aide-de-2-milliards-de-dollars"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Senegal's Faye bypasses parliament to enact 2027 budget for IMF bailout",
+      "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-22_africa"
+ },
+ {
   "data": "2026-12-21",
   "area": "nordamerica",
   "voci": [

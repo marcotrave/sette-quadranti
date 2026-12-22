@@ -236,6 +236,64 @@
  },
  {
   "data": "2026-12-22",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "ONU: con la risoluzione 2846 il Consiglio di sicurezza raccomanda Catherine Pollard come segretaria generale «reggente» per gennaio e febbraio, in mancanza di un accordo sul successore di Guterres",
+    "sintesi": "Il 21 dicembre, dopo il fallimento di undici sondaggi informali, il Consiglio di sicurezza adotta per acclamazione, a porte chiuse, la risoluzione 2846 che raccomanda all'Assemblea generale di nominare Catherine Pollard, guyanese, sottosegretaria generale per la gestione, «segretaria generale reggente» dal 1° gennaio al 28 febbraio 2027; il testo esclude che possa poi essere candidata al mandato pieno e non ne definisce i poteri, che la Carta non prevede. L'Assemblea dovrebbe votare entro il 24 dicembre. Secondo fonti diplomatiche citate da Reuters lo stallo nasce dall'opposizione britannica alla candidata emiratina Lana Nusseibeh. Dal 1° gennaio, con cinque nuovi membri non permanenti, il Consiglio riprenderà i sondaggi.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "AP",
+      "titolo": "Security Council recommends senior UN official as caretaker secretary-general",
+      "url": "https://apnews.com/article/fbb80c64c40c1ef6858bf903caf2fe25"
+     },
+     {
+      "nome": "Security Council Report (What's In Blue)",
+      "titolo": "Secretary-General Selection Process: Consultations and Adoption of a Draft Resolution Recommending a Caretaker Secretary-General",
+      "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/secretary-general-selection-process-consultations-and-vote-on-a-draft-resolution-recommending-a-caretaker-secretary-general.php"
+     },
+     {
+      "nome": "Reuters (via TimesLIVE)",
+      "titolo": "UN leadership vote delayed as Britain blocks UAE candidate Nusseibeh: source",
+      "url": "https://www.timeslive.co.za/news/world/2026-12-11-un-leadership-vote-delayed-as-britain-blocks-uae-candidate-nusseibeh-source/"
+     }
+    ]
+   },
+   {
+    "titolo": "Chip: la Camera americana approva 331 a 0 il pacchetto sull'export verso la Cina, che chiede agli alleati di allinearsi sulle macchine per semiconduttori; Pechino promette «misure risolute»",
+    "sintesi": "Il 21 dicembre, nell'ultima seduta della legislatura, la Camera dei rappresentanti approva senza voti contrari il pacchetto già passato all'unanimità al Senato il 20, che ora attende la firma del presidente Donald Trump. Il testo unisce tre leggi: l'AI Overwatch Act vieta la vendita in Cina dei chip più avanzati di Nvidia, della classe Blackwell, e obbliga il governo a informare il Congresso di ogni licenza per i modelli meno avanzati; il Chip Security Act impone sistemi di localizzazione sui chip esportati contro le triangolazioni; il MATCH Act punta a impedire alle imprese cinesi di comprare da Paesi terzi le macchine per produrre semiconduttori che non possono acquistare dagli Stati Uniti, chiedendo agli alleati di allineare i propri controlli. Il ministero degli Esteri cinese promette «misure risolute»; Paesi Bassi e Commissione europea avevano contestato la portata extraterritoriale del MATCH Act, che tocca l'olandese ASML.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "Reuters (via US News)",
+      "titolo": "US House Approves Chips Export-Control Legislation, Sends to Trump",
+      "url": "https://usnews.com/news/politics/articles/2026-12-21/us-house-to-vote-on-sweeping-chips-export-control-legislation"
+     },
+     {
+      "nome": "AP",
+      "titolo": "House passes bill to tighten AI export controls after Nvidia hearings",
+      "url": "https://apnews.com/c9e2cf6aa5d50855eb8328f43faa74f7"
+     },
+     {
+      "nome": "BBC",
+      "titolo": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.com/news/articles/cqp88nw0nxyyo"
+     },
+     {
+      "nome": "Euronews",
+      "titolo": "EU tells Washington not to impose its China chip restrictions on Europe",
+      "url": "https://www.euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-22_globale"
+ },
+ {
+  "data": "2026-12-22",
   "area": "europa",
   "voci": [
    {

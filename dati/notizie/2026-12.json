@@ -29,7 +29,8 @@
       "titolo": "Elissa Slotkin denounces $6 billion arms sale to Israel bypassing Congress",
       "url": "https://thehill.com/policy/defense/6295679-slotkin-opposes-trump-arms-sales?lv=true"
      }
-    ]
+    ],
+    "importanza": 9
    },
    {
     "titolo": "Stati Uniti-America centrale e Caraibi: Rubio revoca i visti a nove persone di Belize, Giamaica, Panama e Trinidad e Tobago accusate di favorire l'influenza cinese",
@@ -57,7 +58,8 @@
       "titolo": "EEUU revoca visas a nueve latinoamericanos por vínculos con China",
       "url": "https://hch.tv/revocacion-visas-eeuu-nueve-latinoamericanos-china"
      }
-    ]
+    ],
+    "importanza": 13
    }
   ],
   "id": "2026-12-22_nordamerica"
@@ -92,7 +94,8 @@
       "titolo": "Beirut port blast judge issues indictment, orders arrest of former military, political leaders",
       "url": "https://www.arabnews.com/middle-east/beirut-port-blast-judge-issues-indictment-orders-arrest-of-former-military-political-leaders-3017251"
      }
-    ]
+    ],
+    "importanza": 8
    },
    {
     "titolo": "Iraq: un raid attribuito agli Stati Uniti uccide nel Dhi Qar un comandante di Kataib Hezbollah e tre iraniani, il premier al-Zaidi parla di «violazione flagrante»",
@@ -120,7 +123,8 @@
       "titolo": "Iraq condemns drone strike that killed four including three Iranians",
       "url": "https://www.iranintl.com/en/202612215793"
      }
-    ]
+    ],
+    "importanza": 3
    },
    {
     "titolo": "Libia: il Parlamento dell'est nomina Saddam Haftar comandante dell'Esercito nazionale libico al posto del padre Khalifa, giuramento il 28 dicembre",
@@ -148,7 +152,8 @@
       "titolo": "مؤشرات إلى اقتراب خلافة صدام حفتر والده",
       "url": "http://www.alaraby.co.uk/politics/%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%A8-%D8%AE%D9%84%D8%A7%D9%81%D8%A9-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%88%D8%A7%D9%84%D8%AF%D9%87"
      }
-    ]
+    ],
+    "importanza": 6
    }
   ],
   "id": "2026-12-22_mena"
@@ -178,7 +183,8 @@
       "titolo": "AN aprueba primera discusión del proyecto de ley derogatoria de la ley Simón Bolívar",
       "url": "https://rnv.gob.ve/an-aprueba-derogar-ley-simon-bolivar"
      }
-    ]
+    ],
+    "importanza": 14
    },
    {
     "titolo": "Colombia: tredicesimo bombardeo del governo De la Espriella, contro la Segunda Marquetalia nel Guainía, mentre con la NATO entra in vigore un programma 2026-2030 che include i droni",
@@ -211,7 +217,8 @@
       "titolo": "La guerra de De la Espriella no garantiza más seguridad",
       "url": "https://www.lasillavacia.com/red-de-expertos/la-guerra-de-de-la-espriella-no-garantiza-mas-seguridad/"
      }
-    ]
+    ],
+    "importanza": 10
    }
   ],
   "id": "2026-12-22_latam"
@@ -241,7 +248,8 @@
       "titolo": "Kim Jong Un at North Korea Plenary Meeting: \"Unconditional Strengthening of Nuclear Forces\"",
       "url": "https://www.asiae.co.kr/en/article/2026122210253846436"
      }
-    ]
+    ],
+    "importanza": 7
    },
    {
     "titolo": "Pakistan: Barrick invoca la forza maggiore a Reko Diq dopo l'attacco del 4 dicembre, il grande progetto di rame e oro del Belucistan resta fermo",
@@ -269,7 +277,8 @@
       "titolo": "DG ISPR says Reko Diq project will go ahead 'come what may'",
       "url": "https://www.humenglish.com/news/1000986/dg-ispr-says-reko-diq-project-will-go-ahead-come-what-may"
      }
-    ]
+    ],
+    "importanza": 12
    },
    {
     "titolo": "Malaysia: Anwar nomina vicepremier Khaled Nordin e lascia le Finanze, ma l'UMNO rifiuta tutti gli incarichi e il nuovo vice non si presenta al giuramento",
@@ -292,7 +301,8 @@
       "titolo": "Amirudin, Johan sworn in as ministers; Khaled absent",
       "url": "https://www.thevibes.com/articles/news/131056/johan-amirudin-sworn-in-as-ministers-khaled-absent"
      }
-    ]
+    ],
+    "importanza": 17
    }
   ],
   "id": "2026-12-22_indopacifico"
@@ -322,7 +332,8 @@
       "titolo": "UN leadership vote delayed as Britain blocks UAE candidate Nusseibeh: source",
       "url": "https://www.timeslive.co.za/news/world/2026-12-11-un-leadership-vote-delayed-as-britain-blocks-uae-candidate-nusseibeh-source/"
      }
-    ]
+    ],
+    "importanza": 5
    },
    {
     "titolo": "Chip: la Camera americana approva 331 a 0 il pacchetto sull'export verso la Cina, che chiede agli alleati di allinearsi sulle macchine per semiconduttori; Pechino promette «misure risolute»",
@@ -350,7 +361,8 @@
       "titolo": "EU tells Washington not to impose its China chip restrictions on Europe",
       "url": "https://www.euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe"
      }
-    ]
+    ],
+    "importanza": 4
    }
   ],
   "id": "2026-12-22_globale"
@@ -380,7 +392,8 @@
       "titolo": "Vučić speaks out following Vučević's arrest",
       "url": "https://www.b92.net/english/politics/295386/vucic-speaks-out-following-vucevics-arrest/vest"
      }
-    ]
+    ],
+    "importanza": 16
    },
    {
     "titolo": "Ucraina: il ministero degli Esteri conferma le dimissioni di Zaluzhnyi da ambasciatore a Londra, la sua consigliera accusa pressioni di Zelensky; via anche gli ambasciatori in Polonia e Cechia",
@@ -408,7 +421,8 @@
       "titolo": "Zelenskyy dismisses Ukrainian ambassadors to Poland and Czech Republic",
       "url": "http://en.interfax.com.ua/news/general/1255865.html"
      }
-    ]
+    ],
+    "importanza": 15
    },
    {
     "titolo": "Polonia: i servizi sventano un incendio ordinato dal GRU russo contro un magazzino di pneumatici per l'esercito ucraino, quattro arresti legati anche a un rogo a Riga",
@@ -431,7 +445,8 @@
       "titolo": "\"Specjalna zasadzka\". ABW udaremniła spisek w Gdańsku",
       "url": "https://www.polsatnews.pl/wiadomosc/2026-12-21/specjalna-zasadzka-abw-udaremnila-spisek-w-gdansku/"
      }
-    ]
+    ],
+    "importanza": 11
    }
   ],
   "id": "2026-12-22_europa"
@@ -456,7 +471,8 @@
       "titolo": "Going days without food: Inside South Sudan's hunger crisis",
       "url": "https://aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis"
      }
-    ]
+    ],
+    "importanza": 1
    },
    {
     "titolo": "Nigeria-Niger: Tinubu chiude alcuni valichi di confine dopo l'arrivo di circa 20.000 arabi Mahamid espulsi dalla giunta di Niamey",
@@ -484,7 +500,8 @@
       "titolo": "Nigeria Must Not Allow the Mahamid Crisis to Become Another Theatre of Conflict",
       "url": "https://humanglemedia.com/nigeria-must-not-allow-the-mahamid-crisis-to-become-another-theatre-of-conflict"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "Senegal: il consiglio del FMI approva un programma da 2 miliardi di dollari, una settimana dopo il bilancio 2027 imposto per decreto da Faye",
@@ -502,7 +519,8 @@
       "titolo": "Senegal's Faye bypasses parliament to enact 2027 budget for IMF bailout",
       "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout"
      }
-    ]
+    ],
+    "importanza": 18
    }
   ],
   "id": "2026-12-22_africa"

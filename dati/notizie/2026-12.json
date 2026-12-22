@@ -1,5 +1,96 @@
 [
  {
+  "data": "2026-12-22",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Libano: il giudice Bitar chiude l'istruttoria sull'esplosione del porto, in carcere l'ex capo dell'esercito Kahwaji; il fascicolo dell'ex presidente Michel Aoun passa al Parlamento",
+    "sintesi": "Il 21 dicembre, sei anni dopo l'esplosione del 4 agosto 2020 che uccise oltre 220 persone, il giudice istruttore Tarek Bitar emette l'atto d'accusa, circa mille pagine non ancora pubbliche, e rinvia il caso al Consiglio giudiziario; secondo fonti giudiziarie citate da AFP e Anadolu le imputazioni vanno dall'omicidio con dolo eventuale alla negligenza e all'omissione di doveri d'ufficio, e l'atto esclude un'esplosione provocata. Nello stesso giorno Bitar firma mandati d'arresto: l'ex comandante dell'esercito Jean Kahwaji e sette ex ufficiali dell'intelligence militare e della Sicurezza generale sono trattenuti al palazzo di giustizia; mandati in contumacia colpiscono l'ex primo ministro Hassan Diab, che si trova negli Stati Uniti, e l'ex direttore della Sicurezza generale Abbas Ibrahim, poi fermato nell'ospedale dove era ricoverato. Per l'ex presidente Michel Aoun, che solo il Parlamento può mettere in stato d'accusa, Bitar trasmette il fascicolo alla Camera. Secondo Reuters Diab e Ibrahim negano responsabilità personali e Kahwaji sostiene di aver chiesto anni prima di rimuovere il nitrato d'ammonio; Aoun non era raggiungibile, ma nel 2020 aveva detto di aver ordinato ai capi della sicurezza di fare il necessario.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "AP",
+      "titolo": "Lebanon arrests former army chief and 7 others in Beirut blast probe",
+      "url": "http://apnews.com/article/lebanon-beirut-port-explosion-bitar-e95caac5c437cadb5fb944f97ea02fab"
+     },
+     {
+      "nome": "Al-Monitor (Reuters)",
+      "titolo": "Lebanese judge indicts former officials over deadly 2020 Beirut port blast",
+      "url": "https://www.al-monitor.com/originals/2026/12/lebanese-judge-indicts-former-officials-over-deadly-2020-beirut-port-blast"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "titolo": "Beirut Port Blast Indictment Rules Out Domestic Import and Deliberate Detonation",
+      "url": "https://english.aawsat.com/arab-world/5355367-beirut-port-blast-indictment-rules-out-domestic-import-and-deliberate-detonation"
+     },
+     {
+      "nome": "Arab News (saudita, gruppo SRMG)",
+      "titolo": "Beirut port blast judge issues indictment, orders arrest of former military, political leaders",
+      "url": "https://www.arabnews.com/middle-east/beirut-port-blast-judge-issues-indictment-orders-arrest-of-former-military-political-leaders-3017251"
+     }
+    ]
+   },
+   {
+    "titolo": "Iraq: un raid attribuito agli Stati Uniti uccide nel Dhi Qar un comandante di Kataib Hezbollah e tre iraniani, il premier al-Zaidi parla di «violazione flagrante»",
+    "sintesi": "La sera del 21 dicembre un drone colpisce un'auto sull'autostrada Baghdad-Bassora, nel distretto di al-Batha (provincia di Dhi Qar): la cellula d'informazione sulla sicurezza irachena trova quattro corpi carbonizzati e il console iraniano a Bassora Mostafa Tarafi conferma la morte di tre cittadini iraniani. Kataib Hezbollah, la milizia filoiraniana che il governo sta smobilitando, conferma l'uccisione di Abu Saleh al-Halfi, responsabile d'intelligence nelle Forze di mobilitazione popolare, e di due consiglieri iraniani, e smentisce la morte del suo segretario generale. Un funzionario statunitense attribuisce il raid alle forze americane, che hanno lasciato formalmente l'Iraq a fine settembre; il Comando centrale non commenta. Il primo ministro iracheno Ali al-Zaidi, sostenuto da Washington nella stretta sulla milizia, condanna una «violazione flagrante» della sovranità e ordina un'inchiesta, senza nominare responsabili.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "Reuters (via US News)",
+      "titolo": "Iraq PM Says Drone Hit Vehicle After Report of US Strike Targeting Iranians",
+      "url": "https://usnews.com/news/world/articles/2026-12-21/iraq-opens-probe-after-four-charred-bodies-found-in-burned-vehicle"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Iraq orders probe after 'flagrant violation' drone strike kills four",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+     },
+     {
+      "nome": "Shafaq News (Iraq, privata, di proprietà curda)",
+      "titolo": "Axios: US forces carried out deadly Iraq strike",
+      "url": "http://shafaq.com/en/Iraq/Axios-US-forces-carried-out-deadly-Iraq-strike"
+     },
+     {
+      "nome": "Iran International (opposizione, finanziamenti contestati)",
+      "titolo": "Iraq condemns drone strike that killed four including three Iranians",
+      "url": "https://www.iranintl.com/en/202612215793"
+     }
+    ]
+   },
+   {
+    "titolo": "Libia: il Parlamento dell'est nomina Saddam Haftar comandante dell'Esercito nazionale libico al posto del padre Khalifa, giuramento il 28 dicembre",
+    "sintesi": "Il 21 dicembre la Camera dei rappresentanti, il Parlamento di Bengasi che sostiene le autorità dell'est, abolisce in seduta chiusa la carica di vicecomandante e nomina il tenente generale Saddam Haftar comandante generale dell'Esercito nazionale libico (LNA), su indicazione del padre, il maresciallo Khalifa Haftar, 83 anni, al comando dal 2015; secondo il deputato Essam al-Jihani a favore hanno votato 88 deputati, e il giuramento è previsto il 28 dicembre. Non è stato detto ufficialmente perché il padre lasci. Da Tripoli Moussa al-Koni, membro del Consiglio presidenziale, si congratula e lega la nomina all'unificazione delle forze armate; secondo Al-Araby Al-Jadeed nelle trattative ospitate dalla Turchia in ottobre Saddam aveva offerto di abolire il comando generale in cambio della presidenza del Consiglio presidenziale, ipotesi su cui Tripoli non aveva mandato a trattare.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (Reuters)",
+      "titolo": "Saddam Haftar to take over as Libya's eastern military chief, cementing family hold on power, official says",
+      "url": "https://www.al-monitor.com/originals/2026/12/saddam-haftar-take-over-libyas-eastern-military-chief-cementing-family-hold-power"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "titolo": "البرلمان الليبي يكلّف صدام حفتر قائداً عاماً خلفاً لوالده",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5355333-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A-%D9%8A%D9%83%D9%84%D9%91%D9%81-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%82%D8%A7%D8%A6%D8%AF%D8%A7%D9%8B-%D8%B9%D8%A7%D9%85%D8%A7%D9%8B-%D8%AE%D9%84%D9%81%D8%A7%D9%8B-%D9%84%D9%88%D8%A7%D9%84%D8%AF%D9%87"
+     },
+     {
+      "nome": "Al Wasat (Libia)",
+      "titolo": "Al-Kouni Congratulates Saddam Haftar on His Appointment as Commander-in-Chief of the General Command",
+      "url": "http://en.alwasat.ly/news/489275"
+     },
+     {
+      "nome": "Al-Araby Al-Jadeed (The New Arab, proprietà qatariota) – analisi",
+      "titolo": "مؤشرات إلى اقتراب خلافة صدام حفتر والده",
+      "url": "http://www.alaraby.co.uk/politics/%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%A8-%D8%AE%D9%84%D8%A7%D9%81%D8%A9-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%88%D8%A7%D9%84%D8%AF%D9%87"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-22_mena"
+ },
+ {
   "data": "2026-12-21",
   "area": "nordamerica",
   "voci": [

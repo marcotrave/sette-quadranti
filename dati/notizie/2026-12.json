@@ -92,6 +92,69 @@
  },
  {
   "data": "2026-12-22",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Venezuela: l'Assemblea nazionale approva all'unanimità in prima lettura l'abrogazione della legge Simón Bolívar, che puniva con fino a 30 anni chi chiede sanzioni",
+    "sintesi": "Il 21 dicembre, in sessione straordinaria, l'Assemblea nazionale presieduta da Jorge Rodríguez approva all'unanimità il primo dei due dibattiti necessari ad abrogare la «Legge organica Libertador Simón Bolívar contro il blocco imperialista», varata nel novembre 2024 dopo le presidenziali contestate: prevedeva da 25 a 30 anni di carcere, multe milionarie, confische e fino a 60 anni di interdizione politica per chi promuovesse o sostenesse sanzioni internazionali contro il Paese. Il testo passa alla commissione di Politica interna per la seconda lettura. L'abrogazione fa parte degli accordi del dialogo tra il chavismo al governo e un settore dell'opposizione per rivedere le norme contestate dalla società civile; la deputata chavista América Pérez la presenta come un gesto di «maturità istituzionale», mentre secondo El Nacional le verifiche indipendenti ridimensionano il bilancio ufficiale sull'applicazione della legge.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "EFE (via swissinfo)",
+      "titolo": "Parlamento venezolano da primer paso para derogar ley que castiga a quien pida sanciones",
+      "url": "https://www.swissinfo.ch/spa/parlamento-venezolano-da-primer-paso-para-derogar-ley-que-castiga-a-quien-pida-sanciones/92581060"
+     },
+     {
+      "nome": "El Nacional (Venezuela, opposizione)",
+      "titolo": "Asamblea Nacional aprueba en primera discusión el proyecto para derogar la Ley Simón Bolívar contra el Bloqueo",
+      "url": "https://www.elnacional.com/2026/12/asamblea-nacional-aprueba-en-primera-discusion-el-proyecto-para-derogar-la-ley-simon-bolivar-contra-el-bloqueo"
+     },
+     {
+      "nome": "Radio Nacional de Venezuela (statale)",
+      "titolo": "AN aprueba primera discusión del proyecto de ley derogatoria de la ley Simón Bolívar",
+      "url": "https://rnv.gob.ve/an-aprueba-derogar-ley-simon-bolivar"
+     }
+    ]
+   },
+   {
+    "titolo": "Colombia: tredicesimo bombardeo del governo De la Espriella, contro la Segunda Marquetalia nel Guainía, mentre con la NATO entra in vigore un programma 2026-2030 che include i droni",
+    "sintesi": "Il 21 dicembre il presidente colombiano Abelardo de la Espriella annuncia che l'aeronautica ha bombardato a Barrancominas, nel dipartimento amazzonico del Guainía, un accampamento della struttura Teófilo Forero della Segunda Marquetalia, dissidenza delle ex FARC; il bilancio non è ancora noto. È il tredicesimo bombardeo dall'insediamento di agosto: secondo la stampa colombiana i precedenti hanno fatto oltre 70 morti, tra cui minorenni reclutati. Il 17 dicembre Bogotá e la NATO hanno adottato il Programma di partenariato individuale 2026-2030, con undici obiettivi tra antiterrorismo, ciberdifesa e interoperabilità e, per la prima volta, la formazione contro i droni dei gruppi armati, senza cessione di equipaggiamenti. Su La Silla Vacía il giurista Julián Andrés Muñoz osserva che il governo non ha ancora una politica di sicurezza scritta e che bombardamenti e catture non hanno ridotto la violenza sui civili.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "El Tiempo (Bogotá)",
+      "titolo": "Presidente Abelardo De La Espriella anuncia el bombardeo 13 contra grupos armados",
+      "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/presidente-abelardo-de-la-espriella-anuncia-el-bombardeo-13-contra-grupos-armados-esta-vez-fue-contra-la-segunda-marquetalia-3611004"
+     },
+     {
+      "nome": "Asuntos Legales (Colombia)",
+      "titolo": "Fuerzas Militares ejecutan el bombardeo número 13 del Gobierno en Guainía",
+      "url": "https://www.asuntoslegales.com.co/actualidad/fuerzas-militares-ejecutan-el-bombardeo-numero-13-del-gobierno-en-guainia-4551820"
+     },
+     {
+      "nome": "NATO",
+      "titolo": "NATO and Colombia take stock of their partnership",
+      "url": "https://nato.int/en/news-and-events/articles/news/2026/12/18/nato-and-colombia-take-stock-of-their-partnership"
+     },
+     {
+      "nome": "El Espectador (Bogotá)",
+      "titolo": "Contraterrorismo y entrenamiento frente a ataques con drones: la cooperación OTAN-Colombia",
+      "url": "https://www.elespectador.com/mundo/america/contraterrorismo-y-entrenamiento-frente-a-ataques-con-drones-la-cooperacion-otan-colombia/"
+     },
+     {
+      "nome": "La Silla Vacía – Red de expertos (analisi)",
+      "titolo": "La guerra de De la Espriella no garantiza más seguridad",
+      "url": "https://www.lasillavacia.com/red-de-expertos/la-guerra-de-de-la-espriella-no-garantiza-mas-seguridad/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-22_latam"
+ },
+ {
+  "data": "2026-12-22",
   "area": "africa",
   "voci": [
    {

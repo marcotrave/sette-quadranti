@@ -18,6 +18,24 @@
   "id": "2026-12-22_latam"
  },
  {
+  "data": "2026-12-22",
+  "area": "europa",
+  "titolo": "Russia, il 2026 regge sul petrolio e rinvia il conto alle famiglie",
+  "fonte": {
+   "nome": "Riddle Russia",
+   "titolo": "A Relatively “Successful” Year",
+   "prospettiva": "rivista online indipendente di analisi sulla Russia, curata da studiosi russi fuori dal Paese e da esperti occidentali, gratuita e sostenuta dalle donazioni dei lettori; critica del Cremlino",
+   "lingua": "inglese",
+   "autore": "Vladislav Inozemtsev",
+   "qualifica": "economista russo, cofondatore e membro del consiglio consultivo del Center for Analysis and Strategies in Europe (CASE)",
+   "data": "2026-12-14",
+   "url": "https://ridl.io/a-relatively-successful-year/"
+  },
+  "testo": "Secondo l'economista russo Vladislav Inozemtsev il 2026 è andato al Cremlino meglio di quanto prevedessero quasi tutti: né svolta verso la fine della guerra né scossone economico, ma un modello rimasto intatto. La crescita, stimata tra lo 0,5 e lo 0,7%, è per lui stagnazione, gonfiata dalla ricostruzione di impianti colpiti. A tenere in piedi i conti sono stati fattori esterni e contingenti: gli Urals a circa 72 dollari, i prestiti pronti contro termine della banca centrale, che l'autore considera emissione occulta, e una gestione finanziaria prudente. Sotto la superficie avanza il degrado: calano edilizia, acciaio, carbone e raffinazione, i crediti problematici superano i 13.000 miliardi di rubli, la Crimea occupata finisce in blocco di fatto. Il 2027, prevede, scaricherà il costo della guerra sulle famiglie con IVA al 22% e imposte progressive; da seguire prezzo del greggio, crediti in sofferenza e redditi reali.",
+  "perche": "Smonta con dati puntuali sia la tesi del collasso imminente sia quella della resilienza russa. Ma il quadro poggia sul prezzo del greggio, che il blocco di Hormuz tiene alto, e l'autore non dice che cosa accadrebbe se la guerra all'Iran finisse.",
+  "id": "2026-12-22_europa"
+ },
+ {
   "data": "2026-12-21",
   "area": "nordamerica",
   "titolo": "Iran, al Congresso non basta tagliare i fondi per fermare Trump",

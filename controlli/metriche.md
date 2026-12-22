@@ -4,6 +4,7 @@ Si aggiorna ogni mattina. Prima di cambiare una regola si guarda la media della 
 
 | giorno | voci | aree ≤1 voce | % voci con 2 fonti | % fonti regionali (aree fragili) | % agenzie/trasversali | % fuori elenco | % fonti dal feed | % voci solo dal feed | ricerche notizie | fonti ed. | voto ed. | letture | letture non in inglese |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-22 | 18 | 0 | 100 | 74 | 35 | 27 | 0 | 0 | 78 | 14 | 4.2 | 4 | 2 |
 | 2026-12-21 | 19 | 1 | 100 | 68 | 30 | 28 | 0 | 0 | 75 | 14 | 4.0 | 4 | 2 |
 | 2026-12-20 | 26 | 0 | 96 | 72 | 28 | 25 | 1 | 0 | 82 | 20 | 4.0 | 4 | 0 |
 | 2026-12-19 | 27 | 0 | 100 | 67 | 31 | 28 | 0 | 0 | 80 | 20 | 4.0 | 4 | 1 |
@@ -17,22 +18,21 @@ Si aggiorna ogni mattina. Prima di cambiare una regola si guarda la media della 
 | 2026-12-11 | 18 | 0 | 94 | 80 | 20 | 19 | 0 | 0 | 73 | 18 | 4.4 | 0 | 0 |
 | 2026-12-10 | 21 | 0 | 100 | 81 | 14 | 13 | 2 | 0 | 73 | 12 | 4.4 | 4 | 0 |
 | 2026-12-09 | 16 | 1 | 100 | 88 | 7 | 14 | 60 | 25 | 8 | 9 | 4.6 | 4 | 0 |
-| 2026-12-08 | 18 | 0 | 100 | 82 | 13 | 10 | 80 | 56 | 74 | 15 | 4.2 | 6 | 2 |
 
 ## Ultimi 7 giorni rispetto ai 7 precedenti
 
 | misura | 7 precedenti | ultimi 7 |
 |---|---|---|
-| voci | 18.6 | 25.1 |
+| voci | 19.6 | 24.1 |
 | aree ≤1 voce | 0.1 | 0.1 |
-| % voci con 2 fonti | 96.1 | 98.9 |
-| % fonti regionali (aree fragili) | 84.7 | 74.4 |
-| % agenzie/trasversali | 12.1 | 22.1 |
-| % fuori elenco | 18.9 | 37.0 |
-| % fonti dal feed | 21.0 | 0.7 |
-| % voci solo dal feed | 11.6 | 0.0 |
-| ricerche notizie | 62.5 | 77.3 |
-| fonti ed. | 14.1 | 18.7 |
-| voto ed. | 4.4 | 4.1 |
-| letture | 2.0 | 3.4 |
-| letture non in inglese | 0.3 | 0.7 |
+| % voci con 2 fonti | 95.6 | 99.4 |
+| % fonti regionali (aree fragili) | 85.4 | 72.6 |
+| % agenzie/trasversali | 11.3 | 26.1 |
+| % fuori elenco | 26.7 | 31.6 |
+| % fonti dal feed | 9.6 | 0.7 |
+| % voci solo dal feed | 3.6 | 0.0 |
+| ricerche notizie | 62.5 | 77.9 |
+| fonti ed. | 14.9 | 17.9 |
+| voto ed. | 4.5 | 4.0 |
+| letture | 1.1 | 4.0 |
+| letture non in inglese | 0.0 | 1.0 |

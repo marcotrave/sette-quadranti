@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-22 09:12 UTC
+# Raccolta feed — 2026-12-22 09:36 UTC
 
-Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1337.
+Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1346.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -27,18 +27,18 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1337.
 | europa | Carnegie Politika | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | europa | ECFR | OK | 3 | 25 |  |
 | europa | Eurasianet | OK | 0 | 10 |  |
-| europa | JAMnews | OK | 9 | 10 |  |
+| europa | JAMnews | OK | 10 | 10 |  |
 | europa | Kyiv Independent | OK | 15 | 15 | (feed scoperto: https://kyivindependent.com/news-archive/rss/) |
 | europa | Le Grand Continent | OK | 7 | 10 |  |
 | europa | Meduza | OK | 20 | 30 |  |
 | europa | Notes from Poland | OK | 3 | 12 |  |
-| europa | Novaya Gazeta Europe | OK | 21 | 100 |  |
-| europa | OC Media | OK | 7 | 16 |  |
+| europa | Novaya Gazeta Europe | OK | 22 | 100 |  |
+| europa | OC Media | OK | 8 | 16 |  |
 | europa | OSW | OK | 0 | 10 |  |
 | europa | RFE/RL | OK | 4 | 20 | (feed scoperto: https://www.rferl.org/api/) |
 | europa | Rapporteur (ex Euractiv) | OK | 37 | 100 |  |
 | europa | SEAE (Servizio europeo per l'azione esterna) | ERRORE | 0 | 0 |  |
-| europa | The Moscow Times | OK | 8 | 50 |  |
+| europa | The Moscow Times | OK | 9 | 50 |  |
 | europa | The Times of Central Asia | OK | 10 | 10 |  |
 | europa | Ukrainska Pravda | OK | 20 | 20 |  |
 | globale | AIEA (dichiarazioni del Direttore generale) | OK | 0 | 15 |  |
@@ -91,15 +91,15 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1337.
 | mena | Al-Monitor | OK | 20 | 20 |  |
 | mena | Amwaj.media | OK | 5 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 83 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 86 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | Enab Baladi | OK | 6 | 20 |  |
 | mena | Mada Masr | OK | 0 | 10 |  |
 | mena | Middle East Eye | OK | 20 | 20 |  |
 | mena | Nawaat | OK | 0 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
-| mena | The National (Abu Dhabi, filogovernativo) | OK | 74 | 100 |  |
-| mena | The New Arab | OK | 51 | 105 |  |
+| mena | The National (Abu Dhabi, filogovernativo) | OK | 76 | 100 |  |
+| mena | The New Arab | OK | 51 | 103 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 6 | 15 |  |
@@ -111,7 +111,7 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1337.
 | nordamerica | PBS NewsHour Politics | OK | 9 | 20 |  |
 | nordamerica | Politico | OK | 3 | 30 |  |
 | nordamerica | Responsible Statecraft (Quincy) | OK | 4 | 30 |  |
-| nordamerica | The Hill | OK | 71 | 100 |  |
+| nordamerica | The Hill | OK | 70 | 100 |  |
 | nordamerica | War on the Rocks | OK | 4 | 100 |  |
 | trasversale | BBC World | OK | 25 | 28 |  |
 | trasversale | DW | OK | 2 | 12 |  |
@@ -120,5 +120,5 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 1337.
 | trasversale | Il Post Esteri | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | trasversale | NPR World | OK | 4 | 10 |  |
 | trasversale | PBS NewsHour | OK | 20 | 20 |  |
-| trasversale | RFI (en) | OK | 10 | 22 |  |
+| trasversale | RFI (en) | OK | 11 | 22 |  |
 | trasversale | The Guardian World | OK | 33 | 45 |  |

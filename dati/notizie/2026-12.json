@@ -153,6 +153,59 @@
  },
  {
   "data": "2026-12-23",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "Hormuz: dopo l'incontro con Araghchi a Teheran l'ONU vede «chiari progressi» sul meccanismo per far passare i carichi di fertilizzanti",
+    "sintesi": "Il 22 dicembre Jorge Moreira da Silva, direttore dell'Ufficio ONU per i servizi ai progetti (UNOPS) e coordinatore della task force sullo Stretto di Hormuz creata dal segretario generale, incontra a Teheran il ministro degli Esteri iraniano Abbas Araghchi e riferisce «chiari progressi» sul meccanismo proposto dalle Nazioni Unite: gli armatori presenterebbero le richieste di transito per le navi con fertilizzanti e l'ONU coordinerebbe i passaggi con le parti in guerra e gli Stati vicini per evitare incidenti militari. Il portavoce Farhan Haq precisa che serve ancora un accordo politico, dopo il quale l'ONU è pronta ad avviarlo rapidamente; secondo Moreira da Silva cinque navi al giorno basterebbero a evitare una crisi alimentare che a inizio dicembre stimava in 45 milioni di persone a rischio fame.",
+    "natura": "fatto",
+    "quando": "2026-12-22",
+    "fonti": [
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "UN reports 'clear progress' in talks with Iran on Strait of Hormuz mechanism",
+      "url": "http://www.aa.com.tr/en/middle-east/un-reports-clear-progress-in-talks-with-iran-on-strait-of-hormuz-mechanism/4167750"
+     },
+     {
+      "nome": "Euronews",
+      "titolo": "US warns hostilities with Iran may 'escalate rapidly' as Iranian attacks and Hormuz clashes intensify",
+      "url": "http://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
+     },
+     {
+      "nome": "Euronews",
+      "titolo": "Hormuz disruption could push 45 million into hunger, UNOPS chief tells Euronews",
+      "url": "http://www.euronews.com/2026/12/09/hormuz-disruption-could-push-45-million-into-hunger-unops-chief-tells-euronews"
+     }
+    ]
+   },
+   {
+    "titolo": "ONU: il Consiglio di sicurezza boccia il piano della RD Congo per chiudere il Meccanismo residuale dei tribunali penali, che resta senza procuratore",
+    "sintesi": "Il 21 dicembre il progetto di risoluzione della RD Congo, che fissava al 31 dicembre 2027 la conclusione o il trasferimento delle funzioni residue del Meccanismo erede dei tribunali per il Ruanda e l'ex Jugoslavia e affidava fino ad allora le funzioni di procuratore a Serge Brammertz, il cui mandato è scaduto il 30 giugno, ottiene solo tre voti favorevoli (RD Congo, Liberia, Somalia), uno contrario (Russia) e undici astensioni, lontano dai nove necessari. Mosca sostiene che il testo ricreava di fatto un organo permanente; il Regno Unito si astiene perché mancavano garanzie per l'esecuzione delle pene e l'assistenza ai tribunali nazionali. La Russia non mette ai voti il proprio testo; secondo l'interpretazione del segretario generale, senza una decisione del Consiglio il Meccanismo continua a operare fino al giugno 2028.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "ONU – verbale della 10309ª seduta del Consiglio di sicurezza",
+      "titolo": "International Residual Mechanism for Criminal Tribunals",
+      "url": "https://transcripts.un.org/en/sc/10309"
+     },
+     {
+      "nome": "Governo britannico – dichiarazione di voto",
+      "titolo": "The International Residual Mechanism for Criminal Tribunals must transition towards a substantially smaller, more efficient framework",
+      "url": "https://www.gov.uk/government/speeches/the-international-residual-mechanism-for-criminal-tribunals-must-transition-towards-a-substantially-smaller-more-efficient-framework-uk-explanation-of"
+     },
+     {
+      "nome": "Security Council Report",
+      "titolo": "The International Residual Mechanism for Criminal Tribunals: Vote on Draft Resolutions",
+      "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/the-international-residual-mechanism-for-criminal-tribunals-vote-on-draft-resolutions.php"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-23_globale"
+ },
+ {
+  "data": "2026-12-23",
   "area": "europa",
   "voci": [
    {

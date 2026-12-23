@@ -61,13 +61,16 @@ Le pagine citate si aprono con WebFetch solo se vengono da una ricerca; altrimen
 Marco ha un piano Pro: le sessioni consumano la quota settimanale anche quando lui non usa Claude. Prima di aggiungere
 sessioni o ricerche "extended", stima il costo e chiedi.
 
-## Cose aperte (aggiornate al 17/12)
+## Cose aperte (aggiornate al 23/12)
 - Nuova prima pagina online dal 16/12: il 17/12 controllare che la sessione delle notizie abbia scritto "quando" e la
   classifica; il 23/12 rivedere con Marco la scelta delle prime sei.
 - Fatto il 16/12 (decisione di Marco): contesto.py ordina per data e mostra tutte le letture degli ultimi 14 giorni;
   aperta la crisi "somalia". Nel controllo del 23/12 verificare che le istituzioni non si ripetano più.
 - Parallel: tenuto per le notizie con tetto di un terzo alle fonti fuori elenco (decisione di Marco, 16/12); non esteso a
   editoriale e letture. Da guardare il 23/12: "% fuori elenco" e accuse rettificate nelle notizie.
+- Parallel, regole del 23/12 (decisione di Marco): una chiamata alla volta, attesa di un minuto sui 429, 95 chiamate web
+  per sessione delle notizie; ammesso anche per rileggere le pagine nel controllo settimanale. Il 30/12 guardare i 429:
+  se continuano, controllare accesso e piano di Parallel.
 - Stile degli editoriali: dal 17/12 regole "Ritmo e misura" e istruzioni/modello-editoriale.md, misurate con
   tools/misura_stile.py. Rileggere con Marco dopo una settimana: gli editoriali si somigliano troppo al modello?
 - Testate fuori elenco ricorrenti e identificabili: proporre a Marco quali aggiungere a fonti.md.

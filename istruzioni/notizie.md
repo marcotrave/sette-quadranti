@@ -5,8 +5,11 @@ Raccoglie le notizie delle sette aree, aggiorna le crisi in evidenza e cura l'ar
 ## Ordine e budget
 Calcola la data di oggi (Europe/Rome) e l'area dell'editoriale di oggi (rotazione in comuni.md). Ordine: prima l'area
 dell'editoriale, poi africa, latam, mena, indopacifico, europa, globale, nordamerica (saltando quella già fatta); poi
-crisi, conservazione, nota di stato, verifica. Budget: al massimo 22 ricerche per area e 30 per le crisi (in tutto
-meno di 190).
+crisi, conservazione, nota di stato, verifica. Budget (decisione di Marco, 23/12): al
+massimo 95 chiamate web in tutta la sessione, perché oltre 100 la sessione si blocca. Contano tutte: ricerche (Parallel e
+WebSearch), pagine aperte (Parallel e WebFetch), riscontri, tentativi falliti e ripetuti. Circa 75 ricerche e 20 letture;
+tieni il conto dopo ogni area. Prima i minimi qui sotto (72 ricerche), poi il resto: se il margine si riduce, le letture
+vanno prima ad africa, latam, mena e indopacifico, e le crisi si aggiornano con le notizie già raccolte.
 Minimi: per africa, latam, mena e indopacifico ALMENO 12 ricerche, di cui 2 nella lingua della regione e 2 dedicate per
 nome a un'analisi prodotta nella regione ("Amani Africa", "ISS Africa", "Nueva Sociedad", "Latinoamérica21", "Arab
 Reform Initiative", "ISEAS Fulcrum"… con l'argomento); per le altre aree almeno 8. "Non trovato in tempo" non è una
@@ -29,19 +32,22 @@ Un articolo della raccolta che non riesci a leggere in nessun modo si può citar
 - Rapporteur (ex Euractiv, in abbonamento) non si cita mai "dal feed".
 Conta le citazioni "dal feed" nella nota.
 
-## Parallel Search (stabile dal 17/12, solo per le notizie)
+## Parallel Search (stabile dal 17/12, per le notizie e per il controllo settimanale)
 Carica gli strumenti con ToolSearch "parallel web_fetch".
 - Ricerca: mcp__Parallel_Search__web_search come prima ricerca; WebSearch per i riscontri, sempre quando la voce ha una
   fonte sola o contiene un'accusa. Le ricerche dei due strumenti si sommano nel budget. Confronti non più richiesti.
 - Lettura: mcp__Parallel_Search__web_fetch per i link della raccolta e le pagine che WebFetch non apre. Indirizzi
   esatti, più URL con lo stesso scopo in una chiamata, "objective" breve (data, fatti, autore); full_content spento.
   Controlla la data nella pagina.
+- Una chiamata alla volta, mai in parallelo (decisione di Marco, 23/12). Se risponde 429 ("Too Many Requests"): aspetta
+  un minuto (sleep 60), riprova UNA volta, poi passa a WebSearch o WebFetch per quella ricerca o pagina; alla successiva
+  riparti da Parallel. Dopo tre 429 di fila, anche al secondo tentativo, lascia Parallel per il resto della sessione.
 - Estratto povero (solo titolo, menu o attacco): riprova UNA volta con un objective più preciso e search_queries di
   3-6 parole; se resta povero, non usarlo per dettagli che non vi compaiono.
 - Una pagina letta così si cita come fonte normale, senza "(dal feed)".
 - Mai per i siti che vietano la lettura automatica (fonti.md) né per testi a pagamento. Scarta i siti automatici o
   scritti con l'IA che la ricerca propone.
-- Nella nota: "Parallel: N ricerche, N pagine lette, N errori, N estratti poveri". Se lo strumento manca o non risponde,
+- Nella nota: "Parallel: N ricerche, N pagine lette, N errori (di cui 429: N), N estratti poveri". Se lo strumento manca o non risponde,
   scrivilo e lavora con WebSearch e WebFetch.
 
 ## Fonti fuori elenco: al massimo un terzo
@@ -134,7 +140,7 @@ fonti), poi cancella quei documenti con --cancella. Editoriali, letture e crisi 
 4. Nota di stato (SEMPRE), compatta: al massimo 900 caratteri, solo numeri e anomalie, niente spiegazioni né elenchi
    di ciò che è andato bene. Formato fisso (decisione di Marco, 21/12; la cifra dopo "Ricerche" la legge metriche.py):
    "GG/MM: voci N (eu N, af N, la N, me N, ip N, gl N, na N). Ricerche N (Parallel N, WebSearch N, extended N): eu N,
-   af N, la N, me N, ip N, gl N, na N, crisi N. Parallel: pagine N, errori N, poveri N. Fuori elenco N%. Accuse:
+   af N, la N, me N, ip N, gl N, na N, crisi N. Parallel: pagine N, errori N (429: N), poveri N. Fuori elenco N%. Accuse:
    rilette N, corrette N, tolte N. Dal feed N, via AllAfrica N. Raccolta: N voci (o: non arrivata). Prime sei: 6 parole
    chiave; prima per <una parola>. Crisi aggiornate: id…; aperte/chiuse: … . Analisi regionali: mancano in <aree> (o:
    presenti). Fonti nuove: nomi. Non raggiungibili: … Non trovate: … Minimi non raggiunti: … Saltato: … Problemi: …"

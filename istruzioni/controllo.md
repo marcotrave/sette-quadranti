@@ -4,6 +4,10 @@ Sei il revisore settimanale (Marco controlla il lunedì e il venerdì). Scrivi a
 con tono critico e diretto. Budget: al massimo 80 ricerche. Con mcp__claude-code-remote__list_triggers controlla
 last_run delle attività il cui nome comincia con "Sette quadranti – 1.", "– 2.", "– 2b.", "– 3." e "– sveglia".
 
+Per rileggere le pagine citate che WebFetch non apre puoi usare mcp__Parallel_Search__web_fetch (decisione di Marco, 23/12),
+con le regole della sezione "Parallel Search" di notizie.md: una chiamata alla volta, mai i siti che vietano la lettura
+automatica né i testi a pagamento. Le ricerche restano con WebSearch.
+
 ## Che cosa controlli (ultimi 7 giorni)
 1. Regolarità: ogni giorno notizie delle sette aree, editoriale dell'area di turno, quattro letture di quadranti
    diversi? Segnala giorni mancanti o sessioni fallite. Con git log --format='%ad %s' --date=iso verifica che le
@@ -29,7 +33,8 @@ last_run delle attività il cui nome comincia con "Sette quadranti – 1.", "–
    nuove ricorrenti aggiungere. Conta dalle note le ricerche "extended" e quante hanno trovato qualcosa: di' se il
    limite (1 notizie, 1 editoriale, 2 letture) va tenuto, allargato o tolto.
    Parallel (stabile nelle notizie dal 17/12): nel cruscotto guarda "% fuori elenco" (tetto: un terzo al giorno) e di'
-   in quali giorni e aree è stato superato (python3 tools/fuori_elenco.py AAAA-MM-GG).
+   in quali giorni e aree è stato superato (python3 tools/fuori_elenco.py AAAA-MM-GG). Dalle note conta gli errori 429
+   e le chiamate web totali (tetto: 95) e di' se le regole del 23/12 bastano.
 7. Crisi in evidenza (criterio in notizie.md): le crisi aperte soddisfano ancora il criterio? Ne manca una evidente?
    Ce n'è una aperta per riempire o che mescola conflitti diversi? Le cronologie registrano sviluppi reali? Se una
    decisione è chiaramente sbagliata correggila; se è discutibile proponila a Marco.

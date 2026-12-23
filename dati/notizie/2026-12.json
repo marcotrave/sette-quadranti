@@ -1,6 +1,44 @@
 [
  {
   "data": "2026-12-23",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Colombia-Stati Uniti: per il Comando Sud i tre superstiti del raid nel Pacifico sono narcotrafficanti, per la Marina colombiana pescatori naufragati",
+    "sintesi": "Il Comando Sud statunitense sostiene di aver colpito il 18 dicembre nel Pacifico orientale un'imbarcazione a basso profilo usata per il narcotraffico e definisce «narcoterroristi» i tre superstiti, soccorsi e portati in Colombia. La Marina colombiana descrive invece il 20 dicembre un'operazione congiunta di ricerca e soccorso di tre pescatori colombiani alla deriva a 67 miglia nautiche a sud dell'isola di Malpelo, sbarcati a Tumaco, senza nominare alcun attacco; uno dei soccorsi riferisce di un naufragio per il maltempo. Il 22 dicembre la Marina dice di non sapere dove si trovino ora i tre; ministero della Difesa colombiano, Casa Bianca e Pentagono non rispondono alle domande di El País. Nessun procedimento giudiziario risulta aperto nei loro confronti.",
+    "natura": "fatto",
+    "quando": "2026-12-22",
+    "fonti": [
+     {
+      "nome": "El País América",
+      "titolo": "US and Colombia offer different accounts about survivors of strike against alleged drug boat",
+      "url": "https://english.elpais.com/usa/2026-12-22/us-and-colombia-offer-different-accounts-about-survivors-of-strike-against-alleged-drug-boat.html"
+     },
+     {
+      "nome": "La Silla Vacía (Colombia)",
+      "titolo": "Versiones encontradas de Colombia y EE.UU. tras ataque a supuesta narcolancha",
+      "url": "https://www.lasillavacia.com/en-vivo/versiones-encontradas-de-colombia-y-ee-uu-tras-ataque-a-supuesta-narcolancha/"
+     }
+    ]
+   },
+   {
+    "titolo": "Brasile: il Supremo tribunale federale è a due voti contro uno per vietare ai giudici di annullare da soli le decisioni dei colleghi",
+    "sintesi": "Fonte unica: secondo l'agenzia pubblica Agência Brasil, il 22 dicembre il giudice Cristiano Zanin anticipa il voto e si unisce a Gilmar Mendes, relatore della proposta che vuole impedire a un singolo membro del Supremo tribunale federale di sospendere o cassare con decisione individuale (monocratica) le decisioni di un altro giudice in processi diversi, affidando questi casi al plenum e sottoponendo subito al collegio le misure cautelari che sospendono atti del presidente della Repubblica, delle presidenze delle Camere o di altri giudici. Luiz Fux vota contro, André Mendonça ha chiesto il 21 dicembre più tempo per esaminare il caso; gli altri sei possono votare fino all'8 gennaio, quando si chiude la sessione virtuale. La proposta nasce dagli scontri degli ultimi mesi tra giudici della Corte.",
+    "natura": "fatto",
+    "quando": "2026-12-22",
+    "fonti": [
+     {
+      "nome": "Agência Brasil (pubblica)",
+      "titolo": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-23_latam"
+ },
+ {
+  "data": "2026-12-23",
   "area": "indopacifico",
   "voci": [
    {

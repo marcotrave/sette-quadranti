@@ -153,6 +153,49 @@
  },
  {
   "data": "2026-12-23",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Ucraina: il Cremlino conferma la tregua di Natale dalla sera del 23 dicembre, ma alla vigilia Mosca colpisce i ponti di Zaporižžja per dividere la città in due",
+    "sintesi": "Il 22 dicembre il portavoce del Cremlino Dmitrij Peskov conferma che, nonostante i nuovi attacchi ucraini al ponte di Kerč verso la Crimea occupata, la prima delle tre tregue di 48 ore concordate con la mediazione statunitense resta in vigore dalle 23:01 ora di Kyiv del 23 dicembre; la seconda è fissata dal 31 dicembre e la terza dal 6 gennaio, e il ministero della Difesa russo minaccia una risposta a ogni violazione. La sera stessa un attacco di quasi tre ore su Zaporižžja uccide sei persone e ne ferisce nove secondo il servizio di emergenza ucraino, mentre bombardamenti su Kyiv causano interruzioni di elettricità e riscaldamento. Il presidente ucraino Volodymyr Zelensky sostiene che Mosca vuole distruggere tutti i ponti sul Dnipro e «dividere Zaporižžja in due»; dal canto suo l'amministrazione insediata da Mosca segnala dieci droni ucraini su un secondo collegamento con la Crimea.",
+    "natura": "fatto",
+    "quando": "2026-12-22",
+    "fonti": [
+     {
+      "nome": "BBC",
+      "titolo": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "url": "https://www.bbc.com/news/articles/cre33wvjq8qno"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Russia pounds Ukraine's Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+     },
+     {
+      "nome": "RIA Novosti Crimea (media di Stato russo)",
+      "titolo": "Удары по Крымскому мосту и перемирие: в Кремле сделали заявление",
+      "url": "https://crimea.ria.ru/20261222/udary-po-krymskomu-mostu-i-peremirie-v-kremle-sdelali-zayavlenie-1162150964.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Polonia: il presidente Nawrocki mette il veto alla legge sulle sanzioni contro la Russia, Tusk e il governo lo accusano di favorire l'influenza di Mosca",
+    "sintesi": "Fonte unica: Il 22 dicembre il presidente polacco Karol Nawrocki, vicino all'opposizione di destra, respinge con il veto la legge del governo che riuniva l'applicazione delle sanzioni europee e nazionali, soprattutto contro la Russia, aggiungeva come motivo di sanzione il sostegno a ingerenze e manipolazioni informative straniere e introduceva pene fino a dodici anni per chi le aggira. Per Nawrocki il testo crea un sistema nazionale più ampio di quello europeo e permetterebbe al ministro dell'Interno di colpire soggetti senza controllo preventivo di un giudice, a danno della libertà di parola. Il primo ministro Donald Tusk dice di non capire il veto a una legge contro l'influenza russa e bielorussa; il ministro dell'Interno Marcin Kierwiński accusa il presidente di essersi schierato con chi sostiene illegalmente la Russia. È uno dei numerosi veti di Nawrocki in coabitazione con il governo europeista.",
+    "natura": "fatto",
+    "quando": "2026-12-22",
+    "fonti": [
+     {
+      "nome": "Notes from Poland",
+      "titolo": "Polish president vetoes bill on Russia sanctions citing threat to free speech",
+      "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-23_europa"
+ },
+ {
+  "data": "2026-12-23",
   "area": "africa",
   "voci": [
    {

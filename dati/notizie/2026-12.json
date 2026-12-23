@@ -1,6 +1,59 @@
 [
  {
   "data": "2026-12-23",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti: Trump non dice se firmerà la stretta sull'export di chip votata all'unanimità dal Congresso e avverte che può far crollare i titoli tecnologici",
+    "sintesi": "Il 22 dicembre il presidente statunitense Donald Trump dice a Politico di non aver ancora letto la legge di modernizzazione dei controlli sull'export, approvata all'unanimità dal Senato il 20 e dalla Camera il 21 con 331 voti a zero, perché «ogni parola» pesa sul commercio con la Cina; al Wall Street Journal aggiunge che la legge potrebbe far scendere «in modo molto sostanziale» i titoli dei chip, e ai giornalisti risponde «vedremo». Lo stesso giorno il Nasdaq perde oltre l'1% e i produttori di chip e di macchinari arretrano. Trump ha dieci giorni per firmare o porre il veto; un veto potrebbe essere superato con i due terzi, ma solo se l'attuale Congresso tornasse a riunirsi prima del 3 gennaio o se il nuovo approvasse di nuovo il testo. Pechino minaccia contromisure e la presidente della Commissione europea Ursula von der Leyen chiede un confronto con Washington.",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-22",
+    "fonti": [
+     {
+      "nome": "Politico",
+      "titolo": "Trump says he's undecided on AI chip export ban passed by Congress",
+      "url": "http://www.politico.com/news/2026/12/22/trump-says-hes-undecided-on-ai-chip-export-ban-passed-by-congress-01225568"
+     },
+     {
+      "nome": "The Hill",
+      "titolo": "Trump warns chip export bill could drive stocks down 'substantially'",
+      "url": "http://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks"
+     },
+     {
+      "nome": "RTL Today (AFP)",
+      "titolo": "Asian markets split as Trump weighs chip bill veto",
+      "url": "https://today.rtl.lu/news/business-and-tech/asian-markets-split-as-trump-weighs-chip-bill-veto-324173598"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-Arabia Saudita: il Dipartimento di Stato autorizza un sistema satellitare di allerta antimissile da 12 miliardi per Riad, colpita dagli Houthi",
+    "sintesi": "Il 21 dicembre il Dipartimento di Stato notifica l'approvazione della possibile vendita all'Arabia Saudita di un sistema di allerta per missili balistici e comunicazioni satellitari del valore massimo di 12 miliardi di dollari: una costellazione di satelliti che rileva i lanci prima dei radar a terra, chiesta da Riad dopo i ripetuti attacchi con missili e droni dell'Iran e degli Houthi yemeniti, l'ultimo dei quali il 9 dicembre sul grattacielo Kingdom Tower della capitale. Lo stesso giorno Washington autorizza per il Canada fino a 16 elicotteri UH-60M Black Hawk (circa 1,3 miliardi) e contromisure infrarosse per aerei, e per il Regno Unito dieci sistemi di lancio verticale Mark 41.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "Dipartimento di Stato USA",
+      "titolo": "Saudi Arabia – Ballistic Missile Warning and Satellite Communications System",
+      "url": "https://www.state.gov/releases/bureau-of-political-military-affairs/2026/12/saudi-arabia-ballistic-missile-warning-and-satellite-communications-system/"
+     },
+     {
+      "nome": "Breaking Defense",
+      "titolo": "State clears potential arms sales for Saudi Arabia, Canada, UK",
+      "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-23_nordamerica"
+ },
+ {
+  "data": "2026-12-23",
   "area": "mena",
   "voci": [
    {

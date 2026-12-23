@@ -1,5 +1,53 @@
 [
  {
+  "data": "2026-12-23",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Pakistan-India-Afghanistan: Islamabad presenta ai diplomatici le prove di un ruolo indiano e afghano a Reko Diq e il ministro Asif tiene aperta l'opzione militare; Nuova Delhi e Kabul respingono",
+    "sintesi": "Il 21 dicembre il segretario agli Esteri pakistano Asim Iftikhar Ahmad e il portavoce delle forze armate, il generale Ahmed Sharif Chaudhry, illustrano a diplomatici e addetti militari stranieri i risultati dell'indagine sull'attacco del 4-5 dicembre al progetto minerario di Reko Diq, rivendicato dal Fronte di liberazione del Belucistan: secondo Islamabad gli assalitori erano in contatto con referenti nella provincia afghana di Nimroz e avevano il sostegno dell'India. Il giorno dopo la conferenza dei comandanti di corpo d'armata promette che i responsabili «ne risponderanno» e il ministro della Difesa Khawaja Asif sostiene che il Pakistan può scegliere tra una risposta militare e un ricorso alle organizzazioni internazionali. Il ministero degli Esteri indiano respinge il 21 e il 22 dicembre le accuse come infondate e invita Islamabad a guardare ai propri fallimenti nella sicurezza; il portavoce dei talebani Zabihullah Mujahid le giudica indegne di risposta.",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-22",
+    "fonti": [
+     {
+      "nome": "The Express Tribune (Karachi)",
+      "titolo": "Both military, diplomatic options on table in responding to those behind Reko Diq attack: Asif",
+      "url": "https://tribune.com.pk/story/2646889/both-military-diplomatic-options-on-table-in-responding-to-those-behind-reko-diq-attack-asif"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "Pakistan blames India, Afghanistan for Reko Diq mine attack",
+      "url": "http://www.aa.com.tr/en/asia-pacific/pakistan-blames-india-afghanistan-for-reko-diq-mine-attack/4166453"
+     },
+     {
+      "nome": "ThePrint (Nuova Delhi)",
+      "titolo": "India rejects Pakistan's charge over Reko Diq mine attack, asks Islamabad to 'introspect'",
+      "url": "https://theprint.in/diplomacy/india-rejects-pakistans-charge-over-reko-diq-mine-attack-asks-islamabad-to-introspect/3133857"
+     },
+     {
+      "nome": "DID Press (agenzia afghana)",
+      "titolo": "Taliban Tell Pakistan to Focus on Security Rather Than Blame",
+      "url": "https://en.didpress.com/42427"
+     }
+    ]
+   },
+   {
+    "titolo": "Myanmar: l'esercito si scontra nel sud dello Stato Shan con l'RCSS, la milizia che due giorni prima sedeva al tavolo dei negoziati del governo",
+    "sintesi": "Fonte unica: secondo The Irrawaddy, dal 20 dicembre nel comune di Lawksawk, nel sud dello Stato Shan, una colonna di circa cento soldati entra nel territorio del Consiglio per la restaurazione dello Stato Shan/Esercito dello Stato Shan (RCSS/SSA), firmatario dell'accordo nazionale di cessate il fuoco del 2015; il giorno dopo l'RCSS incendia un posto di polizia a Kawngpo e il 22 dicembre gli scontri si estendono ai villaggi del sud del comune, con raid aerei dell'esercito e civili in fuga. Due giorni prima dei combattimenti una delegazione dell'RCSS aveva partecipato a Hpa-An ai colloqui con il comitato negoziale del governo, che prepara per febbraio la sua conferenza di pace.",
+    "natura": "fatto",
+    "quando": "2026-12-22",
+    "fonti": [
+     {
+      "nome": "The Irrawaddy (in esilio)",
+      "titolo": "Myanmar Regime Battles 'Friendly' Ethnic Force in Southern Shan",
+      "url": "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-regime-battles-friendly-ethnic-force-in-southern-shan.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-23_indopacifico"
+ },
+ {
   "data": "2026-12-22",
   "area": "nordamerica",
   "voci": [

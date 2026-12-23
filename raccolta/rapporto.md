@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-23 08:54 UTC
+# Raccolta feed — 2026-12-23 09:11 UTC
 
-Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1372.
+Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1386.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1372.
 | europa | Meduza | OK | 23 | 30 |  |
 | europa | Notes from Poland | OK | 2 | 12 |  |
 | europa | Novaya Gazeta Europe | OK | 41 | 100 |  |
-| europa | OC Media | OK | 11 | 16 |  |
+| europa | OC Media | OK | 12 | 16 |  |
 | europa | OSW | OK | 0 | 10 |  |
 | europa | RFE/RL | OK | 7 | 20 | (feed scoperto: https://www.rferl.org/api/) |
 | europa | Rapporteur (ex Euractiv) | OK | 19 | 100 |  |
@@ -75,7 +75,7 @@ Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1372.
 | latam | Animal Político | ERRORE | 0 | 0 | HTTPError: HTTP Error 530: <none> |
 | latam | CIPER | OK | 6 | 16 |  |
 | latam | Confidencial | OK | 10 | 60 |  |
-| latam | Efecto Cocuyo | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
+| latam | Efecto Cocuyo | OK | 10 | 10 |  |
 | latam | El Faro | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | latam | El País América | OK | 73 | 97 |  |
 | latam | InSight Crime | OK | 1 | 11 |  |
@@ -85,7 +85,7 @@ Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1372.
 | latam | MercoPress | OK | 10 | 10 |  |
 | latam | Nueva Sociedad | ERRORE | 0 | 0 | HTTPError: HTTP Error 500: Internal Server Error |
 | latam | Ojo Público | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
-| latam | Razón Pública | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
+| latam | Razón Pública | OK | 1 | 10 |  |
 | mena | +972 Magazine | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Al Jazeera | OK | 25 | 25 |  |
 | mena | Al-Monitor | OK | 20 | 20 |  |
@@ -98,8 +98,8 @@ Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1372.
 | mena | Middle East Eye | OK | 20 | 20 |  |
 | mena | Nawaat | OK | 1 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
-| mena | The National (Abu Dhabi, filogovernativo) | OK | 78 | 100 |  |
-| mena | The New Arab | OK | 42 | 107 |  |
+| mena | The National (Abu Dhabi, filogovernativo) | OK | 79 | 100 |  |
+| mena | The New Arab | OK | 44 | 109 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 5 | 15 |  |
@@ -109,10 +109,10 @@ Feed funzionanti: 90 su 118. Voci delle ultime 36 ore: 1372.
 | nordamerica | Lawfare | OK | 4 | 4 |  |
 | nordamerica | NPR Politics | OK | 10 | 10 |  |
 | nordamerica | PBS NewsHour Politics | OK | 15 | 20 |  |
-| nordamerica | Politico | OK | 4 | 30 |  |
+| nordamerica | Politico | OK | 3 | 30 |  |
 | nordamerica | Responsible Statecraft (Quincy) | OK | 5 | 30 |  |
-| nordamerica | The Hill | OK | 90 | 100 |  |
-| nordamerica | War on the Rocks | OK | 3 | 100 |  |
+| nordamerica | The Hill | OK | 89 | 100 |  |
+| nordamerica | War on the Rocks | OK | 4 | 100 |  |
 | trasversale | BBC World | OK | 29 | 36 |  |
 | trasversale | DW | OK | 9 | 13 |  |
 | trasversale | France 24 | OK | 24 | 24 |  |

@@ -444,5 +444,38 @@
    "Washington blocca i dollari libici e indebolisce il suo piano"
   ],
   "note": "Tenuto il titolo pubblicato («Bloccando i dollari libici Washington indebolisce il proprio piano»): dice chi fa che cosa e con quale conseguenza, in 9 parole; la prima alternativa afferma più del testo («frena l'intesa»), la seconda perde l'attore, la terza è equivalente ma meno asciutta. Secondo giro: fonti e regole a 4 dopo le correzioni."
+ },
+ {
+  "data": "2026-12-23",
+  "voti": {
+   "fonti": 5,
+   "completezza": 4,
+   "prospettiva": 5,
+   "struttura": 3,
+   "regole": 3,
+   "stile": 3
+  },
+  "media": 3.8,
+  "giri": 2,
+  "correzioni": [
+   "Struttura §3: tolta la frase che annuncia il contenuto «Il conto dei seggi spiega che cosa resta.»; il paragrafo apre con «Prima della rottura Anwar contava 149 deputati…»",
+   "Completezza §4: i 166 seggi comprendono Labuan (Borneo): «la penisola, con 166, supera da sola la soglia» → «la penisola e il territorio federale di Labuan, con 166, superano da soli la soglia»; idem nella didascalia della carta",
+   "Regole (sigle sciolte): UMNO (United Malays National Organisation), DAP (Democratic Action Party), ISEAS – Yusof Ishak Institute, PETROS (Petroleum Sarawak)",
+   "Stile: «che bastano a tenere i due Stati» → «che bastano a mantenere il sostegno dei due Stati»",
+   "Stile: «hanno probabilmente cambiato il calcolo [5]» → «hanno probabilmente cambiato il calcolo del partito [5]»",
+   "Stile: «e il premier userebbe a proprio vantaggio la debolezza dei numeri» → «e il premier avrà trasformato la propria debolezza numerica in un argomento elettorale»",
+   "Titolo: «Perso l'UMNO, Anwar non può più pagare Sabah e Sarawak» → «Senza l'UMNO Anwar non può dare seggi al Borneo»"
+  ],
+  "non_verificabili": [
+   "[3] CNA: accusa di Zahid sull'offerta della vicepresidenza (articolo non trovato dalla ricerca)",
+   "[4] The Vibes: assenza di Khaled al giuramento (non trovata dalla ricerca)",
+   "[6] Oriental Daily: 126 deputati (non trovata; coerente con 156 − 30)"
+  ],
+  "titoli": [
+   "Senza l'UMNO Anwar non può dare seggi al Borneo",
+   "Uscita l'UMNO, i seggi promessi al Borneo dipendono dall'opposizione",
+   "Persa l'UMNO, Anwar deve chiedere all'opposizione i seggi del Borneo"
+  ],
+  "note": "Verificate: 149/156 deputati e soglia di 148 (Malaysiakini), parole di Anwar sui due terzi e sul terzo da negoziare (Malaysiakini, Malay Mail), Azalina capo dell'informazione UMNO, tre vittorie statali di cui due con PN e scadenza febbraio 2028 (The Edge), Bintulu 1,8 mld e 1,5 mld per Sabah (Bernama: «interim payment»). Attacco datato simile a quello del 21/12 ma sequenza diversa. Titolo cambiato perché il pubblicato affermava più del testo: Anwar può ancora pagare Sabah e Sarawak con concessioni dell'esecutivo, non la riforma dei seggi; il nuovo dice chi, che cosa e la conseguenza e regge col sommario. Ricerche: 12 standard, 0 extended."
  }
 ]

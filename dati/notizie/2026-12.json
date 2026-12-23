@@ -24,7 +24,8 @@
       "titolo": "Asian markets split as Trump weighs chip bill veto",
       "url": "https://today.rtl.lu/news/business-and-tech/asian-markets-split-as-trump-weighs-chip-bill-veto-324173598"
      }
-    ]
+    ],
+    "importanza": 9
    },
    {
     "titolo": "Stati Uniti-Arabia Saudita: il Dipartimento di Stato autorizza un sistema satellitare di allerta antimissile da 12 miliardi per Riad, colpita dagli Houthi",
@@ -47,7 +48,8 @@
       "titolo": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
       "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know"
      }
-    ]
+    ],
+    "importanza": 5
    }
   ],
   "id": "2026-12-23_nordamerica"
@@ -77,7 +79,8 @@
       "titolo": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
       "url": "https://www.al-monitor.com/originals/2026/12/trump-backs-israel-against-hamas-expects-israeli-pullback-syria"
      }
-    ]
+    ],
+    "importanza": 7
    },
    {
     "titolo": "Guerra Houthi-Arabia Saudita: diciassette morti in un campo di famiglie povere alle porte di Sanaa, Houthi e governo yemenita si accusano a vicenda",
@@ -95,7 +98,8 @@
       "titolo": "Yemen's Houthis say Saudi attack kills 17",
       "url": "https://english.ahram.org.eg/News/583197.aspx"
      }
-    ]
+    ],
+    "importanza": 3
    },
    {
     "titolo": "Siria: la Corte costituzionale suprema sospende la legge antiterrorismo dell'era Assad e ripristina le norme che aveva abrogato",
@@ -113,7 +117,8 @@
       "titolo": "Syria abolishes al-Assad-era 'terrorism' court as Kurdish tensions flare",
       "url": "https://aljazeera.com/news/2026/9/16/syria-abolishes-al-assad-era-terrorism-court-as-kurdish-tensions-flare"
      }
-    ]
+    ],
+    "importanza": 12
    }
   ],
   "id": "2026-12-23_mena"
@@ -138,7 +143,8 @@
       "titolo": "Versiones encontradas de Colombia y EE.UU. tras ataque a supuesta narcolancha",
       "url": "https://www.lasillavacia.com/en-vivo/versiones-encontradas-de-colombia-y-ee-uu-tras-ataque-a-supuesta-narcolancha/"
      }
-    ]
+    ],
+    "importanza": 10
    },
    {
     "titolo": "Brasile: il Supremo tribunale federale è a due voti contro uno per vietare ai giudici di annullare da soli le decisioni dei colleghi",
@@ -151,7 +157,8 @@
       "titolo": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
       "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais"
      }
-    ]
+    ],
+    "importanza": 15
    }
   ],
   "id": "2026-12-23_latam"
@@ -186,7 +193,8 @@
       "titolo": "Taliban Tell Pakistan to Focus on Security Rather Than Blame",
       "url": "https://en.didpress.com/42427"
      }
-    ]
+    ],
+    "importanza": 8
    },
    {
     "titolo": "Myanmar: l'esercito si scontra nel sud dello Stato Shan con l'RCSS, la milizia che due giorni prima sedeva al tavolo dei negoziati del governo",
@@ -199,7 +207,8 @@
       "titolo": "Myanmar Regime Battles 'Friendly' Ethnic Force in Southern Shan",
       "url": "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-regime-battles-friendly-ethnic-force-in-southern-shan.html"
      }
-    ]
+    ],
+    "importanza": 6
    }
   ],
   "id": "2026-12-23_indopacifico"
@@ -229,7 +238,8 @@
       "titolo": "Hormuz disruption could push 45 million into hunger, UNOPS chief tells Euronews",
       "url": "http://www.euronews.com/2026/12/09/hormuz-disruption-could-push-45-million-into-hunger-unops-chief-tells-euronews"
      }
-    ]
+    ],
+    "importanza": 4
    },
    {
     "titolo": "ONU: il Consiglio di sicurezza boccia il piano della RD Congo per chiudere il Meccanismo residuale dei tribunali penali, che resta senza procuratore",
@@ -252,7 +262,8 @@
       "titolo": "The International Residual Mechanism for Criminal Tribunals: Vote on Draft Resolutions",
       "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/the-international-residual-mechanism-for-criminal-tribunals-vote-on-draft-resolutions.php"
      }
-    ]
+    ],
+    "importanza": 11
    }
   ],
   "id": "2026-12-23_globale"
@@ -282,7 +293,8 @@
       "titolo": "Удары по Крымскому мосту и перемирие: в Кремле сделали заявление",
       "url": "https://crimea.ria.ru/20261222/udary-po-krymskomu-mostu-i-peremirie-v-kremle-sdelali-zayavlenie-1162150964.html"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "Polonia: il presidente Nawrocki mette il veto alla legge sulle sanzioni contro la Russia, Tusk e il governo lo accusano di favorire l'influenza di Mosca",
@@ -295,7 +307,8 @@
       "titolo": "Polish president vetoes bill on Russia sanctions citing threat to free speech",
       "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech/"
      }
-    ]
+    ],
+    "importanza": 14
    }
   ],
   "id": "2026-12-23_europa"
@@ -325,7 +338,8 @@
       "titolo": "IOM Sudan displacement: November marks third-highest monthly toll since war began",
       "url": "https://www.dabangasudan.org/en/all-news/article/iom-sudan-displacement-november-marks-third-highest-monthly-toll-since-war-began"
      }
-    ]
+    ],
+    "importanza": 1
    },
    {
     "titolo": "Sud Sudan: la Corte suprema ammette il ricorso contro il rinvio delle prime elezioni al febbraio 2027, il giorno in cui si sarebbe dovuto votare",
@@ -343,7 +357,8 @@
       "titolo": "South Sudan postpones first-ever national elections until February",
       "url": "https://www.aljazeera.com/news/2026/11/14/south-sudan-postpones-first-ever-national-elections-until-february"
      }
-    ]
+    ],
+    "importanza": 13
    }
   ],
   "id": "2026-12-23_africa"

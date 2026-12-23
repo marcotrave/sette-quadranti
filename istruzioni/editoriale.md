@@ -5,7 +5,9 @@ notizie della sessione delle 4:47 e dedica lo spazio all'approfondimento. Non mo
 sommari. Budget: al massimo 60 ricerche.
 
 ## Schema
-editoriali, id "AAAA-MM-GG" = {data, area, titolo, sommario, testo, fonti:[{n, nome, titolo, url}], carta}
+editoriali, id "AAAA-MM-GG" = {data, area, titolo, sommario, testo, fonti:[{n, nome, titolo, url}], carta, precedente}
+- precedente (facoltativo): data "AAAA-MM-GG" dell'editoriale che quello nuovo riprende; la pagina mostra sotto il testo il
+  link diretto («Riprende l'editoriale di …»). Vedi "Contesto e continuità".
 - testo: paragrafi separati da una riga vuota; rimandi [1], [2] corrispondenti a fonti[].n.
 - carta = {paesi, secondari, etichette:{codice: "nome italiano"}, riquadro:[lonMin, latMin, lonMax, latMax], didascalia}
   - paesi: protagonisti, in colore pieno. Codici ISO 3166-1 NUMERICI, stringhe di tre cifre con gli zeri ("804"
@@ -48,7 +50,21 @@ Niente AllAfrica. Le analisi di contesto possono essere vecchie di mesi, purché
   alleati», non «Lo scontro sull'Iran indebolisce il freno ai ritiri dagli alleati». Un titolo
   con il «ma» va bene solo se i due termini si oppongono davvero e se dice la conseguenza (decisione di Marco, 18/12). Sommario: 1-2 frasi sulla conseguenza o
   la posta in gioco, senza ripetere il primo paragrafo (lo script rifiuta il 50% di parole in comune).
-- Collega, se utile, all'editoriale precedente sulla stessa area.
+
+## Contesto e continuità (decisione di Marco, 23/12)
+- Contesto essenziale: quando entrano in gioco più di due attori (partiti, istituzioni, fazioni, coalizioni) di un Paese
+  che il lettore esperto non segue da vicino, l'editoriale ha un paragrafo breve, in prosa, subito dopo l'apertura o
+  dove serve per capire il resto: chi governa dove, con quale legittimità (elezione, accordo, riconoscimento ONU, forza),
+  chi lo sostiene e chi gli si oppone, e il passaggio che ha prodotto l'assetto attuale. Ogni attore citato dopo deve
+  essere comparso lì o avere alla prima menzione una qualifica che basti a collocarlo. Per far posto al contesto si
+  tagliano dettagli di cronaca, non le cautele, le repliche né le voci della regione. Esempi approvati: l'editoriale del
+  22/12 sulla Libia (Tripoli, Consiglio presidenziale, est degli Haftar, Camera di Bengasi, Misurata) e quello del 23/12
+  sulla Malaysia (elezioni del 2022, coalizioni, partiti del Borneo).
+- Continuità: se l'editoriale riprende il tema di uno precedente (stesso Paese o stessa crisi, anche in un'altra area),
+  metti la sua data nel campo "precedente" e richiamalo nel testo in una frase ("come si è scritto il 16 dicembre…" è da
+  evitare: scrivi il fatto e la data, es. "Il 16 dicembre la tregua lasciava fuori il Giappone; ora…"). Cerca i precedenti
+  con tools/contesto.py e nell'archivio (carica('editoriali'), titoli e testi). Il richiamo non sostituisce il contesto
+  essenziale: chi non ha letto il precedente deve capire lo stesso.
 
 ## Ritmo e misura (decisione di Marco, 16/12)
 Vale tutti i giorni, domenica compresa. Esempio approvato: istruzioni/modello-editoriale.md. Leggilo per intero prima di
@@ -132,7 +148,7 @@ sarcasmo né caricatura.
 ## Passi
 1. Avvio; python3 tools/contesto.py <area> --incipit. Se mancano le notizie di oggi dell'area, ricognizione rapida
    (2-3 ricerche) e annotalo.
-2. Scegli UNA idea portante; approfondisci con 6-10 ricerche (almeno una nella lingua della regione) e 2-3 letture di
+2. Controlla se un editoriale precedente ha trattato lo stesso tema (campo "precedente"). Scegli UNA idea portante; approfondisci con 6-10 ricerche (almeno una nella lingua della regione) e 2-3 letture di
    analisi o reportage, almeno una della regione.
 3. Scrivi, con titolo, sommario e carta; poi misura_stile.py e correzioni (vedi "Ritmo e misura").
 4. SALVA SUBITO e pubblica con tools/pubblica.sh, prima della verifica.

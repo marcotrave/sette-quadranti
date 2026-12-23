@@ -306,6 +306,12 @@ def controlla_doc(c, d):
         nf = {int(f.get('n', k + 1)) for k, f in enumerate(d.get('fonti') or [])}
         for n in set(int(x) for x in re.findall(r'\[(\d{1,2})\]', d.get('testo', ''))):
             if n not in nf: err.append(f'{i}: rimando [{n}] senza fonte')
+        pr = d.get('precedente')
+        if pr is not None:
+            if not DATA.match(str(pr)) or str(pr) >= str(d.get('data', '')):
+                err.append(f'{i}: "precedente" deve essere la data AAAA-MM-GG di un editoriale anteriore')
+            elif not any(x.get('data') == pr for x in carica('editoriali')):
+                err.append(f'{i}: "precedente" {pr}: editoriale inesistente')
         car = d.get('carta')
         if car:
             for k in ('paesi', 'secondari'):

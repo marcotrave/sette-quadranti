@@ -313,7 +313,7 @@ const editoriale=(e,full,anteprima)=>{const a=A[e.area]||A.globale,id='e'+e.data
  return `<article class="ed" id="${id}" style="--ac:${a.c}">
 <p class="kick"><span class="dot"></span>${esc(a.nome)} · ${fmt(e.data)}${e.genere==='commento'?' · Commento d\'autore':''}</p>
 <h2>${esc(e.titolo)}</h2>${e.sommario?`<p class="lead">${esc(e.sommario)}</p>`:''}
-${full&&e.carta?figCarta(e):''}${full?`<div class="body">${testo(e.testo,id)}</div>${(e.fonti||[]).length?`<ol class="fonti">${e.fonti.map((f,i)=>{const n=f.n||i+1;return `<li id="${id}-f${n}" value="${n}">${fonte(f)}</li>`}).join('')}</ol>`:''}${(()=>{const cc=crisiDi(e);return cc.length?`<p class="crc">Crisi in evidenza collegate: ${cc.map(c=>`<a data-crisi="${esc(c.id)}" tabindex="0">${esc(c.titolo)}</a>`).join(' · ')}</p>`:''})()}<p class="ia">Editoriale redatto con un sistema di intelligenza artificiale e pubblicato senza revisione umana preventiva.</p>`:`<button class="more" data-open="${esc(e.data)}">Leggi l'editoriale</button>`}
+${full&&e.carta?figCarta(e):''}${full?`<div class="body">${testo(e.testo,id)}</div>${(()=>{const pr=e.precedente&&S.ed.find(x=>x.data===e.precedente);return e.precedente?`<p class="crc">Riprende l'editoriale di ${esc(fmt(e.precedente))}: <a href="#ed-${esc(e.precedente)}">${pr?'«'+esc(pr.titolo)+'»':'leggilo nell\'archivio'}</a></p>`:''})()}${(e.fonti||[]).length?`<ol class="fonti">${e.fonti.map((f,i)=>{const n=f.n||i+1;return `<li id="${id}-f${n}" value="${n}">${fonte(f)}</li>`}).join('')}</ol>`:''}${(()=>{const cc=crisiDi(e);return cc.length?`<p class="crc">Crisi in evidenza collegate: ${cc.map(c=>`<a data-crisi="${esc(c.id)}" tabindex="0">${esc(c.titolo)}</a>`).join(' · ')}</p>`:''})()}<p class="ia">Editoriale redatto con un sistema di intelligenza artificiale e pubblicato senza revisione umana preventiva.</p>`:`<button class="more" data-open="${esc(e.data)}">Leggi l'editoriale</button>`}
 </article>`};
 const voce=v=>`<li class="v"><p class="vt"><span class="nat n-${esc(NAT[v.natura]?v.natura:'fatto')}">${esc(NAT[v.natura]||'Fatto')}</span>${esc(v.titolo)}</p>${v.sintesi?`<p class="vs">${esc(v.sintesi)}</p>`:''}${(v.fonti||[]).length?`<p class="vf">${v.fonti.map(fonte).join(' · ')}</p>`:''}</li>`;
 const blocco=(d,conData)=>{const a=A[d.area]||A.globale;return `<section class="blk" style="--ac:${a.c}"><h3><span class="dot"></span>${conData?esc(fmtB(d.data)):esc(a.breve)}</h3><ul>${(d.voci||[]).map(voce).join('')}</ul></section>`};
@@ -473,12 +473,13 @@ function archivioRes(r){if(r.loading)return '<p class="note">Caricamento…</p>'
  ${r.so.length?`<h3 style="margin-top:28px">Sommari settimanali</h3>${r.so.map(s=>`<div class="som"><p class="kick" style="--ac:${(A[s.area]||A.globale).c}"><span class="dot"></span>${esc((A[s.area]||A.globale).breve)} · ${esc(fmtB(s.dal))} – ${esc(fmtB(s.al))}</p><p>${esc(s.testo)}</p></div>`).join('')}`:''}
  ${!ed.length&&!r.nw.length&&!r.so.length?vuoto('Niente in archivio per questo mese.'):''}`}
 
-function render(){const h=(location.hash||'#oggi').slice(1);const v=/^(oggi|editoriali|letture|evidenza|cerca|metodo|archivio|area-[a-z]+)$/.test(h)?h:'oggi';
+function render(){let h=(location.hash||'#oggi').slice(1);const de=/^ed-(\d{4}-\d{2}-\d{2})$/.exec(h);if(de){S.open=de[1];S.scrollEd=de[1];S.fa='';S.q='';h='editoriali'}const v=/^(oggi|editoriali|letture|evidenza|cerca|metodo|archivio|area-[a-z]+)$/.test(h)?h:'oggi';
  menu(v);striscia();
  $('#view').innerHTML=v==='oggi'?vOggi():v==='editoriali'?vEditoriali():v==='letture'?vLetture():v==='evidenza'?vEvidenza():v==='archivio'?vArchivio():v==='cerca'?vCerca():v==='metodo'?vMetodo():vArea(v.slice(5));
  if(S.persi.size)$('#view').insertAdjacentHTML('afterbegin',`<div class="wrap"><p class="note" role="status">Alcuni mesi non si sono caricati (${[...S.persi].sort().map(esc).join(', ')}): l'elenco qui sotto può essere incompleto. Ricarica la pagina per riprovare.</p></div>`);disegnaCarte();disegnaCrisi();{const o=$('#strip .strip'),q=o&&o.querySelector('.sel');if(q)o.scrollLeft=q.offsetLeft-o.offsetLeft-o.clientWidth/3}
  // l'archivio completo degli editoriali serve alla lista, alla ricerca e alle pagine d'area: si carica solo lì
  if(db&&(v==='editoriali'||v==='evidenza'||v.startsWith('area-'))&&!completo('ed'))tutto('ed').then(c=>{if(c)render()});
+ if(S.scrollEd){const el=document.getElementById('e'+S.scrollEd);if(el){S.scrollEd=null;setTimeout(()=>el.scrollIntoView({block:'start'}),30)}}
  if(S.vaiCrisi){const el=document.getElementById('crisi-'+S.vaiCrisi);S.vaiCrisi=null;setTimeout(()=>el&&el.scrollIntoView({block:'start'}),30)}
  if(v==='cerca'&&S.cq)cerca()}
 

@@ -4,8 +4,9 @@ Si aggiorna ogni mattina. Prima di cambiare una regola si guarda la media della 
 
 | giorno | voci | aree ≤1 voce | % voci con 2 fonti | % fonti regionali (aree fragili) | % agenzie/trasversali | % fuori elenco | % fonti dal feed | % voci solo dal feed | ricerche notizie | fonti ed. | voto ed. | letture | letture non in inglese |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-23 | 15 | 0 | 80 | 75 | 31 | 12 | 0 | 0 | 71 | 12 | 3.8 | 4 | 0 |
 | 2026-12-22 | 18 | 0 | 100 | 74 | 35 | 27 | 0 | 0 | 78 | 14 | 4.2 | 4 | 2 |
-| 2026-12-21 | 19 | 1 | 100 | 68 | 30 | 28 | 0 | 0 | 75 | 14 | 4.0 | 4 | 2 |
+| 2026-12-21 | 19 | 1 | 100 | 68 | 30 | 28 | 0 | 0 | 75 | 15 | 4.0 | 4 | 2 |
 | 2026-12-20 | 26 | 0 | 96 | 72 | 28 | 25 | 1 | 0 | 82 | 20 | 4.0 | 4 | 0 |
 | 2026-12-19 | 27 | 0 | 100 | 67 | 31 | 28 | 0 | 0 | 80 | 20 | 4.0 | 4 | 1 |
 | 2026-12-18 | 28 | 0 | 100 | 78 | 20 | 32 | 4 | 0 | 80 | 22 | 4.0 | 4 | 1 |
@@ -17,22 +18,21 @@ Si aggiorna ogni mattina. Prima di cambiare una regola si guarda la media della 
 | 2026-12-12 | 19 | 0 | 79 | 88 | 5 | 8 | 3 | 0 |  | 16 | 4.2 | 0 | 0 |
 | 2026-12-11 | 18 | 0 | 94 | 80 | 20 | 19 | 0 | 0 | 73 | 18 | 4.4 | 0 | 0 |
 | 2026-12-10 | 21 | 0 | 100 | 81 | 14 | 13 | 2 | 0 | 73 | 12 | 4.4 | 4 | 0 |
-| 2026-12-09 | 16 | 1 | 100 | 88 | 7 | 14 | 60 | 25 | 8 | 9 | 4.6 | 4 | 0 |
 
 ## Ultimi 7 giorni rispetto ai 7 precedenti
 
 | misura | 7 precedenti | ultimi 7 |
 |---|---|---|
-| voci | 19.6 | 24.1 |
-| aree ≤1 voce | 0.1 | 0.1 |
-| % voci con 2 fonti | 95.6 | 99.4 |
-| % fonti regionali (aree fragili) | 85.4 | 72.6 |
-| % agenzie/trasversali | 11.3 | 26.1 |
-| % fuori elenco | 26.7 | 31.6 |
-| % fonti dal feed | 9.6 | 0.7 |
-| % voci solo dal feed | 3.6 | 0.0 |
-| ricerche notizie | 62.5 | 77.9 |
-| fonti ed. | 14.9 | 17.9 |
-| voto ed. | 4.5 | 4.0 |
+| voci | 20.9 | 22.7 |
+| aree ≤1 voce | 0.0 | 0.1 |
+| % voci con 2 fonti | 95.6 | 96.6 |
+| % fonti regionali (aree fragili) | 83.6 | 72.6 |
+| % agenzie/trasversali | 13.0 | 27.9 |
+| % fuori elenco | 31.7 | 26.3 |
+| % fonti dal feed | 1.0 | 0.7 |
+| % voci solo dal feed | 0.0 | 0.0 |
+| ricerche notizie | 73.8 | 77.1 |
+| fonti ed. | 15.7 | 17.6 |
+| voto ed. | 4.4 | 4.0 |
 | letture | 1.1 | 4.0 |
 | letture non in inglese | 0.0 | 1.0 |

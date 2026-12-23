@@ -48,6 +48,54 @@
   "id": "2026-12-23_indopacifico"
  },
  {
+  "data": "2026-12-23",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Sudan: al Consiglio di sicurezza il Ciad minaccia di invocare l'autodifesa contro Khartoum, che lo accusa di aiutare le RSF; a novembre quasi 85.000 nuovi sfollati",
+    "sintesi": "Alla riunione del Consiglio di sicurezza sul Sudan del 21 dicembre il sottosegretario generale Martin Kimani avverte di un rischio concreto di regionalizzazione della guerra e propone un meccanismo di controllo sulla protezione dei civili anche senza cessate il fuoco; secondo l'ONU tra gennaio e ottobre 2026 i droni hanno ucciso 1.630 civili. Nel finale il rappresentante sudanese accusa il Ciad di sostenere le Forze di supporto rapido (RSF), di reclutare combattenti e di lasciar passare armi da valichi e aeroporti; N'Djamena respinge le accuse, contesta a Khartoum violazioni del proprio spazio aereo, tra cui raid di droni ad agosto, e avverte che potrebbe pubblicarne le prove e invocare l'articolo 51 della Carta ONU sulla legittima difesa. Il 22 dicembre l'Organizzazione internazionale per le migrazioni conta per novembre 84.971 nuovi sfollati interni, terzo dato mensile più alto della guerra, per un totale di 8,68 milioni.",
+    "natura": "fatto",
+    "quando": "2026-12-21",
+    "fonti": [
+     {
+      "nome": "Radio Dabanga",
+      "titolo": "Sharp Sudan-Chad exchange as UNSC warns of regional escalation",
+      "url": "https://www.dabangasudan.org/en/all-news/article/sharp-sudan-chad-exchange-as-unsc-warns-of-regional-escalation"
+     },
+     {
+      "nome": "RFI Afrique",
+      "titolo": "Guerre au Soudan: le Conseil de sécurité de l'ONU appelle à protéger les civils",
+      "url": "https://www.rfi.fr/fr/afrique/20261222-guerre-au-soudan-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-appelle-%C3%A0-prot%C3%A9ger-les-civils"
+     },
+     {
+      "nome": "Radio Dabanga",
+      "titolo": "IOM Sudan displacement: November marks third-highest monthly toll since war began",
+      "url": "https://www.dabangasudan.org/en/all-news/article/iom-sudan-displacement-november-marks-third-highest-monthly-toll-since-war-began"
+     }
+    ]
+   },
+   {
+    "titolo": "Sud Sudan: la Corte suprema ammette il ricorso contro il rinvio delle prime elezioni al febbraio 2027, il giorno in cui si sarebbe dovuto votare",
+    "sintesi": "Fonte unica: secondo Radio Tamazuj, il 22 dicembre, data originaria del voto, il collegio costituzionale della Corte suprema respinge con nove voti contro uno le eccezioni preliminari della Commissione elettorale nazionale e del ministero della Giustizia e ammette il ricorso dell'Alleanza nazionale dei partiti politici, guidata dall'aspirante presidente Kornelio Kon Ngu, contro lo spostamento delle prime elezioni generali del Paese all'11 febbraio 2027, deciso dalla Commissione a novembre. La Corte non si pronuncia ancora sul merito: le memorie scritte dei ricorrenti sono attese il 30 dicembre, poi sarà fissata la sentenza. La Commissione sostiene che il calendario originario non lasciava il tempo per registrazione degli elettori e candidature.",
+    "natura": "fatto",
+    "quando": "2026-12-22",
+    "fonti": [
+     {
+      "nome": "Radio Tamazuj (Sud Sudan)",
+      "titolo": "Supreme Court allows challenge to February election date to proceed",
+      "url": "https://www.radiotamazuj.org/en/news/article/supreme-court-allows-challenge-to-february-election-date-to-proceed"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "South Sudan postpones first-ever national elections until February",
+      "url": "https://www.aljazeera.com/news/2026/11/14/south-sudan-postpones-first-ever-national-elections-until-february"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-23_africa"
+ },
+ {
   "data": "2026-12-22",
   "area": "nordamerica",
   "voci": [

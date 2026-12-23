@@ -1,6 +1,24 @@
 [
  {
   "data": "2026-12-23",
+  "area": "nordamerica",
+  "titolo": "Chip per l'IA, tracciarli aiuta i controlli ma non ferma il contrabbando",
+  "fonte": {
+   "nome": "Lawfare",
+   "titolo": "What AI Chip Tracking Can (and Cannot) Do",
+   "prospettiva": "Washington, rivista online di diritto e sicurezza nazionale del Lawfare Institute, non profit; autori del Center for Security and Emerging Technology (CSET) della Georgetown University, centro accademico; prospettiva statunitense",
+   "lingua": "inglese",
+   "autore": "Hanna Dohmen, Jacob Feldgoise e Kyle Miller",
+   "qualifica": "analisti del CSET, Georgetown University",
+   "data": "2026-12-22",
+   "url": "https://www.lawfaremedia.org/article/what-ai-chip-tracking-can-(and-cannot)-do"
+  },
+  "testo": "Secondo Hanna Dohmen, Jacob Feldgoise e Kyle Miller, malgrado i controlli all'export in vigore dall'ottobre 2022, gli sviluppatori cinesi restano vicini alla frontiera dell'intelligenza artificiale noleggiando calcolo all'estero o ricevendo chip di contrabbando via Sud-est asiatico. Il Chip Security Act, votato dal Congresso, punta sulla verifica della posizione dei processori. Gli autori ne ridimensionano la portata: il metodo migliore, basato sui tempi di risposta verso server di riferimento, ha costi sostenibili ma localizza con un margine di circa 30 chilometri, segnala le deviazioni solo a cose fatte, non copre i chip già venduti e ignora un cambio di utilizzatore nello stesso luogo. Chiedono criteri di risultato, non una tecnologia imposta, e un responsabile per ogni chip. Da seguire la norma del Dipartimento del Commercio e i fondi per attuarla.",
+  "perche": "Porta stime di costo e precisione in un dibattito fatto di slogan. Ma non considera come reagirebbero alleati e clienti stranieri a processori sorvegliati da Washington, né quanto i progressi dei chip cinesi possano ridurre l'utilità del tracciamento.",
+  "id": "2026-12-23_nordamerica"
+ },
+ {
+  "data": "2026-12-23",
   "area": "latam",
   "titolo": "Venezuela, dopo Maduro lo Stato criminale cambia gestori ma resta intatto",
   "fonte": {

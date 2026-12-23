@@ -69,7 +69,7 @@ sessioni o ricerche "extended", stima il costo e chiedi.
 - Parallel: tenuto per le notizie con tetto di un terzo alle fonti fuori elenco (decisione di Marco, 16/12); non esteso a
   editoriale e letture. Da guardare il 23/12: "% fuori elenco" e accuse rettificate nelle notizie.
 - Parallel, regole del 23/12 (decisione di Marco): una chiamata alla volta, attesa di un minuto sui 429, 95 chiamate web
-  per sessione delle notizie; ammesso anche per rileggere le pagine nel controllo settimanale. Il 30/12 guardare i 429:
+  per sessione (tutte: comuni.md, notizie.md, letture.md); ammesso anche per rileggere le pagine nel controllo settimanale. Il 30/12 guardare i 429:
   se continuano, controllare accesso e piano di Parallel.
 - Stile degli editoriali: dal 17/12 regole "Ritmo e misura" e istruzioni/modello-editoriale.md, misurate con
   tools/misura_stile.py. Rileggere con Marco dopo una settimana: gli editoriali si somigliano troppo al modello?

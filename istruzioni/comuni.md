@@ -34,7 +34,8 @@ Passa all'unità successiva solo dopo aver letto PUBBLICATO. Se stampa ERRORE, c
 prosegui, riprova al passo successivo e annotalo.
 
 ## Ricerca
-- Tetto di circa 200 ricerche web per sessione; il file della sessione dà il budget: tieni il conto. Meglio poche
+- Tetto di 95 chiamate web per sessione (decisione di Marco, 23/12), contando ricerche, pagine aperte e tentativi falliti;
+  il file della sessione può dare un budget più basso: tieni il conto. Meglio poche
   ricerche mirate che molte generiche. Prima di cercare guarda tools/contesto.py, per non ricercare fatti già usciti.
 - Niente sottoagenti: un'unità alla volta.
 - WebSearch sempre in mode "standard". Il mode "extended" (più costoso e lento) solo se valgono tutte e tre:

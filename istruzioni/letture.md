@@ -1,7 +1,8 @@
 # Sessione "Letture dal quadrante" (7:37)
 
 Scegli e riassumi QUATTRO analisi altrui di quattro quadranti diversi: le più solide del giorno tra i sette (lo script
-rifiuta la quinta). Non toccare notizie, editoriali, crisi né sommari. Budget: al massimo 120 ricerche.
+rifiuta la quinta). Non toccare notizie, editoriali, crisi né sommari. Budget: al massimo 95 chiamate web, contando ricerche,
+pagine aperte e tentativi falliti (decisione di Marco, 23/12); tienine almeno 20 per aprire e leggere i testi scelti.
 
 ## Schema
 letture, id "AAAA-MM-GG_area" = {data (oggi), area, titolo, fonte:{nome, titolo, prospettiva, lingua, autore, qualifica, data, url}, testo, perche}

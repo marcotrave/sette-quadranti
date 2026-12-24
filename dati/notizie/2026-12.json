@@ -259,6 +259,77 @@
  },
  {
   "data": "2026-12-24",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Malaysia: il re respinge le dimissioni dei ministri dell'UMNO e ordina a tutto il governo di Anwar di restare in carica fino a fine legislatura",
+    "sintesi": "Il 24 dicembre il re della Malaysia, il sultano Ibrahim Iskandar, ordina che tutti i ministri e viceministri restino nel governo federale per garantire «stabilità e continuità» e permettere all'esecutivo di completare il mandato, dopo aver ricevuto dal premier Anwar Ibrahim l'elenco di chi intendeva dimettersi. Il giorno prima il segretario generale dell'UMNO (Organizzazione nazionale dei malesi uniti, perno della coalizione Barisan Nasional) Asyraf Wajdi Dusuki aveva pubblicato le lettere di dimissioni dei sette ministri e cinque viceministri del partito, uscito dal governo il 21 dicembre. Non è chiaro se il decreto riguardi anche l'ex vicepremier Ahmad Zahid Hamidi, le cui dimissioni il re aveva accettato; i dirigenti dell'UMNO non hanno ancora commentato.",
+    "natura": "fatto",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "CNA Singapore",
+      "titolo": "Malaysian king orders ministers to remain in government despite UMNO's move to quit Anwar's Cabinet",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-king-rejects-umno-bn-cabinet-resignations-anwar-ibrahim-6735221"
+     },
+     {
+      "nome": "Bernama (agenzia di Stato malese)",
+      "titolo": "King Decrees All Ministers, Deputy Ministers To Remain In Federal Government",
+      "url": "http://www.bernama.com/en/news.php?id=2651470"
+     },
+     {
+      "nome": "Free Malaysia Today",
+      "titolo": "Agong titah semua menteri, timbalan menteri kekal dalam kerajaan",
+      "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/24/agong-titah-semua-menteri-timbalan-menteri-kekal-dalam-kerajaan"
+     }
+    ]
+   },
+   {
+    "titolo": "Pakistan-Afghanistan: nuovi raid pakistani nel Paktika, Kabul conta dodici civili uccisi, Islamabad diciannove militanti; Asif esclude il dialogo",
+    "sintesi": "Nella notte del 23 dicembre l'aviazione pakistana colpisce due località del distretto di Barmal, nella provincia afghana di Paktika: secondo il viceportavoce del governo talebano Hamdullah Fitrat i morti sono 12, in maggioranza donne e bambini, e i feriti circa 20, e Kabul promette che i responsabili ne risponderanno; secondo il ministro pakistano dell'Informazione Attaullah Tarar i raid hanno ucciso 19 combattenti del Tehreek-e-Taliban Pakistan (TTP) e alleati, e Islamabad nega vittime civili. È il secondo attacco del mese dopo l'assalto del 4-5 dicembre alla miniera di Reko Diq; il ministro della Difesa Khawaja Asif annuncia altri raid e non vede prospettive di negoziato con Kabul. I bilanci delle due parti non sono verificabili in modo indipendente.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "Euronews",
+      "titolo": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
+      "url": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Pakistan launches deadly air raids on Afghanistan",
+      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+     },
+     {
+      "nome": "Arab News Pakistan (gruppo saudita SRMG)",
+      "titolo": "Pakistan vows further strikes against militants, sees no prospect of talks with Kabul",
+      "url": "https://www.arabnews.pk/pakistan/pakistan-vows-further-strikes-against-militants-sees-no-prospect-of-talks-with-kabul-3010852?_rsc=C_hxa4sc-_iWve6T"
+     },
+     {
+      "nome": "Lowy Institute – The Interpreter (Sydney)",
+      "titolo": "Reko Diq: A mine attack threatens Munir's Middle East ambitions",
+      "url": "https://www.lowyinstitute.org/the-interpreter/reko-diq-a-mine-attack-threatens-munir-s-middle-east-ambitions"
+     }
+    ]
+   },
+   {
+    "titolo": "Filippine: Vicente Sotto giura come vicepresidente al posto della destituita Sara Duterte",
+    "sintesi": "Fonte unica: secondo Rappler il 24 dicembre il senatore Vicente «Tito» Sotto III giura alla Corte suprema, davanti al giudice Marvic Leonen, come sedicesimo vicepresidente delle Filippine, il giorno dopo la conferma del Congresso alla nomina del presidente Ferdinand Marcos Jr. Sotto succede a Sara Duterte, destituita il 18 dicembre dopo la condanna del Senato nel processo di impeachment, che era la favorita per le presidenziali del 2028; ha rinunciato a un incarico di governo.",
+    "natura": "fatto",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "Rappler",
+      "titolo": "Sotto takes oath as vp",
+      "url": "https://www.rappler.com/philippines/sotto-takes-oath-as-vice-president/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-24_indopacifico"
+ },
+ {
+  "data": "2026-12-24",
   "area": "africa",
   "voci": [
    {

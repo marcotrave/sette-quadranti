@@ -87,6 +87,92 @@
  },
  {
   "data": "2026-12-24",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Guatemala-Stati Uniti: Washington revoca o nega il visto a venti politici guatemaltechi, tra cui quattro aspiranti alla presidenza del 2027, per presunti legami con il narcotraffico",
+    "sintesi": "Il 23 dicembre il vicesegretario di Stato statunitense Christopher Landau annuncia la revoca o il rifiuto del visto a venti guatemaltechi, tra deputati, sindaci e dirigenti di partito, sulla base di informazioni secondo cui rappresenterebbero una minaccia alla sicurezza pubblica o nazionale; tra loro i quattro aspiranti presidenziali Sandra Torres (UNE, Unità nazionale della speranza, centrosinistra), Carlos Pineda (Servir), Roberto Arzú (Fuerza) e Nery Ramos (Firmes, vicepresidente del Congresso). Washington richiama la sua «tolleranza zero» verso i politici legati al narcotraffico e ai finanziamenti illeciti delle campagne, non motiva i singoli casi e avverte che la lista può allungarsi. Ramos esprime sorpresa e ricorda di aver collaborato con le autorità statunitensi contro il narcotraffico, l'UNE risponde con un comunicato del suo comitato esecutivo e un sindaco del Petén incluso nella lista nega ogni legame con il crimine; la misura è amministrativa e non comporta accuse penali.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "AP",
+      "titolo": "EEUU revoca o deniega visas de 20 guatemaltecos, entre ellos cuatro candidatos presidenciales",
+      "url": "https://apnews.com/article/eeuu-guatemala-visas-narcotrafico-elecciones-2027-cf6236775c99a834925b1718105d26d2"
+     },
+     {
+      "nome": "Prensa Libre (Guatemala)",
+      "titolo": "Sanciones de EE. UU. agitan el escenario electoral y provocan reacciones entre los aspirantes a la Presidencia",
+      "url": "https://www.prensalibre.com/guatemala/politica/sanciones-de-ee-uu-agitan-el-escenario-electoral-y-provocan-reacciones-entre-los-aspirantes-a-la-presidencia-breaking"
+     },
+     {
+      "nome": "Infobae",
+      "titolo": "Estados Unidos retira visas a aspirantes presidenciales, alcaldes y diputados de Guatemala antes de las elecciones de 2027",
+      "url": "https://www.infobae.com/guatemala/2026/12/23/estados-unidos-retira-visas-a-aspirantes-presidenciales-alcaldes-y-diputados-de-guatemala-antes-de-las-elecciones-de-2027"
+     }
+    ]
+   },
+   {
+    "titolo": "Brasile-Stati Uniti: chiusa la disputa sugli ambasciatori, Brasília accetta Daniel Perez e Washington restituisce il visto a Maria Luiza Viotti",
+    "sintesi": "Il 22 dicembre, in una telefonata con il segretario di Stato statunitense Marco Rubio, il ministro degli Esteri brasiliano Mauro Vieira comunica che il Brasile concede il gradimento a Daniel Perez, indicato da Trump a giugno per l'ambasciata a Brasília, vacante dal 2023; in cambio Washington ripristina il visto diplomatico dell'ambasciatrice brasiliana Maria Luiza Viotti, revocato ad agosto con l'accusa di ritardi nel gradimento. Secondo l'Itamaraty con l'arrivo di Perez riprenderanno i negoziati su commercio, criminalità organizzata e visti di altre autorità brasiliane. L'intesa arriva dopo un G20 di Miami in cui il Brasile era stato l'unico membro presente a non sottoscrivere la dichiarazione finale; Brian Winter, intervistato dalla rivista del CEBRI (Rio de Janeiro), vede in Trump un interesse a un rapporto più costruttivo, ma fragile su porti cinesi e politica interna brasiliana.",
+    "natura": "fatto",
+    "quando": "2026-12-22",
+    "fonti": [
+     {
+      "nome": "Ministero degli Esteri brasiliano (nota)",
+      "titolo": "Telefonema com o Secretário de Estado Marco Rubio",
+      "url": "https://gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/telefonema-com-o-secretario-de-estado-marco-rubio"
+     },
+     {
+      "nome": "AP",
+      "titolo": "US and Brazil recognize each other's ambassadors",
+      "url": "https://apnews.com/6dc42d4ec23950dbf3b37c54bdb45a45"
+     },
+     {
+      "nome": "BBC News Brasil",
+      "titolo": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses",
+      "url": "https://www.bbc.com/portuguese/articles/c6r775j8v8y0o"
+     },
+     {
+      "nome": "CEBRI-Journal (Rio de Janeiro)",
+      "titolo": "President Trump is Currently Interested in a More Constructive Relationship with President Lula and with Brazil",
+      "url": "https://cebri.org/revista/en/artigo/242/president-trump-is-currently-interested-in-a-more-constructive-relationship-with-president-lula-and-with-brazil"
+     }
+    ]
+   },
+   {
+    "titolo": "Cile: il governo Kast chiude a tempo indeterminato Los Bronces, la grande miniera di rame di Anglo American che ha inquinato il fiume di Santiago",
+    "sintesi": "Il 23 dicembre il Servizio nazionale di geologia e miniere (Sernageomin) ordina la chiusura provvisoria delle attività produttive di Los Bronces, a Lo Barnechea, finché Anglo American non avrà soddisfatto quattro delle prescrizioni di sicurezza scadute la sera del 22; restano attivi solo i lavori di gestione delle acque e dell'emergenza. La misura segue lo stop di dieci giorni imposto il 19 dall'autorità ambientale dopo nuovi scarichi nel Mapocho, il fiume che attraversa Santiago; il ministro delle Miniere Daniel Mas promette di far rispettare le regole «con tutta la forza» dello Stato. L'azienda, che aveva attribuito gli scarichi alle nevicate record, valuterà l'effetto sulla produzione: secondo la stampa mineraria cilena Los Bronces vale circa un quarto del suo rame.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "CIPER",
+      "titolo": "Sernageomin ordena clausurar Los Bronces; Kast pide la renuncia al presidente de ENAP por integrar defensa de Anglo American",
+      "url": "https://www.ciperchile.cl/2026/12/23/radar-23-12-26"
+     },
+     {
+      "nome": "DW",
+      "titolo": "Chile cierra Los Bronces hasta que cumpla con las medidas",
+      "url": "https://www.dw.com/es/chile-cierra-la-mina-los-bronces-hasta-que-cumpla-medidas-de-seguridad/a-80290111"
+     },
+     {
+      "nome": "Anglo American (comunicato)",
+      "titolo": "Anglo American update re. Los Bronces",
+      "url": "https://www.angloamerican.com/media/press-releases/2026/21-12-2026"
+     },
+     {
+      "nome": "Redimin (Cile, stampa mineraria)",
+      "titolo": "Los Bronces aporta el 26% de la producción de cobre y el 15% del EBITDA global de Anglo American",
+      "url": "https://www.redimin.cl/los-bronces-aporta-el-26-de-la-produccion-de-cobre-y-el-15-del-ebitda-global-de-anglo-american-el-peso-economico-de-su-clausura"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-24_latam"
+ },
+ {
+  "data": "2026-12-24",
   "area": "africa",
   "voci": [
    {

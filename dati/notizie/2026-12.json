@@ -86,6 +86,82 @@
   "id": "2026-12-24_nordamerica"
  },
  {
+  "data": "2026-12-24",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Zambia: il Parlamento chiede al governo di togliere il limite dei due mandati presidenziali e allungare a sette anni la legislatura, l'opposizione esce dall'aula",
+    "sintesi": "Il 22 dicembre l'Assemblea nazionale zambiana approva per acclamazione una mozione del deputato indipendente Kondwani Winga che invita il governo ad avviare la modifica della Costituzione per abolire il limite di due mandati presidenziali e portare da cinque a sette anni quello dei deputati; parte dell'opposizione abbandona l'aula durante il dibattito. La mozione non cambia la legge: il ministro della Giustizia Jack Mwiimbu promette consultazioni e il rispetto dell'articolo 79, e una legge costituzionale richiederebbe i due terzi, non prima del 2027. Il presidente Hakainde Hichilema, rieletto ad agosto per il secondo e ultimo mandato, non ha detto di volerne un terzo; ad agosto l'ISS Africa (Pretoria) osservava che entra nell'ultimo mandato con più consenso e meno contrappesi istituzionali.",
+    "natura": "fatto",
+    "quando": "2026-12-22",
+    "fonti": [
+     {
+      "nome": "Assemblea nazionale dello Zambia (ordine del giorno)",
+      "titolo": "Tuesday, 22nd December, 2026",
+      "url": "https://www.parliament.gov.zm/node/14650"
+     },
+     {
+      "nome": "Africanews",
+      "titolo": "Zambian parliament calls for end to presidential term limits",
+      "url": "https://www.africanews.com/2026/12/23/zambian-parliament-calls-for-end-to-presidential-term-limits"
+     },
+     {
+      "nome": "Lusaka Times (Zambia)",
+      "titolo": "Mwiimbu Pledges Article 79 Route As Term Limit Proposal Moves From The House To Government",
+      "url": "https://www.lusakatimes.com/2026/12/23/mwiimbu-pledges-article-79-route-as-term-limit-proposal-moves-from-the-house-to-government"
+     },
+     {
+      "nome": "ISS Africa (Pretoria)",
+      "titolo": "Hichilema wins a stronger mandate but Zambia's democratic test isn't over",
+      "url": "https://issafrica.org/iss-today/hichilema-wins-a-stronger-mandate-but-zambia-s-democratic-test-isn-t-over"
+     }
+    ]
+   },
+   {
+    "titolo": "Uganda: secondo fonti del partito il comitato esecutivo dell'NRM sceglie Muhoozi Kainerugaba, figlio di Museveni, come candidato alla presidenza nel 2031",
+    "sintesi": "Il 22 dicembre, in una riunione a porte chiuse nella residenza presidenziale di Entebbe presieduta dal presidente Yoweri Museveni, il comitato esecutivo centrale del Movimento di resistenza nazionale (NRM, il partito di governo ugandese) avrebbe indicato come candidato per il 2031 il figlio e capo delle forze armate Muhoozi Kainerugaba: lo annunciano il 23 la Lega patriottica dell'Uganda, il gruppo che lo sostiene, e un ministro, e lo confermano alla Reuters due persone a conoscenza della riunione. Il portavoce dell'NRM Emmanuel Dombo conferma l'incontro ma non la decisione, che dovrà comunque essere ratificata dalla conferenza nazionale del partito; Museveni, al potere dal 1986, resterebbe presidente dell'NRM.",
+    "natura": "fatto",
+    "quando": "2026-12-22",
+    "fonti": [
+     {
+      "nome": "RFI Afrique",
+      "titolo": "Ouganda: le parti au pouvoir adoube Muhoozi Kainerugaba, fils du président Museveni, pour la présidentielle de 2031",
+      "url": "https://www.rfi.fr/fr/afrique/20261223-ouganda-le-parti-au-pouvoir-adoube-muhoozi-kainerugaba-fils-du-pr%C3%A9sident-museveni-pour-la-pr%C3%A9sidentielle-de-2031"
+     },
+     {
+      "nome": "The Guardian (Dar es Salaam)",
+      "titolo": "Museveni's son Muhoozi gets NRM backing to succeed his father for 2031 race",
+      "url": "https://ippmedia.co.tz/the-guardian/news/local-news/read/musevenis-son-muhoozi-gets-nrm-backing-to-succeed-his-father-for-2031-race-2026-12-23-172329"
+     },
+     {
+      "nome": "Kampala Post (Uganda)",
+      "titolo": "NRM CEC Endorses Gen. Kainerugaba as 2031 Presidential Candidate",
+      "url": "https://kampalapost.com/articles/nrm-cec-endorses-gen-kainerugaba-as-2031-presidential-candidate"
+     }
+    ]
+   },
+   {
+    "titolo": "Sud Sudan: UA, IGAD e ONU chiedono di aprire il dialogo all'opposizione armata a sette settimane dalle elezioni rinviate",
+    "sintesi": "Il 22 dicembre la task force congiunta di Unione africana, Autorità intergovernativa per lo sviluppo (IGAD) e ONU, al termine della missione a Giuba, riconosce gli sforzi del governo verso il voto e la chiusura del dialogo tra i partiti, ma chiede di estenderlo all'opposizione armata e ai gruppi rimasti fuori dall'accordo di pace rivitalizzato del 2018 (R-ARCSS), condizione per elezioni credibili. Le prime elezioni del Paese sono fissate all'11 febbraio 2027 dopo il terzo rinvio. Secondo Amani Africa (Addis Abeba), all'inizio di dicembre gli Stati africani del Consiglio di pace e sicurezza UA e del Consiglio di sicurezza ONU hanno cercato una posizione comune proprio per i forti dubbi sulle condizioni del voto.",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-22",
+    "fonti": [
+     {
+      "nome": "Unione africana, Dipartimento pace e sicurezza (dichiarazione)",
+      "titolo": "Outcome statement of the joint AU–IGAD–UN taskforce mission to South Sudan",
+      "url": "https://www.peaceau.org/en/article/outcome-statement-of-the-joint-au-igad-un-taskforce-mission-to-south-sudan"
+     },
+     {
+      "nome": "Amani Africa (Addis Abeba)",
+      "titolo": "The Oran Process at Thirteen: Turning the Coordination of Africa's Voice into Influence",
+      "url": "https://amaniafrica-et.org/the-oran-process-at-thirteen-turning-the-coordination-of-africas-voice-into-influence?print=print"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-24_africa"
+ },
+ {
   "data": "2026-12-23",
   "area": "nordamerica",
   "voci": [

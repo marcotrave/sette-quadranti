@@ -1,5 +1,91 @@
 [
  {
+  "data": "2026-12-24",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti-Cina: la tregua commerciale di Busan prorogata di sei mesi, fino al 10 luglio 2027, mentre Trump esita sulla legge dei chip",
+    "sintesi": "Il 23 dicembre il segretario al Tesoro statunitense Scott Bessent e il rappresentante per il Commercio Jamieson Greer annunciano che Washington e Pechino prorogano fino al 10 luglio 2027 l'accordo di Busan dell'ottobre 2025, che sarebbe scaduto il 10 gennaio: restano congelati i dazi, sospese le restrizioni cinesi sulle terre rare e gli impegni di acquisto agricolo. È la proroga più lunga finora (la precedente era di due mesi); il ministero del Commercio cinese aveva annunciato il 17 dicembre una nuova proroga senza indicare la data, e il 23 non commenta. L'annuncio arriva mentre il presidente Donald Trump non ha ancora deciso se firmare la legge sull'export di chip verso la Cina approvata all'unanimità dal Congresso.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "Politico",
+      "titolo": "US, China agree to extend trade truce 6 more months",
+      "url": "http://www.politico.com/news/2026/12/23/us-china-agree-to-six-month-extension-of-trade-truce-01227067"
+     },
+     {
+      "nome": "BBC",
+      "titolo": "US-China trade truce extended by six months, Bessent says",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+     },
+     {
+      "nome": "AFP",
+      "titolo": "US says China trade truce extended until July 10",
+      "url": "https://www.afp.com/en/us-says-china-trade-truce-extended-until-july-10"
+     },
+     {
+      "nome": "South China Morning Post (Hong Kong, proprietà Alibaba)",
+      "titolo": "Beijing confirms further extension of US-China trade truce",
+      "url": "https://scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-Ucraina: SpaceX ammette di aver rallentato Starlink in Ucraina da ottobre per fermare i droni, Kyiv contesta la versione",
+    "sintesi": "Il 23 dicembre SpaceX, la società di Elon Musk, riconosce per la prima volta di aver limitato da metà ottobre la velocità di movimento dei terminali Starlink in tutta l'Ucraina a 80 miglia orarie, perché a suo dire le linee fornite con il contratto dell'aviazione statunitense erano usate per la guerra con i droni, non prevista dal contratto; secondo l'azienda l'aviazione ha giudicato le misure conformi e il limite è stato poi tolto nelle zone controllate da Kyiv, ma resta nei territori ucraini occupati dalla Russia. Il governo ucraino replica che i droni erano inclusi negli accordi, che non aveva ricevuto avvisi di uso improprio e che le operazioni nei territori occupati sono difensive e avvengono entro i confini riconosciuti dell'Ucraina; secondo funzionari ucraini restrizioni più ampie restano in vigore. La società ha informato i membri del Congresso, che avevano chiesto spiegazioni.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "SpaceX (comunicato)",
+      "titolo": "Updates: Ukraine",
+      "url": "https://spacex.com/updates#ukraine"
+     },
+     {
+      "nome": "AP",
+      "titolo": "SpaceX says drone warfare use behind restrictions in Ukraine",
+      "url": "https://apnews.com/article/spacex-musk-ukraine-drones-speed-restrictions-starlink-starshield-5a5add1d3a101667fc9902d5eb0c78d6"
+     },
+     {
+      "nome": "Guardian (testo Reuters)",
+      "titolo": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "SpaceX says it slowed Starlink in Ukraine over 'unauthorized drone use'",
+      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: un giudice federale sospende fino all'8 gennaio il piano di Rubio per espellere oltre 4.400 rifugiati somali",
+    "sintesi": "Il 23 dicembre il giudice distrettuale Myong Joun, del Massachusetts, concede una sospensione amministrativa che vieta fino all'8 gennaio di applicare la direttiva con cui il 18 dicembre il segretario di Stato Marco Rubio ha stabilito che la presenza dei rifugiati somali entrati dal 2021 e privi di residenza permanente comporta gravi conseguenze di politica estera, aprendo alla loro espulsione; il 22 il segretario alla Sicurezza interna Markwayne Mullin aveva fissato al 15 febbraio il termine per lasciare il Paese. L'ordine, chiesto da organizzazioni di assistenza ai rifugiati, non decide nel merito: le parti devono presentare un rapporto entro il 31 dicembre. Il consigliere giuridico della Sicurezza interna replica che i giudici di primo grado non hanno l'ultima parola.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "Tribunale distrettuale del Massachusetts (ordinanza)",
+      "titolo": "African Communities Together v. Rubio, ordine di sospensione",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.mad.310860/gov.uscourts.mad.310860.14.0_3.pdf"
+     },
+     {
+      "nome": "AP",
+      "titolo": "Trump administration's plan to deport thousands of Somali refugees put on hold",
+      "url": "http://apnews.com/article/somali-refugee-deportation-trump-lawsuit-b6982120b90b63ef9fd8cea44a8d3706"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "US judge halts Trump administration's bid to expel Somali refugees",
+      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-24_nordamerica"
+ },
+ {
   "data": "2026-12-23",
   "area": "nordamerica",
   "voci": [

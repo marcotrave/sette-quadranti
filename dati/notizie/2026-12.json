@@ -330,6 +330,77 @@
  },
  {
   "data": "2026-12-24",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "ONU: l'Assemblea generale nomina per acclamazione Catherine Pollard segretaria generale ad interim dal 1° gennaio al 28 febbraio, prima donna alla guida dell'organizzazione",
+    "sintesi": "Il 23 dicembre l'Assemblea generale approva senza voto la raccomandazione del Consiglio di sicurezza e nomina la diplomatica guyanese Catherine Pollard, sottosegretaria generale per la gestione, segretaria generale ad interim dal 1° gennaio al 28 febbraio 2027; il presidente dell'Assemblea Khalilur Rahman ne riceve subito il giuramento e precisa che avrà tutti i poteri del segretario generale, ma che si tratta di una misura eccezionale che non crea precedenti. È la prima volta dal 1961 che il Consiglio non riesce a scegliere il successore, dopo undici votazioni da luglio; il processo di selezione prosegue e Pollard non è candidata. I rappresentanti di America Latina e Caraibi chiedono che il prossimo segretario generale venga dalla loro regione, secondo la rotazione.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "Presidente dell'Assemblea generale ONU (discorso)",
+      "titolo": "Remarks at the plenary meeting of the General Assembly on the appointment of the Caretaker Secretary-General",
+      "url": "https://www.un.org/pga/81/documents/speeches/caretaker-secretary-general-appointment-23-december-2026"
+     },
+     {
+      "nome": "AP",
+      "titolo": "UN approves Catherine Pollard as caretaker secretary-general",
+      "url": "https://apnews.com/article/0f15911af66bf8e17f5c923582916725"
+     },
+     {
+      "nome": "DW",
+      "titolo": "UN names Guyana's Catherine Pollard interim chief",
+      "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-uns-first-female-interim-leader/a-80290283"
+     }
+    ]
+   },
+   {
+    "titolo": "Cina-Stati Uniti: secondo fonti Reuters Pechino valuta di vietare l'export di terre rare contro la legge americana sui chip, e accusa Washington di violare le regole dell'OMC",
+    "sintesi": "Il 23 dicembre due persone a conoscenza delle discussioni riferiscono alla Reuters che la Cina valuta nuove restrizioni all'export di terre rare, fino al divieto totale, e l'estensione dei controlli ai macchinari per chip prodotti all'estero che contengono terre rare cinesi, come ritorsione contro la legge approvata dal Congresso statunitense che chiede agli alleati di allinearsi sui macchinari per semiconduttori; non è chiaro se e quando le misure saranno adottate. Il 24 il ministero del Commercio cinese pubblica il quarto rapporto annuale sul rispetto delle regole dell'OMC da parte degli Stati Uniti, che chiede di togliere al più presto i dazi delle sezioni 301 e 232 e accusa Washington di unilateralismo e protezionismo; tutto mentre le due parti prorogano fino a luglio la tregua commerciale.",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "CNA Singapore (testo Reuters)",
+      "titolo": "China weighs broader rare earth curbs in response to US chip Bill: Sources",
+      "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031"
+     },
+     {
+      "nome": "Guardian",
+      "titolo": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+     },
+     {
+      "nome": "Ministero del Commercio cinese (nota)",
+      "titolo": "商务部世贸司负责人解读《2026年美国履行世贸组织规则义务情况报告》",
+      "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1e63cf01455b4c2ebc4963f25b4a19c3.html"
+     },
+     {
+      "nome": "China Daily (quotidiano statale cinese)",
+      "titolo": "China urges US to honor WTO commitments",
+      "url": "https://www.chinadaily.com.cn/a/202612/24/WS6b2c84fae4b03ebf851a42bd.html"
+     }
+    ]
+   },
+   {
+    "titolo": "ONU-Somalia: il Consiglio di sicurezza rinnova per consenso l'ufficio di supporto UNSOS e l'autorizzazione della missione africana AUSSOM",
+    "sintesi": "Fonte unica: secondo la dichiarazione di voto britannica, il 23 dicembre il Consiglio di sicurezza adotta per consenso la risoluzione che rinnova il mandato dell'Ufficio ONU di supporto in Somalia (UNSOS) e le autorizzazioni della Missione di supporto e stabilizzazione dell'Unione africana (AUSSOM), che può continuare ad affiancare le forze somale contro al-Shabaab; l'ONU mantiene il pacchetto logistico per la missione e il piano di transizione della sicurezza, e dovrà riferire anche sul contesto politico ed elettorale. L'ambasciatrice britannica Kate Foster chiede ad altri donatori di finanziare AUSSOM, i cui fondi restano scarsi, mentre in Somalia prosegue la guerra per Baidoa.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "Ministero degli Esteri britannico (dichiarazione di voto all'ONU)",
+      "titolo": "This resolution ensures AUSSOM can continue its vital role supporting the Somali security forces to counter Al-Shabaab",
+      "url": "https://gov.uk/government/speeches/this-resolution-ensures-aussom-can-continue-its-vital-role-supporting-the-somali-security-forces-to-counter-al-shabaab-uk-explanation-of-vote-at-the-u"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-24_globale"
+ },
+ {
+  "data": "2026-12-24",
   "area": "europa",
   "voci": [
    {

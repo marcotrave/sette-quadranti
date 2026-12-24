@@ -29,7 +29,8 @@
       "titolo": "Beijing confirms further extension of US-China trade truce",
       "url": "https://scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce"
      }
-    ]
+    ],
+    "importanza": 5
    },
    {
     "titolo": "Stati Uniti-Ucraina: SpaceX ammette di aver rallentato Starlink in Ucraina da ottobre per fermare i droni, Kyiv contesta la versione",
@@ -57,7 +58,8 @@
       "titolo": "SpaceX says it slowed Starlink in Ukraine over 'unauthorized drone use'",
       "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
      }
-    ]
+    ],
+    "importanza": 10
    },
    {
     "titolo": "Stati Uniti: un giudice federale sospende fino all'8 gennaio il piano di Rubio per espellere oltre 4.400 rifugiati somali",
@@ -80,7 +82,8 @@
       "titolo": "US judge halts Trump administration's bid to expel Somali refugees",
       "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees"
      }
-    ]
+    ],
+    "importanza": 19
    }
   ],
   "id": "2026-12-24_nordamerica"
@@ -115,7 +118,8 @@
       "titolo": "Jordan Condemns Iranian Attack on Qatari LNG Tanker",
       "url": "https://www.petra.gov.jo/en/news/jordan-condemns-iranian-attack-on-qatari-lng-tanker-1"
      }
-    ]
+    ],
+    "importanza": 4
    },
    {
     "titolo": "Siria: condannato a morte l'ex capo della polizia militare di Assad, responsabile del carcere di Saydnaya dal 2013 al 2016",
@@ -143,7 +147,8 @@
       "titolo": "In a Time of Transition: Lessons for (and from) the Syrian Human Rights Movement",
       "url": "https://www.arab-reform.net/publication/in-a-time-of-transition-lessons-for-and-from-the-syrian-human-rights-movement"
      }
-    ]
+    ],
+    "importanza": 11
    },
    {
     "titolo": "Cisgiordania occupata: per l'OCHA il 2026 è l'anno con più attacchi di coloni da quando l'ONU li registra, quasi 3.000 palestinesi sfollati",
@@ -166,7 +171,8 @@
       "titolo": "UN: Israeli Settler Attacks on Palestinians in West Bank Reach Record High in 2026",
       "url": "https://petra.gov.jo/en/news/un-israeli-settler-attacks-on-palestinians-in-west-bank-reach-record-high-in-2026"
      }
-    ]
+    ],
+    "importanza": 3
    }
   ],
   "id": "2026-12-24_mena"
@@ -196,7 +202,8 @@
       "titolo": "Estados Unidos retira visas a aspirantes presidenciales, alcaldes y diputados de Guatemala antes de las elecciones de 2027",
       "url": "https://www.infobae.com/guatemala/2026/12/23/estados-unidos-retira-visas-a-aspirantes-presidenciales-alcaldes-y-diputados-de-guatemala-antes-de-las-elecciones-de-2027"
      }
-    ]
+    ],
+    "importanza": 12
    },
    {
     "titolo": "Brasile-Stati Uniti: chiusa la disputa sugli ambasciatori, Brasília accetta Daniel Perez e Washington restituisce il visto a Maria Luiza Viotti",
@@ -224,7 +231,8 @@
       "titolo": "President Trump is Currently Interested in a More Constructive Relationship with President Lula and with Brazil",
       "url": "https://cebri.org/revista/en/artigo/242/president-trump-is-currently-interested-in-a-more-constructive-relationship-with-president-lula-and-with-brazil"
      }
-    ]
+    ],
+    "importanza": 13
    },
    {
     "titolo": "Cile: il governo Kast chiude a tempo indeterminato Los Bronces, la grande miniera di rame di Anglo American che ha inquinato il fiume di Santiago",
@@ -252,7 +260,8 @@
       "titolo": "Los Bronces aporta el 26% de la producción de cobre y el 15% del EBITDA global de Anglo American",
       "url": "https://www.redimin.cl/los-bronces-aporta-el-26-de-la-produccion-de-cobre-y-el-15-del-ebitda-global-de-anglo-american-el-peso-economico-de-su-clausura"
      }
-    ]
+    ],
+    "importanza": 20
    }
   ],
   "id": "2026-12-24_latam"
@@ -282,7 +291,8 @@
       "titolo": "Agong titah semua menteri, timbalan menteri kekal dalam kerajaan",
       "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/24/agong-titah-semua-menteri-timbalan-menteri-kekal-dalam-kerajaan"
      }
-    ]
+    ],
+    "importanza": 15
    },
    {
     "titolo": "Pakistan-Afghanistan: nuovi raid pakistani nel Paktika, Kabul conta dodici civili uccisi, Islamabad diciannove militanti; Asif esclude il dialogo",
@@ -310,7 +320,8 @@
       "titolo": "Reko Diq: A mine attack threatens Munir's Middle East ambitions",
       "url": "https://www.lowyinstitute.org/the-interpreter/reko-diq-a-mine-attack-threatens-munir-s-middle-east-ambitions"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "Filippine: Vicente Sotto giura come vicepresidente al posto della destituita Sara Duterte",
@@ -323,7 +334,8 @@
       "titolo": "Sotto takes oath as vp",
       "url": "https://www.rappler.com/philippines/sotto-takes-oath-as-vice-president/"
      }
-    ]
+    ],
+    "importanza": 21
    }
   ],
   "id": "2026-12-24_indopacifico"
@@ -353,7 +365,8 @@
       "titolo": "UN names Guyana's Catherine Pollard interim chief",
       "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-uns-first-female-interim-leader/a-80290283"
      }
-    ]
+    ],
+    "importanza": 9
    },
    {
     "titolo": "Cina-Stati Uniti: secondo fonti Reuters Pechino valuta di vietare l'export di terre rare contro la legge americana sui chip, e accusa Washington di violare le regole dell'OMC",
@@ -381,7 +394,8 @@
       "titolo": "China urges US to honor WTO commitments",
       "url": "https://www.chinadaily.com.cn/a/202612/24/WS6b2c84fae4b03ebf851a42bd.html"
      }
-    ]
+    ],
+    "importanza": 7
    },
    {
     "titolo": "ONU-Somalia: il Consiglio di sicurezza rinnova per consenso l'ufficio di supporto UNSOS e l'autorizzazione della missione africana AUSSOM",
@@ -394,7 +408,8 @@
       "titolo": "This resolution ensures AUSSOM can continue its vital role supporting the Somali security forces to counter Al-Shabaab",
       "url": "https://gov.uk/government/speeches/this-resolution-ensures-aussom-can-continue-its-vital-role-supporting-the-somali-security-forces-to-counter-al-shabaab-uk-explanation-of-vote-at-the-u"
      }
-    ]
+    ],
+    "importanza": 8
    }
   ],
   "id": "2026-12-24_globale"
@@ -424,7 +439,8 @@
       "titolo": "Canada summons Russian ambassador after Kyiv strike damages diplomatic building",
       "url": "http://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building"
      }
-    ]
+    ],
+    "importanza": 1
    },
    {
     "titolo": "Finlandia: l'aviazione abbatte un oggetto volante entrato dal confine russo, la prima volta che Helsinki apre il fuoco sul proprio territorio dalla Seconda guerra mondiale",
@@ -447,7 +463,8 @@
       "titolo": "Dichiarazione",
       "url": "https://x.com/alexstubb/status/2135728476153909452"
      }
-    ]
+    ],
+    "importanza": 6
    },
    {
     "titolo": "UE-Georgia: la Commissione vuole estendere fino al 2029 e inasprire la sospensione dei visti per i funzionari georgiani, Tbilisi parla di attacco allo Stato",
@@ -470,7 +487,8 @@
       "titolo": "ЕК намерена ужесточить визовые ограничения для Грузии",
       "url": "https://www.dw.com/ru/evrokomissia-namerena-uzestocit-vizovye-ogranicenia-dla-gruzii/a-80286664"
      }
-    ]
+    ],
+    "importanza": 14
    }
   ],
   "id": "2026-12-24_europa"
@@ -505,7 +523,8 @@
       "titolo": "Hichilema wins a stronger mandate but Zambia's democratic test isn't over",
       "url": "https://issafrica.org/iss-today/hichilema-wins-a-stronger-mandate-but-zambia-s-democratic-test-isn-t-over"
      }
-    ]
+    ],
+    "importanza": 16
    },
    {
     "titolo": "Uganda: secondo fonti del partito il comitato esecutivo dell'NRM sceglie Muhoozi Kainerugaba, figlio di Museveni, come candidato alla presidenza nel 2031",
@@ -528,7 +547,8 @@
       "titolo": "NRM CEC Endorses Gen. Kainerugaba as 2031 Presidential Candidate",
       "url": "https://kampalapost.com/articles/nrm-cec-endorses-gen-kainerugaba-as-2031-presidential-candidate"
      }
-    ]
+    ],
+    "importanza": 17
    },
    {
     "titolo": "Sud Sudan: UA, IGAD e ONU chiedono di aprire il dialogo all'opposizione armata a sette settimane dalle elezioni rinviate",
@@ -546,7 +566,8 @@
       "titolo": "The Oran Process at Thirteen: Turning the Coordination of Africa's Voice into Influence",
       "url": "https://amaniafrica-et.org/the-oran-process-at-thirteen-turning-the-coordination-of-africas-voice-into-influence?print=print"
      }
-    ]
+    ],
+    "importanza": 18
    }
   ],
   "id": "2026-12-24_africa"

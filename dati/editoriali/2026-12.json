@@ -1,5 +1,105 @@
 [
  {
+  "data": "2026-12-24",
+  "area": "nordamerica",
+  "titolo": "Il Congresso unanime toglie a Trump la carta dei chip",
+  "sommario": "La tregua con la Cina, prorogata fino a luglio, si regge su controlli all'export che Washington allenta quando le serve. Se Trump firma, quella flessibilità diventa obbligo di legge; se la blocca, il nuovo Congresso a guida democratica può riproporla più severa.",
+  "precedente": "2026-12-03",
+  "testo": "Davanti alla commissione Banche del Senato, il 17 dicembre, il segretario al Commercio statunitense Howard Lutnick ha ammesso che il governo ha sospeso una regola sui controlli all'export per non perdere le terre rare cinesi [5]. La regola avrebbe esteso i divieti alle società possedute almeno per metà da aziende in lista nera. Secondo Lutnick l'hanno voluto i negoziatori della tregua con Pechino, il segretario al Tesoro Scott Bessent e il rappresentante per il Commercio Jamieson Greer [6]. Il 21 dicembre il Congresso ha approvato all'unanimità una legge che rende obbligatorio buona parte di ciò che l'amministrazione trattava come concessione [1]. Due giorni dopo Bessent e Greer hanno prorogato la tregua fino al 10 luglio [2]. La tregua si regge su controlli negoziabili. La legge, se il presidente Donald Trump la firma, li toglie dal tavolo.\n\nL'Export Controls Modernization Act riunisce proposte rimaste per mesi dentro la legge annuale sulla difesa, ferma al Senato per lo scontro sui limiti alla guerra contro l'Iran [3]. Il 3 dicembre quelle norme erano ancora un capitolo della legge sulla difesa; lo scandalo Nvidia, il produttore californiano di chip sospettato di aver lasciato deviare processori in Cina, le ha rese un testo autonomo. La legge divide i chip in due fasce. Per i più potenti, come i Blackwell di Nvidia, il Commercio non può concedere licenze ad aziende in Cina; per la fascia inferiore, che comprende gli H200, deve avvisare il Congresso quindici giorni prima [1]. La parte che pesa di più fuori dagli Stati Uniti è il MATCH Act. Chiede al Bureau of Industry and Security, l'ufficio del Commercio che rilascia le licenze, di ottenere dagli alleati che i loro macchinari per semiconduttori non arrivino in Cina; le aziende che non si adeguano finiscono sotto controlli statunitensi [3].\n\nIl calendario lascia a Trump più margine di quanto dica il voto. Ha dieci giorni, domeniche escluse, per firmare o respingere il testo, e il termine cade a ridosso del 3 gennaio, quando il Congresso uscente chiude. Secondo il Servizio di ricerca del Congresso, se l'aggiornamento definitivo delle Camere impedisce di restituire il testo, la mancata firma equivale a un veto che non si può superare: la legge deve ripartire da capo [4]. Anche un veto esplicito arriverebbe con le Camere in pausa per le feste, ed è plausibile che nessuno torni a Washington per superarlo. Interrogato sulla firma, Trump ha risposto «vedremo» [1].\n\nIl ministero del Commercio cinese ha già indicato il costo della firma. Il 22 dicembre ha accusato Washington di estendere la sicurezza nazionale a chip commerciali e ricerca sull'intelligenza artificiale, e di costringere altri Paesi ad allinearsi con la coercizione. Se gli Stati Uniti insistono, Pechino promette contromisure, e intanto chiede di rispettare «l'importante consenso» tra i due capi di Stato [7]. Ling Chi Hin, che segue i metalli per la società britannica di dati Argus Media, prevede licenze e quote più strette sulle terre rare, come dopo le misure americane precedenti [8]. Sarah Kreps, che dirige il Tech Policy Institute della Cornell University, descrive lo scontro come istituzionale. La Casa Bianca tratta l'export di chip come merce di scambio economica, i parlamentari dei due partiti come una questione di sicurezza militare [9].\n\nGli alleati offrono a Trump un argomento per il no. Il governo olandese giudica la legge «non necessaria e poco saggia» e dichiara di non poterne accettare l'entrata in vigore [10]. Il produttore olandese di macchinari ASML ricava dalla Cina circa un quinto delle vendite, e la legge colpirebbe anche modelli meno recenti e la loro manutenzione [10]. Perfino il democratico Gregory Meeks, che dal 3 gennaio guiderà la commissione Esteri della Camera, considera legittime le preoccupazioni degli alleati [3]. Un veto motivato con la sovranità dei partner permetterebbe a Trump di salvare la tregua senza apparire indulgente con Pechino.\n\nIl rinvio, però, ha una scadenza. Dal 3 gennaio entrambe le Camere passano ai democratici, e Meeks vorrebbe vietare anche i chip della fascia inferiore [3]. Un testo ripresentato rischia dunque di essere più severo, e un voto unanime lascia pochi dubbi sui due terzi necessari a superare un nuovo veto. I mesi che servono per rifare l'iter coincidono, grosso modo, con la durata della tregua. Resta un limite che vale anche se Trump firma. Joe Khawam, giurista del Law Reform Institute ed ex funzionario del Dipartimento di Stato, osserva che una legge crea meccanismi di controllo ma non impone la buona fede a chi li applica [11]. Ad applicarla sarebbe il dipartimento di Lutnick.\n\nEntro i primi giorni di gennaio Trump dovrà scegliere tra la firma, il veto e il silenzio, e ognuna delle tre strade dirà a Pechino quanto valgono le licenze nel negoziato. Il secondo segnale verrà dal nuovo Congresso: se la commissione di Meeks riprenderà il testo tra le prime leggi, la tregua di luglio avrà fatto guadagnare a Trump qualche mese, non la libertà di trattare sui chip.",
+  "fonti": [
+   {
+    "n": 1,
+    "nome": "ABC News",
+    "titolo": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings (22 dicembre 2026)",
+    "url": "https://abc7ny.com/story/house-unanimously-passes-chip-export-control-package-nvidia-smuggling-hearings/20187527/"
+   },
+   {
+    "n": 2,
+    "nome": "Politico",
+    "titolo": "US, China agree to extend trade truce 6 more months (23 dicembre 2026)",
+    "url": "http://www.politico.com/news/2026/12/23/us-china-agree-to-six-month-extension-of-trade-truce-01227067"
+   },
+   {
+    "n": 3,
+    "nome": "Roll Call (Washington)",
+    "titolo": "Chips export package cleared for Trump's signature (21 dicembre 2026)",
+    "url": "https://rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
+   },
+   {
+    "n": 4,
+    "nome": "Congressional Research Service (servizio studi del Congresso)",
+    "titolo": "Bill Presentment and the Pocket Veto at the Conclusion of a Congress, IN11569 (aggiornato al 17 dicembre 2026)",
+    "url": "https://www.everycrsreport.com/reports/IN11569.html"
+   },
+   {
+    "n": 5,
+    "nome": "Asia Times (Hong Kong)",
+    "titolo": "Jeff Pao, US AI chip bill tightens squeeze as rare earth truce nears end (22 dicembre 2026)",
+    "url": "https://asiatimes.com/2026/12/us-ai-chip-bill-tightens-squeeze-as-rare-earth-truce-nears-end/"
+   },
+   {
+    "n": 6,
+    "nome": "HK01 (Hong Kong, da Lianhe Zaobao)",
+    "titolo": "卢特尼克：美国暂停一项出口管制 换取中国继续供应稀土 (dicembre 2026)",
+    "url": "https://global.hk01.com/即时国际/60423217/卢特尼克-美国暂停一项出口管制-换取中国继续供应稀土"
+   },
+   {
+    "n": 7,
+    "nome": "Ministero del Commercio cinese, via Renmin Wang (sito del Quotidiano del popolo, organo del PCC)",
+    "titolo": "商务部回应美2026年出口管制现代化法案 (22 dicembre 2026)",
+    "url": "https://finance.people.com.cn/n1/2026/1222/c1004-40855875.html"
+   },
+   {
+    "n": 8,
+    "nome": "South China Morning Post (Hong Kong, proprietà Alibaba)",
+    "titolo": "China could restrict rare earth exports if US passes new chip controls: analyst (14 dicembre 2026)",
+    "url": "https://scmp.com/economy/china-economy/article/3378024/china-could-restrict-rare-earth-exports-if-us-passes-new-chip-controls-analyst"
+   },
+   {
+    "n": 9,
+    "nome": "Cornell University, College of Arts and Sciences",
+    "titolo": "AI chip exports bill an “attempt to reclaim congressional agency” (21 gennaio 2026)",
+    "url": "https://as.cornell.edu/index%2ephp/news/ai-chip-exports-bill-attempt-reclaim-congressional-agency"
+   },
+   {
+    "n": 10,
+    "nome": "DutchNews (Amsterdam)",
+    "titolo": "Jetten slams US chip bill as Congress backs ASML curbs (22 dicembre 2026)",
+    "url": "https://www.dutchnews.nl/2026/12/jetten-slams-us-chip-bill-as-congress-backs-asml-curbs/"
+   },
+   {
+    "n": 11,
+    "nome": "Lawfare (Washington)",
+    "titolo": "Joe Khawam, Congress Enters the Chip Wars (2 marzo 2026)",
+    "url": "https://www.lawfaremedia.org/article/congress-enters-the-chip-wars"
+   }
+  ],
+  "carta": {
+   "paesi": [
+    "840",
+    "528",
+    "392"
+   ],
+   "secondari": [
+    "156"
+   ],
+   "etichette": {
+    "840": "Stati Uniti",
+    "528": "Paesi Bassi",
+    "392": "Giappone",
+    "156": "Cina"
+   },
+   "riquadro": [
+    -130,
+    15,
+    150,
+    62
+   ],
+   "didascalia": "In colore pieno gli Stati Uniti, dove la legge attende la firma, e i Paesi Bassi e il Giappone, sedi dei maggiori produttori di macchinari per semiconduttori che il MATCH Act chiede di allineare. In tinta chiara la Cina, destinataria dei controlli e controparte della tregua prorogata fino al 10 luglio."
+  },
+  "id": "2026-12-24"
+ },
+ {
   "data": "2026-12-23",
   "area": "indopacifico",
   "titolo": "Senza l'UMNO Anwar non può dare seggi al Borneo",

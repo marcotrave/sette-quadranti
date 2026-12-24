@@ -34,6 +34,14 @@ Niente AllAfrica. Le analisi di contesto possono essere vecchie di mesi, purché
   attori, scarto dalla lettura dominante.
 - Primo paragrafo: l'idea portante enunciata come affermazione, anche come scioglimento in chiusura di paragrafo, dopo
   una frase che fissa la situazione.
+- Tesi chiara il prima possibile (decisione di Marco, 24/12): entro il primo paragrafo il lettore deve poter dire in
+  una frase che cosa sostiene l'editoriale e perché conta, cioè il giudizio, non solo il fatto o il dilemma. Se la tesi
+  si appoggia a una valutazione altrui, la valutazione entra già lì, attribuita. I paragrafi successivi la argomentano,
+  la mettono alla prova con le repliche e i dati contrari, e la riprendono in chiusura; non la rinviano a metà testo.
+  Valgono le regole di stile: niente "la tesi è", nessuna frase che annuncia, nessuna apertura antitetica fuori dai
+  limiti già fissati. Controllo prima di salvare: rileggi solo titolo, sommario e primo paragrafo; se da soli non dicono
+  la tesi, riscrivili. Esempio approvato: l'editoriale del 24/12 sui chip nella versione rivista (Casa Bianca: chip
+  come merce di scambio; Congresso: chip come sicurezza militare, già nel primo paragrafo).
 - Ogni editoriale ha la costruzione che il tema richiede. Prima di scrivere leggi "Come sono costruiti gli ultimi 5
   editoriali" in tools/contesto.py --incipit e non riprenderne attacco né sequenza dei paragrafi. Attacchi possibili:
   un fatto datato, un attore che decide, un numero, una frase di un documento, un dettaglio rivelatore, un confronto

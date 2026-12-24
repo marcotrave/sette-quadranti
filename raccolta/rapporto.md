@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-24 09:00 UTC
+# Raccolta feed — 2026-12-24 09:28 UTC
 
-Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1315.
+Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1330.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1315.
 | africa | Africa Is a Country | ERRORE | 0 | 0 | feed vuoto o non riconosciuto (feed scoperto: https://africasacountry.com/feed/) |
 | africa | African Arguments | OK | 3 | 10 |  |
 | africa | Amani Africa | OK | 0 | 10 |  |
-| africa | Daily Maverick | OK | 26 | 53 |  |
+| africa | Daily Maverick | OK | 24 | 53 |  |
 | africa | Daily Nation | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | africa | HumAngle | ERRORE | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
 | africa | ISS Africa | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
@@ -18,7 +18,7 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1315.
 | africa | RFI Afrique | OK | 24 | 24 |  |
 | africa | Radio Dabanga | OK | 2 | 12 |  |
 | africa | Radio Okapi (emittente della missione ONU) | OK | 0 | 30 |  |
-| africa | Radio Tamazuj | OK | 5 | 12 |  |
+| africa | Radio Tamazuj | OK | 7 | 12 |  |
 | africa | Sahelien | OK | 0 | 10 |  |
 | africa | Sudan Tribune | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | africa | The Africa Report | OK | 8 | 10 |  |
@@ -28,15 +28,15 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1315.
 | europa | ECFR | OK | 1 | 25 |  |
 | europa | Eurasianet | OK | 0 | 10 |  |
 | europa | JAMnews | OK | 9 | 10 |  |
-| europa | Kyiv Independent | OK | 15 | 15 | (feed scoperto: https://kyivindependent.com/news-archive/rss/) |
+| europa | Kyiv Independent | OK | 14 | 15 | (feed scoperto: https://kyivindependent.com/news-archive/rss/) |
 | europa | Le Grand Continent | OK | 3 | 10 |  |
 | europa | Meduza | OK | 14 | 30 |  |
 | europa | Notes from Poland | OK | 1 | 12 |  |
-| europa | Novaya Gazeta Europe | OK | 41 | 100 |  |
+| europa | Novaya Gazeta Europe | OK | 43 | 100 |  |
 | europa | OC Media | OK | 12 | 16 |  |
 | europa | OSW | OK | 0 | 10 |  |
 | europa | RFE/RL | OK | 10 | 20 | (feed scoperto: https://www.rferl.org/api/) |
-| europa | Rapporteur (ex Euractiv) | OK | 20 | 100 |  |
+| europa | Rapporteur (ex Euractiv) | OK | 21 | 100 |  |
 | europa | SEAE (Servizio europeo per l'azione esterna) | ERRORE | 0 | 0 |  |
 | europa | The Moscow Times | OK | 8 | 50 |  |
 | europa | The Times of Central Asia | OK | 10 | 10 |  |
@@ -91,15 +91,15 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1315.
 | mena | Al-Monitor | OK | 20 | 20 |  |
 | mena | Amwaj.media | OK | 6 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 77 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 82 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| mena | Enab Baladi | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
+| mena | Enab Baladi | OK | 5 | 20 |  |
 | mena | Mada Masr | OK | 2 | 10 |  |
 | mena | Middle East Eye | OK | 20 | 20 |  |
 | mena | Nawaat | OK | 2 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
-| mena | The National (Abu Dhabi, filogovernativo) | OK | 85 | 100 |  |
-| mena | The New Arab | OK | 39 | 110 |  |
+| mena | The National (Abu Dhabi, filogovernativo) | OK | 88 | 100 |  |
+| mena | The New Arab | OK | 39 | 108 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 4 | 15 |  |
@@ -111,8 +111,8 @@ Feed funzionanti: 91 su 118. Voci delle ultime 36 ore: 1315.
 | nordamerica | PBS NewsHour Politics | OK | 13 | 20 |  |
 | nordamerica | Politico | OK | 1 | 30 |  |
 | nordamerica | Responsible Statecraft (Quincy) | OK | 4 | 30 |  |
-| nordamerica | The Hill | OK | 85 | 100 |  |
-| nordamerica | War on the Rocks | OK | 4 | 100 |  |
+| nordamerica | The Hill | OK | 84 | 100 |  |
+| nordamerica | War on the Rocks | OK | 5 | 100 |  |
 | trasversale | BBC World | OK | 28 | 29 |  |
 | trasversale | DW | OK | 6 | 12 |  |
 | trasversale | France 24 | OK | 24 | 24 |  |

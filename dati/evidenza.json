@@ -147,6 +147,16 @@
       "url": "https://somaliatoday.com/security/ousted-regional-leaders-forces-seize-somali-town-of-wajid-2026-12-20/"
      }
     ]
+   },
+   {
+    "data": "2026-12-23",
+    "testo": "Il Consiglio di sicurezza rinnova per consenso il mandato dell'Ufficio ONU di supporto in Somalia (UNSOS) e l'autorizzazione della missione dell'Unione africana AUSSOM, che continua ad affiancare le forze somale contro al-Shabaab con il pacchetto logistico dell'ONU; la risoluzione chiede di riferire anche sul contesto politico ed elettorale. Fonte unica: dichiarazione di voto britannica.",
+    "fonti": [
+     {
+      "nome": "Ministero degli Esteri britannico (dichiarazione di voto)",
+      "url": "https://gov.uk/government/speeches/this-resolution-ensures-aussom-can-continue-its-vital-role-supporting-the-somali-security-forces-to-counter-al-shabaab-uk-explanation-of-vote-at-the-u"
+     }
+    ]
    }
   ],
   "id": "somalia"
@@ -395,6 +405,20 @@
      {
       "nome": "DID Press (agenzia afghana)",
       "url": "https://en.didpress.com/42427"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-23",
+    "testo": "Secondo raid pakistano del mese nella provincia afghana di Paktika, distretto di Barmal: per il governo talebano 12 morti, in maggioranza donne e bambini, e circa 20 feriti; per il ministro dell'Informazione pakistano Attaullah Tarar 19 combattenti del TTP uccisi e nessuna vittima civile. Kabul promette che i responsabili ne risponderanno, il ministro della Difesa Khawaja Asif annuncia altri attacchi e non vede spazio per negoziare.",
+    "fonti": [
+     {
+      "nome": "Euronews",
+      "url": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit"
+     },
+     {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
      }
     ]
    }
@@ -2210,6 +2234,24 @@
       "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
      }
     ]
+   },
+   {
+    "data": "2026-12-23",
+    "testo": "Nelle 24 ore prima della tregua la Russia lancia oltre 80 missili e 200 droni secondo l'AFP: almeno sei morti a Kyiv, quattro a Zaporižžja e due a Dnipro, la sede del Comitato internazionale della Croce Rossa a Kyiv in fiamme e un edificio del personale diplomatico canadese danneggiato, per cui Ottawa convoca l'ambasciatore russo. Alle 23:01 ora di Kyiv scatta comunque la prima tregua di 48 ore mediata dagli Stati Uniti, fino alla fine del 25 dicembre; entrambe le parti promettono una risposta immediata alle violazioni.",
+    "fonti": [
+     {
+      "nome": "AFP",
+      "url": "https://www.afp.com/en/ukraine-truce-starts-after-day-massive-russian-attacks"
+     },
+     {
+      "nome": "DW",
+      "url": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926"
+     },
+     {
+      "nome": "Euronews",
+      "url": "http://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building"
+     }
+    ]
    }
   ],
   "titolo": "Guerra in Ucraina",
@@ -2778,6 +2820,20 @@
      {
       "nome": "Anadolu (agenzia di Stato turca)",
       "url": "http://www.aa.com.tr/en/middle-east/un-reports-clear-progress-in-talks-with-iran-on-strait-of-hormuz-mechanism/4167750"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-23",
+    "testo": "Il metaniero Al Shamal, di proprietà congiunta della qatariota Nakilat, è colpito il 22 dicembre nel Golfo da un «oggetto non identificato», senza feriti; il 23 il ministero degli Esteri del Qatar attribuisce l'attacco all'Iran, parla di «escalation pericolosa» e si riserva tutte le misure necessarie. È il terzo metaniero qatariota colpito in sedici giorni; Teheran non ha commentato, mentre per il precedente caso dell'Umm Slal aveva respinto ogni responsabilità.",
+    "fonti": [
+     {
+      "nome": "Ministero degli Esteri del Qatar",
+      "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-strongly-condemns-iran's-targeting-of-qatari-lng-carrier-al-shamal"
+     },
+     {
+      "nome": "Shafaq News (Iraq)",
+      "url": "https://shafaq.com/en/Middle-East/Qatar-accuses-Iran-of-targeting-Al-Shamal-LNG-carrier"
      }
     ]
    }

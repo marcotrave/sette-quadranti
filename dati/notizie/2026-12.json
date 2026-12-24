@@ -87,6 +87,92 @@
  },
  {
   "data": "2026-12-24",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Golfo: Doha accusa Teheran di aver colpito il metaniero qatariota Al Shamal, il terzo in sedici giorni, e si riserva «tutte le misure necessarie»",
+    "sintesi": "Il 22 dicembre il metaniero Al Shamal, di proprietà congiunta della compagnia qatariota Nakilat, viene colpito nel Golfo da un «oggetto non identificato», senza feriti tra l'equipaggio; il 23 il ministero degli Esteri del Qatar ne attribuisce la responsabilità all'Iran, parla di atto ostile e di «escalation pericolosa», chiede a Teheran di fermare gli attacchi ai vicini e si riserva di prendere tutte le misure necessarie secondo il diritto internazionale. Secondo Asharq Business è il quinto incidente annunciato da Nakilat da luglio e il terzo contro un metaniero qatariota in sedici giorni; la Giordania si associa alla condanna. Teheran non ha commentato l'accusa entro il 23 sera; per l'attacco al metaniero Umm Slal di inizio dicembre aveva respinto ogni responsabilità. Il Qatar è uno dei mediatori tra Washington e Teheran.",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "Ministero degli Esteri del Qatar (comunicato)",
+      "titolo": "Qatar Strongly Condemns Iran's Targeting of Qatari LNG Carrier Al Shamal",
+      "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-strongly-condemns-iran's-targeting-of-qatari-lng-carrier-al-shamal"
+     },
+     {
+      "nome": "Asharq Business (gruppo saudita SRMG con Bloomberg, allineato)",
+      "titolo": "ناقلات الغاز القطرية في مرمى هجمات إيران مجدداً.. والدوحة تحذر طهران",
+      "url": "https://asharqbusiness.com/sub-live/economics/10650/%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B1%D9%85%D9%89-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D8%AD%D8%A9-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%B7%D9%87%D8%B1%D8%A7%D9%86"
+     },
+     {
+      "nome": "Shafaq News (Iraq)",
+      "titolo": "Qatar accuses Iran of targeting Al Shamal LNG carrier",
+      "url": "https://shafaq.com/en/Middle-East/Qatar-accuses-Iran-of-targeting-Al-Shamal-LNG-carrier"
+     },
+     {
+      "nome": "Petra (agenzia di Stato giordana)",
+      "titolo": "Jordan Condemns Iranian Attack on Qatari LNG Tanker",
+      "url": "https://www.petra.gov.jo/en/news/jordan-condemns-iranian-attack-on-qatari-lng-tanker-1"
+     }
+    ]
+   },
+   {
+    "titolo": "Siria: condannato a morte l'ex capo della polizia militare di Assad, responsabile del carcere di Saydnaya dal 2013 al 2016",
+    "sintesi": "Il 23 dicembre la Quarta Corte penale di Damasco, competente per la giustizia di transizione, condanna a morte in un processo in presenza il generale Akram Salloum al-Abdullah, capo della polizia militare dal 2013 al 2016, riconosciuto colpevole di concorso in torture che hanno causato la morte di detenuti nel carcere di Saydnaya, allora sotto il suo comando, e di aver firmato referti che attribuivano i decessi a cause naturali; arrestato nell'ottobre 2025, aveva chiesto l'assoluzione e clemenza. Non è stato reso noto se la sentenza sia appellabile. È uno dei primi verdetti in presenza contro un alto responsabile delle carceri di Assad; secondo un rapporto dell'Arab Reform Initiative di inizio dicembre, osservatori e organizzazioni per i diritti umani lamentano scarsa trasparenza e vizi procedurali in questi processi.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "BBC",
+      "titolo": "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture",
+      "url": "http://www.bbc.co.uk/news/articles/cqz00m7vnzl1o"
+     },
+     {
+      "nome": "Euronews (arabo)",
+      "titolo": "القضاء السوري يصدر حكمًا بالإعدام بحق قائد الشرطة العسكرية السابق في قضية تعذيب بسجن صيدنايا",
+      "url": "http://arabic.euronews.com/2026/12/23/syria-death-sentence-former-military-police-chief-sednaya-torture"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "Syrian court hands death sentence to ex-military police chief who oversaw Sednaya Prison",
+      "url": "http://www.aa.com.tr/en/middle-east/syrian-court-hands-death-sentence-to-ex-military-police-chief-who-oversaw-sednaya-prison/4168751"
+     },
+     {
+      "nome": "Arab Reform Initiative",
+      "titolo": "In a Time of Transition: Lessons for (and from) the Syrian Human Rights Movement",
+      "url": "https://www.arab-reform.net/publication/in-a-time-of-transition-lessons-for-and-from-the-syrian-human-rights-movement"
+     }
+    ]
+   },
+   {
+    "titolo": "Cisgiordania occupata: per l'OCHA il 2026 è l'anno con più attacchi di coloni da quando l'ONU li registra, quasi 3.000 palestinesi sfollati",
+    "sintesi": "Il 23 dicembre l'Ufficio ONU per il coordinamento degli affari umanitari (OCHA) comunica di aver documentato nel 2026, fino alla settimana precedente, oltre 2.650 attacchi di coloni israeliani contro palestinesi con vittime o danni, più che in qualunque anno da quando li registra, circa vent'anni. Violenze e restrizioni d'accesso hanno fatto sfollare quasi 3.000 palestinesi, il 79% in più del 2025, e svuotato del tutto 15 comunità; le autorità israeliane hanno inoltre demolito o fatto demolire oltre 1.600 strutture per mancanza di permessi, con altri 2.200 sfollati, entrambi massimi dal 2009. Il portavoce ONU Farhan Haq chiede di proteggere i palestinesi e perseguire i responsabili.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "WAFA (agenzia ufficiale dell'Autorità palestinese)",
+      "titolo": "OCHA: Settler attacks in West Bank reach highest level in 20 years",
+      "url": "https://english.wafa.ps/Pages/Details/178083"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "UN reports record high Israeli occupier attacks in West Bank in 2026",
+      "url": "http://www.aa.com.tr/en/world/un-reports-record-high-israeli-occupier-attacks-in-west-bank-in-2026/4169028"
+     },
+     {
+      "nome": "Petra (agenzia di Stato giordana)",
+      "titolo": "UN: Israeli Settler Attacks on Palestinians in West Bank Reach Record High in 2026",
+      "url": "https://petra.gov.jo/en/news/un-israeli-settler-attacks-on-palestinians-in-west-bank-reach-record-high-in-2026"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-24_mena"
+ },
+ {
+  "data": "2026-12-24",
   "area": "latam",
   "voci": [
    {

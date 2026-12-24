@@ -477,5 +477,37 @@
    "Persa l'UMNO, Anwar deve chiedere all'opposizione i seggi del Borneo"
   ],
   "note": "Verificate: 149/156 deputati e soglia di 148 (Malaysiakini), parole di Anwar sui due terzi e sul terzo da negoziare (Malaysiakini, Malay Mail), Azalina capo dell'informazione UMNO, tre vittorie statali di cui due con PN e scadenza febbraio 2028 (The Edge), Bintulu 1,8 mld e 1,5 mld per Sabah (Bernama: «interim payment»). Attacco datato simile a quello del 21/12 ma sequenza diversa. Titolo cambiato perché il pubblicato affermava più del testo: Anwar può ancora pagare Sabah e Sarawak con concessioni dell'esecutivo, non la riforma dei seggi; il nuovo dice chi, che cosa e la conseguenza e regge col sommario. Ricerche: 12 standard, 0 extended."
+ },
+ {
+  "data": "2026-12-24",
+  "voti": {
+   "fonti": 3,
+   "completezza": 4,
+   "prospettiva": 4,
+   "struttura": 4,
+   "regole": 3,
+   "stile": 3
+  },
+  "media": 3.5,
+  "giri": 2,
+  "correzioni": [
+   "Fonti (accusa a Nvidia, regola di comuni.md): «lo scandalo Nvidia, il produttore californiano di chip sospettato di aver lasciato deviare processori in Cina, le ha rese un testo autonomo» → accusa attribuita a inchieste giornalistiche e senatori dei due partiti [1], con «Contro l'azienda non risultano capi d'accusa» e la smentita di Jensen Huang al Senato [13, TechCrunch, nuova]",
+   "Fonti: «vedremo» di Trump non è nel testo di ABC [1]; rimando spostato a Newsis [12, nuova], che riporta la risposta del 22 dicembre a Mar-a-Lago",
+   "Regole (pronome senza antecedente): «Secondo Lutnick l'hanno voluto i negoziatori…» → «Lutnick attribuisce la sospensione ai negoziatori…»",
+   "Regole (carta coerente): Giappone in carta ma assente dal testo → «dagli alleati, come Paesi Bassi e Giappone,»; frase del MATCH Act spezzata (oltre 40 parole)",
+   "Stile: «più margine di quanto dica il voto» → «più margine di quanto il voto faccia pensare»",
+   "Stile: «Il rinvio, però, ha una scadenza.» → «Il veto, però, sposterebbe la scadenza di pochi mesi.»",
+   "Titolo: «Il Congresso unanime toglie a Trump la carta dei chip» → «Il Congresso vuole togliere a Trump la carta dei chip»"
+  ],
+  "non_verificabili": [
+   "Proroga della tregua al 10 luglio [2, Politico]: link non comparso nelle ricerche; la conferma cinese del 17/12 (SCMP) non indica la data",
+   "Data di aggiornamento del rapporto CRS IN11569 (17 dicembre 2026): non riaperto"
+  ],
+  "titoli": [
+   "Il Congresso vuole togliere a Trump la carta dei chip",
+   "Sui chip il Congresso unanime costringe Trump a scegliere",
+   "Con la legge sui chip il Congresso sfida la tregua di Trump"
+  ],
+  "note": "Il titolo pubblicato affermava come fatto («toglie») ciò che il testo presenta come condizionato alla firma o al nuovo Congresso; scelto il primo perché conserva immagine e voce senza affermare troppo (la variante con «unanime» superava le 10 parole). Il sommario regge. Struttura 4: l'attacco «data + attore + verbo» con il 17 dicembre ripete quello del 21/12 e del 23/12, ma la sequenza è diversa. Fonti: [3] Roll Call non cita l'Iran per lo stallo della legge sulla difesa (fatto confermato dalle notizie del 21/12), lasciato. Seconda valutazione: tutti i criteri almeno 4. Ricerche: 13 WebSearch, 11 pagine aperte (1 non raggiungibile: aa.com.tr)."
  }
 ]

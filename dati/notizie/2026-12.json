@@ -330,6 +330,82 @@
  },
  {
   "data": "2026-12-24",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Ucraina: dopo un giorno di missili e droni russi con almeno dodici morti, alle 23:01 del 23 dicembre parte la prima tregua di Natale",
+    "sintesi": "Nelle 24 ore prima della tregua la Russia lancia sull'Ucraina oltre 80 missili e 200 droni secondo l'AFP: almeno sei morti a Kyiv, quattro a Zaporižžja e due a Dnipro, oltre 330.000 utenze senza corrente nella capitale con temperature intorno allo zero; a Kyiv un drone incendia la sede del Comitato internazionale della Croce Rossa (un ferito) e un altro, il 22, danneggia un edificio che ospita personale diplomatico canadese, per cui Ottawa convoca l'ambasciatore russo. Alle 23:01 ora di Kyiv entra in vigore la prima delle tre tregue di 48 ore mediate dagli Stati Uniti, fino alla fine del 25 dicembre; entrambe le parti minacciano una risposta immediata alle violazioni. L'Alta rappresentante UE Kaja Kallas chiede che i crimini russi non restino impuniti.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "AFP",
+      "titolo": "Ukraine truce starts after day of massive Russian attacks",
+      "url": "https://www.afp.com/en/ukraine-truce-starts-after-day-massive-russian-attacks"
+     },
+     {
+      "nome": "DW",
+      "titolo": "Ukraine: Christmas holiday ceasefire goes into effect",
+      "url": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926"
+     },
+     {
+      "nome": "Euronews",
+      "titolo": "Canada summons Russian ambassador after Kyiv strike damages diplomatic building",
+      "url": "http://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building"
+     }
+    ]
+   },
+   {
+    "titolo": "Finlandia: l'aviazione abbatte un oggetto volante entrato dal confine russo, la prima volta che Helsinki apre il fuoco sul proprio territorio dalla Seconda guerra mondiale",
+    "sintesi": "Il 23 dicembre l'aeronautica finlandese abbatte sopra un'area poco abitata della Finlandia centrale, presso Pihtipudas, un oggetto non identificato entrato dal confine orientale con la Russia; non ci sono feriti e non è ancora chiaro se fosse un drone o un missile né chi lo abbia lanciato. Il ministro della Difesa Antti Häkkänen ha autorizzato l'intercettazione, la Guardia di frontiera indaga sulla violazione dello spazio aereo e ha contattato le autorità di frontiera russe; secondo il comandante dell'aeronautica Timo Herranen è la prima volta dalla Seconda guerra mondiale che la Finlandia, nella NATO dal 2023, spara a un bersaglio ostile sul proprio territorio. Il presidente Alexander Stubb commenta che la guerra combattuta vicino ai confini si fa sentire.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Finland shoots down unidentified aerial object that entered airspace from Russia",
+      "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/"
+     },
+     {
+      "nome": "Antti Häkkänen, ministro della Difesa finlandese (X)",
+      "titolo": "Dichiarazione sull'intercettazione",
+      "url": "https://x.com/anttihakkanen/status/2135717908902719816"
+     },
+     {
+      "nome": "Alexander Stubb, presidente finlandese (X)",
+      "titolo": "Dichiarazione",
+      "url": "https://x.com/alexstubb/status/2135728476153909452"
+     }
+    ]
+   },
+   {
+    "titolo": "UE-Georgia: la Commissione vuole estendere fino al 2029 e inasprire la sospensione dei visti per i funzionari georgiani, Tbilisi parla di attacco allo Stato",
+    "sintesi": "Il 23 dicembre, nel nono rapporto sul meccanismo di sospensione dei visti, la Commissione europea constata che la Georgia non ha fatto nulla per rimediare all'arretramento democratico, con nuove leggi repressive e pressioni su società civile, media indipendenti e opposizione, e avvia la procedura per prorogare di 24 mesi, dal 6 marzo 2027, la sospensione dell'esenzione dal visto per i titolari di passaporti diplomatici, di servizio e ufficiali in vigore dal marzo 2026; il visto sarà necessario anche viaggiando con il passaporto ordinario, chiudendo la scappatoia usata finora. Il ministero degli Esteri georgiano definisce il rapporto un nuovo attacco allo Stato e al popolo georgiano volto ad allontanare il Paese dall'UE.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "Commissione europea (Migrazione e affari interni)",
+      "titolo": "Commission reports on partner countries' compliance with visa-free travel requirements",
+      "url": "https://home-affairs.ec.europa.eu/news/commission-reports-partner-countries-compliance-visa-free-travel-requirements-2026-12-23_en?prefLang=ar"
+     },
+     {
+      "nome": "OC Media (Caucaso, finanziata da donatori e lettori)",
+      "titolo": "EU proposes requiring Georgian officials to obtain Schengen visas",
+      "url": "https://oc-media.org/eu-proposes-requiring-georgian-officials-to-obtain-schengen-visas"
+     },
+     {
+      "nome": "DW (russo)",
+      "titolo": "ЕК намерена ужесточить визовые ограничения для Грузии",
+      "url": "https://www.dw.com/ru/evrokomissia-namerena-uzestocit-vizovye-ogranicenia-dla-gruzii/a-80286664"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-24_europa"
+ },
+ {
+  "data": "2026-12-24",
   "area": "africa",
   "voci": [
    {

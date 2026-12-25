@@ -1,6 +1,87 @@
 [
  {
   "data": "2026-12-25",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti: il Pentagono mette aerei militari e 800 ore di volo al servizio delle espulsioni, l'Alto commissario ONU per i diritti umani condanna il piano sui rifugiati somali",
+    "sintesi": "Secondo un memorandum del 21 dicembre ottenuto dall'AP e da The Hill, il segretario alla Difesa Pete Hegseth ha approvato la richiesta del dipartimento per la Sicurezza interna (DHS): fino a 800 ore di volo militari per l'anno fiscale 2027, con un massimo di sei voli settimanali interni a carico del Pentagono e tre verso San Pedro Sula, in Honduras, snodo anche delle espulsioni verso Paesi terzi, rimborsati dal DHS; esclusi minori, donne incinte e malati gravi. Un memorandum di settembre aveva già mobilitato fino a 5.000 uomini della Guardia nazionale per compiti amministrativi nei centri dell'ICE, l'agenzia per l'immigrazione; il Pentagono non commenta documenti interni. Il 24 l'Alto commissario ONU per i diritti umani Volker Türk si dice «sconvolto» dal piano di espellere i rifugiati somali senza residenza permanente, sospeso fino all'8 gennaio da un giudice federale.",
+    "natura": "fatto",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "AP",
+      "titolo": "US military will provide planes and troops for immigration enforcement",
+      "url": "http://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18?__vfz=medium%3Dstandalone_top_pages"
+     },
+     {
+      "nome": "The Hill",
+      "titolo": "Pete Hegseth approves Pentagon assistance to ICE for deportation flights",
+      "url": "http://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support"
+     },
+     {
+      "nome": "OHCHR (Alto commissariato ONU per i diritti umani)",
+      "titolo": "Türk appalled by US plan to deport Somali refugees",
+      "url": "https://www.ohchr.org/en/statements-and-speeches/2026/12/turk-appalled-us-plan-deport-somali-refugees"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: la nuova strategia cyber del Pentagono affida ad aziende private l'esecuzione di operazioni contro gli avversari",
+    "sintesi": "Il 24 dicembre il dipartimento della Difesa pubblica la sintesi non classificata della strategia cyber 2026, la prima dal 2023, che lega più strettamente le operazioni digitali alle campagne militari e introduce le «operazioni cyber come servizio»: il dipartimento indica l'obiettivo e consorzi di aziende preselezionate, ingaggiate con contratti flessibili, eseguono la missione con mezzi e personale propri sotto la supervisione militare. Per l'assistente segretaria alla Difesa per la politica cyber Katie Sutton non si tratta di «hackback» né di lettere di corsa, perché tutto avviene sotto l'autorità del dipartimento; il documento non indica quali aziende potranno partecipare né, secondo The Record, quale agenzia vigilerà.",
+    "natura": "fatto",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "Dipartimento della Difesa degli Stati Uniti, sintesi non classificata",
+      "titolo": "2026 Cyber Strategy – Unclassified Summary",
+      "url": "https://www.govexec.com/media/general/embargoed_-_unclassified_summary_of_dow_2026_cyber_strategy.pdf"
+     },
+     {
+      "nome": "Defense One (Nextgov/FCW)",
+      "titolo": "Pentagon will hire firms to help execute cyber operations, new strategy says",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/pentagon-firms-cyber-operations-strategy/417985"
+     },
+     {
+      "nome": "The Record (Recorded Future News)",
+      "titolo": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+      "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: Trump ordina di studiare come frenare la delocalizzazione dei lavori d'ufficio e firma dazi al 100% sull'antracite",
+    "sintesi": "Con un memorandum firmato il 24 dicembre il presidente Donald Trump chiede al Consiglio dei consulenti economici una valutazione entro 45 giorni sulla delocalizzazione all'estero dei lavori impiegatizi, tramite appaltatori o filiali, e alla Casa Bianca di verificare entro 90 giorni se la legge sugli appalti federali del 1949 consenta di scoraggiarla o vietarla alle aziende che lavorano per lo Stato, anche con un ordine esecutivo; secondo la Casa Bianca le imprese statunitensi gestiscono all'estero circa 1.800 centri di servizi con due milioni di addetti, molti in India. Il 21 dicembre Trump aveva firmato in base alla sezione 232 (sicurezza nazionale) un dazio del 100% sull'antracite importata dall'11 gennaio, ridotto al 15% per UE, Giappone, Corea del Sud, Svizzera, Liechtenstein e Taiwan e al 10% per il Regno Unito: colpisce soprattutto Perù e Cina, che nel 2025 fornivano l'87% delle importazioni.",
+    "natura": "fatto",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "Casa Bianca, memorandum presidenziale",
+      "titolo": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs"
+     },
+     {
+      "nome": "Casa Bianca, proclamazione presidenziale",
+      "titolo": "Adjusting Imports of Anthracite Coal into the United States",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states"
+     },
+     {
+      "nome": "The Economic Times (Mumbai)",
+      "titolo": "Trump acts Santa for American workers as he says days of lower-cost foreign labor are over",
+      "url": "http://economictimes.indiatimes.com/nri/work/trump-on-offshoring-white-collar-jobs-federal-contractors-curbs-lower-cost-foreign-labor-are-over-for-american-workers/articleshow/137031367.cms"
+     },
+     {
+      "nome": "Troutman Pepper Locke (studio legale)",
+      "titolo": "Coal Shock: 100% Anthracite Tariff Hits January 11",
+      "url": "https://www.troutman.com/insights/coal-shock-100-anthracite-tariff-hits-january-11-what-importers-must-know-about-rates-stacking-exclusions-ftzs-and-drawback"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-25_nordamerica"
+ },
+ {
+  "data": "2026-12-25",
   "area": "mena",
   "voci": [
    {

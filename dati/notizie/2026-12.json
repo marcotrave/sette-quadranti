@@ -295,6 +295,87 @@
  },
  {
   "data": "2026-12-25",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Ucraina: la tregua di Natale regge con violazioni lungo il fronte, gli Stati Uniti avviano il monitoraggio ma il Cremlino respinge la proroga fino all'8 gennaio",
+    "sintesi": "Nel primo giorno della tregua di 48 ore entrata in vigore alle 23:01 del 23 dicembre non si registrano attacchi missilistici, bombe plananti né raid massicci di droni: secondo il presidente ucraino Volodymyr Zelensky il fronte è in gran parte calmo, ma droni FPV, artiglieria e armi leggere russi hanno ucciso e ferito civili nelle località di prima linea, mentre il ministero della Difesa russo accusa Kyiv di aver colpito le sue posizioni. Il capo della fazione parlamentare di governo David Arakhamia riferisce che è operativo un meccanismo di verifica guidato dal Comando europeo statunitense (EUCOM), con rappresentanti dell'intelligence militare ucraina e russa, che riferisce più volte al giorno; il portavoce del Cremlino Dmitrij Peskov afferma di non saperne nulla e ribadisce che sono state concordate solo tre tregue festive, respingendo la proposta di Kyiv, sostenuta da Francia, Regno Unito e Germania, di un cessate il fuoco continuo fino all'8 gennaio.",
+    "natura": "fatto",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "RFE/RL (finanziata dal governo USA)",
+      "titolo": "Russia-Ukraine Cease-Fire Mostly Holding As Kremlin Rebuffs Calls For Extension",
+      "url": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "US launches Christmas ceasefire monitoring mechanism as Ukraine fears Russian violations",
+      "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations"
+     },
+     {
+      "nome": "Kommersant (quotidiano economico russo)",
+      "titolo": "В Кремле не знают о мониторинге США соблюдения перемирия в зоне спецоперации",
+      "url": "http://www.kommersant.ru/doc/9207890"
+     }
+    ]
+   },
+   {
+    "titolo": "Turchia-Stati Uniti: Ankara avvia la cessione degli S-400 russi per togliere le sanzioni e tornare agli F-35, sul tavolo navi da guerra americane costruite in Turchia",
+    "sintesi": "Il 24 dicembre il ministero della Difesa turco annuncia di aver avviato il processo per rinunciare alla proprietà dei sistemi antiaerei russi S-400, il cui acquisto costò alla Turchia l'esclusione dal programma F-35 nel 2019 e le sanzioni statunitensi CAATSA (la legge contro gli avversari dell'America) nel 2020: completato il trasferimento, la revoca delle sanzioni e lo sblocco degli F-35 potranno procedere insieme. Il ministero conferma anche colloqui per costruire nei cantieri turchi navi da guerra richieste dagli Stati Uniti. Il presidente Recep Tayyip Erdoğan ha indicato l'Indonesia come possibile acquirente e consultazioni con Mosca sulla riesportazione, mentre Giacarta ha finora detto di non aver deciso alcun acquisto.",
+    "natura": "fatto",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "MSB: S-400'lerin sahipliğinden çıkma sürecini başlattık",
+      "url": "https://www.aa.com.tr/tr/gundem/msb-s-400lerin-sahipliginden-cikma-surecini-baslattik/4169625"
+     },
+     {
+      "nome": "T24 (Istanbul)",
+      "titolo": "MSB'den F-35 ve CAATSA açıklaması: S-400'lerin sahipliğinden çıkma sürecini başlattık",
+      "url": "http://t24.com.tr/dunya/msb-den-f-35-ve-caatsa-aciklamasi-s-400-lerin-sahipliginden-cikma-surecini-baslattik,1365875"
+     },
+     {
+      "nome": "TASS (agenzia di Stato russa), voce ufficiale",
+      "titolo": "Turkey begins procedures to relinquish ownership of S-400 air defense systems — top brass",
+      "url": "https://tass.com/world/2240583"
+     }
+    ]
+   },
+   {
+    "titolo": "Armenia: l'Unione economica eurasiatica fissa al 1° dicembre 2027 il referendum sull'adesione, Erevan porterà le restrizioni russe davanti alla corte dell'Unione",
+    "sintesi": "Con una dichiarazione adottata il 22 dicembre a San Pietroburgo, i leader di Russia, Bielorussia, Kazakistan e Kirghizistan si dicono d'accordo con il premier armeno Nikol Pashinyan sulla necessità di un referendum sull'appartenenza all'Unione economica eurasiatica (UEE) e lo attendono entro il 1° dicembre 2027; Pashinyan riconosce che l'Armenia non può stare insieme nell'UEE e nell'Unione europea e il 24 annuncia per l'autunno 2027 il voto simultaneo sulla nuova costituzione e sull'adesione all'UE, per il quale gli mancano ancora i voti dell'opposizione in Parlamento. Lo stesso giorno il ministro dell'Economia Gevorg Papoyan annuncia che a gennaio Erevan chiederà alla corte dell'UEE un parere consultivo sulle restrizioni imposte da aprile dalla Russia alle merci armene, se entro metà mese non saranno tolte.",
+    "natura": "fatto",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "OC Media (Caucaso, finanziata da donatori e lettori)",
+      "titolo": "Pashinyan solidifies plans for EU referendum in 2027 following EAEU meeting",
+      "url": "https://oc-media.org/pashinyan-solidifies-plans-for-eu-referendum-in-2027-following-eaeu-meeting"
+     },
+     {
+      "nome": "OC Media (Caucaso, finanziata da donatori e lettori)",
+      "titolo": "Armenia to appeal to EAEU Court over Russian trade restrictions",
+      "url": "https://oc-media.org/armenia-to-appeal-to-eaeu-court-over-russian-trade-restrictions"
+     },
+     {
+      "nome": "Governo armeno, ufficio del primo ministro",
+      "titolo": "Nikol Pashinyan at the Supreme Eurasian Economic Council",
+      "url": "https://www.primeminister.am/en/statements-and-messages/item/2026/12/22/Nikol-Pashinyan-EAEU-Meeting"
+     },
+     {
+      "nome": "Vedomosti (quotidiano economico russo)",
+      "titolo": "Пашинян анонсировал проведения двух референдумов осенью 2027 года",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/24/1423580-pashinyan-anonsiroval"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-25_europa"
+ },
+ {
+  "data": "2026-12-25",
   "area": "africa",
   "voci": [
    {

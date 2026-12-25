@@ -1,6 +1,110 @@
 [
  {
   "data": "2026-12-25",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Golfo dell'Oman: colpite petroliere agli ancoraggi di Shinas e Sohar, due marittimi indiani dispersi; per Teheran sono mine, per Washington i Pasdaran mentono",
+    "sintesi": "Il 24 dicembre l'agenzia marittima britannica UKMTO segnala due petroliere colpite da proiettili mentre erano all'ancora lungo la costa dell'Oman, una davanti a Shinas e una a nord di Sohar; il ministero degli Esteri indiano riferisce che sulla Al Tarf, battente bandiera nicaraguense, tre dei 13 marittimi indiani sono feriti e due dispersi, mentre la guardia costiera omanita li cerca, e lo stesso giorno l'esercito del Kuwait attiva la difesa aerea contro droni senza indicarne l'origine. L'esercito iraniano sostiene che in due giorni 14 navi abbiano urtato mine lungo rotte «non autorizzate» a est dello stretto di Hormuz; il segretario al Tesoro statunitense Scott Bessent accusa i Pasdaran di mentire e sostiene che lo stretto è aperto a tutti tranne che a loro; nessuna autorità indipendente ha confermato le mine.",
+    "natura": "fatto",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "UKMTO (agenzia marittima britannica), avviso 267-26",
+      "titolo": "UKMTO Warning — Attack Incident Near Shinas, Oman, 24 Dec 2026",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_267-26.pdf?rev=507bd82314e340088e689b501636b179"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Two Indian crew missing after tankers struck off Oman coast",
+      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Three Indian sailors injured and two missing after attack on tanker off Oman",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman"
+     }
+    ]
+   },
+   {
+    "titolo": "Guerra Houthi-Arabia Saudita: gli Houthi prendono la vetta del Jabal Sabir sopra Taiz, oltre cento combattenti uccisi in un giorno",
+    "sintesi": "La sera del 23 dicembre l'agenzia Saba, controllata dagli Houthi, annuncia la conquista della cima di al-Arous, la vetta del Jabal Sabir che a circa 3.000 metri domina Taiz, e il 24 quattro funzionari del governo yemenita lo confermano all'AFP, avvertendo che la battaglia si sposterà verso il centro della città assediata; le forze governative sostengono di aver respinto attacchi sui fronti ovest ed est, mentre la coalizione a guida saudita bombarda la vetta. Secondo fonti delle due parti sentite dall'AFP i combattimenti successivi hanno ucciso oltre cento uomini, almeno 25 soldati governativi e 92 Houthi, questi ultimi in gran parte per i raid aerei; per Maged al-Madhaji, presidente del Sana'a Center, la vetta dà agli Houthi la vista sull'intero sud fino a Bab al-Mandab, mentre per l'ONU un milione di persone a Taiz è di fatto intrappolato.",
+    "natura": "fatto",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "France 24 (AFP), in arabo",
+      "titolo": "الحوثيون يزيدون الضغط على تعز بسيطرتهم على أعلى قمة جبلية مشرفة",
+      "url": "https://france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261224-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%8A%D8%B2%D9%8A%D8%AF%D9%88%D9%86-%D8%A7%D9%84%D8%B6%D8%BA%D8%B7-%D8%B9%D9%84%D9%89-%D8%AA%D8%B9%D8%B2-%D8%A8%D8%B3%D9%8A%D8%B7%D8%B1%D8%AA%D9%87%D9%85-%D8%B9%D9%84%D9%89-%D8%A3%D8%B9%D9%84%D9%89-%D9%82%D9%85%D8%A9-%D8%AC%D8%A8%D9%84%D9%8A%D8%A9-%D9%85%D8%B4%D8%B1%D9%81%D8%A9"
+     },
+     {
+      "nome": "France 24 (AFP), con il Sana'a Center",
+      "titolo": "Yemen's Houthis seize key peak overlooking besieged city",
+      "url": "http://www.france24.com/en/live-news/20261224-yemen-s-houthis-seize-key-peak-overlooking-besieged-city"
+     },
+     {
+      "nome": "Al-Araby Al-Jadeed (gruppo The New Arab, proprietà qatariota)",
+      "titolo": "معنى إعلان الحوثيين السيطرة على قمة العروس في تعز",
+      "url": "https://www.alaraby.co.uk/politics/%D9%85%D8%B9%D9%86%D9%89-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%B7%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%B3-%D9%81%D9%8A-%D8%AA%D8%B9%D8%B2"
+     }
+    ]
+   },
+   {
+    "titolo": "Gaza: i dati interni dell'esercito israeliano mostrano aiuti sempre sotto la soglia di 600 camion al giorno del piano Trump, il COGAT li contesta",
+    "sintesi": "Secondo i dati settimanali del COGAT, l'ufficio del ministero della Difesa israeliano che controlla l'accesso a Gaza, condivisi con i partner internazionali e visionati dal Guardian dopo una prima rivelazione di Haaretz, da maggio a fine novembre gli ingressi di aiuti e merci non hanno mai raggiunto in nessuna settimana i 600 camion al giorno (4.200 a settimana) previsti dal piano statunitense dell'ottobre 2025, restando per lo più sotto i due terzi. Un portavoce del COGAT definisce i dati «inesatti» senza indicare errori e sostiene che Israele rispetta e supera i suoi impegni; l'ONG israeliana Gisha osserva che il COGAT calcola la soglia su cinque giorni, cioè 3.000 camion a settimana. Il 23 dicembre un consigliere del Board of Peace prevede lo schieramento della Forza internazionale di stabilizzazione tra metà gennaio e febbraio, con accordi già firmati con Marocco, Kosovo e Albania.",
+    "natura": "fatto",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "Guardian",
+      "titolo": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+      "url": "http://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza"
+     },
+     {
+      "nome": "Gisha (ONG israeliana per la libertà di movimento dei palestinesi)",
+      "titolo": "Gaza Now - Facts and figures",
+      "url": "https://gisha.org/en/gaza-now-facts-and-figures"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "International force to deploy to Gaza by February: Board of Peace official",
+      "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+     }
+    ]
+   },
+   {
+    "titolo": "Libia: Khalifa Haftar consegna il comando al figlio Saddam, a Tripoli riapre dopo dodici anni l'aeroporto internazionale",
+    "sintesi": "Il 24 dicembre, nel discorso per i 75 anni dell'indipendenza, l'ottantatreenne comandante dell'est libico Khalifa Haftar passa formalmente il comando dell'autoproclamato Esercito nazionale libico al figlio Saddam, nominato tre giorni prima dalla Camera dei rappresentanti di Bengasi; l'Alto consiglio di Stato di Tripoli ha respinto la nomina come decisione unilaterale che allontana l'unificazione delle forze armate. Lo stesso giorno il premier del governo di unità nazionale riconosciuto dall'ONU, Abdul Hamid Dbeibah, inaugura il primo terminal dell'aeroporto internazionale di Tripoli, distrutto nei combattimenti del luglio 2014, e annuncia un secondo terminal con capitali libici, qatarioti e turchi; il primo volo, il 25, collega Bengasi alla capitale. Per l'Arab Reform Initiative il processo politico guidato dall'ONU ha finito per legittimare il potere di Haftar a Bengasi.",
+    "natura": "fatto",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Libya reopens Tripoli International Airport after 12 years of closure",
+      "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "titolo": "افتتاح مطار طرابلس الدولي بعد توقف 12 عاماً",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5356564-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D8%B7%D8%A7%D8%B1-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%AA%D9%88%D9%82%D9%81-12-%D8%B9%D8%A7%D9%85%D8%A7%D9%8B"
+     },
+     {
+      "nome": "Independent Arabia (proprietà saudita)",
+      "titolo": "ليبيا: افتتاح مطار طرابلس وتسليم قيادة الجيش لصدام حفتر",
+      "url": "https://www.independentarabia.com/node/665952/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D8%B7%D8%A7%D8%B1-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D9%88%D8%AA%D8%B3%D9%84%D9%8A%D9%85-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%84%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1"
+     },
+     {
+      "nome": "Arab Reform Initiative",
+      "titolo": "Libya’s New-Old Political Process",
+      "url": "https://www.arab-reform.net/publication/libyas-new-old-political-process"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-25_mena"
+ },
+ {
+  "data": "2026-12-25",
   "area": "latam",
   "voci": [
    {

@@ -19,6 +19,24 @@
  },
  {
   "data": "2026-12-25",
+  "area": "indopacifico",
+  "titolo": "Filippine e Vietnam, intesa logistica sulla difesa ma nessun fronte contro Pechino",
+  "fonte": {
+   "nome": "Lowy Institute – The Interpreter",
+   "titolo": "Philippines and Vietnam move closer on defence, but not in step",
+   "prospettiva": "Sydney, think tank australiano indipendente di politica internazionale",
+   "lingua": "inglese",
+   "autore": "Hunter Marston",
+   "qualifica": "direttore del Programma Sud-est asiatico del Lowy Institute e responsabile dell'Asia Power Index",
+   "data": "2026-12-18",
+   "url": "https://www.lowyinstitute.org/the-interpreter/philippines-and-vietnam-move-closer-on-defence-but-not-in-step"
+  },
+  "testo": "Il memorandum sul sostegno logistico reciproco firmato a Hanoi il 9 dicembre dai ministri della Difesa filippino e vietnamita è il primo accordo di difesa di Manila con un altro Paese dell'ASEAN, ma secondo Marston non annuncia un blocco dei rivendicatori del Mar Cinese Meridionale. I due governi subiscono la stessa pressione cinese con una diversa disponibilità al rischio. Manila, più esposta, moltiplica alleanze ed esercitazioni con Stati Uniti, Australia e Giappone. Hanoi tiene separati i rapporti tra i due partiti comunisti e la disputa marittima, non denuncia in pubblico la coercizione di Pechino e così frena i legami con le potenze esterne. Convergono su guardie costiere e diritto del mare, non sulla strategia. Segnali: operazioni congiunte concrete, una richiesta comune all'ONU sulla piattaforma continentale estesa, una posizione unitaria dell'ASEAN.",
+  "perche": "Corregge la lettura di un fronte anticinese in formazione, ma il testo dell'accordo resta in gran parte riservato, e l'autore non spiega che cosa potrebbe spingere Hanoi ad allinearsi né quale risposta di Pechino lo dissuaderebbe.",
+  "id": "2026-12-25_indopacifico"
+ },
+ {
+  "data": "2026-12-25",
   "area": "africa",
   "titolo": "Sud Sudan, con le primarie l'SPLM sfoltisce la vecchia guardia senza riformarsi",
   "fonte": {

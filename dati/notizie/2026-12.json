@@ -24,7 +24,8 @@
       "titolo": "Türk appalled by US plan to deport Somali refugees",
       "url": "https://www.ohchr.org/en/statements-and-speeches/2026/12/turk-appalled-us-plan-deport-somali-refugees"
      }
-    ]
+    ],
+    "importanza": 20
    },
    {
     "titolo": "Stati Uniti: la nuova strategia cyber del Pentagono affida ad aziende private l'esecuzione di operazioni contro gli avversari",
@@ -47,7 +48,8 @@
       "titolo": "Pentagon turns to private sector to bolster offensive cyber capabilities",
       "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
      }
-    ]
+    ],
+    "importanza": 23
    },
    {
     "titolo": "Stati Uniti: Trump ordina di studiare come frenare la delocalizzazione dei lavori d'ufficio e firma dazi al 100% sull'antracite",
@@ -75,7 +77,8 @@
       "titolo": "Coal Shock: 100% Anthracite Tariff Hits January 11",
       "url": "https://www.troutman.com/insights/coal-shock-100-anthracite-tariff-hits-january-11-what-importers-must-know-about-rates-stacking-exclusions-ftzs-and-drawback"
      }
-    ]
+    ],
+    "importanza": 24
    }
   ],
   "id": "2026-12-25_nordamerica"
@@ -105,7 +108,8 @@
       "titolo": "Three Indian sailors injured and two missing after attack on tanker off Oman",
       "url": "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman"
      }
-    ]
+    ],
+    "importanza": 3
    },
    {
     "titolo": "Guerra Houthi-Arabia Saudita: gli Houthi prendono la vetta del Jabal Sabir sopra Taiz, oltre cento combattenti uccisi in un giorno",
@@ -128,7 +132,8 @@
       "titolo": "معنى إعلان الحوثيين السيطرة على قمة العروس في تعز",
       "url": "https://www.alaraby.co.uk/politics/%D9%85%D8%B9%D9%86%D9%89-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%B7%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%B3-%D9%81%D9%8A-%D8%AA%D8%B9%D8%B2"
      }
-    ]
+    ],
+    "importanza": 1
    },
    {
     "titolo": "Gaza: i dati interni dell'esercito israeliano mostrano aiuti sempre sotto la soglia di 600 camion al giorno del piano Trump, il COGAT li contesta",
@@ -151,7 +156,8 @@
       "titolo": "International force to deploy to Gaza by February: Board of Peace official",
       "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
      }
-    ]
+    ],
+    "importanza": 9
    },
    {
     "titolo": "Libia: Khalifa Haftar consegna il comando al figlio Saddam, a Tripoli riapre dopo dodici anni l'aeroporto internazionale",
@@ -179,7 +185,8 @@
       "titolo": "Libya’s New-Old Political Process",
       "url": "https://www.arab-reform.net/publication/libyas-new-old-political-process"
      }
-    ]
+    ],
+    "importanza": 17
    }
   ],
   "id": "2026-12-25_mena"
@@ -214,7 +221,8 @@
       "titolo": "¿Por qué no se ha producido el cambio de régimen en Cuba?",
       "url": "https://latinoamerica21.com/es/por-que-no-se-ha-producido-el-cambio-de-regimen-en-cuba"
      }
-    ]
+    ],
+    "importanza": 13
    },
    {
     "titolo": "Haiti: polizia e soldati salvadoregni attaccano Village-de-Dieu e Martissant, per l'ONU 340.000 persone a Carrefour hanno bisogno di aiuto urgente",
@@ -237,7 +245,8 @@
       "titolo": "Bukele: 293 soldados salvadoreños de misión en Haití deciden regresar a El Salvador",
       "url": "https://efe.com/mundo/2026-12-24/bukele-soldados-salvadorenos-regresan-mision-haiti"
      }
-    ]
+    ],
+    "importanza": 8
    },
    {
     "titolo": "Cile-Argentina: Santiago protesta per una pattuglia della Gendarmeria argentina nel Campo de Hielo Sur, mentre il cargo Danstar per le Falkland/Malvinas slitta a gennaio",
@@ -260,7 +269,8 @@
       "titolo": "Chilean cargo ship Danstar, set to reopen Falklands route, carries a debt lien",
       "url": "https://en.mercopress.com/2026/12/24/chilean-cargo-ship-danstar-set-to-reopen-falklands-route-carries-a-debt-lien"
      }
-    ]
+    ],
+    "importanza": 22
    }
   ],
   "id": "2026-12-25_latam"
@@ -290,7 +300,8 @@
       "titolo": "Pakistan: 27 killed in suicide bombing in Khyber Pakhtunkhwa",
       "url": "https://scroll.in/latest/1097975/pakistan-27-killed-in-suicide-bombing-in-khyber-pakhtunkhwa"
      }
-    ]
+    ],
+    "importanza": 7
    },
    {
     "titolo": "Cina-Taiwan: Pechino ripete l'«operazione di polizia marittima» a est dell'isola contro il negoziato Giappone-Filippine, due giorni consecutivi di pattuglie militari",
@@ -323,7 +334,8 @@
       "titolo": "China is turning the waters east of Taiwan grey",
       "url": "https://www.lowyinstitute.org/the-interpreter/china-is-turning-the-waters-east-of-taiwan-grey"
      }
-    ]
+    ],
+    "importanza": 10
    },
    {
     "titolo": "Bangladesh-Cina: Dacca firma l'acquisto di caccia J-10CE, il più grande contratto militare da decenni, e porta un aereo cinese sul fianco orientale dell'India",
@@ -346,7 +358,8 @@
       "titolo": "Bangladesh-China J-10CE deal is a defence relationship that can spook other countries",
       "url": "https://theprint.in/talk-point/bangladesh-china-ties-j-10ce-deal/3135803"
      }
-    ]
+    ],
+    "importanza": 14
    },
    {
     "titolo": "Myanmar: il governo militare offre ai Wa un «territorio dell'Unione» invece dello Stato, Min Aung Hlaing atteso in Cina al vertice del Mekong",
@@ -369,7 +382,8 @@
       "titolo": "Min Aung Hlaing to Visit China Again for Mekong Summit",
       "url": "https://www.irrawaddy.com/news/burma/min-aung-hlaing-to-visit-china-again-for-mekong-summit.html"
      }
-    ]
+    ],
+    "importanza": 15
    }
   ],
   "id": "2026-12-25_indopacifico"
@@ -399,7 +413,8 @@
       "titolo": "China will resolutely take countermeasures if the United States insists on its course",
       "url": "https://english.news.cn/20261222/b41e6ee68d1e49c3ac4b854b641fe68e/c.html"
      }
-    ]
+    ],
+    "importanza": 11
    },
    {
     "titolo": "Commercio: con la nuova legge agricola Washington difenderà all'estero l'uso di «parmesan», «feta» e «camembert», i produttori europei insorgono",
@@ -422,7 +437,8 @@
       "titolo": "Farm bill, enrolled text",
       "url": "https://govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm"
      }
-    ]
+    ],
+    "importanza": 21
    },
    {
     "titolo": "ONU: veto russo sulla chiusura del Meccanismo residuale dei tribunali per l'ex Jugoslavia e il Ruanda, che resta senza un piano",
@@ -445,7 +461,8 @@
       "titolo": "Remarks on the International Residual Mechanism for Criminal Tribunals",
       "url": "https://russiaun.ru/en/news/221122026"
      }
-    ]
+    ],
+    "importanza": 19
    }
   ],
   "id": "2026-12-25_globale"
@@ -475,7 +492,8 @@
       "titolo": "В Кремле не знают о мониторинге США соблюдения перемирия в зоне спецоперации",
       "url": "http://www.kommersant.ru/doc/9207890"
      }
-    ]
+    ],
+    "importanza": 4
    },
    {
     "titolo": "Turchia-Stati Uniti: Ankara avvia la cessione degli S-400 russi per togliere le sanzioni e tornare agli F-35, sul tavolo navi da guerra americane costruite in Turchia",
@@ -498,7 +516,8 @@
       "titolo": "Turkey begins procedures to relinquish ownership of S-400 air defense systems — top brass",
       "url": "https://tass.com/world/2240583"
      }
-    ]
+    ],
+    "importanza": 12
    },
    {
     "titolo": "Armenia: l'Unione economica eurasiatica fissa al 1° dicembre 2027 il referendum sull'adesione, Erevan porterà le restrizioni russe davanti alla corte dell'Unione",
@@ -526,7 +545,8 @@
       "titolo": "Пашинян анонсировал проведения двух референдумов осенью 2027 года",
       "url": "https://www.vedomosti.ru/politics/news/2026/12/24/1423580-pashinyan-anonsiroval"
      }
-    ]
+    ],
+    "importanza": 18
    }
   ],
   "id": "2026-12-25_europa"
@@ -561,7 +581,8 @@
       "titolo": "Horn of Africa in an Age of Regional Fragmentation and Global Disorder",
       "url": "https://amaniafrica-et.org/wp-content/uploads/Horn-of-Africa-in-an-Age-of-Regional-Fragmentation-and-Global-Disorder.pdf"
      }
-    ]
+    ],
+    "importanza": 5
    },
    {
     "titolo": "Nigeria: la Corte d'appello conferma l'annullamento della dirigenza dell'ADC, a tre settimane dal voto resta incerta la candidatura di Atiku Abubakar",
@@ -584,7 +605,8 @@
       "titolo": "ADC: Appeal court judgment did not invalidate Atiku, other candidates' nominations",
       "url": "https://www.thecable.ng/adc-appeal-court-judgment-did-not-invalidate-atiku-other-candidates-nominations"
      }
-    ]
+    ],
+    "importanza": 16
    },
    {
     "titolo": "RD Congo: almeno 115 morti e 12 dispersi in quattro giorni di piogge a Kinshasa, il governo ordina di spostare le famiglie dalle zone a rischio",
@@ -607,7 +629,8 @@
       "titolo": "RDC: à Kinshasa, des inondations meurtrières font plus d'une centaine de morts",
       "url": "https://www.rfi.fr/fr/afrique/20261224-rdc-%C3%A0-kinshasa-des-inondations-meurtri%C3%A8res-font-plus-d-une-centaine-de-morts"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "Burkina Faso: almeno 30 civili uccisi a Madéni, i sopravvissuti divisi sui responsabili; al vertice dell'AES la presidenza passa al nigerino Tiani",
@@ -635,7 +658,8 @@
       "titolo": "Is central Sahel falling off the EU’s agenda?",
       "url": "https://issafrica.org/research/policy-briefs/is-central-sahel-falling-off-the-eu-s-agenda"
      }
-    ]
+    ],
+    "importanza": 6
    }
   ],
   "id": "2026-12-25_africa"

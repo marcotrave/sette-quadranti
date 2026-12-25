@@ -333,6 +333,20 @@
       "url": "https://www.la-croix.com/international/mali-l-armee-soupconnee-davoir-tue-dix-civils-dont-des-enfants-20261220"
      }
     ]
+   },
+   {
+    "data": "2026-12-21",
+    "testo": "Almeno 30 civili, in maggioranza donne e bambini, uccisi da uomini armati a Madéni, presso Fada N'Gourma nell'est del Burkina Faso; alcuni sopravvissuti accusano l'esercito e i VDP, altri jihadisti con uniformi militari, e le autorità non commentano. Il 23 il vertice dell'AES a Ouagadougou affida la presidenza al nigerino Tiani e istituisce un quadro di negoziato con la CEDEAO.",
+    "fonti": [
+     {
+      "nome": "RFI Afrique",
+      "url": "https://www.rfi.fr/fr/afrique/20261224-burkina-faso-des-dizaines-de-civils-tu%C3%A9s-dans-des-villages-du-sud-est-du-pays"
+     },
+     {
+      "nome": "La Croix (AFP)",
+      "url": "https://www.la-croix.com/international/burkina-faso-au-moins-30-civils-ont-ete-tues-par-des-hommes-armes-dans-l-est-du-pays-20261224"
+     }
+    ]
    }
   ],
   "id": "sahel"
@@ -831,6 +845,16 @@
       "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/"
      }
     ]
+   },
+   {
+    "data": "2026-12-23",
+    "testo": "Gli Houthi conquistano la vetta di al-Arous, la cima del Jabal Sabir che domina Taiz, confermata il 24 da quattro funzionari del governo yemenita all'AFP; la coalizione a guida saudita bombarda la vetta e secondo fonti delle due parti i combattimenti successivi uccidono oltre cento uomini, almeno 25 soldati governativi e 92 Houthi. Per il governo la battaglia si sposta ora verso il centro della città assediata.",
+    "fonti": [
+     {
+      "nome": "France 24 (AFP)",
+      "url": "http://www.france24.com/en/live-news/20261224-yemen-s-houthis-seize-key-peak-overlooking-besieged-city"
+     }
+    ]
    }
   ],
   "id": "yemen-arabia-saudita"
@@ -1231,6 +1255,20 @@
       "url": "https://www.infobae.com/el-salvador/2026/12/22/mas-de-300-militares-y-policias-de-banglades-llegan-a-haiti-para-reforzar-la-mision-internacional-contra-las-pandillas/"
      }
     ]
+   },
+   {
+    "data": "2026-12-23",
+    "testo": "Polizia, Task Force e soldati salvadoregni aprono con 16 blindati e droni una nuova offensiva a Village-de-Dieu e Martissant, all'ingresso sud di Port-au-Prince. L'OCHA lancia un piano d'urgenza da 60 milioni di dollari per Carrefour, dove circa 340.000 persone hanno bisogno di aiuto urgente e oltre 39.000 sono fuggite dopo tre settimane di combattimenti.",
+    "fonti": [
+     {
+      "nome": "Radio-Canada",
+      "url": "https://ici.radio-canada.ca/article/info/2309414/onu-haiti-besoin-aide-urgente-population"
+     },
+     {
+      "nome": "Le National (Port-au-Prince)",
+      "url": "https://www.lenational.org/article/politique/8799/haiti-kidnappings-attaques-meurtrieres-et-violences-armees-continuent-de-marquer-la-fin-de-2026"
+     }
+    ]
    }
   ],
   "id": "haiti"
@@ -1495,6 +1533,20 @@
      {
       "nome": "Radio Dabanga",
       "url": "https://www.dabangasudan.org/en/all-news/article/iom-sudan-displacement-november-marks-third-highest-monthly-toll-since-war-began"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-24",
+    "testo": "Esercito e ministero degli Esteri sudanesi accusano: due droni entrati dall'Etiopia hanno colpito il 22 e il 23 dicembre Basunda e Doka, nello Stato di Gedaref. Lo stesso giorno il premier etiope Abiy Ahmed annuncia di aver ordinato alle RSF di tenersi lontane dal confine e assicura che dall'Etiopia non partiranno attacchi, senza citare i raid; Khartoum chiede di espellere i combattenti RSF, accusa che Addis Abeba ha sempre respinto.",
+    "fonti": [
+     {
+      "nome": "Sudan Tribune",
+      "url": "https://sudantribune.com/article/322700"
+     },
+     {
+      "nome": "Radio Tamazuj",
+      "url": "https://www.radiotamazuj.org/en/news/article/ethiopia-tells-sudans-rsf-to-leave-border-area"
      }
     ]
    }
@@ -1777,6 +1829,20 @@
      {
       "nome": "Roya News (Amman)",
       "url": "https://en.royanews.tv/news/77462"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-24",
+    "testo": "Secondo i dati settimanali del COGAT visionati dal Guardian, da maggio a fine novembre gli ingressi di aiuti e merci non hanno mai raggiunto in nessuna settimana i 600 camion al giorno previsti dal piano statunitense; il COGAT definisce i dati inesatti senza indicare errori. Un consigliere del Board of Peace prevede lo schieramento della Forza internazionale di stabilizzazione tra metà gennaio e febbraio.",
+    "fonti": [
+     {
+      "nome": "Guardian",
+      "url": "http://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza"
+     },
+     {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
      }
     ]
    }
@@ -2250,6 +2316,20 @@
      {
       "nome": "Euronews",
       "url": "http://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-24",
+    "testo": "La tregua di 48 ore regge senza attacchi missilistici né raid massicci, ma con violazioni lungo il fronte denunciate da entrambe le parti. Secondo il negoziatore ucraino David Arakhamia è operativo un meccanismo di verifica del Comando europeo statunitense con rappresentanti dell'intelligence militare ucraina e russa; il Cremlino afferma di non saperne nulla e respinge la tregua continua fino all'8 gennaio chiesta da Kyiv, Francia, Regno Unito e Germania.",
+    "fonti": [
+     {
+      "nome": "RFE/RL (finanziata dal governo USA)",
+      "url": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html"
+     },
+     {
+      "nome": "Kommersant",
+      "url": "http://www.kommersant.ru/doc/9207890"
      }
     ]
    }
@@ -2834,6 +2914,20 @@
      {
       "nome": "Shafaq News (Iraq)",
       "url": "https://shafaq.com/en/Middle-East/Qatar-accuses-Iran-of-targeting-Al-Shamal-LNG-carrier"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-24",
+    "testo": "Petroliere colpite da proiettili agli ancoraggi omaniti di Shinas e Sohar secondo l'UKMTO; sulla Al Tarf due marittimi indiani dispersi e tre feriti. Teheran sostiene che in due giorni 14 navi abbiano urtato mine su rotte «non autorizzate», il segretario al Tesoro statunitense Scott Bessent accusa i Pasdaran di mentire; nessuna autorità indipendente conferma le mine. Il Kuwait attiva la difesa aerea contro droni.",
+    "fonti": [
+     {
+      "nome": "UKMTO (agenzia marittima britannica)",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_267-26.pdf?rev=507bd82314e340088e689b501636b179"
+     },
+     {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
      }
     ]
    }

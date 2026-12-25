@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-25 09:13 UTC
+# Raccolta feed — 2026-12-25 09:34 UTC
 
-Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1177.
+Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1188.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1177.
 | africa | Africa Is a Country | ERRORE | 0 | 0 | feed vuoto o non riconosciuto (feed scoperto: https://africasacountry.com/feed/) |
 | africa | African Arguments | OK | 0 | 10 |  |
 | africa | Amani Africa | OK | 0 | 10 |  |
-| africa | Daily Maverick | OK | 9 | 53 |  |
+| africa | Daily Maverick | OK | 8 | 53 |  |
 | africa | Daily Nation | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | africa | HumAngle | ERRORE | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
 | africa | ISS Africa | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
@@ -32,13 +32,13 @@ Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1177.
 | europa | Le Grand Continent | OK | 5 | 10 |  |
 | europa | Meduza | OK | 13 | 30 |  |
 | europa | Notes from Poland | OK | 0 | 12 |  |
-| europa | Novaya Gazeta Europe | OK | 38 | 100 |  |
-| europa | OC Media | OK | 12 | 16 |  |
+| europa | Novaya Gazeta Europe | OK | 39 | 100 |  |
+| europa | OC Media | OK | 13 | 16 |  |
 | europa | OSW | OK | 0 | 10 |  |
 | europa | RFE/RL | OK | 7 | 20 | (feed scoperto: https://www.rferl.org/api/) |
-| europa | Rapporteur (ex Euractiv) | OK | 10 | 100 |  |
+| europa | Rapporteur (ex Euractiv) | OK | 11 | 100 |  |
 | europa | SEAE (Servizio europeo per l'azione esterna) | ERRORE | 0 | 0 |  |
-| europa | The Moscow Times | OK | 5 | 50 |  |
+| europa | The Moscow Times | OK | 6 | 50 |  |
 | europa | The Times of Central Asia | OK | 10 | 10 |  |
 | europa | Ukrainska Pravda | OK | 20 | 20 |  |
 | globale | AIEA (dichiarazioni del Direttore generale) | OK | 0 | 15 |  |
@@ -66,18 +66,18 @@ Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1177.
 | indopacifico | South China Morning Post | OK | 50 | 50 |  |
 | indopacifico | The Daily Star | OK | 0 | 10 |  |
 | indopacifico | The Diplomat | OK | 5 | 96 |  |
-| indopacifico | The Irrawaddy | OK | 4 | 10 |  |
+| indopacifico | The Irrawaddy | OK | 6 | 10 |  |
 | indopacifico | The Wire | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| indopacifico | Yonhap | OK | 72 | 94 |  |
+| indopacifico | Yonhap | OK | 73 | 95 |  |
 | latam | Agência Brasil | OK | 10 | 10 |  |
 | latam | Agência Pública | OK | 0 | 10 |  |
 | latam | Americas Quarterly | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | latam | Animal Político | ERRORE | 0 | 0 | HTTPError: HTTP Error 530: <none> |
 | latam | CIPER | OK | 3 | 16 |  |
 | latam | Confidencial | OK | 10 | 60 |  |
-| latam | Efecto Cocuyo | OK | 10 | 10 |  |
+| latam | Efecto Cocuyo | OK | 8 | 10 |  |
 | latam | El Faro | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| latam | El País América | OK | 67 | 94 |  |
+| latam | El País América | OK | 72 | 100 |  |
 | latam | InSight Crime | OK | 0 | 11 |  |
 | latam | Infobae América | OK | 100 | 100 |  |
 | latam | La Silla Vacía | OK | 10 | 10 |  |
@@ -91,7 +91,7 @@ Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1177.
 | mena | Al-Monitor | OK | 13 | 20 |  |
 | mena | Amwaj.media | OK | 4 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 88 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 92 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | mena | Enab Baladi | OK | 9 | 20 |  |
 | mena | Mada Masr | OK | 2 | 10 |  |
@@ -111,7 +111,7 @@ Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1177.
 | nordamerica | PBS NewsHour Politics | OK | 5 | 20 |  |
 | nordamerica | Politico | OK | 1 | 30 |  |
 | nordamerica | Responsible Statecraft (Quincy) | OK | 2 | 30 |  |
-| nordamerica | The Hill | OK | 67 | 100 |  |
+| nordamerica | The Hill | OK | 64 | 100 |  |
 | nordamerica | War on the Rocks | OK | 3 | 100 |  |
 | trasversale | BBC World | OK | 23 | 26 |  |
 | trasversale | DW | OK | 4 | 11 |  |
@@ -120,5 +120,5 @@ Feed funzionanti: 92 su 118. Voci delle ultime 36 ore: 1177.
 | trasversale | Il Post Esteri | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | trasversale | NPR World | OK | 8 | 10 |  |
 | trasversale | PBS NewsHour | OK | 20 | 20 |  |
-| trasversale | RFI (en) | OK | 10 | 21 |  |
+| trasversale | RFI (en) | OK | 11 | 22 |  |
 | trasversale | The Guardian World | OK | 27 | 45 |  |

@@ -20,7 +20,7 @@ automatica né i testi a pagamento. Le ricerche restano con WebSearch.
 3. Letture: tre di quadranti diversi. Apri l'originale: il riassunto dice ciò che l'autore sostiene? autore, data,
    lingua, prospettiva giusti? originale gratuito ed entro 10 giorni (14 per latam)? nessuna citazione oltre 15 parole?
    Titolo originale esatto? Parafrasi vera, non traduzione frase per frase? "perche" specifico e critico, non un elogio?
-   Varietà: stessa istituzione non ripetuta nello stesso quadrante entro 14 giorni; conta quante letture vengono da
+   Varietà: stessa istituzione non ripetuta nello stesso quadrante entro 7 giorni (dal 25/12); conta quante letture vengono da
    istituzioni del quadrante e quante da centri europei o statunitensi, e quanto spesso compare ciascun quadrante.
 4. Notizie: a campione 5-6 voci di aree diverse. Date (niente oltre 7 giorni, niente doppioni), voci africane senza
    fonte africana o primaria, natura. "Testata (via AllAfrica)": verifica che la testata sia nell'elenco e che

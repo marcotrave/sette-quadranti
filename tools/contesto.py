@@ -6,7 +6,7 @@ Uso:
   python3 tools/contesto.py africa latam    # solo alcune aree
   python3 tools/contesto.py mena --incipit  # in più: come sono costruiti gli ultimi 5 editoriali
 Stampa, per area: i titoli delle notizie degli ultimi 7 giorni (per evitare doppioni),
-gli ultimi 3 editoriali sull'area, tutte le letture degli ultimi 14 giorni (più l'ultima, se più vecchia) e le crisi in evidenza attive con l'ultima voce.
+gli ultimi 3 editoriali sull'area, tutte le letture degli ultimi 14 giorni (più l'ultima, se più vecchia; con * quelle degli ultimi 7, le cui istituzioni non si ripetono) e le crisi in evidenza attive con l'ultima voce.
 """
 import json, os, sys
 from datetime import date, timedelta
@@ -36,6 +36,7 @@ def main(aree):
     oggi = date.today()
     limite = (oggi - timedelta(days=7)).isoformat()
     limite_le = (oggi - timedelta(days=14)).isoformat()
+    limite_ist = (oggi - timedelta(days=7)).isoformat()  # istituzioni bloccate: 7 giorni (Marco, 25/12)
     notizie = carica('notizie'); editoriali = carica('editoriali')
     letture = carica('letture'); crisi = carica('evidenza')
     for a in aree:
@@ -54,9 +55,9 @@ def main(aree):
         le = sorted((l for l in letture if l.get('area') == a), key=lambda l: l['data'], reverse=True)
         le = [l for l in le if l['data'] >= limite_le] or le[:1]
         if le:
-            print('Letture degli ultimi 14 giorni (istituzioni da non ripetere):')
+            print('Letture degli ultimi 14 giorni (* = istituzione da non ripetere, ultimi 7 giorni):')
             for l in le:
-                print(f"  {l['data']}  {(l.get('fonte') or {}).get('nome', '')}: {l.get('titolo', '')}")
+                print(f"  {'*' if l['data'] >= limite_ist else ' '}{l['data']}  {(l.get('fonte') or {}).get('nome', '')}: {l.get('titolo', '')}")
         cr = [c for c in crisi if c.get('area') == a and c.get('attiva')]
         if cr:
             print('Crisi in evidenza attive:')

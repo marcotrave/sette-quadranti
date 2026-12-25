@@ -66,6 +66,8 @@ sessioni o ricerche "extended", stima il costo e chiedi.
   classifica; il 23/12 rivedere con Marco la scelta delle prime sei.
 - Fatto il 16/12 (decisione di Marco): contesto.py ordina per data e mostra tutte le letture degli ultimi 14 giorni;
   aperta la crisi "somalia". Nel controllo del 23/12 verificare che le istituzioni non si ripetano più.
+- 25/12 (decisione di Marco): il divieto di ripetere la stessa istituzione nello stesso quadrante scende da 14 a 7
+  giorni (letture.md, controllo.md); contesto.py mostra ancora 14 giorni e segna con * le letture degli ultimi 7.
 - Parallel: tenuto per le notizie con tetto di un terzo alle fonti fuori elenco (decisione di Marco, 16/12); non esteso a
   editoriale e letture. Da guardare il 23/12: "% fuori elenco" e accuse rettificate nelle notizie.
 - Parallel, regole del 23/12 (decisione di Marco): una chiamata alla volta, attesa di un minuto sui 429, 95 chiamate web

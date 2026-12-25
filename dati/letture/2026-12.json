@@ -1,6 +1,24 @@
 [
  {
   "data": "2026-12-25",
+  "area": "mena",
+  "titolo": "Eisenkot e Trump: il contenimento nucleare dell'Iran scavalca la questione palestinese",
+  "fonte": {
+   "nome": "Al-Quds (edizione inglese) – Opinions",
+   "titolo": "Anticipated Shifts in Washington and Tel Aviv: The Trump-Eisenkot Meeting Between the Priority of the Iranian File and the Marginalization of the Palestinian Cause",
+   "prospettiva": "Gerusalemme Est, principale quotidiano palestinese, indipendente; commento firmato dal suo editorialista a Washington",
+   "lingua": "inglese",
+   "autore": "Said Arikat",
+   "qualifica": "editorialista di Al-Quds, sede di Washington",
+   "data": "2026-12-23",
+   "url": "https://alquds.com/en/posts/531403-anticipated-shifts-in-washington-and-tel-aviv-the-trump-eisenkot-meeting-between"
+  },
+  "testo": "Per Arikat il primo incontro a Mar-a-Lago tra il presidente statunitense Donald Trump e il primo ministro israeliano Gadi Eisenkot sposta l'asse della relazione: dal rovesciamento del regime iraniano al solo blocco della bomba. Eisenkot, ex capo di stato maggiore, non crede che un regime cada dal cielo e punta sui circa 440 chili di uranio altamente arricchito; Trump vuole evitare nuove guerre. L'intesa ridurrebbe il rischio di escalation diretta, purché Teheran resti sotto la soglia nucleare. Il prezzo, sostiene l'autore, lo pagano i palestinesi: Gaza e Cisgiordania restano voci di agenda, mentre la normalizzazione con l'Arabia Saudita è data per vicina ignorando la richiesta saudita di un percorso verso lo Stato palestinese. Segnali: i 3,8 miliardi annui di aiuti militari, l'ultimatum sul disarmo di Hamas, il negoziato con Riad.",
+  "perche": "Legge l'incontro dal lato palestinese, che i resoconti israeliani e americani trattano come contorno. Ma l'argomento sul contenimento poggia su fonti israeliane anonime, e la tesi della marginalizzazione presume, senza dimostrarlo, che un vertice sull'Iran avrebbe potuto produrre altro su Gaza.",
+  "id": "2026-12-25_mena"
+ },
+ {
+  "data": "2026-12-25",
   "area": "africa",
   "titolo": "Sud Sudan, con le primarie l'SPLM sfoltisce la vecchia guardia senza riformarsi",
   "fonte": {

@@ -28,12 +28,12 @@
    },
    {
     "titolo": "Stati Uniti: la nuova strategia cyber del Pentagono affida ad aziende private l'esecuzione di operazioni contro gli avversari",
-    "sintesi": "Il 24 dicembre il dipartimento della Difesa pubblica la sintesi non classificata della strategia cyber 2026, la prima dal 2023, che lega più strettamente le operazioni digitali alle campagne militari e introduce le «operazioni cyber come servizio»: il dipartimento indica l'obiettivo e consorzi di aziende preselezionate, ingaggiate con contratti flessibili, eseguono la missione con mezzi e personale propri sotto la supervisione militare. Per l'assistente segretaria alla Difesa per la politica cyber Katie Sutton non si tratta di «hackback» né di lettere di corsa, perché tutto avviene sotto l'autorità del dipartimento; il documento non indica quali aziende potranno partecipare né, secondo The Record, quale agenzia vigilerà.",
+    "sintesi": "Il 24 dicembre il dipartimento della Difesa pubblica la sintesi non classificata della strategia cyber 2026, la prima dal 2023, che lega più strettamente le operazioni digitali alle campagne militari e introduce le «operazioni cyber come servizio»: il dipartimento indica l'obiettivo e consorzi di aziende preselezionate, ingaggiate con contratti flessibili, eseguono la missione con mezzi e personale propri sotto la supervisione militare. L'assistente segretaria alla Difesa per la politica cyber Katie Sutton riassume così il modello: il dipartimento definisce l'obiettivo, l'industria porta tecniche, infrastrutture e personale sotto stretta supervisione; il documento non indica quali aziende potranno partecipare né, secondo The Record, quale agenzia vigilerà.",
     "natura": "fatto",
     "quando": "2026-12-24",
     "fonti": [
      {
-      "nome": "Dipartimento della Difesa degli Stati Uniti, sintesi non classificata",
+      "nome": "Governo degli Stati Uniti – dipartimento della Difesa, sintesi non classificata",
       "titolo": "2026 Cyber Strategy – Unclassified Summary",
       "url": "https://www.govexec.com/media/general/embargoed_-_unclassified_summary_of_dow_2026_cyber_strategy.pdf"
      },
@@ -418,7 +418,7 @@
       "url": "https://www.politico.eu/article/trumps-christmas-gift-to-europe-parmesan-in-a-can-cheese-geographical-indicators-us-farm-bill"
      },
      {
-      "nome": "Congresso degli Stati Uniti, testo della legge (H.R. 11270, sezione 3202)",
+      "nome": "Governo degli Stati Uniti – testo della legge agricola (H.R. 11270, sezione 3202)",
       "titolo": "Farm bill, enrolled text",
       "url": "https://govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm"
      }

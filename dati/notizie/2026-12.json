@@ -295,6 +295,82 @@
  },
  {
   "data": "2026-12-25",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "Chip: Trump annuncia che firmerà la stretta sull'export verso la Cina votata all'unanimità dal Congresso, Pechino minaccia «contromisure risolute»",
+    "sintesi": "Il 24 dicembre, dopo giorni in cui aveva lasciato aperta l'ipotesi del veto, il presidente statunitense Donald Trump dice alla NBC che firmerà «appena gli arriverà» la legge sui controlli all'export di chip avanzati e macchinari per semiconduttori, pur ritenendo che «può causare molti problemi»: il testo obbliga le aziende a tracciare i chip contro il contrabbando, dà al Congresso più voce sulle licenze e chiede agli alleati di allinearsi sui macchinari. L'ambasciata cinese a Washington chiede di fermare l'iter e minaccia «contromisure risolute», come il ministero del Commercio di Pechino già il 22; la firma arriva il giorno dopo la proroga di sei mesi della tregua commerciale di Busan, mentre secondo indiscrezioni riprese dalla stampa la Cina valuta restrizioni più ampie sulle terre rare.",
+    "natura": "fatto",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "CNA Singapore",
+      "titolo": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
+      "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406"
+     },
+     {
+      "nome": "South China Morning Post",
+      "titolo": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures?module=top_story&pgtype=section"
+     },
+     {
+      "nome": "Xinhua (agenzia di Stato cinese), voce ufficiale",
+      "titolo": "China will resolutely take countermeasures if the United States insists on its course",
+      "url": "https://english.news.cn/20261222/b41e6ee68d1e49c3ac4b854b641fe68e/c.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Commercio: con la nuova legge agricola Washington difenderà all'estero l'uso di «parmesan», «feta» e «camembert», i produttori europei insorgono",
+    "sintesi": "La legge agricola statunitense firmata da Trump il 23 dicembre, approvata dal Senato il 18 con 88 voti contro 9, contiene una sezione (3202) che introduce i «termini prioritari», nomi alimentari che Washington considera generici, da parmesan e gorgonzola a feta, brie, camembert e prosciutto: il dipartimento dell'Agricoltura dovrà aiutare il rappresentante per il Commercio a difenderne l'uso da parte dei produttori americani nei mercati terzi, anche negli accordi commerciali. Le denominazioni protette restano valide nell'UE, ma la loro tutela fuori dall'Europa diventa materia di negoziato; il 24 i produttori francesi parlano di colpo pesante, mentre il governo italiano ha già chiesto ai commissari europei al Commercio e all'Agricoltura una risposta e la Commissione ha detto il 22 di stare esaminando il testo.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "France 24 (AFP)",
+      "titolo": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+      "url": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names"
+     },
+     {
+      "nome": "Politico Europe",
+      "titolo": "Trump’s Christmas gift to Europe: Parmesan in a can",
+      "url": "https://www.politico.eu/article/trumps-christmas-gift-to-europe-parmesan-in-a-can-cheese-geographical-indicators-us-farm-bill"
+     },
+     {
+      "nome": "Congresso degli Stati Uniti, testo della legge (H.R. 11270, sezione 3202)",
+      "titolo": "Farm bill, enrolled text",
+      "url": "https://govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm"
+     }
+    ]
+   },
+   {
+    "titolo": "ONU: veto russo sulla chiusura del Meccanismo residuale dei tribunali per l'ex Jugoslavia e il Ruanda, che resta senza un piano",
+    "sintesi": "Il 23 dicembre, due giorni dopo la bocciatura del testo congolese, il Consiglio di sicurezza vota una bozza di compromesso presentata da nove membri, Stati Uniti compresi, per ridimensionare e chiudere gradualmente il Meccanismo residuale per i tribunali penali internazionali (IRMCT), trasferendone funzioni come l'esecuzione delle pene e gli archivi: nove voti a favore, cinque astensioni (Cina, RD Congo, Liberia, Pakistan, Somalia) e il veto della Russia, che considera scaduto il mandato a giugno e chiedeva tra l'altro il trasferimento dei condannati nei loro Paesi. Regno Unito e Francia deplorano il veto, che secondo Parigi impedisce anche risparmi rilevanti mentre l'ONU chiude il bilancio.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "Governo britannico, dichiarazione di voto all'ONU",
+      "titolo": "We are committed to continuing to work with Council members to ensure the legacy of the IRMCT as a cornerstone of international justice is maintained",
+      "url": "https://www.gov.uk/government/speeches/we-are-committed-to-continuing-to-work-with-council-members-to-ensure-the-legacy-of-the-irmct-as-a-cornerstone-of-international-justice-is-maintained-"
+     },
+     {
+      "nome": "Missione permanente della Francia all'ONU",
+      "titolo": "IRMCT | France is committed to the adoption of a resolution that will allow for an orderly and responsible transition",
+      "url": "https://onu.diplomatie.gouv.fr/en/irmct-france-committed-adoption-resolution-will-allow-orderly-and-responsible-transition-toward"
+     },
+     {
+      "nome": "Missione permanente della Russia all'ONU, voce ufficiale",
+      "titolo": "Remarks on the International Residual Mechanism for Criminal Tribunals",
+      "url": "https://russiaun.ru/en/news/221122026"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-25_globale"
+ },
+ {
+  "data": "2026-12-25",
   "area": "europa",
   "voci": [
    {

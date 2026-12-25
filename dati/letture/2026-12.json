@@ -37,6 +37,24 @@
  },
  {
   "data": "2026-12-25",
+  "area": "globale",
+  "titolo": "ONU, una reggente per due mesi non scioglie la paralisi dei permanenti",
+  "fonte": {
+   "nome": "Council on Foreign Relations – Expert Take",
+   "titolo": "A Caretaker Secretary-General Won't End the UN Leadership Deadlock",
+   "prospettiva": "New York, centro studi statunitense di politica estera, apartitico; prospettiva statunitense",
+   "lingua": "inglese",
+   "autore": "Sam Vigersky",
+   "qualifica": "expert fellow del CFR, già capo negoziatore statunitense per le questioni umanitarie all'ONU (2019-2024)",
+   "data": "2026-12-22",
+   "url": "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock"
+  },
+  "testo": "Affidare a Catherine Pollard, funzionaria ONU guianese, la guida dell'organizzazione dal 1° gennaio al 28 febbraio copre il vuoto lasciato dal segretario generale uscente António Guterres, ma secondo Vigersky non tocca la causa. Lo stallo sulla successione è il sintomo di una crisi più larga: un Consiglio di sicurezza che nel 2026 ha prodotto pochissimo e da oltre dieci anni non autorizza nuove missioni di pace. Stati Uniti e Russia, senza spiegarlo, bloccano la costaricana Rebeca Grynspan, la più sostenuta; Londra frena l'emiratina Lana Nusseibeh per il Sudan. L'autore attribuisce parte della colpa a Guterres, che ha chiesto di rado nuove missioni, per esempio su Haiti. Segnali: il successore di Mike Waltz come ambasciatore statunitense, l'effetto dei cinque nuovi membri del Consiglio, eventuali nomi nuovi o una proroga della reggenza.",
+  "perche": "Sposta il problema dai candidati al funzionamento del Consiglio. Ma non chiarisce perché Washington e Mosca respingano Grynspan, punto decisivo per la sua tesi strutturale, e il rimprovero a Guterres trascura che un segretario generale non può imporre missioni ai permanenti.",
+  "id": "2026-12-25_globale"
+ },
+ {
+  "data": "2026-12-25",
   "area": "africa",
   "titolo": "Sud Sudan, con le primarie l'SPLM sfoltisce la vecchia guardia senza riformarsi",
   "fonte": {

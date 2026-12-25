@@ -33,7 +33,8 @@ ricerche.
      attribuzioni, citazioni e rimandi [n]. Se una frase è corretta e chiara, lasciala com'è: il tuo gusto non è un
      difetto.
    - Titolo: scrivi tre alternative secondo la regola "Titolo" di editoriale.md e tieni la migliore fra queste e quella
-     pubblicata. Il titolo non afferma più di quanto il testo sostenga. Se cambi il titolo, controlla che il sommario
+     pubblicata. Il titolo non afferma più di quanto il testo sostenga. Un titolo con nomi propri tecnici (navi, giacimenti,
+     progetti, sigle, leggi) è oscuro: va cambiato (decisione di Marco, 25/12). Se cambi il titolo, controlla che il sommario
      regga ancora.
    - Voto: 5 solo se non hai cambiato nulla; 4 se hai ritoccato una o due frasi; 3 o meno se ne hai riscritte di più o
      se il titolo era oscuro. Vale il voto dato PRIMA delle correzioni, anche quando poi passa.

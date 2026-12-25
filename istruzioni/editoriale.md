@@ -56,7 +56,10 @@ Niente AllAfrica. Le analisi di contesto possono essere vecchie di mesi, purché
 - Titolo: 6-10 parole, un solo enunciato, senza due punti, asciutto e assertivo. Dice chi fa che cosa e con quale
   conseguenza, senza formule astratte (decisione di Marco, 17/12): «Per fermare Trump in Iran il Congresso espone gli
   alleati», non «Lo scontro sull'Iran indebolisce il freno ai ritiri dagli alleati». Un titolo
-  con il «ma» va bene solo se i due termini si oppongono davvero e se dice la conseguenza (decisione di Marco, 18/12). Sommario: 1-2 frasi sulla conseguenza o
+  con il «ma» va bene solo se i due termini si oppongono davvero e se dice la conseguenza (decisione di Marco, 18/12). Niente nomi propri tecnici che il lettore
+  colto non riconosce (navi, giacimenti, progetti, sigle, leggi): si nominano i Paesi e le cose con il loro nome comune
+  («L'Argentina sfida il Cile sulle rotte e rischia il gas», non «Contro il Danstar Milei allontana Vaca Muerta dal
+  Pacifico»; decisione di Marco, 25/12). Sommario: 1-2 frasi sulla conseguenza o
   la posta in gioco, senza ripetere il primo paragrafo (lo script rifiuta il 50% di parole in comune).
 
 ## Contesto e continuità (decisione di Marco, 23/12)

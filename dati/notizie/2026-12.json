@@ -1,5 +1,86 @@
 [
  {
+  "data": "2026-12-25",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Cuba: Trinidad e Tobago declassa le relazioni diplomatiche e ritira il personale dall'Avana, Trump rinvia di «due settimane» la scelta sull'uso della forza",
+    "sintesi": "Il 24 dicembre il ministero degli Esteri e della CARICOM (Comunità caraibica) di Trinidad e Tobago annuncia il declassamento immediato delle relazioni diplomatiche con Cuba e il ritiro dei suoi diplomatici dall'Avana, senza indicarne il motivo e mantenendo i rapporti consolari; il ministero degli Esteri cubano parla invece di rottura e di «sottomissione» del governo della premier Kamla Persad-Bissessar alla politica statunitense. Il giorno prima, in un'intervista al Wall Street Journal (a pagamento, ripresa da El País), il presidente statunitense Donald Trump osserva che l'isola, a differenza del Venezuela, «non ha petrolio» e che la caduta del governo potrebbe richiedere più tempo, mentre il segretario di Stato Marco Rubio, secondo il quotidiano, frena su un'operazione senza obiettivi chiari; il 24 Trump dice alla NBC che deciderà «nelle prossime due settimane». Per il politologo cubano Orestes Díaz Rodríguez, su Latinoamérica21, la finestra di un'azione si chiude il 3 gennaio 2027, quando si insedia il Congresso a maggioranza democratica.",
+    "natura": "fatto",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "Trinidad Guardian (Port of Spain)",
+      "titolo": "Government moves to withdraw diplomats from Havana",
+      "url": "https://www.guardian.co.tt/news/government-moves-to-withdraw-diplomats-from-havana-6.2.2737592.c5c5543a4c"
+     },
+     {
+      "nome": "Ministero degli Esteri di Cuba (MINREX), voce ufficiale",
+      "titolo": "Cuba rechaza la total sumisión del gobierno trinitario a la política imperialista de agresión y bloqueo",
+      "url": "https://cubaminrex.cu/es/cuba-rechaza-la-total-sumision-del-gobierno-trinitario-la-politica-imperialista-de-agresion-y"
+     },
+     {
+      "nome": "El País América",
+      "titolo": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
+      "url": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html"
+     },
+     {
+      "nome": "Latinoamérica21",
+      "titolo": "¿Por qué no se ha producido el cambio de régimen en Cuba?",
+      "url": "https://latinoamerica21.com/es/por-que-no-se-ha-producido-el-cambio-de-regimen-en-cuba"
+     }
+    ]
+   },
+   {
+    "titolo": "Haiti: polizia e soldati salvadoregni attaccano Village-de-Dieu e Martissant, per l'ONU 340.000 persone a Carrefour hanno bisogno di aiuto urgente",
+    "sintesi": "Il 23 dicembre la Polizia nazionale haitiana, con la Task Force e i soldati inviati dal presidente salvadoregno Nayib Bukele, apre una nuova offensiva con 16 blindati e droni contro la banda 5 Segond a Village-de-Dieu e Martissant, all'ingresso sud di Port-au-Prince sulla strada nazionale 2; non ci sono ancora bilanci. Lo stesso giorno l'OCHA, l'ufficio umanitario dell'ONU, lancia un piano d'urgenza da 60 milioni di dollari per Carrefour, dove dopo tre settimane di combattimenti circa 340.000 persone hanno bisogno di aiuto urgente e oltre 39.000 sono fuggite. Bukele annuncia il rientro volontario di 293 militari salvadoregni, sostituiti da altrettanti volontari.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "Le National (Port-au-Prince)",
+      "titolo": "Haïti : kidnappings, attaques meurtrières et violences armées continuent de marquer la fin de 2026",
+      "url": "https://www.lenational.org/article/politique/8799/haiti-kidnappings-attaques-meurtrieres-et-violences-armees-continuent-de-marquer-la-fin-de-2026"
+     },
+     {
+      "nome": "Radio-Canada (emittente pubblica canadese)",
+      "titolo": "Haïti : 340 000 personnes ont besoin d’une aide urgente, alerte l’ONU",
+      "url": "https://ici.radio-canada.ca/article/info/2309414/onu-haiti-besoin-aide-urgente-population"
+     },
+     {
+      "nome": "EFE",
+      "titolo": "Bukele: 293 soldados salvadoreños de misión en Haití deciden regresar a El Salvador",
+      "url": "https://efe.com/mundo/2026-12-24/bukele-soldados-salvadorenos-regresan-mision-haiti"
+     }
+    ]
+   },
+   {
+    "titolo": "Cile-Argentina: Santiago protesta per una pattuglia della Gendarmeria argentina nel Campo de Hielo Sur, mentre il cargo Danstar per le Falkland/Malvinas slitta a gennaio",
+    "sintesi": "Il 23 dicembre il ministero degli Esteri cileno invia a Buenos Aires una nota diplomatica per la pattuglia che reparti d'alta montagna della Gendarmeria argentina hanno condotto dall'11 al 14 dicembre al Circo de los Altares, nel Campo de Hielo Sur, tratto di confine ancora da demarcare: secondo Santiago l'accordo del 1998 e la prassi bilaterale chiedono di notificare in anticipo queste attività; il Senato cileno ha convocato una seduta segreta per il 4 gennaio 2027. Resta aperta la disputa sul cargo cileno Danstar, che riaprirebbe la rotta Punta Arenas-Stanley sospesa dal 2011: Buenos Aires chiede un'autorizzazione per scalare nell'arcipelago, la compagnia rifiuta invocando il passaggio inoffensivo e la partenza è rinviata alla prima settimana di gennaio. Le due vicende arrivano dopo che l'11 dicembre l'Argentina ha chiuso la missione del suo ambasciatore a Santiago.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "Infobae",
+      "titolo": "Chile envió una nota diplomática por incursión de Gendarmería argentina a Campos de Hielo Sur",
+      "url": "https://www.infobae.com/america/america-latina/2026/12/24/chile-envio-una-nota-diplomatica-por-incursion-de-gendarmeria-argentina-a-campos-de-hielo-sur?app=true"
+     },
+     {
+      "nome": "Río Negro (Argentina)",
+      "titolo": "Chile envió una nota diplomática a Argentina por el patrullaje de Gendarmería en Campo de Hielo Sur",
+      "url": "https://www.rionegro.com.ar/politica/campos-de-hielo-sur-chile-envio-una-nota-a-argentina-por-gendarmeria-4848173"
+     },
+     {
+      "nome": "MercoPress",
+      "titolo": "Chilean cargo ship Danstar, set to reopen Falklands route, carries a debt lien",
+      "url": "https://en.mercopress.com/2026/12/24/chilean-cargo-ship-danstar-set-to-reopen-falklands-route-carries-a-debt-lien"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-25_latam"
+ },
+ {
   "data": "2026-12-24",
   "area": "nordamerica",
   "voci": [

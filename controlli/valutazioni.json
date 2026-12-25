@@ -509,5 +509,34 @@
    "Con la legge sui chip il Congresso sfida la tregua di Trump"
   ],
   "note": "Il titolo pubblicato affermava come fatto («toglie») ciò che il testo presenta come condizionato alla firma o al nuovo Congresso; scelto il primo perché conserva immagine e voce senza affermare troppo (la variante con «unanime» superava le 10 parole). Il sommario regge. Struttura 4: l'attacco «data + attore + verbo» con il 17 dicembre ripete quello del 21/12 e del 23/12, ma la sequenza è diversa. Fonti: [3] Roll Call non cita l'Iran per lo stallo della legge sulla difesa (fatto confermato dalle notizie del 21/12), lasciato. Seconda valutazione: tutti i criteri almeno 4. Ricerche: 13 WebSearch, 11 pagine aperte (1 non raggiungibile: aa.com.tr)."
+ },
+ {
+  "data": "2026-12-25",
+  "voti": {
+   "fonti": 4,
+   "completezza": 5,
+   "prospettiva": 4,
+   "struttura": 3,
+   "regole": 4,
+   "stile": 4
+  },
+  "media": 4.0,
+  "giri": 2,
+  "correzioni": [
+   "Struttura (frase che annuncia): «Entrambi i presidenti hanno un fianco interno scoperto. Kast, leader del Partito repubblicano, governa da marzo senza il Partito nazionale libertario di Johannes Kaiser, alla sua destra. Kaiser ha attaccato il comunicato il 4 settembre:» → «Kast, leader del Partito repubblicano, governa da marzo senza il Partito nazionale libertario di Johannes Kaiser, alla sua destra, e proprio Kaiser ha attaccato il comunicato il 4 settembre:»",
+   "Regole (prima menzione): «il governo di Alberto Fernández» → «il governo dell'ex presidente Alberto Fernández»",
+   "Stile (termine improprio: il 14 non si diserta un vertice del 18): «Il 14 dicembre la delegazione argentina ha disertato il vertice convocato dal Cile per il 18 con Perù e Bolivia, adducendo la vicinanza con la partenza del Danstar e l'incontro è saltato» → «Il 14 dicembre Buenos Aires ha rinunciato al vertice convocato dal Cile per il 18 con Perù e Bolivia, perché troppo vicino alla partenza del Danstar, e l'incontro è saltato»",
+   "Titolo: «Per controllare la rotta delle Malvinas Milei frena Vaca Muerta» → «Contro il Danstar Milei allontana Vaca Muerta dal Pacifico»"
+  ],
+  "non_verificabili": [
+   "Calisto «senatore indipendente»: affiliazione non indicata da BioBioChile [4]",
+   "Partenza del Danstar nella prima settimana di gennaio [18]: Perfil del 20/12 [5] scrive che il viaggio resta senza data concreta; il «dovrebbe» tiene"
+  ],
+  "titoli": [
+   "Contro il Danstar Milei allontana Vaca Muerta dal Pacifico",
+   "Sulle Malvinas Milei mette a rischio il gas per l'Asia",
+   "Per fermare il Danstar Milei allontana Vaca Muerta dal Pacifico"
+  ],
+  "note": "Verificati: 1.500 navi dal 2010 (Ravier, El Dínamo [1], testuale); citazione di Kaiser e PNL fuori dal governo [3]; vertice del 18/12 con Perù e Bolivia, rinuncia argentina del 14/12, 64 km del Campo de Hielo Sur [10]; nota cilena del 23/12 e seduta segreta del 4/1 [4]; Pérez Mackenna alla Camera, appoggio «político, más bien no operativo» [7]; Cile quarto mercato, avanzo di quasi 3 miliardi [15]; sette gasdotti e un oleodotto, comunicato del 14/5 [16]; ambasciatore Faurie richiamato venerdì 11/12 (BA Times). Imprecisioni minori non corrette (voto fonti 4): il comunicato del 3/9 dice che l'Argentina «valorará los esfuerzos» cileni contro «actividades logísticas ilegales unilaterales», non una richiesta che Santiago sottoscrive (nel comunicato congiunto la formula è argentina, il che rafforza la tesi dell'ambiguità); per Rojas [15] l'avanzo si spiega «principalmente» con l'energia, il testo omette l'avverbio e lo chiama economista (è docente dell'Istituto di studi internazionali dell'Università del Cile). Prospettiva: voci solo argentine e cilene, dichiarato; nessuna voce degli isolani nel ragionamento; MercoPress senza orientamento dichiarato. Attacco con un numero come il 22/12, ma sequenza diversa. Titolo: «frena Vaca Muerta» diceva più del testo (rallentato non è il giacimento ma il suo sbocco cileno verso l'Asia); «Per fermare il Danstar» scartato perché Buenos Aires chiede un permesso, non blocca la nave; il nuovo titolo dice chi fa che cosa con quale conseguenza in 9 parole e il sommario regge. Secondo giro: struttura 4. Ricerche: 10 WebSearch, 8 WebFetch (1 rifiutato), extended 0."
  }
 ]

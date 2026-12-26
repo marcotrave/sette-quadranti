@@ -539,5 +539,44 @@
    "Per fermare il Danstar Milei allontana Vaca Muerta dal Pacifico"
   ],
   "note": "Verificati: 1.500 navi dal 2010 (Ravier, El Dínamo [1], testuale); citazione di Kaiser e PNL fuori dal governo [3]; vertice del 18/12 con Perù e Bolivia, rinuncia argentina del 14/12, 64 km del Campo de Hielo Sur [10]; nota cilena del 23/12 e seduta segreta del 4/1 [4]; Pérez Mackenna alla Camera, appoggio «político, más bien no operativo» [7]; Cile quarto mercato, avanzo di quasi 3 miliardi [15]; sette gasdotti e un oleodotto, comunicato del 14/5 [16]; ambasciatore Faurie richiamato venerdì 11/12 (BA Times). Imprecisioni minori non corrette (voto fonti 4): il comunicato del 3/9 dice che l'Argentina «valorará los esfuerzos» cileni contro «actividades logísticas ilegales unilaterales», non una richiesta che Santiago sottoscrive (nel comunicato congiunto la formula è argentina, il che rafforza la tesi dell'ambiguità); per Rojas [15] l'avanzo si spiega «principalmente» con l'energia, il testo omette l'avverbio e lo chiama economista (è docente dell'Istituto di studi internazionali dell'Università del Cile). Prospettiva: voci solo argentine e cilene, dichiarato; nessuna voce degli isolani nel ragionamento; MercoPress senza orientamento dichiarato. Attacco con un numero come il 22/12, ma sequenza diversa. Titolo: «frena Vaca Muerta» diceva più del testo (rallentato non è il giacimento ma il suo sbocco cileno verso l'Asia); «Per fermare il Danstar» scartato perché Buenos Aires chiede un permesso, non blocca la nave; il nuovo titolo dice chi fa che cosa con quale conseguenza in 9 parole e il sommario regge. Secondo giro: struttura 4. Ricerche: 10 WebSearch, 8 WebFetch (1 rifiutato), extended 0."
+ },
+ {
+  "data": "2026-12-26",
+  "voti": {
+   "fonti": 3,
+   "completezza": 4,
+   "prospettiva": 4,
+   "struttura": 4,
+   "regole": 3,
+   "stile": 3
+  },
+  "media": 3.5,
+  "giri": 2,
+  "correzioni": [
+   "Fonti/accuse (voli emiratini su Gondar da una sola fonte, attribuiti a «fonti locali»): «secondo fonti locali citate dal Critical Threats Project … le RSF starebbero allestendo nuove basi; voli cargo legati agli Emirati atterrerebbero dall'inizio di novembre a Gondar [9]» → «secondo testate etiopi e sudanesi citate dal Critical Threats Project …, che non ha potuto confermarle, le RSF starebbero allestendo nuove basi [9]»",
+   "Fonti (Getachew più forte della fonte): «giudicava un'offensiva dal territorio etiope contraria all'interesse nazionale» → «negava che le RSF preparassero un'offensiva dal territorio etiope e giudicava un'ulteriore escalation contraria all'interesse nazionale»",
+   "Fonti (data): «In quei giorni, secondo i media di Stato sauditi, Abiy ha parlato al telefono» → «Il 24 dicembre, secondo i media di Stato sauditi, Abiy ha parlato al telefono»",
+   "Regole (ospitalità etiope presentata come fatto): «I costi dell'ospitalità» → «I costi dell'ambiguità»",
+   "Regole (soggetto incoerente): «Le guida Mohamed Hamdan Dagalo, detto Hemedti, e tengono gran parte del Darfur» → «Guidate da Mohamed Hamdan Dagalo, detto Hemedti, le RSF tengono gran parte del Darfur»",
+   "Regole (Paese alla prima menzione): «Il generale di brigata Hassan Joni» → «Il generale di brigata libanese Hassan Joni»",
+   "Stile (calco di deniability): «reggeva sulla negabilità» → «si reggeva sulla possibilità di negare»",
+   "Stile: «Trasforma una tolleranza negabile» → «Trasforma una tolleranza che si poteva negare»",
+   "Stile: «la negabilità cadrà anche a New York, e con essa la pretesa di Abiy» → «Addis Abeba non potrà più negare nemmeno a New York, e Abiy perderà la pretesa»",
+   "Stile (immagine inesatta): «retrovia della strada per Port Sudan» → «snodo della strada per Port Sudan»",
+   "Stile (articolo senza antecedente): «i droni hanno colpito» → «alcuni droni hanno colpito»",
+   "Stile (astratto che agisce): «lavora per Khartoum più che per Addis Abeba» → «giova a Khartoum più che ad Addis Abeba»",
+   "Titolo: «Dando ordini alle RSF, …» → «Dando istruzioni alle RSF, …»"
+  ],
+  "non_verificabili": [
+   "[2] Al Jazeera Net: dichiarazione di Amgad Fareid al-Tayeb (pagina non aperta; Anadolu sulla reazione sudanese non la riporta)",
+   "[6] Radio Dabanga sull'attacco a Gallabat del 25/12 (non trovata dalla ricerca)",
+   "nazionalità libanese di Hassan Joni: Al Jazeera Net non la indica, aggiunta per conoscenza nota del commentatore"
+  ],
+  "titoli": [
+   "Dando istruzioni alle RSF, Abiy diventa responsabile dei loro attacchi",
+   "Abiy dà istruzioni alle RSF e indebolisce la propria mediazione",
+   "Avvertendo le RSF, Abiy si lega ai loro attacchi"
+  ],
+  "note": "Tenuto il titolo pubblicato con «istruzioni» al posto di «ordini»: le fonti (Capital, Al Jazeera) parlano di RSF «istruite»/avvertite, non di ordini; la tesi della responsabilità è quella che il testo argomenta, il sommario regge. Secondo giro: fonti 4, regole 4. Testo primario della dichiarazione degli otto Paesi del 15/12 disponibile (MFA turco), non citato: non necessario correggere. 20 chiamate web."
  }
 ]

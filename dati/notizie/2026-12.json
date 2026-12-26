@@ -231,6 +231,36 @@
  },
  {
   "data": "2026-12-26",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "Sicurezza nucleare: dopo le nuove consegne la centrale occupata di Zaporižžja ha gasolio per circa 20 giorni in caso di blackout, l'AIEA tratta con Kyiv e Mosca una seconda linea elettrica",
+    "sintesi": "Nell'aggiornamento del 23 dicembre l'Agenzia internazionale per l'energia atomica (AIEA) riferisce che, dopo le consegne recenti, la centrale nucleare di Zaporižžja, sotto occupazione russa, ha gasolio per circa 20 giorni se perdesse di nuovo l'alimentazione esterna: il dato è emerso dall'incontro del 21 dicembre a Kaliningrad tra il direttore generale Rafael Grossi e il capo di Rosatom Alexei Likhachev. Il fabbisogno però cresce, perché in caso di blackout il gasolio servirebbe anche a riscaldare l'impianto e a trattare circa 500 metri cubi di acque reflue; l'agenzia, che il 15 dicembre aveva visto distrutta un'autocisterna di gasolio a due chilometri dalla centrale, considera prioritario ripristinare una seconda linea esterna accanto all'unica rimasta da 330 kV e ne discute con entrambe le parti.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "AIEA, Update 381",
+      "titolo": "Update 381 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine"
+     },
+     {
+      "nome": "Ukrainska Pravda",
+      "titolo": "IAEA says Zaporizhzhia Nuclear Power Plant has diesel reserves for 20 days",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069369"
+     },
+     {
+      "nome": "Interfax-Ukraine (in russo)",
+      "titolo": "Запаса дизельного топлива на ЗАЭС хватит примерно на 20 дней в случае новой потери электропитания",
+      "url": "https://ru.interfax.com.ua/news/general/1257784.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-26_globale"
+ },
+ {
+  "data": "2026-12-26",
   "area": "europa",
   "voci": [
    {

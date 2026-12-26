@@ -6,8 +6,9 @@ singole frasi e sul titolo intervieni secondo il criterio 6. Budget: al massimo 
 ricerche.
 
 ## Criteri (da 1 a 5: 5 nessun difetto, 4 difetti minori, 3 o meno da correggere)
-1. Fonti. Scegli le tre affermazioni più delicate (numeri, attribuzioni, voti, date, citazioni) e verifica che la fonte
-   dica esattamente quello. Per aprirla cercane titolo o testata e parole chiave con WebSearch e apri il link dei
+1. Fonti. Scegli da cinque a sei affermazioni (decisione di Marco, 26/12): prima le parafrasi di dichiarazioni e le date
+   di fatti e dichiarazioni, che sono gli errori più frequenti, poi numeri, attribuzioni, voti e citazioni. Verifica che
+   la fonte dica esattamente quello, senza renderlo più forte, e che la data sia la sua. Per aprirla cercane titolo o testata e parole chiave con WebSearch e apri il link dei
    risultati: gli indirizzi scritti nell'editoriale non si aprono direttamente. Se il testo contiene accuse a persone,
    aziende o organizzazioni, controllale tutte, oltre alle tre, secondo la regola di comuni.md: un'accusa che non la
    rispetta porta il voto sotto 4 e va corretta o tolta.

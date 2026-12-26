@@ -166,6 +166,12 @@ sarcasmo né caricatura.
 2. Controlla se un editoriale precedente ha trattato lo stesso tema (campo "precedente"). Scegli UNA idea portante; approfondisci con 6-10 ricerche (almeno una nella lingua della regione) e 2-3 letture di
    analisi o reportage, almeno una della regione.
 3. Scrivi, con titolo, sommario e carta; poi misura_stile.py e correzioni (vedi "Ritmo e misura").
+   Prima di salvare, controllo delle accuse (decisione di Marco, 26/12): elenca ogni frase che attribuisce a una persona,
+   un'azienda, un'organizzazione o uno Stato un reato o una condotta disonorevole (armare un gruppo armato, ospitarne le
+   basi, violare sanzioni o embarghi, corruzione, crimini di guerra), anche al condizionale o come sfondo. Per ciascuna
+   applica la regola di comuni.md: atto ufficiale o due fonti indipendenti, accusa attribuita a chi la formula, replica
+   dell'interessato. Se una condizione manca, togli l'accusa prima di salvare; non presentare come fatto ciò che
+   l'interessato nega.
 4. SALVA SUBITO e pubblica con tools/pubblica.sh, prima della verifica.
 5. Verifica: riapri la fonte delle due o tre affermazioni più delicate (numeri, attribuzioni, elenchi) e controlla che
    dica esattamente quello e che negli elenchi non manchi nessuno. Non rendere più forte ciò che la fonte dice: "non

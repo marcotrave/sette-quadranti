@@ -1,6 +1,92 @@
 [
  {
   "data": "2026-12-26",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Kuwait-Iraq: secondo il Kuwait i droni della notte di Natale sono partiti dall'Iraq, Kataib Hezbollah rivendica un attacco a una base americana nell'emirato",
+    "sintesi": "Il 25 dicembre il ministero degli Esteri kuwaitiano accusa «fazioni, milizie e gruppi armati» di aver lanciato dal territorio iracheno i droni intercettati la sera del 24, parla di grave escalation in violazione della risoluzione 2817 del Consiglio di sicurezza, chiede al governo del premier iracheno Ali al-Zaidi di impedire nuovi attacchi e si riserva il diritto all'autodifesa previsto dall'articolo 51 della Carta ONU; Arabia Saudita, Egitto, Giordania ed Emirati condannano. Poche ore dopo la milizia filoiraniana Kataib Hezbollah rivendica un attacco a una base statunitense in Kuwait come risposta al raid di inizio settimana nel Dhi Qar, attribuito agli Stati Uniti, in cui erano morti un suo comandante e tre iraniani; né Kuwait né Washington confermano danni. È la prima rivendicazione del gruppo da aprile e arriva dieci giorni dopo l'ordine di al-Zaidi di sciogliere le tre brigate delle Forze di mobilitazione popolare legate alla milizia.",
+    "natura": "fatto",
+    "quando": "2026-12-25",
+    "fonti": [
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Kuwait accuses armed groups in Iraq of launching drone attack on Thursday",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/25/kuwait-accuses-armed-groups-in-iraq-of-launching-drone-attack-on-thursday"
+     },
+     {
+      "nome": "Shafaq News (Baghdad)",
+      "titolo": "Kataib Hezbollah claims US base attack in Kuwait",
+      "url": "https://shafaq.com/en/Iraq/Kataib-Hezbollah-claims-attack-on-US-base-in-Kuwait"
+     },
+     {
+      "nome": "Middle East Eye (dal feed)",
+      "titolo": "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Baghdad's balancing act: Iraq targets armed groups, courts US oil giants",
+      "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants"
+     }
+    ]
+   },
+   {
+    "titolo": "Iran-Australia: Teheran dichiara «organizzazione terroristica» la Marina australiana per ritorsione contro la lista dei Pasdaran",
+    "sintesi": "Il 25 dicembre il ministero degli Esteri iraniano designa come organizzazione terroristica la Marina militare australiana, applicando l'articolo 7 della legge del 2019 che prevede misure reciproche contro i Paesi che seguono gli Stati Uniti nel colpire il Corpo delle guardie della rivoluzione islamica (IRGC, i Pasdaran); la risposta riguarda la decisione con cui Canberra, nel novembre 2025, aveva inserito i Pasdaran tra gli Stati sponsor del terrorismo, che per Teheran viola il diritto internazionale. Il ministero non indica misure concrete. Il dipartimento degli Esteri australiano replica che l'Iran resta una forza destabilizzante per il suo programma nucleare, il sostegno alle milizie regionali e la repressione all'estero.",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-25",
+    "fonti": [
+     {
+      "nome": "Guardian",
+      "titolo": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb"
+     },
+     {
+      "nome": "Tehran Times (quotidiano governativo iraniano)",
+      "titolo": "Iran designates Australian Navy as terrorist organization",
+      "url": "https://www.tehrantimes.com/news/533451/Iran-designates-Australian-Navy-as-terrorist-organization"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "Iran designates Australian navy 'terrorist organization' in retaliation",
+      "url": "http://www.aa.com.tr/en/middle-east/iran-designates-australian-navy-terrorist-organization-in-retaliation/4171273"
+     }
+    ]
+   },
+   {
+    "titolo": "Siria: arrestati a Damasco l'ex viceministro della Difesa di Assad Talal Tlass e il figlio, ufficiale della Quarta divisione",
+    "sintesi": "Il 25 dicembre le forze di sicurezza interna siriane annunciano l'arresto a Damasco del generale in congedo Talal Mustafa Tlass, viceministro della Difesa dal 2012 al 2016 dopo aver comandato il Terzo corpo d'armata, e del figlio Mustafa Talal Tlass, già comandante di un battaglione della Quarta divisione, il reparto guidato da Maher al-Assad; entrambi sono deferiti alle autorità competenti per le indagini, senza che il ministero dell'Interno renda noti i capi d'accusa. Nel 2011 l'UE aveva sanzionato Talal Tlass, allora vicecapo di stato maggiore per la logistica, ritenendolo responsabile delle violenze contro i manifestanti. L'arresto segue di due giorni la condanna a morte dell'ex capo della polizia militare. Un rapporto del 9 dicembre dell'Arab Reform Initiative osserva che le organizzazioni siriane per i diritti umani restano divise sul passare dalla giustizia internazionale a istituzioni nazionali che non rispettano ancora gli standard internazionali.",
+    "natura": "fatto",
+    "quando": "2026-12-25",
+    "fonti": [
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "سوريا.. القبض على نائب وزير الدفاع في النظام المخلوع ونجله",
+      "url": "https://aa.com.tr/ar/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%82%D8%A8%D8%B6-%D8%B9%D9%84%D9%89-%D9%86%D8%A7%D8%A6%D8%A8-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%88%D8%B9-%D9%88%D9%86%D8%AC%D9%84%D9%87/4171385"
+     },
+     {
+      "nome": "Euronews (in arabo)",
+      "titolo": "الأمن السوري يوقف نائبًا سابقًا لوزير الدفاع في عهد الأسد ونجله",
+      "url": "https://arabic.euronews.com/2026/12/25/arrest-talal-tlass-mustafa-tlass-syria-deputy-defense-minister"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "سوريا.. طلال طلاس نائب وزير الدفاع السابق ونجله في قبضة الأمن",
+      "url": "https://www.ajnet.me/news/2026/12/25/%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d8%a5%d8%b7%d8%a7%d8%ad%d8%a9-%d8%a8%d8%b7%d9%84%d8%a7%d9%84-%d8%b7%d9%84%d8%a7%d8%b3-%d9%88%d9%86%d8%ac%d9%84%d9%87-%d9%81%d9%8a-%d9%82%d8%a8%d8%b6%d8%a9"
+     },
+     {
+      "nome": "Arab Reform Initiative",
+      "titolo": "In a Time of Transition: Lessons for (and from) the Syrian Human Rights Movement",
+      "url": "https://www.arab-reform.net/wp-content/uploads/2026/12/ENGLISH-2026-12-In-a-Time-of-Transition.pdf"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-26_mena"
+ },
+ {
+  "data": "2026-12-26",
   "area": "latam",
   "voci": [
    {

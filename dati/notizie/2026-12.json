@@ -1,6 +1,82 @@
 [
  {
   "data": "2026-12-26",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti-Cuba: una base navale di spedizione americana con elicotteri a 12 km dalla costa nord dell'isola, Trump non esclude il cambio di regime e dice che Rubio parla «molto» con l'Avana",
+    "sintesi": "Il 24 dicembre i passeggeri di una nave da crociera filmano la USS Hershel «Woody» Williams, base navale di spedizione della Marina statunitense con elicotteri sul ponte, a circa 12 km da Playa Covarrubias, sulla costa settentrionale di Cuba; secondo l'AFP i dati di tracciamento mostravano due unità militari americane al largo dell'isola, dopo le esercitazioni annunciate vicino a Guantánamo. Lo stesso giorno il presidente Donald Trump, che deciderà «nelle prossime due settimane» se intervenire, definisce Cuba una «nazione fallita» in uno «stato molto indebolito», dice che il segretario di Stato Marco Rubio parla «molto» con l'Avana e alla domanda sul cambio di regime risponde «vedremo». L'ambasciatore cubano all'ONU Ernesto Soberón Guzmán replica che un attacco violerebbe il diritto internazionale e che l'Avana è pronta a difendersi ma vuole un dialogo tra pari.",
+    "natura": "fatto",
+    "quando": "2026-12-25",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "US warship spotted off Cuban coast as fears of strike grow",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+     },
+     {
+      "nome": "AFP",
+      "titolo": "Trump says weighing whether Cuba military action necessary: NBC",
+      "url": "https://www.afp.com/en/trump-says-weighing-whether-cuba-military-action-necessary-nbc"
+     },
+     {
+      "nome": "The Hill",
+      "titolo": "Cuba's UN Ambassador warns US against invasion, calls for dialogue between countries",
+      "url": "http://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: il dipartimento dell'Energia propone le regole per bloccare trasformatori, inverter e software di rete di origine estera ritenuti a rischio, senza nominare la Cina",
+    "sintesi": "Il 23 dicembre il dipartimento dell'Energia pubblica la proposta di regolamento che attua l'ordine esecutivo 14421 del 26 agosto sull'emergenza nazionale per la rete elettrica: potrà esaminare, vietare o autorizzare con condizioni le transazioni successive a quella data su apparecchiature prodotte all'estero da «entità straniere coperte», dai trasformatori ai generatori, dalle batterie agli inverter collegati alla rete fino agli aggiornamenti di software e firmware. Il testo non vieta di per sé alcun prodotto né impone di sostituire quelli installati, procede caso per caso o per classi definite e prevede sanzioni civili fino al doppio del valore della transazione; tra le entità coperte rientrano i Paesi sotto embargo statunitense sulle armi. La Cina, grande fornitore di tecnologie energetiche, non è nominata ma può rientrarvi; la consultazione dura 60 giorni.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "Dipartimento dell'Energia degli Stati Uniti",
+      "titolo": "Energy Department Implements President Trump's Executive Order to Protect America's Electric Grid from Foreign Threats",
+      "url": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric"
+     },
+     {
+      "nome": "Utility Dive (rivista di settore)",
+      "titolo": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+      "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777"
+     },
+     {
+      "nome": "Quartz",
+      "titolo": "Energy Department proposes rule to block foreign grid equipment",
+      "url": "http://qz.com/energy-department-rule-foreign-grid-equipment-national-security-122426"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-Russia: Trump mette in dubbio la pista russa per le esplosioni di Barič in Serbia, che i servizi americani e alleati attribuiscono in via preliminare al GRU",
+    "sintesi": "Il 24 dicembre, a Mar-a-Lago, il presidente Donald Trump risponde alla domanda se dietro le esplosioni del 12 dicembre nella fabbrica di esplosivi Prva Iskra di Barič, vicino a Belgrado, che hanno ucciso 20 persone e ferito oltre 1.700, ci sia la Russia: «Perché dovrebbe essere la Russia?», ipotizza un incidente, osserva che la Serbia ha molti nemici e promette di sapere tutto «nelle prossime 24 ore». Secondo un funzionario di un governo occidentale e una fonte citati dall'AP, i servizi statunitensi e alleati sospettano un sabotaggio con droni organizzato dall'intelligence militare russa (GRU), ma la valutazione è preliminare; il Cremlino ha respinto ogni coinvolgimento e la Serbia non ha indicato una causa.",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "AP",
+      "titolo": "Trump doubts Russian involvement in Serbia blasts",
+      "url": "https://apnews.com/583b23ec4ef260ee358d07103f3134a4"
+     },
+     {
+      "nome": "RTS (radiotelevisione pubblica serba)",
+      "titolo": "Tramp o eksploziji u Bariču: Zašto bi to bila Rusija? Možda je bila nesreća, niko ne zna",
+      "url": "https://www.rts.rs/lat/vesti/politika/6114476/tramp-o-eksploziji-u-baricu-zasto-bi-to-bila-rusija-mozda-je-bila-nesreca-niko-ne-zna.html"
+     },
+     {
+      "nome": "The Moscow Times",
+      "titolo": "Kremlin denies role in Serbia explosives blast as death toll rises to 20",
+      "url": "https://themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-26_nordamerica"
+ },
+ {
+  "data": "2026-12-26",
   "area": "mena",
   "voci": [
    {

@@ -855,6 +855,20 @@
       "url": "http://www.france24.com/en/live-news/20261224-yemen-s-houthis-seize-key-peak-overlooking-besieged-city"
      }
     ]
+   },
+   {
+    "data": "2026-12-25",
+    "testo": "Un raid aereo colpisce una nave che scaricava carburante nel porto di Ras Isa, principale accesso del combustibile nel territorio houthi: per la televisione houthi al-Masirah due morti e dieci feriti e la responsabilità è saudita; la coalizione respinge l'accusa di aver colpito civili. A Taiz le forze governative sostengono di aver respinto attacchi sul fronte orientale e su quello del Sabir; secondo il direttore degli affari sociali della città oltre 4.000 famiglie sono fuggite in 24 ore, portando il totale degli sfollati a circa 65.000 famiglie.",
+    "fonti": [
+     {
+      "nome": "Shafaq News (Baghdad)",
+      "url": "https://shafaq.com/en/Middle-East/Saudi-strikes-on-Yemen-s-Ras-Issa-port-kill-two-Houthis-say"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "url": "http://www.aa.com.tr/en/middle-east/yemeni-army-repels-houthi-attacks-in-taiz/4170527"
+     }
+    ]
    }
   ],
   "id": "yemen-arabia-saudita"
@@ -1549,6 +1563,24 @@
       "url": "https://www.radiotamazuj.org/en/news/article/ethiopia-tells-sudans-rsf-to-leave-border-area"
      }
     ]
+   },
+   {
+    "data": "2026-12-25",
+    "testo": "All'alba, secondo l'esercito sudanese, combattenti delle RSF entrati dall'Etiopia attaccano le sue posizioni intorno a Gallabat, nello Stato di Gedaref; l'esercito sostiene di averli respinti con decine di morti e feriti, il governatore accusa anche forze etiopi, il valico con Metema viene chiuso e i civili fuggono. La missione sudanese all'ONU ribadisce la richiesta del 18 dicembre di una riunione urgente del Consiglio di sicurezza; Addis Abeba, che il 24 aveva promesso di non permettere attacchi dal suo territorio, respinge da tempo l'accusa di sostenere le RSF. Nei monti Nuba volontari locali contano 605 morti sospettate di malnutrizione a novembre e dicembre nella sola località di Heiban.",
+    "fonti": [
+     {
+      "nome": "Radio Dabanga",
+      "url": "https://www.dabangasudan.org/en/all-news/article/sudan-armed-forces-claim-rsf-ground-attack-repelled-as-drones-hit-el-gedaref"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+     },
+     {
+      "nome": "Sudan Tribune",
+      "url": "https://sudantribune.com/article/322589"
+     }
+    ]
    }
   ],
   "id": "guerra-sudan"
@@ -1641,6 +1673,20 @@
      {
       "nome": "The Irrawaddy (Myanmar, in esilio)",
       "url": "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-regime-battles-friendly-ethnic-force-in-southern-shan.html"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-24",
+    "testo": "Secondo il governo militare le sue colonne riprendono alle 16 il pieno controllo di Mindat, nel sud dello Stato Chin, presa nel dicembre 2024 dal Chin People's Army e dall'Arakan Army, dopo un'offensiva partita il 28 maggio e la riconquista di Kanpetlet a metà dicembre; una fonte vicina alla resistenza conferma la fine dei combattimenti in città la sera del 24, mentre gli abitanti riferiscono di circa 200 bombe sganciate il giorno prima. La presa coincide con la tregua unilaterale di Natale di 36 ore annunciata da Min Aung Hlaing, atteso dal 27 al vertice del Mekong in Cina.",
+    "fonti": [
+     {
+      "nome": "The Irrawaddy (Myanmar, in esilio)",
+      "url": "https://www.irrawaddy.com/news/burma/regime-claims-recapture-of-chin-states-mindat-after-seven-month-grind.html"
+     },
+     {
+      "nome": "Ufficio del comandante in capo delle forze armate del Myanmar (voce ufficiale)",
+      "url": "http://www.cincds.gov.mm/tatmadaw-columns-completely-recapture-mindat-township-and-surrounding-areas-chin-state-temporarily"
      }
     ]
    }
@@ -2332,6 +2378,20 @@
       "url": "http://www.kommersant.ru/doc/9207890"
      }
     ]
+   },
+   {
+    "data": "2026-12-26",
+    "testo": "La prima tregua di 48 ore scade alle 23:01 del 25 dicembre senza proroga: il Cremlino aveva detto che Putin non aveva ricevuto proposte concrete. Un'ora dopo due ondate di missili balistici russi colpiscono Kyiv, con undici feriti, un palazzo danneggiato a Desnianskyi e l'acqua interrotta su gran parte della città. Durante la pausa Kyiv aveva denunciato due civili uccisi nel Donetsk, Mosca oltre 3.000 violazioni ucraine; restano in calendario le tregue di Capodanno e del 7 gennaio.",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends"
+     },
+     {
+      "nome": "AFP",
+      "url": "https://www.afp.com/en/russian-missiles-target-kyiv-after-christmas-truce-ends"
+     }
+    ]
    }
   ],
   "titolo": "Guerra in Ucraina",
@@ -2928,6 +2988,24 @@
      {
       "nome": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-25",
+    "testo": "I Pasdaran e la marina dell'esercito iraniano sostengono che altre quattro petroliere hanno urtato mine a est di Hormuz e a nord dell'isola omanita di Ghanam, accusandole di contrabbando con travasi tra navi e avvertendo che i controlli non si fermeranno allo Stretto; nessuna autorità marittima conferma e il segretario al Tesoro statunitense Scott Bessent definisce false le rivendicazioni. Lo stesso giorno il Kuwait accusa milizie in Iraq per i droni del 24 e Kataib Hezbollah rivendica un attacco a una base americana nell'emirato.",
+    "fonti": [
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-exploded-after-hitting-naval-mines-near-hormuz/4170754"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/25/kuwait-accuses-armed-groups-in-iraq-of-launching-drone-attack-on-thursday"
      }
     ]
    }

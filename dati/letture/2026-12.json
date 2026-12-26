@@ -19,6 +19,24 @@
  },
  {
   "data": "2026-12-26",
+  "area": "latam",
+  "titolo": "Cile, a Los Bronces fallisce la vigilanza dello Stato, non solo l'impresa",
+  "fonte": {
+   "nome": "CIPER Chile – Columnas de opinión",
+   "titolo": "Anglo American y el desastre de Los Bronces: una crisis de seguridad pública",
+   "prospettiva": "Santiago, centro di giornalismo investigativo cileno indipendente, sostenuto dai lettori; colonna d'opinione firmata",
+   "lingua": "spagnolo",
+   "autore": "María Paz Aedo",
+   "qualifica": "sociologa (Universidad de Chile), dottorato in Educazione",
+   "data": "2026-12-25",
+   "url": "https://www.ciperchile.cl/2026/12/25/anglo-american-y-el-desastre-de-los-bronces-una-crisis-de-seguridad-publica/"
+  },
+  "testo": "Per Aedo la contaminazione del fiume Mapocho dalla miniera di rame Los Bronces di Anglo American è anzitutto un fallimento dello Stato cileno nel prevenire e controllare. Dopo un blackout e un guasto a fine novembre, la società ha avvisato in ritardo e cambiato versione; il 14 dicembre il rame nel fiume superava di oltre trenta volte la soglia per l'irrigazione. Il nodo, sostiene l'autrice, è che la vigilanza dipende dalle stime e dagli avvisi dell'impresa: misuratori fermi, una stazione sulla diga dei residui quasi muta dal 2021. Denunce penali e chiusura non bastano. Servono una norma sugli scarichi, dati pubblici in tempo reale e l'attuazione dell'Accordo di Escazú sull'informazione ambientale; da seguire le accuse della Soprintendenza all'ambiente e il primo rapporto dell'EITI (Iniziativa per la trasparenza delle industrie estrattive), atteso a marzo.",
+  "perche": "Sposta il caso dall'incidente industriale alla capacità di vigilanza dello Stato, mentre il governo del presidente José Antonio Kast punta sulla chiusura punitiva. Ma l'argomento poggia quasi solo sugli atti d'accusa e trascura il peso del rame nell'economia cilena, che condiziona ogni scelta regolatoria.",
+  "id": "2026-12-26_latam"
+ },
+ {
+  "data": "2026-12-26",
   "area": "indopacifico",
   "titolo": "Bangladesh, il rientro di Hasina lascia a Tarique Rahman solo scelte perdenti",
   "fonte": {

@@ -1,6 +1,59 @@
 [
  {
   "data": "2026-12-26",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Ecuador: il Consiglio elettorale respinge il ricorso del correismo su Guayaquil, il partito di Noboa a un passo dal prendere la prima città del Paese",
+    "sintesi": "La sera del 23 dicembre il Consiglio nazionale elettorale (CNE) ecuadoriano respinge all'unanimità dei quattro membri presenti il ricorso del Partito socialista, che chiedeva di riaprire 315 urne delle comunali del 29 novembre a Guayaquil, e conferma il vantaggio di Cynthia Viteri, candidata di Azione democratica nazionale (ADN), il partito del presidente Daniel Noboa: 36,28% contro il 35,99% di Fiorella Ycaza, sostenuta dal correismo, cioè 3.937 voti; respinto anche il ricorso su Durán. Resta possibile un appello al Tribunale contenzioso elettorale, e la proclamazione può slittare fino al 13 febbraio. Secondo la rete di politologi Latinoamérica21 il voto ha lasciato al correismo Quito, Cuenca e oltre 40 comuni, e Guayaquil misura se le istituzioni elettorali sanno chiudere una disputa così stretta senza che una parte delegittimi il risultato.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "El Comercio (Quito)",
+      "titolo": "CNE niega impugnaciones por las alcaldías de Guayaquil y Durán y mantiene ventaja de candidatos de ADN",
+      "url": "https://www.elcomercio.com/actualidad/guayaquil/cne-niega-impugnaciones-alcaldias-guayaquil-duran-adn"
+     },
+     {
+      "nome": "Infobae",
+      "titolo": "El partido de Daniel Noboa se acerca a conquistar Guayaquil tras el rechazo de una impugnación del correísmo",
+      "url": "https://www.infobae.com/america/america-latina/2026/12/25/el-partido-de-daniel-noboa-se-acerca-a-conquistar-guayaquil-tras-el-rechazo-de-una-impugnacion-del-correismo"
+     },
+     {
+      "nome": "Latinoamérica21",
+      "titolo": "Elecciones locales en Ecuador: el correísmo resiste, el oficialismo avanza",
+      "url": "https://latinoamerica21.com/en/podcast/elecciones-locales-en-ecuador-el-correismo-resiste-el-oficialismo-avanza"
+     }
+    ]
+   },
+   {
+    "titolo": "Paraguay: 28 morti nelle alluvioni, il governo dichiara la «catastrofe climatica» per 120 giorni e il Brasile invia una missione di soccorso",
+    "sintesi": "Il 23 dicembre il presidente paraguaiano Pedro Alliana firma il decreto 7387 che dichiara la catastrofe climatica in tutto il Paese per 120 giorni e impiega le forze armate nei soccorsi, mentre il fiume Paraguay raggiunge livelli record ad Asunción; il 25 il coordinatore militare dell'emergenza, generale Manuel Rodríguez, conta 28 morti da inizio dicembre e gli sfollati superano le 200.000 persone. Lo stesso giorno il presidente brasiliano Luiz Inácio Lula da Silva, su richiesta formale di Asunción, invia una missione di 38 vigili del fuoco militari con barche, droni e cani, coordinata dal ministero degli Esteri e autorizzata fino al 7 gennaio.",
+    "natura": "fatto",
+    "quando": "2026-12-25",
+    "fonti": [
+     {
+      "nome": "Presidenza della Repubblica del Paraguay",
+      "titolo": "Gobierno declara catástrofe climática en todo el país y activa coordinación de las Fuerzas Armadas",
+      "url": "https://www.presidencia.gov.py/noticias/gobierno-declara-catastrofe-climatica-en-todo-el-pais-y-activa-coordinacion-de-las-fuerzas-armadas-para-enfrentar-la-emergencia"
+     },
+     {
+      "nome": "Infobae",
+      "titolo": "Inundaciones por El Niño en Paraguay: aumentó a 28 el número de muertos y hay más de 200.000 afectados",
+      "url": "http://www.infobae.com/america/america-latina/2026/12/25/inundaciones-por-el-nino-en-paraguay-aumento-a-28-el-numero-de-muertos-y-hay-mas-de-200000-afectados"
+     },
+     {
+      "nome": "CNN Brasil",
+      "titolo": "Brasil enviará ao Paraguai ajuda humanitária especializada em resposta a inundações",
+      "url": "https://www.cnnbrasil.com.br/internacional/brasil-enviara-ao-paraguai-ajuda-humanitaria-especializada-em-resposta-a-inundacoes"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-26_latam"
+ },
+ {
+  "data": "2026-12-26",
   "area": "africa",
   "voci": [
    {

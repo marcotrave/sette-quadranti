@@ -1,5 +1,108 @@
 [
  {
+  "data": "2026-12-26",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Sudan-Etiopia: secondo l'esercito sudanese le RSF attaccano Gallabat partendo dall'Etiopia, chiuso il valico; Khartoum chiede di nuovo una riunione urgente del Consiglio di sicurezza",
+    "sintesi": "All'alba del 25 dicembre, secondo l'esercito sudanese, combattenti delle Forze di supporto rapido (RSF), i paramilitari in guerra con l'esercito, entrano dall'Etiopia e attaccano le sue posizioni intorno a Gallabat, nello Stato di Gedaref: l'esercito sostiene di averli respinti con decine di morti e feriti, mentre il governatore di Gedaref accusa anche forze etiopi; il valico con la città etiope di Metema viene chiuso e i civili fuggono. Lo stesso giorno la missione sudanese all'ONU ribadisce la richiesta del 18 dicembre di convocare d'urgenza il Consiglio di sicurezza contro quello che chiama intervento militare etiope; il 24 il primo ministro etiope Abiy Ahmed aveva assicurato che dal territorio etiope non sarebbero partiti attacchi, e Addis Abeba respinge da tempo l'accusa di sostenere le RSF. Nessuna delle versioni è verificata in modo indipendente.",
+    "natura": "fatto",
+    "quando": "2026-12-25",
+    "fonti": [
+     {
+      "nome": "Radio Dabanga",
+      "titolo": "Sudan Armed Forces claim RSF ground attack repelled as drones hit El Gedaref",
+      "url": "https://www.dabangasudan.org/en/all-news/article/sudan-armed-forces-claim-rsf-ground-attack-repelled-as-drones-hit-el-gedaref"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "Sudan calls for urgent UN Security Council meeting over alleged 'Ethiopian military intervention'",
+      "url": "https://h.aa.com.tr/en/africa/sudan-calls-for-urgent-un-security-council-meeting-over-alleged-ethiopian-military-intervention-/4170866"
+     }
+    ]
+   },
+   {
+    "titolo": "Sudan: nei monti Nuba volontari locali contano oltre 600 morti per malnutrizione in due mesi nella sola località di Heiban",
+    "sintesi": "Il 21 e il 22 dicembre volontari locali e l'Osservatorio dei monti Nuba, guidato da Al-Fadil Saeed Sanhouri, riferiscono di 605 morti sospettate di essere legate alla malnutrizione a novembre e dicembre nella località di Heiban, nel Kordofan meridionale, quasi tutte tra donne incinte o in allattamento e bambini. Il 24 Abdullah Shayeen, esponente della società civile della zona, parla di circa 654 morti per fame a Kauda, Heiban e Dibe dall'inizio della guerra e di quasi 94.000 sfollati, avvertendo che i numeri non si possono verificare per intero. Sono dati preliminari, ma coerenti con il rischio di carestia che FAO e PAM indicano nel Kordofan meridionale fino a gennaio 2027.",
+    "natura": "fatto",
+    "quando": "2026-12-22",
+    "fonti": [
+     {
+      "nome": "Sudan Tribune",
+      "titolo": "Local volunteers report 605 suspected malnutrition deaths in Heiban",
+      "url": "https://sudantribune.com/article/322589"
+     },
+     {
+      "nome": "Radio Tamazuj",
+      "titolo": "Nuba Mountains Observatory reports 605 suspected malnutrition-related deaths in Heiban",
+      "url": "https://www.radiotamazuj.org/en/news/article/nuba-mountains-observatory-reports-605-suspected-malnutrition-related-deaths-in-heiban"
+     },
+     {
+      "nome": "Radio Dabanga",
+      "titolo": "Sudan famine: Starvation claims 650+ lives in Nuba Mountains",
+      "url": "https://www.dabangasudan.org/en/all-news/article/starvation-claims-650-lives-in-sudans-nuba-mountains"
+     },
+     {
+      "nome": "FAO-PAM, Hunger Hotspots dicembre 2026-maggio 2027",
+      "url": "https://openknowledge.fao.org/server/api/core/bitstreams/1897db2e-cdbb-47c6-ac4b-5830f10c7070/content"
+     }
+    ]
+   },
+   {
+    "titolo": "Algeria-Niger: primo viaggio a Niamey del capo di stato maggiore algerino Chanegriha, i due eserciti attivano l'accordo di ottobre",
+    "sintesi": "Il 25 dicembre il capo di stato maggiore dell'Esercito nazionale popolare algerino, il generale Saïd Chanegriha, alla sua prima visita in Niger, è ricevuto dal capo della giunta Abdourahamane Tiani insieme al ministro algerino degli Idrocarburi Mohamed Arkab; con il ministro della Difesa nigerino Salifou Modi annuncia l'attivazione del protocollo militare firmato a ottobre, per coordinare le operazioni ai due lati del confine e proteggere gli interessi energetici comuni. Secondo un'analisi del 16 dicembre dell'ISS Africa (Institute for Security Studies, Pretoria), le truppe algerine inviate in Niger a fine ottobre proteggono il blocco petrolifero di Kafra della Sonatrach e il tracciato del gasdotto transahariano, ma la loro presenza può fare del nord del Paese un terreno di rivalità con Libia, Ciad e Marocco.",
+    "natura": "fatto",
+    "quando": "2026-12-25",
+    "fonti": [
+     {
+      "nome": "RFI Afrique",
+      "titolo": "Algérie: le chef d'état-major en visite au Niger pour renforcer la coopération militaire avec Niamey",
+      "url": "https://www.rfi.fr/fr/afrique/20261226-alg%C3%A9rie-le-chef-d-%C3%A9tat-major-en-visite-au-niger-pour-renforcer-la-coop%C3%A9ration-militaire-avec-niamey"
+     },
+     {
+      "nome": "ANP (Agence nigérienne de presse, agenzia di Stato)",
+      "titolo": "Coopération militaire Niger-Algérie : vers un renforcement de la coordination et des dispositifs sécuritaires aux frontières",
+      "url": "https://anp.ne/cooperation-militaire-niger-algerie-vers-un-renforcement-de-la-coordination-et-des-dispositifs-securitaires-aux-frontieres"
+     },
+     {
+      "nome": "ISS Africa",
+      "titolo": "Northern Niger: a new arena for regional rivalries",
+      "url": "https://issafrica.org/iss-today/northern-niger-a-new-arena-for-regional-rivalries"
+     }
+    ]
+   },
+   {
+    "titolo": "Costa d'Avorio: il tribunale di Abidjan sospende in via provvisoria le attività politiche della dirigenza del PDCI-RDA di Tidjane Thiam, il primo partito d'opposizione",
+    "sintesi": "Il 24 dicembre il tribunale di primo grado di Abidjan, con un'ordinanza in via d'urgenza immediatamente esecutiva, sospende tutte le attività politiche promosse dal Partito democratico della Costa d'Avorio (PDCI-RDA), principale forza d'opposizione, attraverso la dirigenza attuale e il presidente Tidjane Thiam, fino alla decisione di merito sulla regolarità del congresso del maggio 2025. Lo chiedevano i due militanti che il 17 dicembre avevano già ottenuto l'annullamento di quel congresso e della rielezione di Thiam; il partito non è sciolto, e i suoi avvocati annunciano appello.",
+    "natura": "fatto",
+    "quando": "2026-12-24",
+    "fonti": [
+     {
+      "nome": "RFI Afrique",
+      "titolo": "Côte d'Ivoire: les activités du PDCI-RDA provisoirement suspendues par la justice",
+      "url": "https://www.rfi.fr/fr/afrique/20261225-c%C3%B4te-d-ivoire-les-activit%C3%A9s-du-pdci-rda-provisoirement-suspendues-par-la-justice"
+     },
+     {
+      "nome": "Linfodrome (Abidjan)",
+      "titolo": "PDCI RDA : La direction actuelle interdites d'activité jusqu'à nouvel ordre",
+      "url": "https://www.linfodrome.com/politique/129211-pdci-rda-la-direction-actuelle-interdites-d-activite-jusqu-a-nouvel-ordre"
+     },
+     {
+      "nome": "Fraternité Matin (quotidiano statale ivoriano)",
+      "titolo": "La direction de Tidjane Thiam sommée de suspendre ses activités",
+      "url": "https://www.fratmat.info/article/2647465/politique/la-direction-de-tidjane-thiam-sommee-de-suspendre-ses-activites-un-juriste-decrypte-la-portee-de-la-nouvelle-decision-judiciaire"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-26_africa"
+ },
+ {
   "data": "2026-12-25",
   "area": "nordamerica",
   "voci": [

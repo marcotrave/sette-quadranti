@@ -24,7 +24,8 @@
       "titolo": "Cuba's UN Ambassador warns US against invasion, calls for dialogue between countries",
       "url": "http://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion"
      }
-    ]
+    ],
+    "importanza": 9
    },
    {
     "titolo": "Stati Uniti: il dipartimento dell'Energia propone le regole per bloccare trasformatori, inverter e software di rete di origine estera ritenuti a rischio, senza nominare la Cina",
@@ -47,7 +48,8 @@
       "titolo": "Energy Department proposes rule to block foreign grid equipment",
       "url": "http://qz.com/energy-department-rule-foreign-grid-equipment-national-security-122426"
      }
-    ]
+    ],
+    "importanza": 13
    },
    {
     "titolo": "Stati Uniti-Russia: Trump mette in dubbio la pista russa per le esplosioni di Barič in Serbia, che i servizi americani e alleati attribuiscono in via preliminare al GRU",
@@ -70,7 +72,8 @@
       "titolo": "Kremlin denies role in Serbia explosives blast as death toll rises to 20",
       "url": "https://themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595"
      }
-    ]
+    ],
+    "importanza": 19
    }
   ],
   "id": "2026-12-26_nordamerica"
@@ -105,7 +108,8 @@
       "titolo": "Baghdad's balancing act: Iraq targets armed groups, courts US oil giants",
       "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants"
      }
-    ]
+    ],
+    "importanza": 5
    },
    {
     "titolo": "Iran-Australia: Teheran dichiara «organizzazione terroristica» la Marina australiana per ritorsione contro la lista dei Pasdaran",
@@ -128,7 +132,8 @@
       "titolo": "Iran designates Australian navy 'terrorist organization' in retaliation",
       "url": "http://www.aa.com.tr/en/middle-east/iran-designates-australian-navy-terrorist-organization-in-retaliation/4171273"
      }
-    ]
+    ],
+    "importanza": 12
    },
    {
     "titolo": "Siria: arrestati a Damasco l'ex viceministro della Difesa di Assad Talal Tlass e il figlio, ufficiale della Quarta divisione",
@@ -156,7 +161,8 @@
       "titolo": "In a Time of Transition: Lessons for (and from) the Syrian Human Rights Movement",
       "url": "https://www.arab-reform.net/wp-content/uploads/2026/12/ENGLISH-2026-12-In-a-Time-of-Transition.pdf"
      }
-    ]
+    ],
+    "importanza": 14
    }
   ],
   "id": "2026-12-26_mena"
@@ -186,7 +192,8 @@
       "titolo": "Elecciones locales en Ecuador: el correísmo resiste, el oficialismo avanza",
       "url": "https://latinoamerica21.com/en/podcast/elecciones-locales-en-ecuador-el-correismo-resiste-el-oficialismo-avanza"
      }
-    ]
+    ],
+    "importanza": 18
    },
    {
     "titolo": "Paraguay: 28 morti nelle alluvioni, il governo dichiara la «catastrofe climatica» per 120 giorni e il Brasile invia una missione di soccorso",
@@ -209,7 +216,8 @@
       "titolo": "Brasil enviará ao Paraguai ajuda humanitária especializada em resposta a inundações",
       "url": "https://www.cnnbrasil.com.br/internacional/brasil-enviara-ao-paraguai-ajuda-humanitaria-especializada-em-resposta-a-inundacoes"
      }
-    ]
+    ],
+    "importanza": 4
    }
   ],
   "id": "2026-12-26_latam"
@@ -244,7 +252,8 @@
       "titolo": "Sheikh Hasina's Return Gambit: The Politics of Legitimacy and Survival",
       "url": "https://www.orfonline.org/english/research/sheikh-hasina-s-return-gambit-the-politics-of-legitimacy-and-survival"
      }
-    ]
+    ],
+    "importanza": 8
    },
    {
     "titolo": "Myanmar: dopo sette mesi di offensiva l'esercito riprende Mindat, la città del sud dello Stato Chin tenuta dalla resistenza dal dicembre 2024",
@@ -272,7 +281,8 @@
       "titolo": "New Five Point Consensus Should Give Myanmar's Resistance a Seat at the Table",
       "url": "https://fulcrum.sg/article/commentaries/new-five-point-consensus-should-give-myanmars-resistance-a-seat-at-the-table"
      }
-    ]
+    ],
+    "importanza": 7
    },
    {
     "titolo": "Pakistan: il governo dichiara scaduti i permessi di Al Jazeera e chiude l'ufficio di Islamabad, il ministro accusa la copertura dell'attacco di Reko Diq",
@@ -300,7 +310,8 @@
       "titolo": "Al Jazeera 'strongly condemns' Pakistan move to close its Islamabad bureau",
       "url": "http://aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau"
      }
-    ]
+    ],
+    "importanza": 15
    }
   ],
   "id": "2026-12-26_indopacifico"
@@ -330,7 +341,8 @@
       "titolo": "Запаса дизельного топлива на ЗАЭС хватит примерно на 20 дней в случае новой потери электропитания",
       "url": "https://ru.interfax.com.ua/news/general/1257784.html"
      }
-    ]
+    ],
+    "importanza": 11
    }
   ],
   "id": "2026-12-26_globale"
@@ -360,7 +372,8 @@
       "titolo": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
       "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
      }
-    ]
+    ],
+    "importanza": 3
    },
    {
     "titolo": "Finlandia: per il presidente Stubb l'oggetto abbattuto il 23 era «molto probabilmente» un missile da crociera russo Kh-101 con esplosivo, convocato l'ambasciatore; in serata nuova violazione di un aereo russo",
@@ -383,7 +396,8 @@
       "titolo": "Blasts Rock Kyiv As Truce Ends, While Finland Reports New Suspected Russian Airspace Violation",
       "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html"
      }
-    ]
+    ],
+    "importanza": 6
    },
    {
     "titolo": "Georgia: la Corte dei conti approva le regole per sorvegliare i fondi esteri ricevuti senza il consenso del governo, con poteri di interrogatorio e di accesso ai dati bancari",
@@ -406,7 +420,8 @@
       "titolo": "აუდიტმა გრანტის თანხმობის გარეშე გაცემისა და მიღების მონიტორინგის წესი დაამტკიცა",
       "url": "https://netgazeti.ge/news/826379"
      }
-    ]
+    ],
+    "importanza": 17
    }
   ],
   "id": "2026-12-26_europa"
@@ -436,7 +451,8 @@
       "titolo": "Sudan calls for urgent UN Security Council meeting over alleged 'Ethiopian military intervention'",
       "url": "https://h.aa.com.tr/en/africa/sudan-calls-for-urgent-un-security-council-meeting-over-alleged-ethiopian-military-intervention-/4170866"
      }
-    ]
+    ],
+    "importanza": 1
    },
    {
     "titolo": "Sudan: nei monti Nuba volontari locali contano oltre 600 morti per malnutrizione in due mesi nella sola località di Heiban",
@@ -463,7 +479,8 @@
       "nome": "FAO-PAM, Hunger Hotspots dicembre 2026-maggio 2027",
       "url": "https://openknowledge.fao.org/server/api/core/bitstreams/1897db2e-cdbb-47c6-ac4b-5830f10c7070/content"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "Algeria-Niger: primo viaggio a Niamey del capo di stato maggiore algerino Chanegriha, i due eserciti attivano l'accordo di ottobre",
@@ -486,7 +503,8 @@
       "titolo": "Northern Niger: a new arena for regional rivalries",
       "url": "https://issafrica.org/iss-today/northern-niger-a-new-arena-for-regional-rivalries"
      }
-    ]
+    ],
+    "importanza": 10
    },
    {
     "titolo": "Costa d'Avorio: il tribunale di Abidjan sospende in via provvisoria le attività politiche della dirigenza del PDCI-RDA di Tidjane Thiam, il primo partito d'opposizione",
@@ -509,7 +527,8 @@
       "titolo": "La direction de Tidjane Thiam sommée de suspendre ses activités",
       "url": "https://www.fratmat.info/article/2647465/politique/la-direction-de-tidjane-thiam-sommee-de-suspendre-ses-activites-un-juriste-decrypte-la-portee-de-la-nouvelle-decision-judiciaire"
      }
-    ]
+    ],
+    "importanza": 16
    }
   ],
   "id": "2026-12-26_africa"

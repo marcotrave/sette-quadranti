@@ -1,6 +1,24 @@
 [
  {
   "data": "2026-12-26",
+  "area": "nordamerica",
+  "titolo": "Cuba, il modello Maduro non si replica e Trump rischia un'occupazione",
+  "fonte": {
+   "nome": "Responsible Statecraft (Quincy Institute) – Analysis & Opinion",
+   "titolo": "Trump started the year in Venezuela but may end it in Cuba",
+   "prospettiva": "Washington, rivista del Quincy Institute, scuola realista e contraria agli interventi militari; autrice di Defense Priorities, centro studi per la riduzione degli impegni militari statunitensi",
+   "lingua": "inglese",
+   "autore": "Jennifer Kavanagh",
+   "qualifica": "senior fellow e direttrice dell'analisi militare di Defense Priorities, già alla RAND e al Carnegie Endowment",
+   "data": "2026-12-16",
+   "url": "https://responsiblestatecraft.org/trump-cuba-invasion/"
+  },
+  "testo": "Secondo Kavanagh l'amministrazione del presidente statunitense Donald Trump ha tratto dal raid di gennaio che rovesciò il presidente venezuelano Nicolás Maduro una lezione sbagliata: che una forza limitata e precisa basti a sostituire leader ostili senza guerre lunghe. Il Venezuela era un'eccezione: potere accentrato, un'erede disposta a collaborare come la vicepresidente Delcy Rodríguez, forze armate deboli, teatro vicino. Per l'autrice l'Iran lo ha mostrato: la leadership stratificata ha prodotto successori più duri, le basi lontane erano esposte, Teheran poteva chiudere Hormuz. A Cuba, già sotto blocco e ultimatum, gli obiettivi sono confusi e manca un successore cooperativo; si rischiano forte resistenza interna, occupazione lunga, profughi e una ricostruzione costosa. Un raid limitato potrebbe partire senza preavvisi visibili; da seguire i movimenti di forze, eventuali obiezioni dentro il governo, oggi assenti, e la scelta di un successore.",
+  "perche": "Smonta l'idea, diffusa tra i realisti conservatori, di un modello Maduro replicabile. Ma il confronto con Iran e Venezuela resta qualitativo, non stima le capacità delle forze armate cubane, che nel suo stesso schema decidono l'esito, e Defense Priorities milita da sempre contro gli interventi.",
+  "id": "2026-12-26_nordamerica"
+ },
+ {
+  "data": "2026-12-26",
   "area": "europa",
   "titolo": "Ucraina, la fiducia nei mediatori nordici dà all'Europa un canale con Mosca",
   "fonte": {

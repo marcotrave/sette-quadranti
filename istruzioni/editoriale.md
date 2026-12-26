@@ -59,7 +59,9 @@ Niente AllAfrica. Le analisi di contesto possono essere vecchie di mesi, purché
   con il «ma» va bene solo se i due termini si oppongono davvero e se dice la conseguenza (decisione di Marco, 18/12). Niente nomi propri tecnici che il lettore
   colto non riconosce (navi, giacimenti, progetti, sigle, leggi): si nominano i Paesi e le cose con il loro nome comune
   («L'Argentina sfida il Cile sulle rotte e rischia il gas», non «Contro il Danstar Milei allontana Vaca Muerta dal
-  Pacifico»; decisione di Marco, 25/12). Sommario: 1-2 frasi sulla conseguenza o
+  Pacifico»; decisione di Marco, 25/12). Il titolo comincia dal soggetto e dal verbo, come i titoli di commento dei
+  giornali e dei siti italiani: mai con un gerundio («Dando…», «Bloccando…», «Per fermare…» va bene;
+  decisione di Marco, 26/12). Sommario: 1-2 frasi sulla conseguenza o
   la posta in gioco, senza ripetere il primo paragrafo (lo script rifiuta il 50% di parole in comune).
 
 ## Contesto e continuità (decisione di Marco, 23/12)
@@ -125,6 +127,8 @@ Esempi tratti dalle correzioni approvate da Marco: mostrano l'orecchio da avere,
   alleati» (titolo: chi fa che cosa, con quale conseguenza)
 - «Trump può minacciare L'Avana ma non toglierle l'embargo» → «Vincolato dalla legge sull'embargo, Trump ha poco da
   offrire all'Avana» (titolo: minacciare e togliere l'embargo non si oppongono, e mancava la conseguenza)
+- «Dando istruzioni alle RSF, Abiy diventa responsabile dei loro attacchi» → «Abiy allontana le RSF dal confine e ne
+  diventa garante» (titolo: niente gerundio in apertura, prima il soggetto e il verbo)
 - «Per scendere sotto, il Pentagono deve…» → «Per scendere al di sotto di tali cifre, il Pentagono deve…»
 - «L'ostacolo compra tempo» → «L'ostacolo fa guadagnare tempo» (calco di "buys time")
 - «in caso di shutdown» → «in caso di blocco dei fondi federali, il cosiddetto shutdown»

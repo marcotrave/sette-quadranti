@@ -62,6 +62,10 @@ Marco ha un piano Pro: le sessioni consumano la quota settimanale anche quando l
 sessioni o ricerche "extended", stima il costo e chiedi.
 
 ## Cose aperte (aggiornate al 23/12)
+- Fatto il 26/12 (decisione di Marco): un giorno della striscia apre il suo quadrante con l'editoriale e tutte le letture di
+  quella data (#area-latam/2026-12-25); "Settimana precedente" sotto la striscia scorre le settimane.
+- Pagina Letture: carica solo gli ultimi due mesi e mostra al massimo 140 testi, senza avviso (dal 1/1 mancherà novembre,
+  dal 4/1 circa si taglia dicembre; tutto resta in Archivio). Correzione proposta, non decisa.
 - Nuova prima pagina online dal 16/12: il 17/12 controllare che la sessione delle notizie abbia scritto "quando" e la
   classifica; il 23/12 rivedere con Marco la scelta delle prime sei.
 - Fatto il 16/12 (decisione di Marco): contesto.py ordina per data e mostra tutte le letture degli ultimi 14 giorni;

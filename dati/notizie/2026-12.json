@@ -1,6 +1,72 @@
 [
  {
   "data": "2026-12-27",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Cuba-Stati Uniti: secondo l'AFP almeno 22 aerei cisterna americani trasferiti in Florida in 24 ore, rotte per Miami deviate per «operazioni speciali»; Díaz-Canel: «non ci sarà resa»",
+    "sintesi": "Il 26 dicembre un'analisi dei dati di volo dell'AFP conta almeno 22 aerei cisterna KC-135 e KC-46A dell'aviazione statunitense atterrati in 24 ore nelle basi di MacDill (Tampa) e Cecil (Jacksonville), con tre aerei da ricerca e soccorso HC-130J diretti verso le Keys e una grande nave della Marina a circa 32 km dalla costa sud-orientale di Cuba; il Comando Sud non conferma né smentisce i movimenti. La Federal Aviation Administration ha intanto prorogato fino alla sera del 26 la deviazione degli arrivi internazionali a Miami su corridoi sopra il mare per «operazioni speciali» non precisate. Lo stesso giorno, davanti ai deputati a Santa Clara, il presidente cubano Miguel Díaz-Canel parla di «pericolo latente di aggressione» e assicura che non ci saranno «né resa né sorprese». Secondo un'analisi di Latinoamérica21 le probabilità di un'azione statunitense crescono fino al 3 gennaio, quando si insedierà il Congresso a maggioranza democratica.",
+    "natura": "fatto",
+    "quando": "2026-12-26",
+    "fonti": [
+     {
+      "nome": "DW",
+      "titolo": "Ejército de EEUU reposiciona aviones militares cerca de Cuba",
+      "url": "https://www.dw.com/es/eeuu-reposiciona-aviones-militares-en-florida-cerca-de-cuba/a-80299511"
+     },
+     {
+      "nome": "El País (Montevideo)",
+      "titolo": "\"No va a haber rendición\": el mensaje de Díaz-Canel en un momento de máxima tensión con EE.UU.",
+      "url": "https://www.elpais.com.uy/mundo/estados-unidos/no-va-a-haber-rendicion-el-mensaje-de-diaz-canel-en-un-momento-de-maxima-tension-con-ee-uu"
+     },
+     {
+      "nome": "Latinoamérica21",
+      "titolo": "¿Por qué no se ha producido el cambio de régimen en Cuba?",
+      "url": "https://latinoamerica21.com/es/por-que-no-se-ha-producido-el-cambio-de-regimen-en-cuba"
+     }
+    ]
+   },
+   {
+    "titolo": "Brasile: Lula porta nel governo il presidente del PSD Gilberto Kassab, ministro delle Città, e lega i posti ai partiti al voto in Congresso; il resto della squadra a Capodanno",
+    "sintesi": "Il 26 dicembre, in una diretta sui social, il presidente brasiliano Luiz Inácio Lula da Silva annuncia che Gilberto Kassab, ex sindaco di San Paolo e presidente del Partito socialdemocratico (PSD, centro), guiderà il ministero delle Città nel quarto mandato che comincia il 5 gennaio, e che la governatrice uscente del Rio Grande do Norte Fátima Bezerra, del suo Partito dei lavoratori, avrà il ministero delle Donne. Con questi nomi le nomine note salgono a 20 su un governo che potrebbe contare 41 ministeri; Lula rinvia gli altri annunci alla notte di Capodanno e ricorda che la partecipazione dei partiti all'esecutivo dipende dal sostegno al governo in un Congresso più conservatore.",
+    "natura": "fatto",
+    "quando": "2026-12-26",
+    "fonti": [
+     {
+      "nome": "Agência Brasil (agenzia pubblica brasiliana)",
+      "titolo": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+      "url": "http://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres"
+     },
+     {
+      "nome": "Exame (San Paolo)",
+      "titolo": "Lula confirma Gilberto Kassab no Ministério das Cidades",
+      "url": "https://exame.com/brasil/lula-confirma-gilberto-kassab-no-ministerio-das-cidades"
+     }
+    ]
+   },
+   {
+    "titolo": "Colombia: metà dei militari uccisi dall'insediamento di De la Espriella è vittima di droni esplosivi, il ministero della Difesa ammette che il piano antidroni non ha fondi; Bogotá si rivolge a Kyiv",
+    "sintesi": "Secondo un rapporto riservato del Comando generale delle Forze militari ottenuto da Caracol Radio, tra il 7 agosto e il 23 dicembre in Colombia sono stati uccisi 46 militari, 23 dei quali in attacchi con droni attribuiti a gruppi come le dissidenze delle FARC e l'ELN, e 194 dei 287 feriti sono stati colpiti allo stesso modo. In una risposta del 18 dicembre a un'interrogazione parlamentare, resa nota il 26, il ministero della Difesa riconosce che il piano strategico antidroni annunciato a novembre dal governo del presidente Abelardo de la Espriella non ha risorse assegnate né nel bilancio 2027 né una data per il documento di finanziamento, a fronte di un fabbisogno di circa 7.000 miliardi di pesos. Il 24 dicembre il ministro della Difesa Jorge Mora ha discusso con l'omologo ucraino una cooperazione sui sistemi senza pilota, dopo una telefonata tra De la Espriella e il presidente Volodymyr Zelensky.",
+    "natura": "fatto",
+    "quando": "2026-12-26",
+    "fonti": [
+     {
+      "nome": "Caracol Radio (Bogotá)",
+      "titolo": "Gobierno De La Espriella reconoce que su nuevo plan antidrones sigue sin financiación",
+      "url": "https://caracol.com.co/2026/12/26/gobierno-de-la-espriella-reconoce-que-su-nuevo-plan-antidrones-sigue-sin-financiacion"
+     },
+     {
+      "nome": "Infobae",
+      "titolo": "Drones explosivos dejaron 23 militares muertos y 194 heridos en cuatro meses del Gobierno de Abelardo de la Espriella",
+      "url": "https://www.infobae.com/colombia/2026/12/26/drones-explosivos-dejaron-23-militares-muertos-y-194-heridos-en-cuatro-meses-del-gobierno-de-abelardo-de-la-espriella"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-27_latam"
+ },
+ {
+  "data": "2026-12-27",
   "area": "globale",
   "voci": [
    {

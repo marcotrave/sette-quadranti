@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-27T09:00:18.088443+00:00",
+ "generato": "2026-12-27T09:30:14.321537+00:00",
  "ore": 36,
  "voci": [
   {
@@ -162,20 +162,6 @@
    "titolo": "Rétrospective 2026: Yan Diomandé, l’international ivoirien qui a bien grandi",
    "link": "https://www.rfi.fr/fr/afrique-foot/20261226-r%C3%A9trospective-2026-yan-diomand%C3%A9-l-international-ivoirien-qui-a-bien-grandi",
    "data": "2026-12-26T17:08:53+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Premium Times",
-   "titolo": "Hypertension tops illnesses at group’s free medical programme in Abuja",
-   "link": "https://www.premiumtimesng.com/regional/north-central/935008-hypertension-tops-illnesses-at-groups-free-medical-programme-in-abuja.html",
-   "data": "2026-12-26T17:46:35+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Premium Times",
-   "titolo": "EPL: Aluko makes history, ends Ipswich’s four-match losing run",
-   "link": "https://www.premiumtimesng.com/sports/football/935011-epl-aluko-makes-history-ends-ipswichs-four-match-losing-run.html",
-   "data": "2026-12-26T18:15:34+00:00"
   },
   {
    "area": "africa",
@@ -463,6 +449,20 @@
    "titolo": "Girls raped, youths allegedly abducted by SPLA-IO in Nagero",
    "link": "https://www.radiotamazuj.org/en/news/article/girls-raped-youths-allegedly-abducted-by-spla-io-in-nagero",
    "data": "2026-12-27T08:37:24+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Premium Times",
+   "titolo": "Peter Obi, PREMIUM TIMES and the test of Editorial Independence",
+   "link": "https://www.premiumtimesng.com/opinion/935056-peter-obi-premium-times-and-the-test-of-editorial-independence.html",
+   "data": "2026-12-27T09:11:35+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Premium Times",
+   "titolo": "JUST IN: Obinna: ‘I’ve never had sexual relations with any man’ – Pastor Bolaji Idowu",
+   "link": "https://www.premiumtimesng.com/entertainment/naija-fashion/935059-just-in-obinna-ive-never-had-sexual-relations-with-any-man-pastor-bolaji-idowu.html",
+   "data": "2026-12-27T09:22:23+00:00"
   },
   {
    "area": "europa",
@@ -767,24 +767,10 @@
   },
   {
    "area": "europa",
-   "testata": "Ukrainska Pravda",
-   "titolo": "Ukrainian air defence downs or jams almost 150 attack drones during the day, hits recorded at 22 locations",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/26/8069540/",
-   "data": "2026-12-26T16:38:00+00:00"
-  },
-  {
-   "area": "europa",
    "testata": "Kyiv Independent",
    "titolo": "Polish fighter jets intercept Russian aircraft over Baltic Sea",
    "link": "https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/",
    "data": "2026-12-26T17:04:43+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "Ukrainska Pravda",
-   "titolo": "Six people injured in Russian attacks on Dnipropetrovsk Oblast",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/26/8069544/",
-   "data": "2026-12-26T17:36:00+00:00"
   },
   {
    "area": "europa",
@@ -944,7 +930,7 @@
    "area": "europa",
    "testata": "Le Grand Continent",
    "titolo": "Pourquoi croyons-nous à l’impossibilité d’une guerre dont les signes se multiplient ?",
-   "link": "https://legrandcontinent.eu/fr/2026/12/27/pourquoi-croyons-nous-a-limpossibilite-dune-guerre-dont-les-signes-se-multiplient/",
+   "link": "https://legrandcontinent.eu/fr/2026/12/27/pourquoi-croyons-nous-a-impossibilite-dune-guerre-dont-les-signes-se-multiplient/",
    "data": "2026-12-27T05:30:00+00:00"
   },
   {
@@ -998,6 +984,13 @@
   },
   {
    "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "UK PM calls for frozen Russian assets to be used to support Ukraine",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069584/",
+   "data": "2026-12-27T07:59:00+00:00"
+  },
+  {
+   "area": "europa",
    "testata": "Novaya Gazeta Europe",
    "titolo": "Украинские войска атаковали оборонный завод под Брянском и военные аэродромы в Краснодарском крае",
    "link": "https://novayagazeta.eu/articles/2026/12/27/ukrainskie-voiska-atakovali-oboronnyi-zavod-pod-brianskom-i-voennye-aerodromy-v-krasnodarskom-krae-news",
@@ -1037,6 +1030,13 @@
    "titolo": "Marco Rubio fait savoir qu’il ne veut pas d’une guerre à Cuba",
    "link": "https://legrandcontinent.eu/fr/2026/12/27/marco-rubio-fait-savoir-quil-ne-veut-pas-dune-guerre-a-cuba/",
    "data": "2026-12-27T08:26:40+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "Russians kill four people in Kharkiv Oblast, 13-year-old girl among those injured",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069587/",
+   "data": "2026-12-27T08:43:00+00:00"
   },
   {
    "area": "globale",
@@ -1250,13 +1250,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "South China Morning Post",
-   "titolo": "Hong Kong issues frost warning for high ground in New Territories",
-   "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379394/intense-winter-monsoon-bring-5-degree-low-icing-risk-parts-hong-kong",
-   "data": "2026-12-26T08:04:13+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Focus Taiwan (agenzia statale)",
    "titolo": "Taiwan condemns São Tomé and Príncipe's 'one-China' statement",
    "link": "https://focustaiwan.tw/politics/202612260010",
@@ -1387,13 +1380,6 @@
    "titolo": "Bus driver dies in Pingtung crash; 3 foreigners among injured",
    "link": "https://focustaiwan.tw/society/202612260017",
    "data": "2026-12-26T12:25:02+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Rappler",
-   "titolo": "National Artist for Music Alfredo Buenaventura dies at 98",
-   "link": "https://www.rappler.com/people/obituary/alfredo-buenaventura-dies/",
-   "data": "2026-12-26T12:36:48+00:00"
   },
   {
    "area": "indopacifico",
@@ -2328,6 +2314,13 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Yonhap",
+   "titolo": "(2nd LD) Over 2,000 middle and high school students march against chief justice's impeachment",
+   "link": "https://en.yna.co.kr/view/AEN20261227000752315",
+   "data": "2026-12-27T08:54:38+00:00"
+  },
+  {
+   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "Russian court fines Chinese tourist for ‘inciting hatred’ in Vladivostok video",
    "link": "https://www.scmp.com/news/china/diplomacy/article/3379447/russian-court-fines-chinese-tourist-inciting-hatred-vladivostok-video",
@@ -2346,6 +2339,20 @@
    "titolo": "Beyond the Dutertes: Mindanao belongs to diverse people, not one family",
    "link": "https://www.rappler.com/philippines/mindanao/beyond-duterte-family-regional-identity/",
    "data": "2026-12-27T09:00:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "South China Morning Post",
+   "titolo": "As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks",
+   "link": "https://www.scmp.com/business/article/3379314/new-property-taxes-roll-out-uk-hong-kong-mainland-investors-face-returns-risks",
+   "data": "2026-12-27T09:00:06+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Rappler",
+   "titolo": "Sotto seeks smaller vice presidential security detail",
+   "link": "https://www.rappler.com/philippines/tito-sotto-vice-president-security/",
+   "data": "2026-12-27T09:06:45+00:00"
   },
   {
    "area": "latam",
@@ -3694,15 +3701,15 @@
   {
    "area": "latam",
    "testata": "Infobae América",
-   "titolo": "De la primera nueva especie de gato en un siglo a un hongo prehistórico: 6 hallazgos que marcaron el 2026",
-   "link": "https://www.infobae.com/america/ciencia-america/2026/12/27/de-la-primera-nueva-especie-de-gato-en-un-siglo-a-un-hongo-prehistorico-6-hallazgos-que-marcaron-el-2026/",
+   "titolo": "Ecuador despedirá el 2026 con la tradicional quema de monigotes en medio de las tormentas de El Niño",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/27/ecuador-despedira-el-2026-con-la-tradicional-quema-de-monigotes-en-medio-de-las-tormentas-de-el-nino/",
    "data": "2026-12-27T07:00:00+00:00"
   },
   {
    "area": "latam",
    "testata": "Infobae América",
-   "titolo": "Ecuador despedirá el 2026 con la tradicional quema de monigotes en medio de las tormentas de El Niño",
-   "link": "https://www.infobae.com/america/america-latina/2026/12/27/ecuador-despedira-el-2026-con-la-tradicional-quema-de-monigotes-en-medio-de-las-tormentas-de-el-nino/",
+   "titolo": "De la primera nueva especie de gato en un siglo a un hongo prehistórico: 6 hallazgos que marcaron el 2026",
+   "link": "https://www.infobae.com/america/ciencia-america/2026/12/27/de-la-primera-nueva-especie-de-gato-en-un-siglo-a-un-hongo-prehistorico-6-hallazgos-que-marcaron-el-2026/",
    "data": "2026-12-27T07:00:00+00:00"
   },
   {
@@ -3739,20 +3746,6 @@
    "titolo": "El aeropuerto de Beirut reanudó sus vuelos de este domingo tras el levantamiento de las protestas de Hezbollah",
    "link": "https://www.infobae.com/america/mundo/2026/12/27/el-aeropuerto-de-beirut-suspendera-los-vuelos-de-este-domingo-durante-horas-tras-las-protestas-de-hezbollah/",
    "data": "2026-12-27T08:04:24+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Enab Baladi",
-   "titolo": "From France to Darayya, Ghaees Al-Shorbajy Invests in Iron and Cardboard Recycling",
-   "link": "https://english.enabbaladi.net/archives/2026/12/from-france-to-darayya-ghaees-al-shorbajy-invests-in-iron-and-cardboard-recycling/",
-   "data": "2026-12-25T21:18:53+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Nawaat",
-   "titolo": "نقاشات نواة: صحفيون في مرمى الاستهداف",
-   "link": "https://nawaat.org/2026/12/25/%d9%86%d9%82%d8%a7%d8%b4%d8%a7%d8%aa-%d9%85%d9%87%d8%b1%d8%ac%d8%a7%d9%86-%d9%86%d9%88%d8%a7%d8%a9-%d8%b5%d8%ad%d9%81%d9%8a%d9%88%d9%86-%d9%81%d9%8a-%d9%85%d8%b1%d9%85%d9%89-%d8%a7%d9%84%d8%a7%d8%b3/",
-   "data": "2026-12-25T21:22:30+00:00"
   },
   {
    "area": "mena",
@@ -3953,7 +3946,7 @@
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Iraq sends pro-Iran politician to Tehran talks after ship attacks cause $700m in damage",
+   "titolo": "Iraqi delegation holds 'positive' talks in Tehran over tanker attacks",
    "link": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/",
    "data": "2026-12-26T08:31:41+00:00"
   },
@@ -4470,31 +4463,10 @@
   },
   {
    "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-   "data": "2026-12-26T21:37:24+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "Halal butchery in France faces online Islamophobic attacks",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-   "data": "2026-12-26T21:44:53+00:00"
-  },
-  {
-   "area": "mena",
    "testata": "The New Arab",
    "titolo": "Iraq vows 'iron fist' response to pro-Iran group threats",
    "link": "https://www.newarab.com/news/iraq-vows-iron-fist-response-pro-iran-group-threats",
    "data": "2026-12-26T22:11:55+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "Who are Manchester United’s top five January transfer window targets?",
-   "link": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
-   "data": "2026-12-26T22:19:57+00:00"
   },
   {
    "area": "mena",
@@ -4516,13 +4488,6 @@
    "titolo": "Israel says struck Hezbollah 'chief of staff' south of Beirut",
    "link": "https://www.newarab.com/news/israel-says-struck-hezbollah-chief-staff-south-beirut",
    "data": "2026-12-26T22:58:20+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "How Europe’s security organisation narrowly avoided a breakdown",
-   "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
-   "data": "2026-12-26T23:05:52+00:00"
   },
   {
    "area": "mena",
@@ -4974,6 +4939,13 @@
   },
   {
    "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+   "data": "2026-12-27T08:36:45+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "The New Arab",
    "titolo": "Tanker struck by unknown projectile off Saudi Arabia",
    "link": "https://www.newarab.com/news/tanker-struck-unknown-projectile-saudi-arabia",
@@ -4985,6 +4957,34 @@
    "titolo": "Lebanon Says 3 Dead in Strike that Killed Hezbollah Commander as Israel Hits the Bekaa",
    "link": "https://english.aawsat.com/node/5357290",
    "data": "2026-12-27T08:54:13+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Las Vegas continues sporting transformation with NBA expansion franchise",
+   "link": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+   "data": "2026-12-27T08:54:58+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "The National (Abu Dhabi, filogovernativo)",
+   "titolo": "Kataib Hezbollah orders fighters to stand down as mediation efforts under way after US embassy threat",
+   "link": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/",
+   "data": "2026-12-27T08:56:17+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
+   "link": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
+   "data": "2026-12-27T08:56:23+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+   "link": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+   "data": "2026-12-27T09:00:30+00:00"
   },
   {
    "area": "nordamerica",
@@ -5300,13 +5300,6 @@
    "titolo": "Serbia votes in presidential election in the wake of deadly factory blasts",
    "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
    "data": "2026-12-27T07:31:29+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "BBC World",
-   "titolo": "Bruce Willis' wife calls for US dementia registry",
-   "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-   "data": "2026-12-25T21:01:04+00:00"
   },
   {
    "area": "trasversale",
@@ -5976,16 +5969,9 @@
   {
    "area": "trasversale",
    "testata": "France 24",
-   "titolo": "Wave of US military aircrafts deploy near Cuba as fears of a strike grow",
+   "titolo": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
    "link": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
    "data": "2026-12-26T22:57:41+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "BBC World",
-   "titolo": "Beirut suspends all flights as protests block roads after Christmas pause",
-   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "data": "2026-12-26T23:03:13+00:00"
   },
   {
    "area": "trasversale",
@@ -6028,6 +6014,13 @@
    "titolo": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
    "link": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
    "data": "2026-12-27T04:00:40+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "RFI (en)",
+   "titolo": "Nine women killed in crowd crush before French rapper's show in Cameroon",
+   "link": "https://www.rfi.fr/en/africa/20261227-nine-women-killed-in-crowd-crush-before-french-rapper-s-show-in-cameroon",
+   "data": "2026-12-27T04:02:05+00:00"
   },
   {
    "area": "trasversale",
@@ -6129,15 +6122,8 @@
   },
   {
    "area": "trasversale",
-   "testata": "BBC World",
-   "titolo": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "data": "2026-12-27T07:45:52+00:00"
-  },
-  {
-   "area": "trasversale",
    "testata": "France 24",
-   "titolo": "Polls open in Serbian presidential vote in wake of deadly factory blast",
+   "titolo": "Polls open for Serbian presidential vote in wake of deadly factory blast",
    "link": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
    "data": "2026-12-27T07:54:49+00:00"
   },
@@ -6168,6 +6154,20 @@
    "titolo": "Serbians vote in presidential election overshadowed by a deadly factory blast",
    "link": "https://www.rfi.fr/en/international/20261227-serbians-vote-in-presidential-election-overshadowed-by-a-deadly-factory-blast",
    "data": "2026-12-27T08:53:02+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "BBC World",
+   "titolo": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "data": "2026-12-27T09:13:58+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "BBC World",
+   "titolo": "Beirut flights to resume after street protests stopped air travel",
+   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "data": "2026-12-27T09:18:03+00:00"
   }
  ]
 }

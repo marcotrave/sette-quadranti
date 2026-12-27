@@ -1,4 +1,4 @@
-# Raccolta feed — 2026-12-27 09:00 UTC
+# Raccolta feed — 2026-12-27 09:30 UTC
 
 Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 881.
 
@@ -68,7 +68,7 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 881.
 | indopacifico | The Diplomat | OK | 1 | 96 |  |
 | indopacifico | The Irrawaddy | OK | 1 | 10 |  |
 | indopacifico | The Wire | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| indopacifico | Yonhap | OK | 25 | 96 |  |
+| indopacifico | Yonhap | OK | 26 | 96 |  |
 | latam | Agência Brasil | OK | 10 | 10 |  |
 | latam | Agência Pública | OK | 0 | 10 |  |
 | latam | Americas Quarterly | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
@@ -93,12 +93,12 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 881.
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
 | mena | Asharq Al-Awsat (saudita, allineato) | OK | 54 | 300 |  |
 | mena | Carnegie Middle East Center | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
-| mena | Enab Baladi | OK | 5 | 20 |  |
+| mena | Enab Baladi | OK | 4 | 20 |  |
 | mena | Mada Masr | OK | 1 | 10 |  |
 | mena | Middle East Eye | OK | 20 | 20 |  |
-| mena | Nawaat | OK | 1 | 10 |  |
+| mena | Nawaat | OK | 0 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
-| mena | The National (Abu Dhabi, filogovernativo) | OK | 29 | 70 |  |
+| mena | The National (Abu Dhabi, filogovernativo) | OK | 30 | 70 |  |
 | mena | The New Arab | OK | 28 | 66 |  |
 | mena | Times of Israel | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Ynet | OK | 0 | 4 |  |
@@ -113,12 +113,12 @@ Feed funzionanti: 93 su 118. Voci delle ultime 36 ore: 881.
 | nordamerica | Responsible Statecraft (Quincy) | OK | 0 | 30 |  |
 | nordamerica | The Hill | OK | 33 | 100 |  |
 | nordamerica | War on the Rocks | OK | 0 | 100 |  |
-| trasversale | BBC World | OK | 24 | 32 |  |
+| trasversale | BBC World | OK | 23 | 32 |  |
 | trasversale | DW | OK | 9 | 13 |  |
 | trasversale | France 24 | OK | 24 | 24 |  |
 | trasversale | ISPI | OK | 0 | 2 |  |
 | trasversale | Il Post Esteri | ERRORE | 0 | 0 | HTTPError: HTTP Error 404: Not Found |
 | trasversale | NPR World | OK | 7 | 10 |  |
 | trasversale | PBS NewsHour | OK | 20 | 20 |  |
-| trasversale | RFI (en) | OK | 6 | 21 |  |
+| trasversale | RFI (en) | OK | 7 | 21 |  |
 | trasversale | The Guardian World | OK | 34 | 45 |  |

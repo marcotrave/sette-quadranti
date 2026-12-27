@@ -578,5 +578,43 @@
    "Avvertendo le RSF, Abiy si lega ai loro attacchi"
   ],
   "note": "Tenuto il titolo pubblicato con «istruzioni» al posto di «ordini»: le fonti (Capital, Al Jazeera) parlano di RSF «istruite»/avvertite, non di ordini; la tesi della responsabilità è quella che il testo argomenta, il sommario regge. Secondo giro: fonti 4, regole 4. Testo primario della dichiarazione degli otto Paesi del 15/12 disponibile (MFA turco), non citato: non necessario correggere. 20 chiamate web."
+ },
+ {
+  "data": "2026-12-27",
+  "voti": {
+   "fonti": 3,
+   "completezza": 5,
+   "prospettiva": 4,
+   "struttura": 3,
+   "regole": 3,
+   "stile": 3
+  },
+  "media": 3.5,
+  "giri": 2,
+  "correzioni": [
+   "Fonti (appello: la copia FIDH dello stesso testo è datata 24 novembre e conta 45 firmatari, non 46 del 23): «46 organizzazioni» → «oltre quaranta organizzazioni»; «Nell'appello del 23 novembre … 46 associazioni» → «Nell'appello di fine novembre … oltre quaranta associazioni»",
+   "Fonti (Bayramov più forte della fonte: Report.az e Report.ru del 24/12 riferiscono proposte di «Paesi come Stati Uniti e Svizzera»): «a inserire Baku nel pacchetto sono stati gli Stati Uniti» → «la proposta di affidare la presidenza a Baku è venuta da Paesi come Stati Uniti e Svizzera [14]»; aggiunta fonte [14] Report.az",
+   "Sommario (pacchetto attribuito ai soli USA, mentre RFE/RL e JAMnews lo dicono negoziato da USA e Svizzera): «costruito da Washington» → «dell'OSCE … costruito da Washington e Berna»",
+   "Struttura (aperture che annunciano il paragrafo): tolta «Sull'Azerbaigian il giudizio della società civile è altrettanto netto.»; tolta «Il compromesso ha argomenti seri.» e anticipata la frase sulle missioni senza presidenza",
+   "Regole (Vienna usata per l'OSCE, ambigua con l'Austria): «un conflitto che Vienna non ha saputo comporre siederanno insieme al vertice dell'organizzazione di Vienna» → «un conflitto che l'OSCE non ha saputo comporre siederanno insieme al suo vertice»",
+   "Regole (termine improprio): «senza rinunciare allo Statuto» → «senza rinunciare al Patto»",
+   "Regole (agente mancante): «a un anno dalla minaccia di lasciare» → «a un anno dalla minaccia americana di lasciare»",
+   "Regole (soggetto ambiguo): «più di quanto ammetta» → «più di quanto gli europei ammettano»",
+   "Stile: «A ovest il veto non era unanime» → «In Occidente non tutti sostenevano il veto»",
+   "Ritmo (frasi brevi scese a 3 dopo i tagli): «una pace fatta altrove: dal 1992» → «una pace fatta altrove. Dal 1992»; «La prova verrà poi dal gruppo di lavoro promesso alla Georgia.» → «Poi toccherà al gruppo di lavoro promesso alla Georgia.»",
+   "Titolo: «L'OSCE si salva rinunciando a giudicare chi la guida» → «L'Europa accetta l'Azerbaigian e perde l'argomento contro la Georgia»"
+  ],
+  "non_verificabili": [
+   "AP [1] e Al Jazeera [2] (accordo e ritiro dell'obiezione georgiana del 26/12, silenzio-assenso al 31/12, Owens, Simonet): non trovate dalla ricerca",
+   "OMCT [5]: pagina non trovata, controllata la copia FIDH dello stesso appello",
+   "AZERTAC [7] (Francia che non si oppone): non trovata; le versioni Report.az non citano la Francia",
+   "BakuNetwork [10] (2044 dopo la Bielorussia): non trovata; posizione alfabetica della Georgia (18ª) confermata dal conteggio"
+  ],
+  "titoli": [
+   "L'Europa accetta l'Azerbaigian e perde l'argomento contro la Georgia",
+   "Per salvare l'OSCE gli europei rinunciano a giudicarne la guida",
+   "Washington salva la sicurezza europea e svuota il veto contro Tbilisi"
+  ],
+  "note": "Il titolo pubblicato conteneva la sigla OSCE (sigla non esente secondo comuni.md: oscura nel titolo, decisione del 25/12) e una formula astratta; scelto quello che dice chi fa che cosa e con quale conseguenza, aderente al sesto paragrafo (gli europei non possono più respingere la Georgia con l'argomento democratico). Sommario aggiornato con OSCE per collocare il tema. Verificati: candidatura georgiana da gennaio 2026, dichiarazione dei 40 a Lugano e cinque partiti, accusa di Papuashvili (JAMnews), pacchetto USA-Svizzera e citazione di Bochorishvili (RFE/RL 22/12), «unfit to chair» dell'appello (FIDH). Secondo giro: fonti 4, struttura 4, regole 4. Ricerche: 16 ricerche e 10 aperture."
  }
 ]

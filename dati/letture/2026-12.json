@@ -1,6 +1,24 @@
 [
  {
   "data": "2026-12-27",
+  "area": "mena",
+  "titolo": "Iraq, il raid di Dhi Qar minaccia il disarmo pesante delle milizie",
+  "fonte": {
+   "nome": "Arabi Post (عربي بوست) – تحليلات",
+   "titolo": "ضربة ذي قار تكشف هشاشة ضمانات الزيدي للفصائل قبل تسليم السلاح الثقيل",
+   "prospettiva": "Istanbul, sito arabo d'informazione e analisi nato come edizione araba dell'HuffPost; proprietà e finanziatori non dichiarati",
+   "lingua": "arabo",
+   "autore": "redazione (فريق التحليلات)",
+   "qualifica": "gruppo analisi della redazione, testo non firmato",
+   "data": "2026-12-25",
+   "url": "https://arabicpost.net/%d8%aa%d8%ad%d9%84%d9%8a%d9%84%d8%a7%d8%aa/%d8%b6%d8%b1%d8%a8%d8%a9-%d8%b0%d9%8a-%d9%82%d8%a7%d8%b1-%d8%aa%d9%83%d8%b4%d9%81-%d9%87%d8%b4%d8%a7%d8%b4%d8%a9-%d8%b6%d9%85%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b2%d9%8a%d8%af%d9%8a-%d9%84%d9%84/"
+  },
+  "testo": "Per il gruppo analisi di Arabi Post il raid del 21 dicembre a Dhi Qar, che ha ucciso tre iraniani e un iracheno, svela la debolezza della garanzia su cui il premier iracheno Ali al-Zaidi ha fondato il piano sulle armi delle milizie: niente attacchi delle fazioni, niente raid contro di loro. L'impegno è di Baghdad, Washington non lo ha confermato e il governo non può impedire nuovi raid. Resta acquisito lo scioglimento delle tre brigate della milizia filoiraniana Kataib Hezbollah, a metà dicembre; a rischio è la consegna delle armi pesanti entro il 30 giugno 2027. Da osservare: se a gennaio Asaib Ahl al-Haq e Kataib Imam Ali consegneranno missili e droni, l'inchiesta sugli attacchi alle petroliere, la missione a Teheran di Hadi al-Amiri, capo dell'Organizzazione Badr.",
+  "perche": "Utile perché separa ciò che il raid compromette da ciò che resta acquisito; ma l'analisi non è firmata, esce da una testata dalla proprietà opaca, poggia su fonti anonime e non verifica se un impegno americano sia mai esistito.",
+  "id": "2026-12-27_mena"
+ },
+ {
+  "data": "2026-12-27",
   "area": "europa",
   "titolo": "Serbia, la forza del movimento studentesco è anche il suo limite",
   "fonte": {

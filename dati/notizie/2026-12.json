@@ -176,6 +176,92 @@
  },
  {
   "data": "2026-12-27",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Giappone: il governo Takaichi approva un bilancio della difesa record (+48%) e concorda con Washington il 57% in più per le truppe americane; sui sottomarini nucleari Tokyo deciderà entro il 2027, Seul avvia il suo programma",
+    "sintesi": "Il 25 dicembre il governo della premier giapponese Sanae Takaichi approva un progetto di bilancio della difesa per l'anno fiscale 2027 di 13.390 miliardi di yen (circa 82,7 miliardi di dollari), il 48,2% in più dell'anno in corso, primo anno del nuovo piano quinquennale adottato il 18 dicembre; lo stesso giorno il ministro degli Esteri Toshimitsu Motegi annuncia l'accordo di massima con gli Stati Uniti per portare a circa 1.660 miliardi di yen in cinque anni (+57%) il contributo giapponese alle spese delle forze americane, più fino a 225 miliardi per il nuovo comando USA in Giappone. Il bilancio finanzia la base industriale per sottomarini con lanciatori verticali e la nuova strategia prevede di decidere entro l'anno fiscale 2027 se dotarli di propulsione nucleare. Il 26 il presidente sudcoreano Lee Jae Myung annuncia che Seul ha avviato il processo per costruire sottomarini a propulsione nucleare con tecnologia propria e sta negoziando con Washington la fornitura di uranio arricchito, con progettazione e costruzione previste dal 2027.",
+    "natura": "fatto",
+    "quando": "2026-12-25",
+    "fonti": [
+     {
+      "nome": "Ministero degli Esteri giapponese",
+      "titolo": "Special Measures Agreement (SMA) and Related Measures",
+      "url": "https://www.mofa.go.jp/press/release/pressite_000001_02983.html"
+     },
+     {
+      "nome": "AP",
+      "titolo": "Japan approves a record $82.8 billion defense budget",
+      "url": "https://apnews.com/article/japan-defense-budget-drones-submarine-china-us-5587205315623281aa50101d5514ec9c"
+     },
+     {
+      "nome": "Kyodo (via Japan Times)",
+      "titolo": "Japan agrees to 57% spending hike for hosting U.S. troops",
+      "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops"
+     },
+     {
+      "nome": "Yonhap",
+      "titolo": "Lee says S. Korea began process to build nuclear-powered submarines",
+      "url": "https://en.yna.co.kr/view/AEN20261226001400315"
+     }
+    ]
+   },
+   {
+    "titolo": "Bangladesh: alla vigilia del rientro annunciato di Sheikh Hasina dall'India il governo ordina un'«azione a tutto campo» e blinda Benapole, sospesi per due giorni i commerci con l'India",
+    "sintesi": "Il 26 dicembre il ministro dell'Interno bengalese Salahuddin Ahmed convoca una riunione d'emergenza e ordina a polizia, Guardie di frontiera (BGB) e reparti speciali di impedire l'ingresso dall'India dell'ex premier Sheikh Hasina e dei dirigenti della Lega Awami, il partito messo al bando, che ha annunciato il suo rientro per la mattina del 28 attraverso il valico di Benapole-Petrapole. A Benapole la BGB rafforza la sorveglianza su oltre cento chilometri di confine, treni e autobus a lunga percorrenza sono sospesi e gli spedizionieri fermano import ed export con l'India per il 27 e il 28. Hasina, condannata a morte in contumacia dal Tribunale per i crimini internazionali per la repressione del 2024, respinge i procedimenti come politici; il governo del premier Tarique Rahman (BNP) sostiene che potrà tornare solo per estradizione e sarà arrestata all'arrivo, mentre Nuova Delhi ripete che servono documenti di viaggio rilasciati da Dacca. Secondo l'Observer Research Foundation il rientro volontario sfida la legittimità dei processi e mette alla prova i rapporti tra India e Bangladesh.",
+    "natura": "fatto",
+    "quando": "2026-12-26",
+    "fonti": [
+     {
+      "nome": "The Daily Star (Dacca)",
+      "titolo": "Benapole virtually cut off",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/benapole-virtually-cut-4370551"
+     },
+     {
+      "nome": "The Statesman (Calcutta)",
+      "titolo": "Sheikh Hasina return on December 28: Bangladesh orders crackdown, suspends Benapole trade",
+      "url": "https://www.thestatesman.com/world/sheikh-hasina-return-on-december-28-bangladesh-orders-crackdown-suspends-benapole-trade-1503679035.html"
+     },
+     {
+      "nome": "AP",
+      "titolo": "Bangladesh's ousted leader Hasina plans to return home Saturday, aide says",
+      "url": "https://apnews.com/article/782193e60273326953ca2cadad1e4a23"
+     },
+     {
+      "nome": "Observer Research Foundation (Nuova Delhi, vicina al governo indiano)",
+      "titolo": "Sheikh Hasina’s Return Gambit: The Politics of Legitimacy and Survival",
+      "url": "https://www.orfonline.org/english/research/sheikh-hasina-s-return-gambit-the-politics-of-legitimacy-and-survival"
+     }
+    ]
+   },
+   {
+    "titolo": "Pakistan-Stati Uniti-Afghanistan: un inviato vicino al capo dell'esercito Munir ha aperto un canale segreto tra la Casa Bianca e i talebani, che ha chiarito la sorte di un cittadino americano scomparso nel 2022",
+    "sintesi": "Secondo fonti citate da Axios e da Geo News, l'ambasciatore itinerante pachistano Umer Farooq, stretto collaboratore del capo dell'esercito feldmaresciallo Asim Munir, ha portato da ottobre almeno tre messaggi scritti tra l'inviato speciale statunitense Steve Witkoff e l'intelligence talebana; il 12 dicembre i talebani hanno comunicato che l'afghano-americano Mahmood Shah Habibi, scomparso a Kabul nell'agosto 2022, è morto, e Farooq ha organizzato una visita di funzionari americani in Afghanistan per il test del DNA. Il dipartimento di Stato ha confermato la morte il 23 dicembre; i talebani continuano a negare di averlo mai detenuto e non hanno spiegato come sia morto. Il canale potrebbe servire anche per altri due cittadini statunitensi trattenuti in Afghanistan e rafforza il ruolo di Islamabad come intermediario di Washington, proprio mentre il Pakistan è in conflitto aperto con il governo talebano.",
+    "natura": "fatto",
+    "quando": "2026-12-25",
+    "fonti": [
+     {
+      "nome": "Geo News (Karachi)",
+      "titolo": "Pakistani envoy's talks with Taliban helped confirm fate of Habibi: sources",
+      "url": "https://www.geo.tv/latest/696473-pakistani-envoys-talks-with-taliban-helped-confirm-fate-of-habibi-sources"
+     },
+     {
+      "nome": "Hindustan Times",
+      "titolo": "Witkoff used Pakistani intermediary for backchannel talks with Taliban about missing Afghan-American: Report",
+      "url": "https://www.hindustantimes.com/world-news/us-news/witkoff-used-pakistani-intermediary-for-backchannel-talks-with-taliban-about-missing-afghan-american-report-101798159013961.html"
+     },
+     {
+      "nome": "Al-Monitor",
+      "titolo": "US confirms death of missing Afghan-born American identified by DNA testing, family says",
+      "url": "https://www.al-monitor.com/originals/2026/12/us-confirms-death-missing-afghan-born-american-identified-dna-testing-family-says"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-27_indopacifico"
+ },
+ {
+  "data": "2026-12-27",
   "area": "globale",
   "voci": [
    {

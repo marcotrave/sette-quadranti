@@ -19,7 +19,8 @@
       "titolo": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba",
       "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation"
      }
-    ]
+    ],
+    "importanza": 13
    },
    {
     "titolo": "Stati Uniti-Canada: il Pentagono esclude Ottawa da due esercitazioni nel quadro delle pressioni per gli F-35 e la spesa militare, mentre a pochi giorni dalla scadenza del 1° gennaio non c'è ancora l'ordine sui dazi al 50% sulle auto canadesi",
@@ -42,7 +43,8 @@
       "titolo": "Trump may delay 50% tariffs on Canadian vehicles, US ambassador says",
       "url": "http://apnews.com/article/canada-us-trade-carney-trump-tariffs-autos-ambassador-hoekstra-57c004fc44ca5a58f0564d2affa5fac6"
      }
-    ]
+    ],
+    "importanza": 18
    }
   ],
   "id": "2026-12-27_nordamerica"
@@ -77,7 +79,8 @@
       "titolo": "Averting an Escalation in Lebanon",
       "url": "https://www.crisisgroup.org/brf/middle-east-north-africa/lebanon/b99-averting-escalation-lebanon"
      }
-    ]
+    ],
+    "importanza": 3
    },
    {
     "titolo": "Guerra Houthi-Arabia Saudita: i rottami di un missile da crociera intercettato uccidono due donne a Riad, i primi morti nella capitale da ottobre; per il governo yemenita un drone houthi colpisce una scuola-rifugio a Taiz",
@@ -105,7 +108,8 @@
       "titolo": "How Have the Houthis Become So Dangerous?",
       "url": "https://sanaacenter.org/publications/perspectives-and-analyses/28567"
      }
-    ]
+    ],
+    "importanza": 4
    },
    {
     "titolo": "Iraq: Kataib Hezbollah intima di allontanarsi dall'ambasciata statunitense e minaccia i soci d'affari del premier al-Zaidi, Baghdad mette le forze in massima allerta e manda a Teheran una delegazione di alto livello",
@@ -133,7 +137,8 @@
       "titolo": "Iran voices concern over developments in Iraq, offers help to ease tensions",
       "url": "https://f.aa.com.tr/en/middle-east/iran-voices-concern-over-developments-in-iraq-offers-help-to-ease-tensions/4171900"
      }
-    ]
+    ],
+    "importanza": 8
    },
    {
     "titolo": "Gaza: almeno nove palestinesi uccisi in un giorno, Israele colpisce a Gaza City il responsabile di Hamas per la Cisgiordania mentre il Board of Peace dà un tempo limitato al disarmo",
@@ -151,7 +156,8 @@
       "titolo": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
       "url": "https://www.arabnews.com/middle-east/israeli-strikes-in-gaza-kill-nine-including-child-hamas-says-official-killed-3017848"
      }
-    ]
+    ],
+    "importanza": 6
    }
   ],
   "id": "2026-12-27_mena"
@@ -181,7 +187,8 @@
       "titolo": "¿Por qué no se ha producido el cambio de régimen en Cuba?",
       "url": "https://latinoamerica21.com/es/por-que-no-se-ha-producido-el-cambio-de-regimen-en-cuba"
      }
-    ]
+    ],
+    "importanza": 9
    },
    {
     "titolo": "Brasile: Lula porta nel governo il presidente del PSD Gilberto Kassab, ministro delle Città, e lega i posti ai partiti al voto in Congresso; il resto della squadra a Capodanno",
@@ -199,7 +206,8 @@
       "titolo": "Lula confirma Gilberto Kassab no Ministério das Cidades",
       "url": "https://exame.com/brasil/lula-confirma-gilberto-kassab-no-ministerio-das-cidades"
      }
-    ]
+    ],
+    "importanza": 19
    },
    {
     "titolo": "Colombia: metà dei militari uccisi dall'insediamento di De la Espriella è vittima di droni esplosivi, il ministero della Difesa ammette che il piano antidroni non ha fondi; Bogotá si rivolge a Kyiv",
@@ -217,7 +225,8 @@
       "titolo": "Drones explosivos dejaron 23 militares muertos y 194 heridos en cuatro meses del Gobierno de Abelardo de la Espriella",
       "url": "https://www.infobae.com/colombia/2026/12/26/drones-explosivos-dejaron-23-militares-muertos-y-194-heridos-en-cuatro-meses-del-gobierno-de-abelardo-de-la-espriella"
      }
-    ]
+    ],
+    "importanza": 14
    }
   ],
   "id": "2026-12-27_latam"
@@ -252,7 +261,8 @@
       "titolo": "Lee says S. Korea began process to build nuclear-powered submarines",
       "url": "https://en.yna.co.kr/view/AEN20261226001400315"
      }
-    ]
+    ],
+    "importanza": 11
    },
    {
     "titolo": "Bangladesh: alla vigilia del rientro annunciato di Sheikh Hasina dall'India il governo ordina un'«azione a tutto campo» e blinda Benapole, sospesi per due giorni i commerci con l'India",
@@ -280,7 +290,8 @@
       "titolo": "Sheikh Hasina’s Return Gambit: The Politics of Legitimacy and Survival",
       "url": "https://www.orfonline.org/english/research/sheikh-hasina-s-return-gambit-the-politics-of-legitimacy-and-survival"
      }
-    ]
+    ],
+    "importanza": 12
    },
    {
     "titolo": "Pakistan-Stati Uniti-Afghanistan: un inviato vicino al capo dell'esercito Munir ha aperto un canale segreto tra la Casa Bianca e i talebani, che ha chiarito la sorte di un cittadino americano scomparso nel 2022",
@@ -298,7 +309,8 @@
       "titolo": "Witkoff used Pakistani intermediary for backchannel talks with Taliban about missing Afghan-American: Report",
       "url": "https://www.hindustantimes.com/world-news/us-news/witkoff-used-pakistani-intermediary-for-backchannel-talks-with-taliban-about-missing-afghan-american-report-101798159013961.html"
      }
-    ]
+    ],
+    "importanza": 17
    }
   ],
   "id": "2026-12-27_indopacifico"
@@ -328,7 +340,8 @@
       "titolo": "Switzerland confirms preliminary approval of OSCE presidencies by 2030",
       "url": "http://tass.com/world/2241563"
      }
-    ]
+    ],
+    "importanza": 15
    },
    {
     "titolo": "Ebola: nella RD Congo l'epidemia da virus Bundibugyo supera i 7.000 morti, la più letale della storia del Paese; la violenza nell'est frena la risposta",
@@ -351,7 +364,8 @@
       "titolo": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
       "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola"
      }
-    ]
+    ],
+    "importanza": 1
    }
   ],
   "id": "2026-12-27_globale"
@@ -381,7 +395,8 @@
       "titolo": "Explainer: From street protests to presidential race, what's at stake in Serbia's election",
       "url": "http://www.aa.com.tr/en/politics/explainer-from-street-protests-to-presidential-race-what-s-at-stake-in-serbia-s-election/4170980"
      }
-    ]
+    ],
+    "importanza": 16
    },
    {
     "titolo": "Polonia: un drone russo entra nello spazio aereo polacco durante l'attacco all'Ucraina e cade vicino a Hrubieszów, poche ore dopo l'intercettazione di un ricognitore russo sul Baltico",
@@ -404,7 +419,8 @@
       "titolo": "Poland and Finland report new Russian military airspace violations",
       "url": "https://aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations"
      }
-    ]
+    ],
+    "importanza": 10
    }
   ],
   "id": "2026-12-27_europa"
@@ -444,7 +460,8 @@
       "titolo": "Northern Niger: a new arena for regional rivalries",
       "url": "http://issafrica.org/iss-today/northern-niger-a-new-arena-for-regional-rivalries"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "Sudan-Etiopia: per il ministro degli Esteri sudanese l'attacco delle RSF dal territorio etiope è una «dichiarazione di guerra», Addis Abeba respinge ogni legame; lunedì il Consiglio di sicurezza",
@@ -467,7 +484,8 @@
       "titolo": "Could Sudan’s eastern front trigger a wider regional conflict?",
       "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict"
      }
-    ]
+    ],
+    "importanza": 5
    },
    {
     "titolo": "RD Congo: a Natale i combattimenti tra esercito e FRN si estendono dagli altipiani di Uvira a Walikale, mentre i ribelli consolidano Sange e avanzano verso Kiliba",
@@ -490,7 +508,8 @@
       "titolo": "DRC: Violence in South Kivu jeopardises access to care for thousands of people",
       "url": "https://www.msf.org/drc-violence-south-kivu-jeopardises-access-care-thousands-people"
      }
-    ]
+    ],
+    "importanza": 7
    }
   ],
   "id": "2026-12-27_africa"

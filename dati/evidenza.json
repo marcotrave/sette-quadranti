@@ -435,6 +435,16 @@
       "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
      }
     ]
+   },
+   {
+    "data": "2026-12-24",
+    "testo": "Il ministero della Difesa talebano sostiene di aver colpito per rappresaglia un «centro d'intelligence» pachistano a Datta Khel, nel Nord Waziristan, con circa 60 tra morti e feriti; l'affermazione non è verificabile e Islamabad la smentisce. Per l'UNAMA il raid pachistano del 23 su Barmal ha ucciso almeno otto civili; l'ONU chiede moderazione alle due parti.",
+    "fonti": [
+     {
+      "nome": "AP",
+      "url": "http://apnews.com/article/afghanistan-retaliatory-strikes-northwestern-pakistan-ff195714d5c2c966518d5d9cdf9238db"
+     }
+    ]
    }
   ],
   "id": "pakistan-afghanistan"
@@ -869,6 +879,20 @@
       "url": "http://www.aa.com.tr/en/middle-east/yemeni-army-repels-houthi-attacks-in-taiz/4170527"
      }
     ]
+   },
+   {
+    "data": "2026-12-26",
+    "testo": "Secondo la Protezione civile saudita i frammenti di un missile da crociera houthi intercettato sopra Riad uccidono due donne, un'egiziana e una siriana, e feriscono 24 persone: sono i primi morti nella capitale da ottobre. Lo stesso giorno il governo yemenita attribuisce agli Houthi un drone su una scuola-rifugio di Taiz, con 7 morti e 60 feriti, mentre il portavoce militare houthi Yahya Saree sostiene che l'Arabia Saudita ha condotto 197 raid in 24 ore su Sanaa e undici governatorati.",
+    "fonti": [
+     {
+      "nome": "SPA (agenzia di Stato saudita)",
+      "url": "https://spa.gov.sa/en/N2765327"
+     },
+     {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
+     }
+    ]
    }
   ],
   "id": "yemen-arabia-saudita"
@@ -1087,6 +1111,20 @@
      {
       "nome": "AP (via ABC News)",
       "url": "https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-25",
+    "testo": "A Natale gli scontri tra esercito e FRN riprendono a Masango e Malimba, sugli altipiani di Uvira, dopo quelli del 24 a Kabirangiriro nel territorio di Walikale; secondo MSF Sange resta sotto il controllo dell'FRN e i combattimenti si sono spostati verso Kiliba, a meno di venti chilometri da Uvira.",
+    "fonti": [
+     {
+      "nome": "Actualite.cd",
+      "url": "https://actualite.cd/2026/12/25/hauts-plateaux-duvira-noel-sous-le-feu-larmee-et-le-frn-saffrontent-dans-deux-villages"
+     },
+     {
+      "nome": "MSF",
+      "url": "https://www.msf.org/drc-violence-south-kivu-jeopardises-access-care-thousands-people"
      }
     ]
    }
@@ -1581,6 +1619,20 @@
       "url": "https://sudantribune.com/article/322589"
      }
     ]
+   },
+   {
+    "data": "2026-12-26",
+    "testo": "Il ministro degli Esteri sudanese Mohieddin Salem accusa l'Etiopia di usare le RSF per attaccare il Sudan e definisce l'offensiva su Gallabat una «dichiarazione di guerra»; il ministero degli Esteri etiope respinge ogni legame con le RSF e chiede un cessate il fuoco, il dipartimento di Stato statunitense mette in guardia i vicini dal sostenere la guerra. Il Consiglio di sicurezza si riunirà d'urgenza il 28 dicembre su richiesta di Khartoum.",
+    "fonti": [
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "url": "http://www.aa.com.tr/en/africa/ethiopia-rejects-allegations-of-involvement-in-attacks-by-sudans-rsf/4171899"
+     },
+     {
+      "nome": "Sudan Tribune",
+      "url": "https://sudantribune.com/article/322773"
+     }
+    ]
    }
   ],
   "id": "guerra-sudan"
@@ -1889,6 +1941,20 @@
      {
       "nome": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-26",
+    "testo": "Secondo la Protezione civile di Gaza bombardamenti e spari israeliani uccidono almeno nove persone, tra cui un bambino; a Gaza City l'esercito e lo Shin Bet colpiscono Shakib al-Awiwi, membro dell'ufficio politico di Hamas per la Cisgiordania, la cui morte è confermata dal movimento. Il Board of Peace ha dato un tempo limitato agli sforzi diplomatici per il disarmo di Hamas.",
+    "fonti": [
+     {
+      "nome": "CNA Singapore",
+      "url": "https://www.channelnewsasia.com/world/israel-strike-gaza-kill-nine-child-6737801"
+     },
+     {
+      "nome": "Arab News (saudita, allineato)",
+      "url": "https://www.arabnews.com/middle-east/israeli-strikes-in-gaza-kill-nine-including-child-hamas-says-official-killed-3017848"
      }
     ]
    }

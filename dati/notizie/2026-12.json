@@ -1,6 +1,54 @@
 [
  {
   "data": "2026-12-27",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti-Cuba: senatori dei due partiti avvertono la Casa Bianca che un attacco all'isola senza voto del Congresso sarebbe incostituzionale, mentre l'ambasciatore all'ONU Waltz descrive un regime «traballante»",
+    "sintesi": "Tra il 25 e il 26 dicembre il senatore repubblicano uscente Bill Cassidy scrive che un attacco preventivo contro Cuba andrebbe approvato dal Congresso in assenza di una minaccia imminente e che l'amministrazione non ha fatto «nessuno sforzo» per dimostrare un rischio per la sicurezza nazionale; il repubblicano Jerry Moran e i democratici Ruben Gallego e Andy Kim, al Senato, e Jim Himes e Pramila Jayapal, alla Camera, prendono posizioni analoghe. Il Congresso è in pausa fino al 3 gennaio, quando i democratici assumeranno il controllo di entrambe le camere; il presidente Donald Trump ha detto che deciderà nelle prossime settimane se un'azione militare sia necessaria. Il 26 l'ambasciatore all'ONU Mike Waltz, che dal 1° gennaio sarà portavoce della Casa Bianca, sostiene in un video che il governo cubano «sta perdendo terreno» ed è più isolato che mai.",
+    "natura": "fatto",
+    "quando": "2026-12-26",
+    "fonti": [
+     {
+      "nome": "Politico",
+      "titolo": "Lawmakers warn Trump administration against military intervention in Cuba",
+      "url": "https://politico.com/news/2026/12/26/lawmakers-warn-trump-cuba-01228109"
+     },
+     {
+      "nome": "CBS News",
+      "titolo": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba",
+      "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-Canada: il Pentagono esclude Ottawa da due esercitazioni nel quadro delle pressioni per gli F-35 e la spesa militare, mentre a pochi giorni dalla scadenza del 1° gennaio non c'è ancora l'ordine sui dazi al 50% sulle auto canadesi",
+    "sintesi": "Il comandante del Comando operativo congiunto canadese, tenente generale Steve Boivin, ha riferito alla CBC il 23 dicembre di aver saputo a metà mese dagli omologhi statunitensi che il Canada è escluso da due esercitazioni di basso livello, a cui avrebbe partecipato solo con ufficiali di collegamento; Ottawa chiede chiarimenti e il portavoce del Pentagono Sean Parnell parla di passi per assicurare che i rapporti con il Canada servano «obiettivi di difesa concreti». Da maggio il Pentagono accusa il governo del premier Mark Carney di aver congelato l'acquisto degli F-35 e di non avere un piano credibile per la spesa militare. Sul fronte commerciale, a una settimana dal 1° gennaio fissato da Trump in agosto per portare al 50% i dazi su auto, componenti e acciaio canadesi, secondo Politico nessun atto esecutivo è stato firmato e l'industria americana resta divisa tra allarme e scetticismo; l'ambasciatore statunitense Pete Hoekstra ha ipotizzato un breve rinvio in caso di progressi nei negoziati.",
+    "natura": "fatto",
+    "quando": "2026-12-23",
+    "fonti": [
+     {
+      "nome": "CBC",
+      "titolo": "Pentagon bars Canada from 2 low-level military exercises, general says",
+      "url": "http://cbc.ca/news/politics/canada-us-military-exercises-pentagon-ban-9.7472232"
+     },
+     {
+      "nome": "Politico",
+      "titolo": "Trump faces latest deadline in Canada trade war",
+      "url": "http://www.politico.com/news/2026/12/25/trump-faces-latest-deadline-in-canada-trade-war-01227124"
+     },
+     {
+      "nome": "AP",
+      "titolo": "Trump may delay 50% tariffs on Canadian vehicles, US ambassador says",
+      "url": "http://apnews.com/article/canada-us-trade-carney-trump-tariffs-autos-ambassador-hoekstra-57c004fc44ca5a58f0564d2affa5fac6"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-27_nordamerica"
+ },
+ {
+  "data": "2026-12-27",
   "area": "mena",
   "voci": [
    {

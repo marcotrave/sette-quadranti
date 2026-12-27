@@ -1,6 +1,24 @@
 [
  {
   "data": "2026-12-27",
+  "area": "nordamerica",
+  "titolo": "Cuba, il Congresso democratico può rendere insostenibile un'operazione alla venezuelana",
+  "fonte": {
+   "nome": "Atlantic Council – Dispatches",
+   "titolo": "Why Trump can't count on a Venezuela model for Cuba",
+   "prospettiva": "Washington, think tank atlantista e bipartisan, finanziato anche da governi e aziende; Adrienne Arsht Latin America Center",
+   "lingua": "inglese",
+   "autore": "María Fernanda Bozmoski",
+   "qualifica": "direttrice per impatto e operazioni e responsabile per l'America centrale dell'Adrienne Arsht Latin America Center",
+   "data": "2026-12-23",
+   "url": "https://www.atlanticcouncil.org/dispatches/why-trump-cant-count-on-a-venezuela-model-for-cuba/"
+  },
+  "testo": "Lo schema seguito in Venezuela, con la cattura dell'ex presidente Nicolás Maduro e il petrolio dirottato verso Washington, secondo María Fernanda Bozmoski dell'Atlantic Council non è replicabile a Cuba. L'isola non ha esportazioni capaci di pagarne la ripresa, e la legge Helms-Burton del 1996 esclude i Castro dalla transizione e impone condizioni severe, fino a elezioni entro diciotto mesi. Le stime riprese dall'autrice arrivano a 10 miliardi di dollari in quattro anni per stabilizzare il Paese e a 375 miliardi in quindici per ricostruirlo, spese difficili da far accettare alla base America First del presidente statunitense Donald Trump. Con i democratici alla guida del Congresso dal 3 gennaio, supervisione e stanziamenti diventano la leva decisiva. Segnali: richieste di autorizzazione, voti sui fondi, movimenti militari attorno all'isola.",
+  "perche": "Sposta l'attenzione dalla fattibilità militare ai costi e ai vincoli di legge; ma riprende stime di ricostruzione senza discuterne le fonti e trascura l'ipotesi di un'operazione breve senza alcun impegno a stabilizzare l'isola.",
+  "id": "2026-12-27_nordamerica"
+ },
+ {
+  "data": "2026-12-27",
   "area": "mena",
   "titolo": "Iraq, il raid di Dhi Qar minaccia il disarmo pesante delle milizie",
   "fonte": {

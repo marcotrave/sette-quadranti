@@ -1,5 +1,58 @@
 [
  {
+  "data": "2026-12-27",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "OSCE: il Consiglio permanente sblocca le presidenze fino al 2030, Norvegia, Azerbaigian, Austria e Armenia; la decisione resta appesa al silenzio-assenso fino al 31 dicembre",
+    "sintesi": "Il 26 dicembre, in una riunione d'urgenza alla Hofburg di Vienna, il Consiglio permanente dell'Organizzazione per la sicurezza e la cooperazione in Europa (OSCE) approva per consenso la proposta di affidare la presidenza di turno alla Norvegia nel 2027, all'Azerbaigian nel 2028, all'Austria nel 2029 e all'Armenia nel 2030; secondo diplomatici citati dall'AP lo stallo si è sciolto quando la Georgia ha ritirato la sua obiezione in cambio di un gruppo di lavoro sulla rotazione alfabetica. Il testo passa ora ai ministri degli Esteri dei 57 Stati con una procedura di silenzio-assenso che scade il 31 dicembre: basta un'obiezione scritta per farlo cadere. Senza presidente l'OSCE non potrebbe rinnovare i mandati delle missioni sul terreno né inviarne di nuove, come una missione di monitoraggio di un eventuale cessate il fuoco in Ucraina; il ministro degli Esteri svizzero Ignazio Cassis, presidente uscente, parla di «passo importante» per la continuità dell'organizzazione.",
+    "natura": "fatto",
+    "quando": "2026-12-26",
+    "fonti": [
+     {
+      "nome": "AP",
+      "titolo": "OSCE council agrees on Norway, Azerbaijan, Austria and Armenia as next chairs-in-office",
+      "url": "http://apnews.com/article/osce-security-georgia-chairmanship-blockade-vacuum-75d385b707df81de4d461bf59956687d"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "How Europe’s security organisation narrowly avoided a breakdown",
+      "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown"
+     },
+     {
+      "nome": "TASS (agenzia di Stato russa)",
+      "titolo": "Switzerland confirms preliminary approval of OSCE presidencies by 2030",
+      "url": "http://tass.com/world/2241563"
+     }
+    ]
+   },
+   {
+    "titolo": "Ebola: nella RD Congo l'epidemia da virus Bundibugyo supera i 7.000 morti, la più letale della storia del Paese; la violenza nell'est frena la risposta",
+    "sintesi": "Il 26 dicembre il ministero della Sanità congolese conta 7.021 morti su 13.946 casi confermati e 3.921 guariti: una letalità di circa il 50% nell'epidemia dichiarata a metà maggio e causata dal virus Bundibugyo, per il quale non esistono vaccini né cure approvati. Delle otto province colpite, quattro (Sud Kivu, Nord Ubangi, Sud Ubangi e Bas-Uélé) sono a 42 giorni senza nuovi casi, mentre la trasmissione resta intensa in Ituri e Nord Kivu, teatro di scontri armati; dall'inizio dell'epidemia l'OMS registra 138 attacchi contro strutture sanitarie. L'emergenza resta di rilevanza internazionale, con casi esportati in Uganda, Kenya, Nigeria e Francia; il 20 dicembre il direttore generale dell'OMS Tedros Adhanom Ghebreyesus ha chiesto al Consiglio di sicurezza tregue umanitarie di almeno sei mesi nelle zone colpite.",
+    "natura": "fatto",
+    "quando": "2026-12-26",
+    "fonti": [
+     {
+      "nome": "AP (via PBS NewsHour)",
+      "titolo": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+      "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response"
+     },
+     {
+      "nome": "RFI",
+      "titolo": "RDC: l'épidémie d'Ebola fait plus de 7000 morts, la plus meurtrière du pays",
+      "url": "https://rfi.fr/fr/afrique/20261226-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-fait-plus-de-7000-morts-la-plus-meutri%C3%A8re-du-pays"
+     },
+     {
+      "nome": "OMS",
+      "titolo": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
+      "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-27_globale"
+ },
+ {
   "data": "2026-12-26",
   "area": "nordamerica",
   "voci": [

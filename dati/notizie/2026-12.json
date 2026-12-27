@@ -310,6 +310,59 @@
  },
  {
   "data": "2026-12-27",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Serbia: oggi le presidenziali anticipate dopo le dimissioni di Vučić, il candidato del movimento studentesco Radomir Saičić favorito contro Dačić e Karić; il partito dell'ex presidente boicotta il voto",
+    "sintesi": "Il 27 dicembre circa 6,45 milioni di elettori serbi votano per il successore di Aleksandar Vučić, che si era dimesso il 27 settembre prima delle legislative anticipate del 25 ottobre, vinte dalla Lista degli studenti nata dalle proteste contro il suo governo. I candidati sono tre: il professore di chimica organica Radomir Saičić, sostenuto dal gruppo di cittadini «Gli studenti vincono di nuovo» e considerato favorito, l'ex premier e leader socialista Ivica Dačić e l'imprenditore Bogoljub Karić; per vincere al primo turno serve la maggioranza dei votanti, senza quorum, altrimenti si va al ballottaggio entro quindici giorni. Il Partito progressista serbo (SNS, destra nazionalista), al potere dal 2012 al 2026, non presenta candidati e invita i suoi a non votare, denunciando un «terrore rivoluzionario» per gli arresti e le inchieste sugli abusi del precedente governo; Vučić, tornato alla guida del partito il 17 dicembre, ha indicato nella bassa affluenza la sua «prima vittoria».",
+    "natura": "fatto",
+    "quando": "2026-12-27",
+    "fonti": [
+     {
+      "nome": "AP",
+      "titolo": "Serbia's presidential vote on Sunday overshadowed by explosives factory blasts",
+      "url": "https://apnews.com/article/serbia-election-president-blasts-students-0b8d2a609ce2ecf14080966702cf14ec"
+     },
+     {
+      "nome": "Danas (Belgrado)",
+      "titolo": "Srbija u nedelju bira predsednika od trojice kandidata",
+      "url": "https://www.danas.rs/vesti/politika/izbori26/srbija-u-nedelju-bira-predsednika-od-trojice-kandidata"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "Explainer: From street protests to presidential race, what's at stake in Serbia's election",
+      "url": "http://www.aa.com.tr/en/politics/explainer-from-street-protests-to-presidential-race-what-s-at-stake-in-serbia-s-election/4170980"
+     }
+    ]
+   },
+   {
+    "titolo": "Polonia: un drone russo entra nello spazio aereo polacco durante l'attacco all'Ucraina e cade vicino a Hrubieszów, poche ore dopo l'intercettazione di un ricognitore russo sul Baltico",
+    "sintesi": "Alle 19.24 del 26 dicembre, secondo il Comando operativo delle forze armate polacche, un drone russo viola lo spazio aereo nazionale durante l'attacco massiccio di Mosca contro le città ucraine e precipita circa 12 km a sud di Hrubieszów, nel sud-est del Paese; per le prime verifiche dei militari è stato probabilmente deviato dalla guerra elettronica ucraina, e il relitto è stato ritrovato. Il Centro governativo per la sicurezza diffonde un'allerta per attacco aereo nelle regioni orientali, revocata verso le 21, e il premier Donald Tusk conferma l'incursione. In mattinata due caccia polacchi decollati da Malbork avevano intercettato sul Baltico, in acque internazionali, un aereo da ricognizione russo Il-20 che volava senza transponder né piano di volo, mentre la Finlandia indaga su un nuovo sospetto sconfinamento di un aereo militare russo sul golfo di Finlandia, il 25, dopo il missile abbattuto il 23.",
+    "natura": "fatto",
+    "quando": "2026-12-26",
+    "fonti": [
+     {
+      "nome": "Polskie Radio",
+      "titolo": "Rosyjski dron w polskiej przestrzeni powietrznej. Wojsko wydało komunikat",
+      "url": "https://www.polskieradio.pl/399/7975/Artykul/3767558,rosyjski-dron-w-polskiej-przestrzeni-powietrznej-wojsko-wydalo-komunikat"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Russian drone violates Polish airspace before crashing, officials say",
+      "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Poland and Finland report new Russian military airspace violations",
+      "url": "https://aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-27_europa"
+ },
+ {
+  "data": "2026-12-27",
   "area": "africa",
   "voci": [
    {

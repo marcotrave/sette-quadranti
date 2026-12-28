@@ -134,6 +134,9 @@ Esempi tratti dalle correzioni approvate da Marco: mostrano l'orecchio da avere,
 - «in caso di shutdown» → «in caso di blocco dei fondi federali, il cosiddetto shutdown»
 - «guarnigioni all'estero offerte come pegno» → «truppe all'estero usate come strumento di pressione» (un pegno si dà in
   garanzia, qui c'era una minaccia)
+- «Mosca concede gas a mesi…», «Mosca rinnova il gas per un mese…» → «Mosca accorcia il contratto del gas e incalza
+  Belgrado» (titolo: si rinnova o si accorcia un contratto, non il gas; niente formule sbrigative come «a mesi»: si
+  nomina la cosa, contratto o forniture; decisione di Marco, 28/12)
 
 ## Modelli scelti da Marco (se ne imita il passo, non si copiano)
 Commento ISPI sul vertice NATO di Ankara:

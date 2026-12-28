@@ -5,7 +5,7 @@
   "voci": [
    {
     "titolo": "Stati Uniti-Somalia: Trump annuncia un ordine esecutivo per vietare le rimesse verso la Somalia, che valgono circa un quarto del PIL somalo",
-    "sintesi": "Il 27 dicembre il presidente statunitense Donald Trump annuncia sul suo social che ha dato istruzione all'amministrazione di vietare i trasferimenti di denaro dagli Stati Uniti alla Somalia, da attuare con un prossimo ordine esecutivo; secondo Trump i migranti somali hanno frodato il welfare e il denaro finisce a criminali e terroristi, accuse per cui secondo Reuters non ha fornito prove. Testo, data d'entrata in vigore ed eventuali esenzioni umanitarie non sono ancora noti. Secondo la Banca centrale somala nel 2025 le rimesse dall'estero hanno raggiunto 3,13 miliardi di dollari, circa il 24% del PIL, ma non esiste un dato ufficiale recente sulla quota proveniente dagli Stati Uniti: le stime di Garowe Online vanno da 500 a 630 milioni l'anno. La misura segue la revoca dello status di rifugiato a migliaia di somali, sospesa da un giudice federale fino all'8 gennaio.",
+    "sintesi": "Il 27 dicembre il presidente statunitense Donald Trump annuncia sul suo social che ha dato istruzione all'amministrazione di vietare i trasferimenti di denaro dagli Stati Uniti alla Somalia, da attuare con un prossimo ordine esecutivo; secondo Trump i migranti somali hanno frodato il welfare e il denaro finisce a criminali e terroristi, accuse per cui secondo Reuters non ha fornito prove. Testo, data d'entrata in vigore ed eventuali esenzioni umanitarie non sono ancora noti. Secondo la Banca centrale somala nel 2025 le rimesse dall'estero hanno raggiunto 3,13 miliardi di dollari, circa il 24% del PIL, ma non esiste un dato ufficiale recente sulla quota proveniente dagli Stati Uniti: le stime di Garowe Online vanno da 500 a 630 milioni l'anno.",
     "natura": "fatto",
     "quando": "2026-12-27",
     "fonti": [
@@ -24,11 +24,12 @@
       "titolo": "Trump's Planned Ban on Remittances to Somalia",
       "url": "https://www.garoweonline.com/en/opinions/economic-analysis/trumps-planned-ban-on-remittances-to-somalia"
      }
-    ]
+    ],
+    "importanza": 10
    },
    {
     "titolo": "Stati Uniti: uno studio riservato della RAND per l'aeronautica conclude che la guerra all'Iran ha consumato munizioni per 5-10 anni e lascerebbe gli Stati Uniti impreparati contro la Cina",
-    "sintesi": "Fonte unica: The Hill, che riprende un'inchiesta del New York Times (a pagamento) pubblicata il 27 dicembre. Lo studio, commissionato dall'Air Combat Command e completato a fine giugno, esamina i primi 40 giorni della guerra all'Iran iniziata il 28 febbraio e rileva errori di pianificazione, selezione degli obiettivi e comunicazioni; i comandi avrebbero sottostimato di molto le munizioni necessarie, tanto che ricostituire le scorte offensive al livello richiesto per un conflitto con la Cina richiederebbe da cinque a dieci anni. La RAND non ha commentato l'autenticità del documento.",
+    "sintesi": "Fonte unica: The Hill, che riprende un'inchiesta del New York Times (a pagamento) pubblicata il 27 dicembre. Lo studio, commissionato dall'Air Combat Command e completato a fine giugno, esamina i primi 40 giorni della guerra all'Iran iniziata il 28 febbraio e rileva errori di pianificazione, selezione degli obiettivi e comunicazioni; i comandi avrebbero sottostimato di molto le munizioni necessarie, tanto che ricostituire le scorte offensive al livello richiesto per un conflitto con la Cina richiederebbe da cinque a dieci anni.",
     "natura": "valutazione",
     "quando": "2026-12-27",
     "fonti": [
@@ -37,7 +38,8 @@
       "titolo": "Iran war exposed American military weaknesses, secret study reveals",
       "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability"
      }
-    ]
+    ],
+    "importanza": 17
    }
   ],
   "id": "2026-12-28_nordamerica"
@@ -67,7 +69,8 @@
       "titolo": "The Battle for Taiz and the Struggle for Yemen",
       "url": "https://sanaacenter.org/publications/perspectives-and-analyses/28435"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "Hormuz: un'altra petroliera colpita da un proiettile non identificato a nord-est di Khasab, sedici navi colpite nello Stretto da inizio dicembre; i Pasdaran sostengono che quattro petroliere hanno urtato mine",
@@ -90,7 +93,8 @@
       "titolo": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
       "url": "https://www.reuters.com/world/middle-east/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-2026-12-27"
      }
-    ]
+    ],
+    "importanza": 4
    },
    {
     "titolo": "Iran: il bilancio 2027 porta la difesa al 12,9% della spesa pubblica e promette missili e droni «24 ore su 24»; Teheran non ha ancora risposto alla lettera americana che chiede colloqui diretti",
@@ -113,7 +117,8 @@
       "titolo": "Iran puts military expansion at heart of budget as economy falters",
       "url": "https://www.iranintl.com/en/202612275000"
      }
-    ]
+    ],
+    "importanza": 9
    }
   ],
   "id": "2026-12-28_mena"
@@ -148,7 +153,8 @@
       "titolo": "2026: recuento de un año convulso",
       "url": "https://latinoamerica21.com/es/2026-recuento-de-un-ano-convulso"
      }
-    ]
+    ],
+    "importanza": 5
    },
    {
     "titolo": "Brasile-Russia: scambio di detenuti, Brasília estrada a Mosca un russo che FBI e Polizia federale indicano come agente dell'intelligence militare e riceve sei brasiliani condannati in Russia",
@@ -171,7 +177,8 @@
       "titolo": "Россия обменяла бразильскую футболистку, осужденную за наркотики, на разведчика Сергея Черкасова",
       "url": "https://meduza.io/news/2026/12/27/rossiya-obmenyala-brazilskuyu-futbolistku-osuzhdennuyu-za-narkotiki-na-razvedchika-sergeya-cherkasova-ego-obvinyali-v-popytke-vnedritsya-v-mezhdunarodnyy-ugolovnyy-sud"
      }
-    ]
+    ],
+    "importanza": 14
    }
   ],
   "id": "2026-12-28_latam"
@@ -206,7 +213,8 @@
       "titolo": "Sheikh Hasina's Return Gambit: The Politics of Legitimacy and Survival",
       "url": "https://www.orfonline.org/english/research/sheikh-hasina-s-return-gambit-the-politics-of-legitimacy-and-survival"
      }
-    ]
+    ],
+    "importanza": 7
    },
    {
     "titolo": "Malaysia: dopo l'udienza dal re il Barisan Nasional dell'UMNO torna nel governo Anwar con tutti i ministri; secondo Zahid il sovrano fissa le elezioni entro giugno 2027",
@@ -229,7 +237,8 @@
       "titolo": "Zahid claims King decrees GE16 by June 2027 after audience in JB",
       "url": "https://theedgemalaysia.com/node/831074"
      }
-    ]
+    ],
+    "importanza": 16
    },
    {
     "titolo": "Cina-Mekong: al vertice Lancang-Mekong di Guilin Pechino propone un tavolo a tre a Thailandia e Cambogia nel primo anniversario della tregua, e accoglie Min Aung Hlaing escluso dai vertici ASEAN",
@@ -257,7 +266,8 @@
       "titolo": "Thai-Cambodian Dispute: Differing Configurations of Nationalism and Legitimacy",
       "url": "https://fulcrum.sg/article/commentaries/2026-top-10-thai-cambodian-dispute-differing-configurations-of-nationalism-and-legitimacy-2"
      }
-    ]
+    ],
+    "importanza": 11
    }
   ],
   "id": "2026-12-28_indopacifico"
@@ -292,7 +302,8 @@
       "titolo": "美通過出口管制 華或3招反擊美",
       "url": "http://finance.mingpao.com/fin/daily/20261227/1798302834836/%e7%be%8e%e9%80%9a%e9%81%8e%e5%87%ba%e5%8f%a3%e7%ae%a1%e5%88%b6-%e8%8f%af%e6%88%963%e6%8b%9b%e5%8f%8d%e6%93%8a%e7%be%8e-%e6%94%b6%e7%b7%8a%e7%a8%80%e5%9c%9f%e7%ae%a1%e5%88%b6-%e5%90%8c%e6%99%82%e9%99%90%e8%bc%b8%e5%87%baai%e9%9b%b6%e4%bb%b6%e7%bd%b0%e8%a6%aa%e7%be%8e%e4%bc%81%e6%a5%ad"
      }
-    ]
+    ],
+    "importanza": 6
    },
    {
     "titolo": "Non proliferazione: il capo del nucleare iraniano Eslami esclude ispezioni dell'AIEA nei siti bombardati senza un protocollo scritto e concordato, la cooperazione resta sospesa",
@@ -315,7 +326,8 @@
       "titolo": "Director General Statement to the United Nations Security Council",
       "url": "https://www.iaea.org/newscenter/statements/director-general-statement-to-the-united-nations-security-council"
      }
-    ]
+    ],
+    "importanza": 12
    }
   ],
   "id": "2026-12-28_globale"
@@ -345,7 +357,8 @@
       "titolo": "Novi rezultati predsedničkih izbora u Srbiji: Obrađeno više od 50 odsto biračkih mesta",
       "url": "https://www.alo.rs/izbori-2026/17114515/novi-rezultati-predsednickih-izbora-u-srbiji-obradjeno-vise-od-50-odsto-birackih-mesta.html"
      }
-    ]
+    ],
+    "importanza": 8
    },
    {
     "titolo": "Ucraina: per la prima volta Kyiv colpisce un impianto in Russia solo con missili di produzione nazionale; gli attacchi russi uccidono almeno dieci persone e Zelensky avverte di un nuovo bombardamento prima della tregua del 30 dicembre",
@@ -368,7 +381,8 @@
       "titolo": "Russian drone attack on Kremenchuk kills one, injures 29",
       "url": "https://www.ukrinform.net/rubric-ato/4199416-russian-drone-attack-on-kremenchuk-kills-one-injures-29.html"
      }
-    ]
+    ],
+    "importanza": 3
    },
    {
     "titolo": "Slovacchia-Russia: il premier Fico vola a Mosca per un nuovo incontro con Putin, senza annuncio ufficiale e senza più maggioranza in Parlamento",
@@ -391,7 +405,8 @@
       "titolo": "Slovak PM Fico visits Moscow: media reports",
       "url": "https://www.channelnewsasia.com/world/slovak-pm-fico-visit-moscow-putin-6738511"
      }
-    ]
+    ],
+    "importanza": 15
    }
   ],
   "id": "2026-12-28_europa"
@@ -426,7 +441,8 @@
       "titolo": "Horn of Africa in an Age of Regional Fragmentation and Global Disorder",
       "url": "https://amaniafrica-et.org/wp-content/uploads/Horn-of-Africa-in-an-Age-of-Regional-Fragmentation-and-Global-Disorder.pdf"
      }
-    ]
+    ],
+    "importanza": 1
    },
    {
     "titolo": "Sud Sudan: la Commissione elettorale ammette in via provvisoria nove candidati alla presidenza su diciotto, Kiir in corsa e nessuno del partito d'opposizione di Machar; parte la campagna per il voto dell'11 febbraio",
@@ -454,7 +470,8 @@
       "titolo": "A shrinking UNMISS must pre-empt South Sudan's electoral violence",
       "url": "https://issafrica.org/iss-today/a-shrinking-unmiss-must-pre-empt-south-sudan-s-electoral-violence"
      }
-    ]
+    ],
+    "importanza": 13
    }
   ],
   "id": "2026-12-28_africa"

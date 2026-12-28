@@ -6,6 +6,7 @@ Elenco unico delle fonti preferite per tutte le sessioni; le modifiche le decide
 ## Trasversali
 Reuters, AP, AFP, BBC, DW, France 24, RFI, Euronews, ANSA; in italiano ISPI (Daily Focus e analisi),
 IAI/AffarInternazionali, Il Post; il Guardian per la stampa internazionale aperta.
+NOS (emittente pubblica olandese, in olandese; si legge con il connettore NOS, vedi notizie.md).
 Analisi trasversali: Crisis Group, Carnegie, CSIS, Chatham House, ECFR.
 
 ## Europa (con Turchia, Caucaso e Asia centrale)
@@ -50,3 +51,4 @@ UN News e comunicati del Consiglio di sicurezza, UN Peace & Security Data Hub (p
   UN News o il documento ufficiale.
 - Errori di apertura ricorrenti (riprova una volta, poi passa oltre): Middle East Institute, Orient XXI, Crisis Group,
   East Asia Forum (alcune pagine), The Hill, CNBC, South China Morning Post.
+- NOS: si legge solo con il connettore (testo integrale); non serve aprirla con WebFetch.

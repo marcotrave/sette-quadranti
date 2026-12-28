@@ -1,6 +1,64 @@
 [
  {
   "data": "2026-12-28",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Cuba-Stati Uniti: la CARICOM si offre come mediatrice ma si divide, Giamaica e Antigua organizzano l'evacuazione degli studenti dall'isola; Trump parla di «opportunità di liberare Cuba» alla vigilia della cena con gli alleati a Mar-a-Lago",
+    "sintesi": "Il 27 dicembre i capi di governo della Comunità dei Caraibi (CARICOM, 15 membri) si dicono pronti a fare da interlocutori tra Washington e L'Avana per evitare uno scontro militare e invitano le «forze esterne» ad astenersi da azioni destabilizzanti; Trinidad e Tobago si dissocia e la Guyana sospende il giudizio, e il presidente guyanese Irfaan Ali deciderà se declassare i rapporti con Cuba dopo la cena del 29 dicembre a Mar-a-Lago con i Paesi dello «Scudo delle Americhe», a cui finora hanno confermato la presenza solo i presidenti di Panama, Repubblica Dominicana e Honduras. Lo stesso giorno la Giamaica annuncia un volo, coordinato dalla CARICOM, per l'evacuazione volontaria di circa 118 studenti il 29 dicembre e Antigua e Barbuda prepara il rientro dei suoi 24; in un'intervista il presidente statunitense Donald Trump sostiene che gli Stati Uniti hanno «l'opportunità di liberare Cuba» e accusa il governo cubano di fabbricare missili e droni, mentre il presidente Miguel Díaz-Canel replica che Cuba non è una minaccia per nessuno ma si difenderà. Per il politologo Manuel Alcántara (Latinoamérica21) la minaccia d'intervento su Cuba è il segno di un 2026 dominato dal ritorno dell'interventismo statunitense nella regione.",
+    "natura": "fatto",
+    "quando": "2026-12-27",
+    "fonti": [
+     {
+      "nome": "AP",
+      "titolo": "Países del Caribe ofrecen mediar entre EEUU y Cuba para disminuir las tensiones",
+      "url": "https://apnews.com/article/cuba-caricom-eeuu-intervencion-militar-guyana-766eb2734f73b3cb2bbff9816541e0c9"
+     },
+     {
+      "nome": "Infobae",
+      "titolo": "Jamaica y Antigua y Barbuda organizan la evacuación voluntaria de sus estudiantes en Cuba",
+      "url": "http://www.infobae.com/cuba/2026/12/27/jamaica-y-antigua-y-barbuda-organizan-la-evacuacion-voluntaria-de-sus-estudiantes-en-cuba"
+     },
+     {
+      "nome": "El Mostrador (Santiago del Cile)",
+      "titolo": "Díaz-Canel ofrece diálogo a EEUU pero advierte que Cuba no teme una guerra",
+      "url": "https://www.elmostrador.cl/noticias/mundo/2026/12/27/diaz-canel-ofrece-dialogo-a-eeuu-pero-advierte-que-cuba-no-teme-una-guerra"
+     },
+     {
+      "nome": "Latinoamérica21",
+      "titolo": "2026: recuento de un año convulso",
+      "url": "https://latinoamerica21.com/es/2026-recuento-de-un-ano-convulso"
+     }
+    ]
+   },
+   {
+    "titolo": "Brasile-Russia: scambio di detenuti, Brasília estrada a Mosca un russo che FBI e Polizia federale indicano come agente dell'intelligence militare e riceve sei brasiliani condannati in Russia",
+    "sintesi": "Il 27 dicembre sei cittadini brasiliani detenuti in Russia per reati legati alla droga, tra cui un'atleta della nazionale di beach soccer, atterrano a Brasília su un aereo del governo russo: secondo la nota congiunta dei ministeri degli Esteri e della Giustizia brasiliani Mosca li ha espulsi dopo un riesame dei casi, mentre il Brasile ha consegnato alla Russia, in esecuzione di una decisione definitiva del Supremo tribunale federale e del trattato del 2002, un cittadino russo che vi scontava una pena, perché sia processato in patria per traffico di droga. Secondo BBC News Brasil, Folha de S.Paulo e Washington Post l'uomo è un russo condannato in Brasile per falso ideologico, che FBI e Polizia federale brasiliana considerano un agente dell'intelligence militare russa sotto falsa identità e la cui estradizione era stata chiesta anche dagli Stati Uniti; la nota ufficiale non lo nomina e Mosca non ha commentato l'accusa di spionaggio.",
+    "natura": "fatto",
+    "quando": "2026-12-27",
+    "fonti": [
+     {
+      "nome": "Correio Braziliense",
+      "titolo": "Como a lei de extradição do Brasil foi aplicada no caso Cherkasov",
+      "url": "https://www.correiobraziliense.com.br/politica/2026/12/7560143-como-a-lei-de-extradicao-do-brasil-foi-aplicada-no-caso-cherkasov.html"
+     },
+     {
+      "nome": "DW (servizio russo)",
+      "titolo": "Россия обменяла бразильскую футболистку на офицера ГРУ",
+      "url": "https://www.dw.com/ru/rossia-obmenala-brazilskuu-futbolistku-na-oficera-gru/a-80301953"
+     },
+     {
+      "nome": "Meduza",
+      "titolo": "Россия обменяла бразильскую футболистку, осужденную за наркотики, на разведчика Сергея Черкасова",
+      "url": "https://meduza.io/news/2026/12/27/rossiya-obmenyala-brazilskuyu-futbolistku-osuzhdennuyu-za-narkotiki-na-razvedchika-sergeya-cherkasova-ego-obvinyali-v-popytke-vnedritsya-v-mezhdunarodnyy-ugolovnyy-sud"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-28_latam"
+ },
+ {
+  "data": "2026-12-28",
   "area": "europa",
   "voci": [
    {

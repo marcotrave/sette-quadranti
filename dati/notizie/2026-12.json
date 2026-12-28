@@ -1,5 +1,81 @@
 [
  {
+  "data": "2026-12-28",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Serbia: Radomir Saičić, candidato del movimento studentesco, eletto presidente al primo turno con oltre l'80% dei voti; affluenza intorno a un terzo per il boicottaggio del partito di Vučić",
+    "sintesi": "Alle presidenziali anticipate del 27 dicembre il professore di chimica Radomir Saičić, sostenuto dal gruppo «Gli studenti vincono di nuovo», supera nettamente la maggioranza necessaria per evitare il ballottaggio: secondo i dati parziali della Commissione elettorale repubblicana (RIK) sulla metà dei seggi ha l'82,75%, contro il 9,68% del leader socialista e ministro dell'Interno Ivica Dačić e il 4,65% dell'imprenditore Bogoljub Karić. Il conteggio parallelo dell'osservatorio indipendente CRTA, su un campione di seggi, dà l'83,7% a Saičić e un'affluenza del 33,2%, contro il 58,6% delle presidenziali 2022: il Partito progressista serbo (SNS, destra nazionalista) dell'ex presidente Aleksandar Vučić aveva invitato a non votare. Karić si è congratulato con il vincitore; i risultati ufficiali definitivi non sono ancora proclamati.",
+    "natura": "fatto",
+    "quando": "2026-12-27",
+    "fonti": [
+     {
+      "nome": "NOS",
+      "titolo": "Scheikundeprofessor stevent af op enorme verkiezingszege in Servië",
+      "url": "https://nos.nl/artikel/2645560-scheikundeprofessor-stevent-af-op-enorme-verkiezingszege-in-servie"
+     },
+     {
+      "nome": "CRTA (osservatorio elettorale serbo indipendente)",
+      "titolo": "Radomir Saičić Elected President of Serbia",
+      "url": "https://crta.rs/en/radomir-saicic-elected-president-of-serbia"
+     },
+     {
+      "nome": "Alo! (Belgrado, tabloid vicino all'SNS)",
+      "titolo": "Novi rezultati predsedničkih izbora u Srbiji: Obrađeno više od 50 odsto biračkih mesta",
+      "url": "https://www.alo.rs/izbori-2026/17114515/novi-rezultati-predsednickih-izbora-u-srbiji-obradjeno-vise-od-50-odsto-birackih-mesta.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina: per la prima volta Kyiv colpisce un impianto in Russia solo con missili di produzione nazionale; gli attacchi russi uccidono almeno dieci persone e Zelensky avverte di un nuovo bombardamento prima della tregua del 30 dicembre",
+    "sintesi": "Il 27 dicembre il presidente ucraino Volodymyr Zelensky annuncia che missili da crociera FP-5 Flamingo e Neptune e balistici Sapsan e FP-7, tutti ucraini, hanno colpito lo stabilimento Elektrodetal di Karačev, nella regione russa di Brjansk, che secondo Kyiv produce componenti per i missili Iskander e Kinžal; i danni non sono verificati in modo indipendente. Nella stessa giornata droni russi colpiscono condomini a Kremenčuk (un morto, 29 feriti secondo l'amministrazione regionale di Poltava) e a Kyiv (un morto e sei feriti, tra cui un ragazzo di 13 anni), con blackout parziali in sei regioni. Zelensky sostiene che Mosca prepara un attacco «massiccio» prima della tregua di Capodanno prevista dal 30 dicembre.",
+    "natura": "fatto",
+    "quando": "2026-12-27",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
+      "url": "https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/"
+     },
+     {
+      "nome": "DW (servizio ucraino)",
+      "titolo": "Атаки РФ: у Києві безпілотник вдарив у 18-поверхівку",
+      "url": "https://www.dw.com/uk/ataki-rf-u-kievi-bezpilotnik-vdariv-u-18poverhivku/a-80301729"
+     },
+     {
+      "nome": "Ukrinform (agenzia di Stato ucraina)",
+      "titolo": "Russian drone attack on Kremenchuk kills one, injures 29",
+      "url": "https://www.ukrinform.net/rubric-ato/4199416-russian-drone-attack-on-kremenchuk-kills-one-injures-29.html"
+     }
+    ]
+   },
+   {
+    "titolo": "Slovacchia-Russia: il premier Fico vola a Mosca per un nuovo incontro con Putin, senza annuncio ufficiale e senza più maggioranza in Parlamento",
+    "sintesi": "Il 27 dicembre un aereo del governo slovacco atterra alle 18.15 all'aeroporto moscovita di Vnukovo dopo aver evitato lo spazio aereo di Polonia e Baltici; secondo il quotidiano Denník N, che cita due fonti diplomatiche, il premier Robert Fico (Smer, sinistra nazionalista) ha incontri in programma a Mosca il 28 dicembre, presumibilmente con il presidente russo Vladimir Putin, che sarebbe il quinto dall'invasione del 2022. Né il governo né il Cremlino hanno confermato; Michal Šimečka, leader di Slovacchia progressista (PS, liberale, primo partito d'opposizione), sostiene che Fico non ha il mandato del governo né la maggioranza parlamentare, che ha perso.",
+    "natura": "fatto",
+    "quando": "2026-12-27",
+    "fonti": [
+     {
+      "nome": "TN Live (Bratislava)",
+      "titolo": "Vládny špeciál pristál v Moskve. Zatiaľ nie je jasné, či bol v ňom aj Fico a chce rokovať v Kremli",
+      "url": "https://tnlive.sk/domace/clanok/1070164-vladny-special-pristal-v-moskve-zatial-nie-je-jasne-ci-bol-v-nom-aj-fico-a-chce-rokovat-v-kremli"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Slovak government plane lands in Moscow amid reports of unannounced Fico-Putin meeting",
+      "url": "https://kyivindependent.com/slovak-government-plane-lands-in-moscow-amid-reports-that-pm-fico-planning-another-putin-visit"
+     },
+     {
+      "nome": "CNA Singapore (AFP)",
+      "titolo": "Slovak PM Fico visits Moscow: media reports",
+      "url": "https://www.channelnewsasia.com/world/slovak-pm-fico-visit-moscow-putin-6738511"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-28_europa"
+ },
+ {
   "data": "2026-12-27",
   "area": "nordamerica",
   "voci": [

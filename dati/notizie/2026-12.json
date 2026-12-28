@@ -1,6 +1,49 @@
 [
  {
   "data": "2026-12-28",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti-Somalia: Trump annuncia un ordine esecutivo per vietare le rimesse verso la Somalia, che valgono circa un quarto del PIL somalo",
+    "sintesi": "Il 27 dicembre il presidente statunitense Donald Trump annuncia sul suo social che ha dato istruzione all'amministrazione di vietare i trasferimenti di denaro dagli Stati Uniti alla Somalia, da attuare con un prossimo ordine esecutivo; secondo Trump i migranti somali hanno frodato il welfare e il denaro finisce a criminali e terroristi, accuse per cui secondo Reuters non ha fornito prove. Testo, data d'entrata in vigore ed eventuali esenzioni umanitarie non sono ancora noti. Secondo la Banca centrale somala nel 2025 le rimesse dall'estero hanno raggiunto 3,13 miliardi di dollari, circa il 24% del PIL, ma non esiste un dato ufficiale recente sulla quota proveniente dagli Stati Uniti: le stime di Garowe Online vanno da 500 a 630 milioni l'anno. La misura segue la revoca dello status di rifugiato a migliaia di somali, sospesa da un giudice federale fino all'8 gennaio.",
+    "natura": "fatto",
+    "quando": "2026-12-27",
+    "fonti": [
+     {
+      "nome": "Reuters",
+      "titolo": "Trump seeks to ban remittances from US to Somalia",
+      "url": "https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27"
+     },
+     {
+      "nome": "PBS NewsHour (dal feed)",
+      "titolo": "Trump targets Somali remittances in new national security move",
+      "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move"
+     },
+     {
+      "nome": "Garowe Online (Garowe, Puntland)",
+      "titolo": "Trump's Planned Ban on Remittances to Somalia",
+      "url": "https://www.garoweonline.com/en/opinions/economic-analysis/trumps-planned-ban-on-remittances-to-somalia"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti: uno studio riservato della RAND per l'aeronautica conclude che la guerra all'Iran ha consumato munizioni per 5-10 anni e lascerebbe gli Stati Uniti impreparati contro la Cina",
+    "sintesi": "Fonte unica: The Hill, che riprende un'inchiesta del New York Times (a pagamento) pubblicata il 27 dicembre. Lo studio, commissionato dall'Air Combat Command e completato a fine giugno, esamina i primi 40 giorni della guerra all'Iran iniziata il 28 febbraio e rileva errori di pianificazione, selezione degli obiettivi e comunicazioni; i comandi avrebbero sottostimato di molto le munizioni necessarie, tanto che ricostituire le scorte offensive al livello richiesto per un conflitto con la Cina richiederebbe da cinque a dieci anni. La RAND non ha commentato l'autenticità del documento.",
+    "natura": "valutazione",
+    "quando": "2026-12-27",
+    "fonti": [
+     {
+      "nome": "The Hill",
+      "titolo": "Iran war exposed American military weaknesses, secret study reveals",
+      "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-28_nordamerica"
+ },
+ {
+  "data": "2026-12-28",
   "area": "mena",
   "voci": [
    {

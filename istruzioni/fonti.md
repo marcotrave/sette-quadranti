@@ -47,6 +47,8 @@ UN News e comunicati del Consiglio di sicurezza, UN Peace & Security Data Hub (p
 - Senza date o articoli recenti in homepage (arrivaci dagli articoli trovati e controlla la data nell'articolo): Mada
   Masr, Rappler, Irrawaddy, The Diplomat, Latinoamérica21, HumAngle, El Faro, Ukrainska Pravda (homepage inglese).
 - Sudan Tribune si apre, ma la ricerca restituisce soprattutto articoli vecchi: cerca con titolo e parole chiave precise.
+  Alcuni articoli mostrano residui di testo generato automaticamente (segnalazione del 28/12): preferisci una seconda
+  fonte indipendente.
 - Nueva Sociedad: errore del server (anche il feed). press.un.org chiede JavaScript: per il Consiglio di sicurezza usa
   UN News o il documento ufficiale.
 - Errori di apertura ricorrenti (riprova una volta, poi passa oltre): Middle East Institute, Orient XXI, Crisis Group,

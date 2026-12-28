@@ -7,7 +7,7 @@ Calcola la data di oggi (Europe/Rome) e l'area dell'editoriale di oggi (rotazion
 dell'editoriale, poi africa, latam, mena, indopacifico, europa, globale, nordamerica (saltando quella già fatta); poi
 crisi, conservazione, nota di stato, verifica. Budget (decisione di Marco, 23/12): al
 massimo 95 chiamate web in tutta la sessione, perché oltre 100 la sessione si blocca. Contano tutte: ricerche (Parallel,
-WebSearch e NOS), pagine aperte (Parallel e WebFetch), riscontri, tentativi falliti e ripetuti. Circa 75 ricerche e 20 letture;
+WebSearch e NOS), pagine aperte (Parallel, WebFetch e TinyFish), riscontri, tentativi falliti e ripetuti. Circa 75 ricerche e 20 letture;
 tieni il conto dopo ogni area. Prima i minimi qui sotto (72 ricerche), poi il resto: se il margine si riduce, le letture
 vanno prima ad africa, latam, mena e indopacifico, e le crisi si aggiornano con le notizie già raccolte.
 Minimi: per africa, latam, mena e indopacifico ALMENO 12 ricerche, di cui 2 nella lingua della regione e 2 dedicate per
@@ -66,6 +66,19 @@ non rispondono, annotalo e prosegui senza.
   o cerca altrove.
 - Controlla le cifre nel testo, non nel titolo: i titoli possono sommare bilanci diversi.
 - Link: togli i parametri di tracciamento (tutto da "?utm_" in poi). Cita "NOS".
+
+## Lettura con TinyFish (in prova dal 29/12 per due settimane, decisione di Marco, 28/12)
+Carica con ToolSearch "select:mcp__TinyFish__fetch_content". Se non compare o non risponde, annotalo e prosegui senza.
+- Solo fetch_content, solo per leggere: i link della raccolta (la citazione "dal feed" resta l'ultima risorsa) e le
+  pagine che Parallel web_fetch non apre o restituisce povere. Non usare la ricerca di TinyFish né gli altri suoi
+  strumenti (ricerca approfondita, automazione, dataset, monitoraggi): costano e non servono.
+- Fino a 10 indirizzi per chiamata con lo stesso scopo; ogni indirizzo conta come una lettura nel budget. Imposta un
+  "purpose" breve e include_selectors ["article", "main"] per togliere menu e pubblicità.
+- Mai per i siti che vietano la lettura automatica (fonti.md), per le pagine che hanno risposto 401, 403 o 429 a
+  Parallel o a WebFetch, né per testi a pagamento. Un blocco voluto dal sito non si aggira, anche se il browser di
+  TinyFish riuscirebbe ad aprire la pagina.
+- La data di pubblicazione arriva nei metadati (published_date): confrontala con quella nel testo.
+- Se il conto si esaurisce (errore di saldo), lascia TinyFish per il resto della sessione e annotalo.
 
 ## Fonti fuori elenco: al massimo un terzo
 Sul totale del giorno, al massimo un terzo delle fonti non primarie può stare fuori dall'elenco di fonti.md. Dopo ogni
@@ -157,7 +170,7 @@ fonti), poi cancella quei documenti con --cancella. Editoriali, letture e crisi 
 4. Nota di stato (SEMPRE), compatta: al massimo 900 caratteri, solo numeri e anomalie, niente spiegazioni né elenchi
    di ciò che è andato bene. Formato fisso (decisione di Marco, 21/12; la cifra dopo "Ricerche" la legge metriche.py):
    "GG/MM: voci N (eu N, af N, la N, me N, ip N, gl N, na N). Ricerche N (Parallel N, WebSearch N, extended N): eu N,
-   af N, la N, me N, ip N, gl N, na N, crisi N. Parallel: pagine N, errori N (429: N), poveri N. NOS: chiamate N, usate N. Fuori elenco N%. Accuse:
+   af N, la N, me N, ip N, gl N, na N, crisi N. Parallel: pagine N, errori N (429: N), poveri N. NOS: chiamate N, usate N. TinyFish: pagine N, errori N. Fuori elenco N%. Accuse:
    rilette N, corrette N, tolte N. Dal feed N, via AllAfrica N. Raccolta: N voci (o: non arrivata). Prime sei: 6 parole
    chiave; prima per <una parola>. Crisi aggiornate: id…; aperte/chiuse: … . Analisi regionali: mancano in <aree> (o:
    presenti). Fonti nuove: nomi. Non raggiungibili: … Non trovate: … Minimi non raggiunti: … Saltato: … Problemi: …"

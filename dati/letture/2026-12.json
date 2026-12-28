@@ -1,6 +1,24 @@
 [
  {
   "data": "2026-12-28",
+  "area": "latam",
+  "titolo": "ONU, lo stallo sulla successione premia l'America Latina solo se unita",
+  "fonte": {
+   "nome": "La Tercera – Opinión",
+   "titolo": "La ONU en su hora crítica: América Latina no puede dejar pasar su oportunidad histórica",
+   "prospettiva": "Santiago del Cile, quotidiano di centrodestra (gruppo Copesa); autore politologo latinoamericano specialista di democrazia ed elezioni",
+   "lingua": "spagnolo",
+   "autore": "Daniel Zovatto",
+   "qualifica": "politologo, direttore di Radar Latam 360 e dell'Iniciativa Austral sobre democracia y elecciones (IADE)",
+   "data": "2026-12-24",
+   "url": "https://www.latercera.com/opinion/noticia/la-onu-en-su-hora-critica-america-latina-no-puede-dejar-pasar-su-oportunidad-historica/"
+  },
+  "testo": "Per Daniel Zovatto lo stallo sulla successione del segretario generale uscente António Guterres, dopo undici votazioni fallite e con la guyanese Catherine Pollard segretaria ad interim fino al 28 febbraio, rivela una crisi dell'ONU di guida, legittimità, efficacia e bilancio. Proprio per questo, sostiene, America Latina e Caraibi hanno un'occasione rara, che sprecheranno se divisi: la rotazione geografica è consuetudine, non obbligo, la regione non ha seggi permanenti e le candidature nazionali concorrenti ne riducono il peso negoziale. Zovatto vede nella partita una prova di capacità geopolitica più che una scelta di persone e propone un candidato unico, trattative dei presidenti con i cinque membri permanenti, alleanze con il Sud globale e pressioni sull'Assemblea generale per accorciare l'interim. Il segnale decisivo è una convergenza entro due mesi.",
+  "perche": "Sposta il discorso dal toto-nomi alla capacità d'azione collettiva della regione; ma non spiega come governi polarizzati, che finora non hanno trovato un nome comune, possano farlo in due mesi, né perché i membri permanenti dovrebbero premiare un candidato di consenso regionale.",
+  "id": "2026-12-28_latam"
+ },
+ {
+  "data": "2026-12-28",
   "area": "indopacifico",
   "titolo": "Indonesia, sotto Prabowo il rischio è un lento autoritarismo, non il collasso",
   "fonte": {

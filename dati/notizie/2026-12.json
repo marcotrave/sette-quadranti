@@ -1,6 +1,82 @@
 [
  {
   "data": "2026-12-28",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Guerra Houthi-Arabia Saudita: diciotto morti in un mercato del governatorato di Taiz, per gli Houthi un raid saudita, per il governo yemenita un loro missile; in un giorno 14 balistici houthi sulla città assediata",
+    "sintesi": "Il 27 dicembre un attacco colpisce il mercato di Mafraq Sharab, a nord-ovest di Taiz: secondo la tv houthi Al-Masirah è un raid aereo saudita che uccide 18 persone e ne ferisce 21, mentre le forze del governo yemenita riconosciuto dall'ONU sostengono che sul mercato è caduto uno dei 14 missili balistici lanciati dagli Houthi contro Taiz in 24 ore; la coalizione a guida saudita non ha commentato, e il ministero della Sanità houthi segnala altri feriti in raid su Sanaa. Lo stesso giorno la coalizione afferma di aver abbattuto droni houthi diretti verso l'Arabia Saudita occidentale. Per il Sana'a Center la città, assediata dagli Houthi da ottobre, è il perno della guerra perché collega il nord e il sud del Paese.",
+    "natura": "fatto",
+    "quando": "2026-12-27",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (Reuters)",
+      "titolo": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike",
+      "url": "https://www.al-monitor.com/originals/2026/12/houthis-yemeni-government-forces-exchange-blame-over-deadly-taiz-market-strike"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Houthis launch 14 ballistic missiles, drones towards Yemen's Taiz",
+      "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
+     },
+     {
+      "nome": "Sana'a Center for Strategic Studies",
+      "titolo": "The Battle for Taiz and the Struggle for Yemen",
+      "url": "https://sanaacenter.org/publications/perspectives-and-analyses/28435"
+     }
+    ]
+   },
+   {
+    "titolo": "Hormuz: un'altra petroliera colpita da un proiettile non identificato a nord-est di Khasab, sedici navi colpite nello Stretto da inizio dicembre; i Pasdaran sostengono che quattro petroliere hanno urtato mine",
+    "sintesi": "Alle 19.02 UTC del 27 dicembre, secondo l'avviso 273-26 del centro britannico per le operazioni commerciali marittime (UKMTO), il comandante di una petroliera in entrata nello Stretto di Hormuz riferisce di essere stato colpito da un proiettile non identificato 18 miglia nautiche a nord-est di Khasab, nella penisola omanita di Musandam: equipaggio illeso, nessuna perdita in mare, nessuna rivendicazione. Il Centro congiunto d'informazione marittima (JMIC) conta 16 navi colpite nello Stretto dal 1° dicembre e mantiene il livello di minaccia «grave». Lo stesso giorno la marina dei Pasdaran (IRGC) e quella dell'esercito iraniano sostengono che quattro petroliere accusate di «contrabbando» hanno urtato mine a est e a ovest dello Stretto; per il JMIC le segnalazioni ufficiali indicano finora proiettili, non mine.",
+    "natura": "fatto",
+    "quando": "2026-12-27",
+    "fonti": [
+     {
+      "nome": "UKMTO",
+      "titolo": "Warning 273-26: Attack on Tanker 18NM Northeast of Khasab, Oman",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/20261227-ukmto_warning_273-26.pdf?rev=158d85e291c647c7bd4182dc493081cb"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "Tanker struck by unknown projectile near Oman in Strait of Hormuz: UKMTO",
+      "url": "https://h.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-near-oman-in-strait-of-hormuz-ukmto/4172797"
+     },
+     {
+      "nome": "Reuters",
+      "titolo": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
+      "url": "https://www.reuters.com/world/middle-east/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-2026-12-27"
+     }
+    ]
+   },
+   {
+    "titolo": "Iran: il bilancio 2027 porta la difesa al 12,9% della spesa pubblica e promette missili e droni «24 ore su 24»; Teheran non ha ancora risposto alla lettera americana che chiede colloqui diretti",
+    "sintesi": "Il 27 dicembre il presidente iraniano Masoud Pezeshkian presenta al Parlamento il progetto di bilancio per l'anno che inizia il 21 marzo 2027: le voci per la difesa salgono al 12,9% del bilancio pubblico, più del doppio del minimo del 5% fissato dal piano quinquennale del 2024, con aumenti di paga per militari e pensionati e l'obiettivo di produrre missili e droni senza sosta, mentre il blocco navale statunitense riduce le entrate petrolifere. Secondo un alto funzionario iraniano citato da Reuters, Teheran ha ricevuto ma non ha ancora risposto alla lettera, datata 5 dicembre e firmata dal vicepresidente statunitense JD Vance e dal segretario al Tesoro Scott Bessent, che chiede colloqui diretti senza mediatori ed esclude un alleggerimento immediato di sanzioni e blocco; l'agenzia Fars, legata ai Pasdaran, sostiene che la lettera è stata ignorata.",
+    "natura": "fatto",
+    "quando": "2026-12-27",
+    "fonti": [
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Iran to allocate nearly 13% of public budget to defence",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/27/iran-to-allocate-nearly-13-of-public-budget-to-defence"
+     },
+     {
+      "nome": "Iran International (opposizione, finanziamenti contestati)",
+      "titolo": "US push for diplomacy goes unanswered amid Iran's taboo on direct talks",
+      "url": "https://www.iranintl.com/en/202612273098"
+     },
+     {
+      "nome": "Iran International (opposizione, finanziamenti contestati)",
+      "titolo": "Iran puts military expansion at heart of budget as economy falters",
+      "url": "https://www.iranintl.com/en/202612275000"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-28_mena"
+ },
+ {
+  "data": "2026-12-28",
   "area": "latam",
   "voci": [
    {

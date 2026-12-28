@@ -221,6 +221,64 @@
  },
  {
   "data": "2026-12-28",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "Chip: Trump non firmerà la legge sull'export verso la Cina ma non mette il veto, dal 1° gennaio gli alleati dovranno allinearsi sulle macchine per semiconduttori; Pechino ha già promesso contromisure",
+    "sintesi": "Il 27 dicembre il presidente statunitense Donald Trump annuncia che non firmerà l'Export Controls Modernization Act del 2026, approvato all'unanimità dal Congresso, perché «non necessario» e dannoso per i rapporti con la Cina, ma che non lo bloccherà: senza veto entro dieci giorni dalla ricezione il testo diventa legge, il 1° gennaio secondo AP. Tre giorni prima aveva detto che l'avrebbe firmato. Il pacchetto, che comprende il MATCH Act, vieta per almeno 18 mesi l'export dei chip più avanzati verso la Cina e chiede ad alleati come Paesi Bassi e Giappone di allineare entro 150 giorni i controlli sulle macchine per chip, pena misure americane; per l'olandese ASML la Cina vale circa un quinto del fatturato e il governo dell'Aia ha cercato invano di fermare la legge. Il 25 dicembre il ministero del Commercio cinese aveva definito la legge un'ingerenza nella sovranità altrui e promesso di «reagire con fermezza».",
+    "natura": "fatto",
+    "quando": "2026-12-27",
+    "fonti": [
+     {
+      "nome": "AP",
+      "titolo": "Trump says he won't sign chips export control bill",
+      "url": "https://apnews.com/c71d4ef00d5decd2a4ab04734edd265d"
+     },
+     {
+      "nome": "NOS",
+      "titolo": "Trump weigert plots 'anti-ASML-wet' te ondertekenen, maar blokkeert die ook niet",
+      "url": "https://nos.nl/artikel/2645564-trump-weigert-plots-anti-asml-wet-te-ondertekenen-maar-blokkeert-die-ook-niet"
+     },
+     {
+      "nome": "Ministero del Commercio cinese",
+      "titolo": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html"
+     },
+     {
+      "nome": "Ming Pao (Hong Kong)",
+      "titolo": "美通過出口管制 華或3招反擊美",
+      "url": "http://finance.mingpao.com/fin/daily/20261227/1798302834836/%e7%be%8e%e9%80%9a%e9%81%8e%e5%87%ba%e5%8f%a3%e7%ae%a1%e5%88%b6-%e8%8f%af%e6%88%963%e6%8b%9b%e5%8f%8d%e6%93%8a%e7%be%8e-%e6%94%b6%e7%b7%8a%e7%a8%80%e5%9c%9f%e7%ae%a1%e5%88%b6-%e5%90%8c%e6%99%82%e9%99%90%e8%bc%b8%e5%87%baai%e9%9b%b6%e4%bb%b6%e7%bd%b0%e8%a6%aa%e7%be%8e%e4%bc%81%e6%a5%ad"
+     }
+    ]
+   },
+   {
+    "titolo": "Non proliferazione: il capo del nucleare iraniano Eslami esclude ispezioni dell'AIEA nei siti bombardati senza un protocollo scritto e concordato, la cooperazione resta sospesa",
+    "sintesi": "Il 27 dicembre Mohammad Eslami, capo dell'Organizzazione per l'energia atomica dell'Iran, sostiene che le regole dell'Agenzia internazionale per l'energia atomica (AIEA) non prevedono ispezioni in impianti colpiti da attacchi militari e che ogni visita ai siti bombardati da Stati Uniti e Israele richiede un protocollo scritto approvato da Teheran; finché la sicurezza dei siti e dei documenti non sarà garantita, come impone la legge del Parlamento iraniano del 2025, la cooperazione resta sospesa. Eslami annuncia anche un protocollo intergovernativo con la Russia per piccoli reattori, da firmare nelle prossime settimane. Il direttore generale dell'AIEA Rafael Grossi aveva riferito al Consiglio di sicurezza il 27 ottobre che le ispezioni ordinarie non sono riprese.",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-27",
+    "fonti": [
+     {
+      "nome": "Tabnak (Teheran, vicino ai conservatori)",
+      "titolo": "Inspections of bombed nuclear facilities need Iran-IAEA agreed arrangements",
+      "url": "https://tabnak.ir/en/news/4210927/inspections-of-bombed-nuclear-facilities-need-iran-iaea-agreed-arrangements"
+     },
+     {
+      "nome": "WANA (Teheran)",
+      "titolo": "Iran Sets Conditions for IAEA Inspections",
+      "url": "https://wanaen.com/iran-sets-conditions-for-iaea-inspections"
+     },
+     {
+      "nome": "AIEA",
+      "titolo": "Director General Statement to the United Nations Security Council",
+      "url": "https://www.iaea.org/newscenter/statements/director-general-statement-to-the-united-nations-security-council"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-28_globale"
+ },
+ {
+  "data": "2026-12-28",
   "area": "europa",
   "voci": [
    {

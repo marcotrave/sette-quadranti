@@ -616,5 +616,35 @@
    "Washington salva la sicurezza europea e svuota il veto contro Tbilisi"
   ],
   "note": "Il titolo pubblicato conteneva la sigla OSCE (sigla non esente secondo comuni.md: oscura nel titolo, decisione del 25/12) e una formula astratta; scelto quello che dice chi fa che cosa e con quale conseguenza, aderente al sesto paragrafo (gli europei non possono più respingere la Georgia con l'argomento democratico). Sommario aggiornato con OSCE per collocare il tema. Verificati: candidatura georgiana da gennaio 2026, dichiarazione dei 40 a Lugano e cinque partiti, accusa di Papuashvili (JAMnews), pacchetto USA-Svizzera e citazione di Bochorishvili (RFE/RL 22/12), «unfit to chair» dell'appello (FIDH). Secondo giro: fonti 4, struttura 4, regole 4. Ricerche: 16 ricerche e 10 aperture."
+ },
+ {
+  "data": "2026-12-28",
+  "voti": {
+   "fonti": 4,
+   "completezza": 5,
+   "prospettiva": 5,
+   "struttura": 3,
+   "regole": 3,
+   "stile": 4
+  },
+  "media": 4.0,
+  "giri": 2,
+  "correzioni": [
+   "Struttura: tolta la frase d'apertura dell'ultimo paragrafo che annunciava il contenuto («Mosca ha già detto che cosa si aspetta.»); ora apre con la dichiarazione di Peskov del 26 ottobre",
+   "Regole: sciolte alla prima menzione le sigle CRTA (Centro per la ricerca, la trasparenza e la responsabilità), NIS (Industria petrolifera della Serbia) e RFE/RL (Radio Free Europe/Radio Liberty)",
+   "Regole: didascalia della carta resa coerente con il testo, che fa dipendere la licenza su NIS dagli Stati Uniti (fuori dalla carta)",
+   "Misura: tagliata la frase di cronaca sul presidente del Parlamento che esercita le funzioni di capo dello Stato, per restare entro 850 parole",
+   "«Il petrolio stringe i tempi ancora di più.» → «Sul petrolio i tempi sono ancora più stretti.»",
+   "Titolo: «Mosca rinnova il gas per un mese e incalza Belgrado» → «Mosca concede gas a mesi e costringe Belgrado a scegliere»"
+  ],
+  "non_verificabili": [
+   "Risultati CRTA (83,7%, affluenza 33,2%) e Dačić secondo con circa il 10%: risultati definitivi non trovati dalla ricerca (solo il sondaggio Latenta del 22/12)"
+  ],
+  "titoli": [
+   "Mosca mette alla prova gli studenti serbi con il gas",
+   "Mosca proroga il gas di un mese e incalza Belgrado",
+   "Mosca concede gas a mesi e costringe Belgrado a scegliere"
+  ],
+  "note": "Verificate: proroga Gazprom del 10/12 (prima mensile dopo proroghe trimestrali, N1), Zakharova 5/11, licenza OFAC su NIS al 15/1 e oltre venti proroghe quasi sempre di 30 giorni (Novosti), MOL 56,15% da Gazprom Neft, accusa sul GRU per Barič (RFE/RL e NYT, preliminare, replica dell'ambasciatore russo: regola sulle accuse rispettata), Peskov 26/10, Vučić 24/12, 2,2 milioni di voti attribuiti da Vučić (AP), Vreme 5/12/2025, rifiuto delle sanzioni 30/9. Difetto minore non corretto: Vučić ha parlato di «nostra» prima vittoria, il testo scrive «sua». Titolo: il vecchio diceva «rinnova il gas» (si rinnova il contratto) e «incalza» non diceva la conseguenza; il nuovo dice la tesi (la scadenza mensile costringe a scegliere) e il sommario la regge."
  }
 ]

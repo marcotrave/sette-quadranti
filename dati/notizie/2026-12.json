@@ -24,7 +24,8 @@
       "titolo": "Trump, lawmakers clash over Cuba strike notifications",
       "url": "http://www.axios.com/2026/12/28/trump-cuba-congress-war-powers"
      }
-    ]
+    ],
+    "importanza": 15
    },
    {
     "titolo": "Stati Uniti-Taiwan: Trump scrive ai parlamentari che Taiwan «è Cina» e che la legge sui chip rende «inevitabile» un attacco cinese; Taipei replica che i due non sono subordinati l'uno all'altro",
@@ -47,7 +48,8 @@
       "titolo": "Exclusive: Trump warns chip bill could lead to World War III",
       "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
      }
-    ]
+    ],
+    "importanza": 17
    },
    {
     "titolo": "Stati Uniti-Cina: il Pentagono toglie il produttore di memorie CXMT dalla lista delle aziende militari cinesi, citando una sentenza d'appello, ma si riserva di reinserirlo",
@@ -65,7 +67,8 @@
       "titolo": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
       "url": "https://www.channelnewsasia.com/world/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-6739981"
      }
-    ]
+    ],
+    "importanza": 18
    }
   ],
   "id": "2026-12-29_nordamerica"
@@ -95,7 +98,8 @@
       "titolo": "Iran brokers temporary truce between Iraq and Kataib Hezbollah",
       "url": "https://www.newarab.com/news/iran-brokers-temporary-truce-between-iraq-and-kataib-hezbollah"
      }
-    ]
+    ],
+    "importanza": 11
    },
    {
     "titolo": "Gaza: per il ministero della Sanità i morti della guerra arrivano a 75.000, di cui oltre 1.800 dopo la tregua dell'ottobre 2025",
@@ -113,7 +117,8 @@
       "titolo": "Death toll in Gaza Strip reaches 75,000, health ministry says",
       "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "Guerra Houthi-Arabia Saudita: ucciso a Taiz il generale Hamdi Shukri, comandante della Quarta regione militare che guidava l'offensiva per rompere l'assedio; gli Houthi rivendicano",
@@ -141,7 +146,8 @@
       "titolo": "Yemen's Houthis seize key peak overlooking besieged city",
       "url": "https://www.rfi.fr/en/middle-east/20261224-yemen-s-houthis-seize-key-peak-overlooking-besieged-city"
      }
-    ]
+    ],
+    "importanza": 8
    },
    {
     "titolo": "Hormuz: altre due petroliere colpite al largo dell'Oman, un marittimo ferito; gli Stati Uniti distruggono un drone navale dei Pasdaran e Teheran pone la fine del blocco come condizione per trattare",
@@ -164,7 +170,8 @@
       "titolo": "Trump's secret letter to Iran: Tehran rejects offer of direct talks to avert renewed war",
       "url": "https://www.thenationalnews.com/news/gulf/2026/12/28/trumps-secret-letter-to-iran-tehran-rejects-offer-for-direct-talks-to-avert-renewed-war"
      }
-    ]
+    ],
+    "importanza": 4
    }
   ],
   "id": "2026-12-29_mena"
@@ -194,7 +201,8 @@
       "titolo": "Cuba rompe relaciones diplomáticas con Estados Unidos, exige salida de diplomáticos y suspende vuelos de regreso de migrantes",
       "url": "https://www.nacion.com/el-mundo/cuba-rompe-relaciones-diplomaticas-con-estados/L5Z7E7GYK5BF3KZ3QI6QESFHI4/story"
      }
-    ]
+    ],
+    "importanza": 3
    },
    {
     "titolo": "America Latina divisa sull'attacco a Cuba: Brasile, Messico e Canada chiedono a Washington di astenersi dalla forza e si offrono di facilitare il dialogo, Argentina e Colombia applaudono",
@@ -222,7 +230,8 @@
       "titolo": "Desintegración y silencio: el ataque a Cuba expone la parálisis de América Latina",
       "url": "https://www.lanacion.com.ar/estados-unidos/desintegracion-y-silencio-el-ataque-a-cuba-expone-la-paralisis-de-america-latina-nid28122026"
      }
-    ]
+    ],
+    "importanza": 13
    },
    {
     "titolo": "Haiti: partono le avanguardie di 750 soldati ivoriani per la Gang Suppression Force, il primo contingente della Costa d'Avorio fuori dall'Africa",
@@ -245,7 +254,8 @@
       "titolo": "Haïti : Village de Dieu, fief du chef de gang Izo, sous la pression des forces de l’ordre",
       "url": "https://www.infohaiti.net/haiti-village-de-dieu-fief-du-chef-de-gang-izo-sous-la-pression-des-forces-de-lordre"
      }
-    ]
+    ],
+    "importanza": 16
    }
   ],
   "id": "2026-12-29_latam"
@@ -280,7 +290,8 @@
       "titolo": "Sheikh Hasina’s Return Gambit: The Politics of Legitimacy and Survival",
       "url": "https://www.orfonline.org/research/sheikh-hasina-s-return-gambit-the-politics-of-legitimacy-and-survival"
      }
-    ]
+    ],
+    "importanza": 6
    },
    {
     "titolo": "Thailandia: la Corte suprema accoglie il ricorso della Commissione elettorale sulla collusione nel voto del Senato 2024 e sospende 25 senatori in carica",
@@ -303,7 +314,8 @@
       "titolo": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
       "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case"
      }
-    ]
+    ],
+    "importanza": 20
    },
    {
     "titolo": "Malesia: Anwar esclude il ritorno di Zahid come vicepremier e gli offre un ministero senza portafoglio, ultimatum ai ministri dell'UMNO fino al 31 dicembre",
@@ -331,7 +343,8 @@
       "titolo": "A Resurgent UMNO: Daring Anwar, But Not Walking Out Just Yet",
       "url": "https://fulcrum.sg/article/commentaries/a-resurgent-umno-daring-anwar-but-not-walking-out-just-yet"
      }
-    ]
+    ],
+    "importanza": 21
    }
   ],
   "id": "2026-12-29_indopacifico"
@@ -361,7 +374,8 @@
       "titolo": "UN Security Council to hold emergency meeting on Cuba",
       "url": "https://www.channelnewsasia.com/world/un-security-council-emergency-meeting-cuba-6740361"
      }
-    ]
+    ],
+    "importanza": 7
    },
    {
     "titolo": "UE: 26 Stati su 27 firmano con l'Alta rappresentante Kallas un appello alla moderazione su Cuba che non condanna Washington, la Slovacchia di Fico si sfila; Macron parla di violazione del diritto internazionale",
@@ -384,7 +398,8 @@
       "titolo": "Europese landen, Rusland en China kritisch op aanval Cuba",
       "url": "https://nos.nl/artikel/2645627-europese-landen-rusland-en-china-kritisch-op-aanval-cuba"
      }
-    ]
+    ],
+    "importanza": 14
    }
   ],
   "id": "2026-12-29_globale"
@@ -419,7 +434,8 @@
       "titolo": "Путин позвонил президенту Финляндии и извинился за российскую ракету в воздушном пространстве соседней страны",
       "url": "https://www.bbc.com/russian/articles/c9144n4v34mmo"
      }
-    ]
+    ],
+    "importanza": 10
    },
    {
     "titolo": "Ucraina: il 30 dicembre lo scambio di 700 prigionieri per parte durante la seconda tregua; droni russi uccidono tre civili davanti a un rifugio a Shostka e Kyiv avverte di un attacco missilistico massiccio",
@@ -447,7 +463,8 @@
       "titolo": "Death toll from Russian drone attacks on Shostka rises to three",
       "url": "https://www.ukrinform.net/rubric-ato/4199753-death-toll-from-russian-drone-attacks-on-shostka-rises-to-three.html"
      }
-    ]
+    ],
+    "importanza": 5
    },
    {
     "titolo": "Slovacchia-Russia: dopo l'incontro al Cremlino il premier Fico sostiene che Putin accetta negoziati diretti con la squadra europea e promette di spingere i partner UE a fissarli",
@@ -470,7 +487,8 @@
       "titolo": "EU leaders bring Italy and Poland into Ukraine peace talks team as Kallas fights for spot",
       "url": "https://www.euronews.com/2026/11/13/eu-leaders-bring-italy-and-poland-into-ukraine-peace-talks-team-as-kallas-fights-for-spot"
      }
-    ]
+    ],
+    "importanza": 19
    }
   ],
   "id": "2026-12-29_europa"
@@ -505,7 +523,8 @@
       "titolo": "Statement by the Chairperson of the African Union Commission on the Escalation of Tensions Between Ethiopia and Sudan",
       "url": "http://www.au.int/en/pressreleases/20261227/auc-chairperson-escalation-tensions-between-ethiopia-and-sudan"
      }
-    ]
+    ],
+    "importanza": 1
    },
    {
     "titolo": "Ciad-Niger: dopo i 56 soldati ciadiani uccisi sul lago Ciad l'Algeria riunisce i ministri degli Esteri dei due Paesi e prepara un vertice a tre su una «Dichiarazione di Algeri»",
@@ -533,7 +552,8 @@
       "titolo": "Northern Niger: a new arena for regional rivalries",
       "url": "https://issafrica.org/iss-today/northern-niger-a-new-arena-for-regional-rivalries"
      }
-    ]
+    ],
+    "importanza": 12
    },
    {
     "titolo": "RD Congo-Burundi: il presidente Ndayishimiye conferma di aver ricevuto i ribelli del FRN e nega di combatterli, mentre i bombardamenti continuano attorno a Sange sulla strada per Uvira",
@@ -556,7 +576,8 @@
       "titolo": "Huit morts dans des bombardements de zones habitées à Nyakabere et Sange",
       "url": "http://www.radiookapi.net/2026/12/27/actualite/societe/huit-morts-dans-des-bombardements-de-zones-habitees-nyakabere-et-sange"
      }
-    ]
+    ],
+    "importanza": 9
    }
   ],
   "id": "2026-12-29_africa"

@@ -100,6 +100,87 @@
  },
  {
   "data": "2026-12-29",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Cuba-Stati Uniti: caccia F-35 americani colpiscono un cantiere militare nel porto dell'Avana, l'Avana rompe le relazioni diplomatiche e sospende i voli di rimpatrio dei migranti",
+    "sintesi": "Verso le 3 del 28 dicembre, ora dell'Avana, caccia F-35 del Comando Sud statunitense sganciano 32 munizioni guidate su un cantiere navale a Casablanca, nel comune di Regla, sulla baia dell'Avana: secondo il presidente statunitense Donald Trump vi si costruivano droni d'attacco aerei e anfibi che minacciavano gli Stati Uniti, mentre per il presidente cubano Miguel Díaz-Canel è stato un attacco «limitato» a un'impresa delle Forze armate, con un ferito e un incendio spento. L'Avana nega di avere armi offensive rivolte contro gli Stati Uniti. In giornata il ministro degli Esteri Bruno Rodríguez annuncia la rottura delle relazioni ristabilite nel 2015, un termine perentorio per la partenza dei diplomatici statunitensi e la sospensione dei voli di rimpatrio previsti dagli accordi migratori; Trump non esclude nuovi attacchi.",
+    "natura": "fatto",
+    "quando": "2026-12-28",
+    "fonti": [
+     {
+      "nome": "El País América",
+      "titolo": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
+      "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html"
+     },
+     {
+      "nome": "El Tiempo (Bogotá)",
+      "titolo": "Cuba rompe relaciones diplomáticas con Estados Unidos tras ataque militar contra instalaciones en La Habana",
+      "url": "http://www.eltiempo.com/mundo/latinoamerica/ministro-de-relaciones-exteriores-de-cuba-anuncia-ruptura-de-relaciones-diplomaticas-con-estados-unidos-tras-ataque-militar-en-la-habana-3612239"
+     },
+     {
+      "nome": "La Nación (Costa Rica)",
+      "titolo": "Cuba rompe relaciones diplomáticas con Estados Unidos, exige salida de diplomáticos y suspende vuelos de regreso de migrantes",
+      "url": "https://www.nacion.com/el-mundo/cuba-rompe-relaciones-diplomaticas-con-estados/L5Z7E7GYK5BF3KZ3QI6QESFHI4/story"
+     }
+    ]
+   },
+   {
+    "titolo": "America Latina divisa sull'attacco a Cuba: Brasile, Messico e Canada chiedono a Washington di astenersi dalla forza e si offrono di facilitare il dialogo, Argentina e Colombia applaudono",
+    "sintesi": "Il 28 dicembre i ministri degli Esteri di Brasile, Canada e Messico firmano una dichiarazione congiunta che richiama l'articolo 2 della Carta dell'ONU, chiede di evitare nuove azioni militari e offre di facilitare il dialogo con l'appoggio delle Nazioni Unite; il governo brasiliano di Luiz Inácio Lula da Silva aveva già condannato l'attacco come «flagrante violazione» del diritto internazionale e la presidente messicana Claudia Sheinbaum offerto il Messico come «ponte di dialogo». Condannano anche Uruguay, Belize e la Comunità dei Caraibi (CARICOM), che ribadisce l'offerta di mediazione. Sul fronte opposto il presidente argentino Javier Milei e quello colombiano Abelardo de la Espriella celebrano l'operazione, alla vigilia della cena dello «Scudo delle Americhe» convocata da Trump a Mar-a-Lago il 29 dicembre; il governo venezuelano di Delcy Rodríguez tace. Per La Nación di Buenos Aires l'attacco mostra la paralisi della governance regionale.",
+    "natura": "fatto",
+    "quando": "2026-12-28",
+    "fonti": [
+     {
+      "nome": "Itamaraty (testo via Poder360)",
+      "titolo": "Declaração Conjunta dos Ministros das Relações Exteriores do Brasil, do Canadá e do México sobre a situação em Cuba",
+      "url": "https://static.poder360.com.br/uploads/2026/12/Brasil-Canada-Mexico-declaracao-conjunta-contra-ofensiva-dos-EUA-em-Cuba.pdf"
+     },
+     {
+      "nome": "AP",
+      "titolo": "Latinoamérica, entre el estupor y el apoyo a operación militar de EEUU contra Cuba",
+      "url": "https://apnews.com/article/cuba-eeuu-ataque-latinoamerica-reacciones-897694cd49d73ce330be466ae8dabd0f"
+     },
+     {
+      "nome": "O Globo",
+      "titolo": "Reação a ataque a Cuba reforça Brasil como antagonista de Trump e amplia divisão na América Latina",
+      "url": "https://oglobo.globo.com/mundo/noticia/2026/12/28/ataque-a-cuba-reforca-brasil-como-antagonista-de-trump-e-amplia-divisao-na-america-latina.ghtml"
+     },
+     {
+      "nome": "La Nación (Buenos Aires)",
+      "titolo": "Desintegración y silencio: el ataque a Cuba expone la parálisis de América Latina",
+      "url": "https://www.lanacion.com.ar/estados-unidos/desintegracion-y-silencio-el-ataque-a-cuba-expone-la-paralisis-de-america-latina-nid28122026"
+     }
+    ]
+   },
+   {
+    "titolo": "Haiti: partono le avanguardie di 750 soldati ivoriani per la Gang Suppression Force, il primo contingente della Costa d'Avorio fuori dall'Africa",
+    "sintesi": "Il 29 dicembre partono da Abidjan gli elementi precursori del secondo battaglione di fanteria meccanizzata ivoriano, circa 750 militari dell'esercito e delle forze speciali addestrati per nove mesi, destinati alla Gang Suppression Force autorizzata dal Consiglio di sicurezza, che oggi conta circa 2.500 soldati soprattutto ciadiani e srilankesi su 5.500 previsti. Intanto a Port-au-Prince polizia, Task Force e soldati salvadoregni proseguono da oltre 48 ore l'offensiva a Village-de-Dieu e Martissant, roccaforte del capobanda Johnson André detto Izo, senza bilanci ufficiali.",
+    "natura": "fatto",
+    "quando": "2026-12-29",
+    "fonti": [
+     {
+      "nome": "RFI",
+      "titolo": "Haïti: l'armée ivoirienne déploie ses premiers effectifs au sein de la mission multinationale de répression des gangs",
+      "url": "https://www.rfi.fr/fr/afrique/20261229-ha%C3%AFti-l-arm%C3%A9e-ivoirienne-d%C3%A9ploie-ses-premiers-effectifs-au-sein-de-la-mission-multinationale-de-r%C3%A9pression-des-gangs"
+     },
+     {
+      "nome": "AIP (agenzia di Stato ivoriana)",
+      "titolo": "La Côte d’Ivoire déploie un contingent de 750 militaires pour la sécurité en Haïti",
+      "url": "https://www.aip.ci/aip-la-cote-divoire-deploie-un-contingent-de-750-militaires-pour-la-securite-en-haiti"
+     },
+     {
+      "nome": "InfoHaïti",
+      "titolo": "Haïti : Village de Dieu, fief du chef de gang Izo, sous la pression des forces de l’ordre",
+      "url": "https://www.infohaiti.net/haiti-village-de-dieu-fief-du-chef-de-gang-izo-sous-la-pression-des-forces-de-lordre"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-29_latam"
+ },
+ {
+  "data": "2026-12-29",
   "area": "africa",
   "voci": [
    {

@@ -181,6 +181,92 @@
  },
  {
   "data": "2026-12-29",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Bangladesh-India: Sheikh Hasina torna indietro al confine di Benapole senza entrare nel Paese, almeno sette morti negli scontri; Dacca accusa Nuova Delhi di averle facilitato il tentativo",
+    "sintesi": "Il 28 dicembre l'ex premier bangladese Sheikh Hasina, rifugiata in India dall'agosto 2024 e condannata a morte in contumacia il 17 novembre 2025 dal Tribunale per i crimini internazionali di Dacca per la repressione delle proteste del 2024, si presenta al valico indiano di Petrapole ma resta cinque minuti sulla linea di confine e torna verso Delhi: sostiene che le autorità hanno chiuso i cancelli, mentre secondo fonti bangladesi citate da Prothom Alo non aveva documenti di viaggio validi e l'India non aveva chiesto a Dacca di riceverla. Negli scontri tra sostenitori della sua Lega Awami, messa al bando, e forze di sicurezza muoiono almeno sette persone e oltre 60 restano ferite; una dichiarazione di tutti i partiti guidata dal premier Tarique Rahman condanna l'India per averle facilitato il tentativo. Hasina, che secondo l'Observer Research Foundation respinge i processi come politicamente motivati, promette di riprovare a gennaio.",
+    "natura": "fatto",
+    "quando": "2026-12-28",
+    "fonti": [
+     {
+      "nome": "Prothom Alo",
+      "titolo": "5 minutes at zero line: Sheikh Hasina doesn’t advance toward Bangladesh immigration",
+      "url": "https://en.prothomalo.com/bangladesh/es9djy84z9"
+     },
+     {
+      "nome": "The Diplomat",
+      "titolo": "Ousted Prime Minister Sheikh Hasina Turns Back at Border, Says Bangladesh Denied Her Entry",
+      "url": "http://thediplomat.com/2026/12/ousted-prime-minister-sheikh-hasina-turns-back-at-border-says-bangladesh-denied-her-entry"
+     },
+     {
+      "nome": "Khaleej Times (Dubai)",
+      "titolo": "Sheikh Hasina turns back for Delhi after Bangladesh denies entry; 7 killed in clashes",
+      "url": "http://www.khaleejtimes.com/world/asia/sheikh-hasina-possible-return-bangladesh-december-28-india-live-updates"
+     },
+     {
+      "nome": "Observer Research Foundation (India, vicina alla linea del governo)",
+      "titolo": "Sheikh Hasina’s Return Gambit: The Politics of Legitimacy and Survival",
+      "url": "https://www.orfonline.org/research/sheikh-hasina-s-return-gambit-the-politics-of-legitimacy-and-survival"
+     }
+    ]
+   },
+   {
+    "titolo": "Thailandia: la Corte suprema accoglie il ricorso della Commissione elettorale sulla collusione nel voto del Senato 2024 e sospende 25 senatori in carica",
+    "sintesi": "Il 28 dicembre la sezione elettorale della Corte suprema thailandese accoglie la petizione presentata il 24 dicembre dalla Commissione elettorale contro 77 persone, accusate di collusione nella selezione del Senato del giugno 2024, e sospende con effetto immediato i 25 senatori in carica tra loro fino alla sentenza; la Camera alta di 200 seggi conserva il numero legale. Tra gli accusati c'è anche un deputato del Bhumjaithai, il partito del premier Anutin Charnvirakul, che nega ogni coinvolgimento. In caso di condanna i senatori perderebbero il seggio e rischierebbero dieci anni di ineleggibilità e pene detentive; la prima udienza preparatoria è fissata al 18 gennaio 2027.",
+    "natura": "fatto",
+    "quando": "2026-12-28",
+    "fonti": [
+     {
+      "nome": "Bangkok Post",
+      "titolo": "Supreme Court suspends 25 senators in vote-manipulation case",
+      "url": "https://www.bangkokpost.com/thailand/politics/3379371/supreme-court-suspends-25-senators-in-votemanipulation-case"
+     },
+     {
+      "nome": "The Nation (Bangkok)",
+      "titolo": "Thai Supreme Court suspends 25 senators on Dec 28 over alleged collusion",
+      "url": "https://www.nationthailand.com//news/politics/40075166"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+      "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case"
+     }
+    ]
+   },
+   {
+    "titolo": "Malesia: Anwar esclude il ritorno di Zahid come vicepremier e gli offre un ministero senza portafoglio, ultimatum ai ministri dell'UMNO fino al 31 dicembre",
+    "sintesi": "Il 29 dicembre, con il consenso del re Sultan Ibrahim, il premier Anwar Ibrahim annuncia un piccolo rimpasto: il presidente dell'UMNO, il partito malese che guida il Barisan Nasional, Ahmad Zahid Hamidi non tornerà vicepremier, perché le sue dimissioni sono state accettate, ma potrà entrare come ministro nel dipartimento del primo ministro con un nuovo giuramento; resta unico vicepremier Fadillah Yusof del Gabungan Parti Sarawak (GPS), mentre un altro esponente del GPS prende l'Istruzione superiore. Gli altri ministri dell'UMNO dimissionari hanno tempo fino al 31 dicembre per decidere se restare. Per l'analista Ooi Kok Hin su ISEAS Fulcrum la storia dell'UMNO suggeriva che non avrebbe voluto essere lei a rompere la coalizione.",
+    "natura": "fatto",
+    "quando": "2026-12-29",
+    "fonti": [
+     {
+      "nome": "Bernama (agenzia di Stato malese)",
+      "titolo": "Minor Cabinet Reshuffle: Ahmad Zahid Offered Post Of Minister In PM's Department - PM Anwar",
+      "url": "https://www.bernama.com/en/general/news.php?id=2652859"
+     },
+     {
+      "nome": "CNA Singapore",
+      "titolo": "UMNO president Zahid not returning as DPM, offered role as minister in Prime Minister’s Department: Anwar",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-anwar-zahid-dpm-umno-6740501"
+     },
+     {
+      "nome": "Malaysiakini",
+      "titolo": "Cabinet reshuffle: Zahid no longer DPM, offered job as minister in PM's Dept",
+      "url": "https://www.malaysiakini.com/news/917354-cabinet-reshuffle-zahid-no-longer-dpm-invited-to-be-minister-in-pms-dept"
+     },
+     {
+      "nome": "ISEAS Fulcrum (Singapore, istituto legato al governo)",
+      "titolo": "A Resurgent UMNO: Daring Anwar, But Not Walking Out Just Yet",
+      "url": "https://fulcrum.sg/article/commentaries/a-resurgent-umno-daring-anwar-but-not-walking-out-just-yet"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-29_indopacifico"
+ },
+ {
+  "data": "2026-12-29",
   "area": "africa",
   "voci": [
    {

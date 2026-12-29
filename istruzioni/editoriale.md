@@ -117,6 +117,11 @@ scrivere e imitane il passo, non la costruzione né le formule.
 - Proprietà lessicale: ogni frase dice chi fa che cosa. Niente astratti che agiscono come persone ("il mandato rientra
   nel Paese"), metafore incoerenti (una scena non "fotografa"), pronomi senza antecedente nella frase, termini inesatti
   rispetto ai fatti.
+- Relativi e pronomi senza ambiguità (decisione di Marco, 29/12): un «che», un «il quale» o un possessivo si riferiscono
+  solo al nome che li precede, e mai quando la frase offre due antecedenti possibili (il soggetto e un complemento). In
+  quel caso si spezza la frase e si ripete il soggetto. Non «al-Zaidi ha sciolto tre brigate legate alla milizia, che ha
+  poi lasciato la sua roccaforte», ma «al-Zaidi ha sciolto tre brigate legate alla milizia; pochi giorni dopo Kataib
+  Hezbollah ha lasciato la sua roccaforte».
 - Mai «sotto» e «sopra» da soli, senza il termine di riferimento (decisione di Marco, 17/12): non «per scendere sotto»,
   ma «per scendere sotto la soglia» o «al di sotto di tale cifra».
 - Italiano (decisione di Marco, 17/12): niente calchi dall'inglese; niente gergo non spiegato (un termine straniero
@@ -135,6 +140,9 @@ e i nomi delle cose.
   offrire all'Avana» (titolo: minacciare e togliere l'embargo non si oppongono, e mancava la conseguenza)
 - «Dando istruzioni alle RSF, Abiy diventa responsabile dei loro attacchi» → «Abiy allontana le RSF dal confine e ne
   diventa garante» (titolo: niente gerundio in apertura, prima il soggetto e il verbo)
+- «al-Zaidi ha sciolto tre brigate legate alla milizia, che ha poi lasciato la sua roccaforte» → «al-Zaidi ha sciolto tre
+  brigate legate alla milizia; pochi giorni dopo Kataib Hezbollah ha lasciato la sua roccaforte» (relativo con due
+  antecedenti possibili: si ripete il soggetto)
 - «Per scendere sotto, il Pentagono deve…» → «Per scendere al di sotto di tali cifre, il Pentagono deve…»
 - «L'ostacolo compra tempo» → «L'ostacolo fa guadagnare tempo» (calco di "buys time")
 - «in caso di shutdown» → «in caso di blocco dei fondi federali, il cosiddetto shutdown»

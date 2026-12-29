@@ -53,15 +53,17 @@ Niente AllAfrica. Le analisi di contesto possono essere vecchie di mesi, purché
   perché decidono la questione, in prosa e mai in elenco ("i segnali sono tre: …; …; …", "se… se… se…"). Può chiudere
   anche un giudizio argomentato; mai una massima. Ci si entra con il fatto o la scadenza, non con "Nel medio periodo",
   "In prospettiva", "In conclusione".
-- Titolo: 6-10 parole, un solo enunciato, senza due punti, asciutto e assertivo. Dice chi fa che cosa e con quale
-  conseguenza, senza formule astratte (decisione di Marco, 17/12): «Per fermare Trump in Iran il Congresso espone gli
-  alleati», non «Lo scontro sull'Iran indebolisce il freno ai ritiri dagli alleati». Un titolo
-  con il «ma» va bene solo se i due termini si oppongono davvero e se dice la conseguenza (decisione di Marco, 18/12). Niente nomi propri tecnici che il lettore
-  colto non riconosce (navi, giacimenti, progetti, sigle, leggi): si nominano i Paesi e le cose con il loro nome comune
-  («L'Argentina sfida il Cile sulle rotte e rischia il gas», non «Contro il Danstar Milei allontana Vaca Muerta dal
-  Pacifico»; decisione di Marco, 25/12). Il titolo comincia dal soggetto e dal verbo, come i titoli di commento dei
-  giornali e dei siti italiani: mai con un gerundio («Dando…», «Bloccando…», «Per fermare…» va bene;
-  decisione di Marco, 26/12). Sommario: 1-2 frasi sulla conseguenza o
+- Titolo (decisione di Marco, 29/12, che sostituisce il titolo «asciutto e assertivo» che dice chi fa che cosa, del 17/12): 6-10 parole, un solo
+  enunciato, senza due punti. Evocativo, non didascalico: non riassume i fatti come una didascalia, ma condensa la tesi
+  in un'immagine concreta o in un dettaglio rivelatore, che il lettore capisce davvero leggendo sommario e primo
+  paragrafo. L'immagine dev'essere esatta rispetto ai fatti (vedi "Voce e lessico"): niente metafore generiche
+  («scacchiera», «polveriera», «braccio di ferro»), niente giochi di parole, niente formule astratte. Esempio approvato:
+  «Le chiavi delle celle di Baghdad restano a Teheran», non «L'Iraq colpisce la milizia filoiraniana e fa di Teheran
+  l'arbitro». Restano le regole precedenti: un titolo con il «ma» solo se i due termini si oppongono davvero (18/12);
+  niente nomi propri tecnici che il lettore colto non riconosce (navi, giacimenti, progetti, sigle, leggi): si nominano
+  i Paesi e le cose con il loro nome comune (25/12); mai un gerundio in apertura, si comincia dal soggetto e dal verbo
+  o dal sostantivo dell'immagine («Dando…», «Bloccando…» no; 26/12). La spiegazione di chi fa che cosa e con quale
+  conseguenza passa al sommario. Sommario: 1-2 frasi sulla conseguenza o
   la posta in gioco, senza ripetere il primo paragrafo (lo script rifiuta il 50% di parole in comune).
 
 ## Contesto e continuità (decisione di Marco, 23/12)
@@ -122,7 +124,11 @@ scrivere e imitane il passo, non la costruzione né le formule.
   posto dei nomi astratti quando si può («ritirare le truppe», non «il ritiro dei contingenti»).
 
 ### Prima e dopo
-Esempi tratti dalle correzioni approvate da Marco: mostrano l'orecchio da avere, non sono formule da riusare.
+Esempi tratti dalle correzioni approvate da Marco: mostrano l'orecchio da avere, non sono formule da riusare. Per i
+titoli, dal 29/12 vale la regola del titolo evocativo: gli esempi precedenti restano validi solo per il gerundio, il «ma»
+e i nomi delle cose.
+- «L'Iraq colpisce la milizia filoiraniana e fa di Teheran l'arbitro» → «Le chiavi delle celle di Baghdad restano a
+  Teheran» (titolo: un'immagine esatta che condensa la tesi al posto della didascalia; decisione di Marco, 29/12)
 - «Lo scontro sull'Iran indebolisce il freno ai ritiri dagli alleati» → «Per fermare Trump in Iran il Congresso espone gli
   alleati» (titolo: chi fa che cosa, con quale conseguenza)
 - «Trump può minacciare L'Avana ma non toglierle l'embargo» → «Vincolato dalla legge sull'embargo, Trump ha poco da

@@ -267,6 +267,59 @@
  },
  {
   "data": "2026-12-29",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "ONU: Guterres condanna l'attacco americano a Cuba come violazione del diritto internazionale; su richiesta di Cuba, Russia e Cina il Consiglio di sicurezza si riunisce d'urgenza il 29 dicembre",
+    "sintesi": "Il 28 dicembre il segretario generale António Guterres, al suo ultimo mandato fino al 31 dicembre, condanna l'attacco statunitense al porto dell'Avana come violazione del diritto internazionale, ricorda che la Carta vieta la minaccia o l'uso della forza contro l'integrità territoriale di uno Stato e chiede alle parti di astenersi da nuove azioni militari. Cuba chiede con una lettera (S/2026/1040) riunioni d'urgenza del Consiglio di sicurezza e dell'Assemblea generale; Russia e Cina chiedono a loro volta la seduta, fissata per il 29 dicembre alle 15 GMT come briefing aperto sotto la voce «minacce alla pace e alla sicurezza internazionali». Gli Stati Uniti, membro permanente, possono bloccare qualsiasi risoluzione.",
+    "natura": "fatto",
+    "quando": "2026-12-28",
+    "fonti": [
+     {
+      "nome": "UN News",
+      "titolo": "US military attack on Cuba violates international law says UN chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169081"
+     },
+     {
+      "nome": "Security Council Report",
+      "titolo": "Emergency Meeting on US Military Strike in Cuba",
+      "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
+     },
+     {
+      "nome": "CNA Singapore",
+      "titolo": "UN Security Council to hold emergency meeting on Cuba",
+      "url": "https://www.channelnewsasia.com/world/un-security-council-emergency-meeting-cuba-6740361"
+     }
+    ]
+   },
+   {
+    "titolo": "UE: 26 Stati su 27 firmano con l'Alta rappresentante Kallas un appello alla moderazione su Cuba che non condanna Washington, la Slovacchia di Fico si sfila; Macron parla di violazione del diritto internazionale",
+    "sintesi": "Il 28 dicembre, dopo trattative durate tutto il giorno, l'Alta rappresentante dell'UE Kaja Kallas diffonde una dichiarazione sostenuta da 26 Stati membri, senza la Slovacchia del premier Robert Fico, che esprime «preoccupazione» per l'azione militare contro Cuba, chiede a tutte le parti la massima moderazione e il rispetto della Carta dell'ONU e insieme rinnova la richiesta all'Avana di liberare i prigionieri politici; gli Stati Uniti sono nominati solo nel titolo. Non essendo unanime, il testo non è una posizione formale dell'Unione. Tra i governi europei il presidente francese Emmanuel Macron definisce l'attacco una violazione del diritto internazionale, mentre il governo tedesco dice di non avere informazioni che lo rendano conforme.",
+    "natura": "fatto",
+    "quando": "2026-12-28",
+    "fonti": [
+     {
+      "nome": "Servizio europeo per l'azione esterna",
+      "titolo": "US / Cuba: Statement by the High Representative on the latest developments",
+      "url": "https://www.eeas.europa.eu/eeas/us-cuba-statement-high-representative-latest-developments-0_en"
+     },
+     {
+      "nome": "Euronews",
+      "titolo": "Slovakia blocks EU27 statement calling for restraint in Cuba",
+      "url": "https://www.euronews.com/2026/12/29/slovakia-blocks-eu27-statement-calling-for-restraint-in-cuba"
+     },
+     {
+      "nome": "NOS",
+      "titolo": "Europese landen, Rusland en China kritisch op aanval Cuba",
+      "url": "https://nos.nl/artikel/2645627-europese-landen-rusland-en-china-kritisch-op-aanval-cuba"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-29_globale"
+ },
+ {
+  "data": "2026-12-29",
   "area": "europa",
   "voci": [
    {

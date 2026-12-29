@@ -1,5 +1,33 @@
 [
  {
+  "titolo": "Stati Uniti-Cuba: attacco militare e rottura delle relazioni",
+  "area": "latam",
+  "attiva": true,
+  "aperta": "2026-12-29",
+  "punto": [
+   -82.35,
+   23.13
+  ],
+  "cronologia": [
+   {
+    "data": "2026-12-28",
+    "testo": "Caccia F-35 statunitensi colpiscono con 32 munizioni guidate un cantiere militare nella baia dell'Avana: secondo Trump vi si costruivano droni d'attacco che minacciavano gli Stati Uniti, secondo Díaz-Canel è un'impresa delle Forze armate e c'è un ferito. Cuba rompe le relazioni diplomatiche ristabilite nel 2015, sospende i voli di rimpatrio dei migranti e chiede riunioni d'urgenza di Consiglio di sicurezza e Assemblea generale; Guterres parla di violazione del diritto internazionale e Trump non esclude nuovi attacchi.",
+    "fonti": [
+     {
+      "nome": "El País América",
+      "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html"
+     },
+     {
+      "nome": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169081"
+     }
+    ]
+   }
+  ],
+  "id": "usa-cuba",
+  "ordine": 13
+ },
+ {
   "ordine": 11,
   "punto": [
    43.6,
@@ -907,6 +935,20 @@
       "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
      }
     ]
+   },
+   {
+    "data": "2026-12-28",
+    "testo": "La presidenza yemenita annuncia la morte del generale Hamdi Shukri, comandante della Quarta regione militare e della Seconda divisione delle Brigate dei Giganti, caduto alla guida dell'offensiva per rompere l'assedio houthi di Taiz: è l'ufficiale di grado più alto ucciso dalla ripresa dei combattimenti a luglio. Il portavoce militare houthi Yahya Saree rivendica di averlo colpito il 27 dicembre.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz"
+     },
+     {
+      "nome": "Yemen Monitor (in arabo)",
+      "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192332"
+     }
+    ]
    }
   ],
   "id": "yemen-arabia-saudita"
@@ -1141,6 +1183,20 @@
       "url": "https://www.msf.org/drc-violence-south-kivu-jeopardises-access-care-thousands-people"
      }
     ]
+   },
+   {
+    "data": "2026-12-28",
+    "testo": "Il presidente burundese Ndayishimiye conferma di aver ricevuto l'8 dicembre una delegazione del FRN, nega che il Burundi lo combatta e dice di aver trasmesso a Tshisekedi la disponibilità del movimento a trattare; il FRN chiede il ritiro dei soldati burundesi. Secondo RFI i bombardamenti continuano attorno a Sange e i combattimenti si spostano verso Kiliba, a una ventina di chilometri da Uvira.",
+    "fonti": [
+     {
+      "nome": "Actualite.cd",
+      "url": "https://actualite.cd/2026/12/28/rdc-le-president-burundais-confirme-avoir-rencontre-le-frn-et-nie-le-combattre"
+     },
+     {
+      "nome": "RFI Afrique",
+      "url": "https://www.rfi.fr/fr/afrique/20261228-est-de-la-rdc-les-bombardements-se-poursuivent-autour-de-la-cit%C3%A9-de-sange-les-efforts-humanitaires-se-multiplient"
+     }
+    ]
    }
   ],
   "id": "rdc-est"
@@ -1333,6 +1389,20 @@
      {
       "nome": "Le National (Port-au-Prince)",
       "url": "https://www.lenational.org/article/politique/8799/haiti-kidnappings-attaques-meurtrieres-et-violences-armees-continuent-de-marquer-la-fin-de-2026"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-29",
+    "testo": "Partono da Abidjan le avanguardie di circa 750 soldati ivoriani destinati alla Gang Suppression Force, il primo contingente della Costa d'Avorio fuori dall'Africa; la forza conta circa 2.500 effettivi sui 5.500 previsti.",
+    "fonti": [
+     {
+      "nome": "RFI",
+      "url": "https://www.rfi.fr/fr/afrique/20261229-ha%C3%AFti-l-arm%C3%A9e-ivoirienne-d%C3%A9ploie-ses-premiers-effectifs-au-sein-de-la-mission-multinationale-de-r%C3%A9pression-des-gangs"
+     },
+     {
+      "nome": "AIP (agenzia di Stato ivoriana)",
+      "url": "https://www.aip.ci/aip-la-cote-divoire-deploie-un-contingent-de-750-militaires-pour-la-securite-en-haiti"
      }
     ]
    }
@@ -1661,6 +1731,20 @@
       "url": "https://sudantribune.com/article/322831"
      }
     ]
+   },
+   {
+    "data": "2026-12-28",
+    "testo": "Il Consiglio di sicurezza discute in seduta chiusa, invece che pubblica, la denuncia del Sudan contro l'Etiopia, e l'ambasciatore sudanese protesta; Guterres chiede colloqui diretti tra i due governi e la Commissione dell'Unione africana la fine immediata delle ostilità. Secondo l'OIM altre 3.550 persone lasciano Basunda e Doka il 26 e 27 dicembre, mentre esercito e RSF rivendicano entrambi Gallabat.",
+    "fonti": [
+     {
+      "nome": "Sudan Tribune",
+      "url": "https://sudantribune.com/article/322883"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "url": "http://www.aa.com.tr/en/africa/over-3-500-displaced-in-eastern-sudan-in-2-days-amid-worsening-insecurity-un/4173962"
+     }
+    ]
    }
   ],
   "id": "guerra-sudan"
@@ -1983,6 +2067,20 @@
      {
       "nome": "Arab News (saudita, allineato)",
       "url": "https://www.arabnews.com/middle-east/israeli-strikes-in-gaza-kill-nine-including-child-hamas-says-official-killed-3017848"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-28",
+    "testo": "Il ministero della Sanità di Gaza annuncia che i palestinesi uccisi dall'ottobre 2023 hanno raggiunto i 75.000, con 176.810 feriti; dalla tregua dell'ottobre 2025 i morti sono circa 1.850. L'esercito israeliano sostiene di colpire miliziani che violano il cessate il fuoco.",
+    "fonti": [
+     {
+      "nome": "AP",
+      "url": "https://apnews.com/article/israel-palestinians-hamas-war-death-toll-caae1c4f5e21e59d72c222e2c4868425"
+     },
+     {
+      "nome": "France 24 (AFP)",
+      "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
      }
     ]
    }
@@ -2498,6 +2596,20 @@
      {
       "nome": "DW (servizio ucraino)",
       "url": "https://www.dw.com/uk/ataki-rf-u-kievi-bezpilotnik-vdariv-u-18poverhivku/a-80301729"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-28",
+    "testo": "Il negoziatore ucraino David Arakhamia annuncia per il 30 dicembre, durante la seconda tregua, lo scambio di 700 prigionieri per parte che completa l'accordo di Abu Dhabi; lo stesso giorno Putin ammette con il presidente finlandese Stubb che il missile abbattuto in Finlandia il 23 dicembre era un Kh-101 russo deviato da un guasto, mentre Kyiv avverte di un attacco missilistico massiccio prima della tregua di Capodanno.",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says"
+     },
+     {
+      "nome": "NOS",
+      "url": "https://nos.nl/artikel/2645652-russische-raket-vloog-volgens-poetin-door-technische-fout-in-fins-luchtruim"
      }
     ]
    }
@@ -3128,6 +3240,20 @@
      {
       "nome": "Iran International (opposizione, finanziamenti contestati)",
       "url": "https://www.iranintl.com/en/202612273098"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-28",
+    "testo": "Secondo l'UKMTO altre due petroliere vengono colpite da proiettili non identificati al largo dell'Oman, presso Kumzar e Khasab, con un marittimo ferito; il CENTCOM afferma di aver distrutto un drone navale dei Pasdaran che a suo dire tentava di posare mine. Il portavoce degli Esteri iraniano Baghaei esclude colloqui diretti con Washington senza la revoca di sanzioni e blocco navale.",
+    "fonti": [
+     {
+      "nome": "Iran International (opposizione, finanziamenti contestati)",
+      "url": "https://www.iranintl.com/en/202612283114"
+     },
+     {
+      "nome": "Gulf News (Dubai, filogovernativo)",
+      "url": "http://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
      }
     ]
    }

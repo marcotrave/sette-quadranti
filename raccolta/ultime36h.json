@@ -1,14 +1,7 @@
 {
- "generato": "2026-12-29T09:45:22.973388+00:00",
+ "generato": "2026-12-29T10:06:05.314617+00:00",
  "ore": 36,
  "voci": [
-  {
-   "area": "africa",
-   "testata": "Mail & Guardian",
-   "titolo": "Teachers, not tenders, will close the classroom technology gap",
-   "link": "https://mg.co.za/thought-leader/2026-12-27-teachers-not-tenders-will-close-the-classroom-technology-gap/",
-   "data": "2026-12-27T22:00:00+00:00"
-  },
   {
    "area": "africa",
    "testata": "African Arguments",
@@ -99,27 +92,6 @@
    "titolo": "Sudan: MSF ends support to Bashair Teaching Hospital in Khartoum — facility will remain open",
    "link": "https://www.dabangasudan.org/en/all-news/article/sudan-msf-ends-support-to-bashair-teaching-hospital-in-khartoum-facility-will-remain-open",
    "data": "2026-12-28T10:15:00+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Daily Maverick",
-   "titolo": "REGIONAL TENSIONS: US hit military targets in Cuba, says Trump",
-   "link": "https://www.dailymaverick.co.za/article/2026-12-28-us-hit-military-targets-in-cuba-says-trump/",
-   "data": "2026-12-28T10:21:49+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Daily Maverick",
-   "titolo": "PEOPLE OF THE YEAR 2026: Sports Team of the Year runners-up: Proteas men’s cricket team",
-   "link": "https://www.dailymaverick.co.za/article/2026-12-28-sports-team-of-the-year-runners-up-proteas-mens-cricket-team/",
-   "data": "2026-12-28T10:53:35+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Daily Maverick",
-   "titolo": "PEOPLE OF THE YEAR 2026: Business Person of the Year: Busisiwe Mavuso",
-   "link": "https://www.dailymaverick.co.za/article/2026-12-28-business-person-of-the-year-busisiwe-mavuso/",
-   "data": "2026-12-28T11:04:00+00:00"
   },
   {
    "area": "africa",
@@ -711,10 +683,45 @@
   },
   {
    "area": "africa",
+   "testata": "Radio Tamazuj",
+   "titolo": "Opinion| Kiir’s nomination fees intervention: A gesture of political inclusion and a test of democratic commitment",
+   "link": "https://www.radiotamazuj.org/en/news/article/opinion-kiirs-nomination-fees-intervention-a-gesture-of-political-inclusion-and-a-test-of-democratic-commitment",
+   "data": "2026-12-29T09:55:47+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "Daily Maverick",
    "titolo": "FINANCIAL TURMOIL: Soweto Marathon prize money finally paid, but not all athletes are in the clear",
    "link": "https://www.dailymaverick.co.za/article/2026-12-29-soweto-marathon-prize-money-finally-paid-but-not-all-athletes-are-in-the-clear/",
    "data": "2026-12-29T11:35:15+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Daily Maverick",
+   "titolo": "PEOPLE OF THE YEAR 2026: Sportsperson of the Year runners-up: Gerda Steyn",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-29-sportsperson-of-the-year-runners-up-gerda-steyn/",
+   "data": "2026-12-29T11:46:38+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Daily Maverick",
+   "titolo": "PEOPLE OF THE YEAR 2026: Sportsperson of the Year runners-up: Temba Bavuma",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-29-sportsperson-of-the-year-runners-up-temba-bavuma/",
+   "data": "2026-12-29T11:48:00+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Daily Maverick",
+   "titolo": "PEOPLE OF THE YEAR 2026: Sportsperson of the Year — Tatjana Smith sparked a reckoning outside the pool",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-29-sportsperson-of-the-year-tatjana-smith-sparked-a-reckoning-outside-the-pool/",
+   "data": "2026-12-29T11:52:40+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Daily Maverick",
+   "titolo": "Johannesburg made them rich, so gold miners have a duty to help fix it",
+   "link": "https://www.dailymaverick.co.za/opinionista/2026-12-29-johannesburg-made-them-rich-so-gold-miners-have-a-duty-to-help-fix-it/",
+   "data": "2026-12-29T11:54:23+00:00"
   },
   {
    "area": "europa",
@@ -1502,13 +1509,6 @@
   },
   {
    "area": "europa",
-   "testata": "Ukrainska Pravda",
-   "titolo": "Russian drone hits near shelter entrance in Shostka, death toll from Russian strikes rises to three",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069806/",
-   "data": "2026-12-28T18:52:00+00:00"
-  },
-  {
-   "area": "europa",
    "testata": "Meduza",
    "titolo": "Filmmaker Nikita Mikhalkov told Putin that Russia’s army deserves a saint of its own, just like the navy. A day later, the church canonized 18th-century general Alexander Suvorov.",
    "link": "https://meduza.io/en/feature/2026/12/28/filmmaker-nikita-mikhalkov-told-putin-that-russia-s-army-deserves-a-saint-of-its-own-just-like-the-navy-a-day-later-the-church-canonized-18th-century-general-alexander-suvorov",
@@ -1548,13 +1548,6 @@
    "titolo": "Russia to extend paid leave for parents of sick children for the first time in 20 years",
    "link": "https://meduza.io/en/news/2026/12/28/russia-to-extend-paid-leave-for-parents-of-sick-children-for-the-first-time-in-20-years",
    "data": "2026-12-28T19:42:03+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "Ukrainska Pravda",
-   "titolo": "Two men killed in Russian FPV drone strike on motorcycle in Dnipropetrovsk Oblast – photos",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069810/",
-   "data": "2026-12-28T19:48:00+00:00"
   },
   {
    "area": "europa",
@@ -1776,7 +1769,7 @@
   {
    "area": "europa",
    "testata": "Ukrainska Pravda",
-   "titolo": "Lavrov insists on returning NATO to its 1997 borders",
+   "titolo": "Lavrov insists NATO must return to 1997 borders",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069863/",
    "data": "2026-12-29T07:40:00+00:00"
   },
@@ -1797,7 +1790,7 @@
   {
    "area": "europa",
    "testata": "Ukrainska Pravda",
-   "titolo": "One killed and five injured in Russian strikes on two districts of Zaporizhzhia – photos",
+   "titolo": "One killed and seven injured in Russian strikes on two districts of Zaporizhzhia – photos",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069867/",
    "data": "2026-12-29T08:02:00+00:00"
   },
@@ -1842,6 +1835,13 @@
    "titolo": "Российские заводы нидерландской AkzoNobel выкупила связанная с «Ростехом» компания с одним сотрудником и убытком в 43 млн рублей",
    "link": "https://novayagazeta.eu/articles/2026/12/29/rossiiskie-zavody-niderlandskoi-akzonobel-vykupila-sviazannaia-s-rostekhom-kompaniia-s-odnim-sotrudnikom-i-ubytkom-v-43-mln-rublei-news",
    "data": "2026-12-29T09:05:47+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "US Democrats want to bar Trump from military action against Cuba",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069873/",
+   "data": "2026-12-29T09:08:00+00:00"
   },
   {
    "area": "europa",
@@ -1893,11 +1893,32 @@
    "data": "2026-12-29T09:42:56+00:00"
   },
   {
-   "area": "globale",
-   "testata": "Security Council Report",
-   "titolo": "Private Meeting on Tensions along the Sudan-Ethiopia Border*",
-   "link": "https://www.securitycouncilreport.org/whatsinblue/2026/12/briefing-on-tensions-along-the-sudan-ethiopia-border.php",
-   "data": "2026-12-27T21:55:26+00:00"
+   "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "Russian forces strike accommodation centre in Zaporizhzhia, destroying two floors and sparking fire",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069877/",
+   "data": "2026-12-29T09:44:00+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "The Moscow Times",
+   "titolo": "FSB Arrests Cybersecurity CEO Accused of Aiding Ukraine",
+   "link": "https://www.themoscowtimes.com/2026/12/29/fsb-arrests-cybersecurity-ceo-accused-of-aiding-ukraine-a812631",
+   "data": "2026-12-29T09:49:10+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "Novaya Gazeta Europe",
+   "titolo": "Жителей заполярной Дудинки освободили от оплаты ЖКХ, а детей на новогодние каникулы вывезут в Сочи",
+   "link": "https://novayagazeta.eu/articles/2026/12/29/zhitelei-zapoliarnoi-dudinki-osvobodili-ot-oplaty-zhkkh-a-detei-na-novogodnie-kanikuly-vyvezut-v-sochi-news",
+   "data": "2026-12-29T09:58:10+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "Novaya Gazeta Europe",
+   "titolo": "Активистку, пропавшую из спецприемника после административного ареста, обвинили в участии в легионе «Свобода России»",
+   "link": "https://novayagazeta.eu/articles/2026/12/29/aktivistku-propavshuiu-iz-spetspriemnika-posle-administrativnogo-aresta-obvinili-v-uchastii-v-legione-svoboda-rossii-news",
+   "data": "2026-12-29T10:04:32+00:00"
   },
   {
    "area": "globale",
@@ -2038,13 +2059,6 @@
    "titolo": "‘Dear publishers and literary agents’: An open letter from over 750 writers about ethical boundaries",
    "link": "https://scroll.in/article/1097970/dear-publishers-and-literary-agents-an-open-letter-from-765-writers-about-ethical-boundaries?utm_source=rss&utm_medium=public",
    "data": "2026-12-28T04:21:50+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Yonhap",
-   "titolo": "Prosecutors transfer ex-N.K. spy chief's case to police",
-   "link": "https://en.yna.co.kr/view/AEN20261228005100315",
-   "data": "2026-12-28T04:36:30+00:00"
   },
   {
    "area": "indopacifico",
@@ -2573,27 +2587,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "South China Morning Post",
-   "titolo": "Somalis ‘deeply concerned’ by Trump plan to ban money transfers from US",
-   "link": "https://www.scmp.com/news/world/africa/article/3379598/somalis-deeply-concerned-trump-plan-ban-money-transfers-us",
-   "data": "2026-12-28T18:11:05+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "South China Morning Post",
-   "titolo": "US strike on Cuba brings anxiety to Havana and jubilation to Miami",
-   "link": "https://www.scmp.com/news/us/diplomacy/article/3379599/us-strike-cuba-brings-anxiety-havana-and-jubilation-miami",
-   "data": "2026-12-28T18:30:37+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "South China Morning Post",
-   "titolo": "Jailed British couple plead for international help from Iranian prison",
-   "link": "https://www.scmp.com/news/world/middle-east/article/3379600/british-couple-jailed-iran-appeal-international-help-secure-their-release",
-   "data": "2026-12-28T18:34:03+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Dawn",
    "titolo": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
    "link": "https://www.dawn.com/news/2054345/trump-calls-cuba-direct-threat-to-us-after-ordering-overnight-strikes-on-havana",
@@ -2874,13 +2867,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Islands Business",
-   "titolo": "Tuvalu renews Sir John Muria’s judicial appointment",
-   "link": "https://islandsbusiness.com/news-break/tuvalu-renews-sir-john-murias-judicial-appointment/",
-   "data": "2026-12-29T01:28:18+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "Can Burnham’s bold 10-year plan to reset Britain succeed?",
    "link": "https://www.scmp.com/opinion/world-opinion/article/3379504/can-burnhams-bold-10-year-plan-reset-britain-succeed",
@@ -3112,13 +3098,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "CNA Singapore",
-   "titolo": "UMNO president Zahid not returning as DPM, offered role as minister in Prime Minister’s Department: Anwar",
-   "link": "https://www.channelnewsasia.com/asia/malaysia-anwar-zahid-dpm-umno-6740501",
-   "data": "2026-12-29T03:17:00+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Islands Business",
    "titolo": "Fiji closely monitors Cuba-U. S. developments; two students in Havana safe",
    "link": "https://islandsbusiness.com/news-break/fiji-closely-monitors-cuba-u-s-developments-two-students-in-havana-safe/",
@@ -3140,24 +3119,10 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Fire triggered south Beirut blasts, Lebanese army says",
-   "link": "https://www.dawn.com/news/2054514/fire-triggered-south-beirut-blasts-lebanese-army-says",
-   "data": "2026-12-29T03:20:21+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "Cabinet approves plan to launch new presidential committee on polarization",
    "link": "https://en.yna.co.kr/view/AEN20261229003100320",
    "data": "2026-12-29T03:26:10+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "CNA Singapore",
-   "titolo": "Hong Kong home prices ease for a second month in November",
-   "link": "https://www.channelnewsasia.com/business/hong-kong-home-prices-ease-second-month-in-november-6740671",
-   "data": "2026-12-29T03:33:19+00:00"
   },
   {
    "area": "indopacifico",
@@ -3207,13 +3172,6 @@
    "titolo": "18 UDAN airports have no scheduled flights, says Centre",
    "link": "https://scroll.in/latest/1098059/18-udan-airports-have-no-scheduled-flights-says-centre?utm_source=rss&utm_medium=public",
    "data": "2026-12-29T04:10:43+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "CNA Singapore",
-   "titolo": "Singaporean actor Ayden Sng named world's second most handsome face in 2026; Glenn Yong ranks 49th",
-   "link": "https://www.channelnewsasia.com/lifestyle/entertainment/ayden-sng-glenn-yong-tc-candler-most-handsome-face-2026-6740686",
-   "data": "2026-12-29T04:11:44+00:00"
   },
   {
    "area": "indopacifico",
@@ -4057,17 +4015,73 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Bilawal says he will never take part in 'any conspiracy' against PM Shehbaz",
-   "link": "https://www.dawn.com/news/2054555/bilawal-says-he-will-never-take-part-in-any-conspiracy-against-pm-shehbaz",
-   "data": "2026-12-29T09:38:05+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "CUHK launches AI platform to boost gut health research and find better probiotics",
    "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379685/cuhk-launches-ai-platform-boost-gut-health-research-and-find-better-probiotics",
    "data": "2026-12-29T09:39:21+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "CNA Singapore",
+   "titolo": "Petronas Chemicals' plan for plastics recycling plant stalls, documents show",
+   "link": "https://www.channelnewsasia.com/business/petronas-chemicals-plan-plastics-recycling-plant-stalls-documents-show-6741131",
+   "data": "2026-12-29T09:40:11+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "CNA Singapore",
+   "titolo": "Dollar pauses after rally as investors take Cuba strike in stride",
+   "link": "https://www.channelnewsasia.com/business/dollar-pauses-after-rally-investors-take-cuba-strike-in-stride-6740486",
+   "data": "2026-12-29T09:51:04+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Yonhap",
+   "titolo": "(3rd LD) Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
+   "link": "https://en.yna.co.kr/view/AEN20261229002253315",
+   "data": "2026-12-29T09:51:32+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "CNA Singapore",
+   "titolo": "'I believed it was abandoned': Woman fined for taking iPad from traveller's bag at Changi Airport",
+   "link": "https://www.channelnewsasia.com/singapore/woman-fined-take-ipad-bag-changi-airport-6741116",
+   "data": "2026-12-29T09:57:51+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "South China Morning Post",
+   "titolo": "Ancient China brick depicts mouthless messenger on horseback, symbolising postal secrecy",
+   "link": "https://www.scmp.com/news/people-culture/trending-china/article/3379688/ancient-china-brick-depicts-mouthless-messenger-horseback-symbolising-postal-secrecy",
+   "data": "2026-12-29T10:00:14+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "South China Morning Post",
+   "titolo": "Air China’s Cuba flight remains on track despite US strikes. Will it take off?",
+   "link": "https://www.scmp.com/economy/policy/article/3379663/air-chinas-cuba-flight-remains-track-despite-us-strikes-will-it-take",
+   "data": "2026-12-29T10:00:47+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Dawn",
+   "titolo": "Bilawal says he will never take part in 'any conspiracy' against PM Shehbaz",
+   "link": "https://www.dawn.com/news/2054555/bilawal-says-he-will-never-take-part-in-any-conspiracy-against-pm-shehbaz",
+   "data": "2026-12-29T10:01:57+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Islands Business",
+   "titolo": "Fiji ministers switch sides for election",
+   "link": "https://islandsbusiness.com/news-break/fiji-ministers-switch-sides-for-election/",
+   "data": "2026-12-29T10:04:22+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "South China Morning Post",
+   "titolo": "K-pop star Rain faces calls to cancel Myanmar show, avoid being a ‘propaganda tool’",
+   "link": "https://www.scmp.com/news/asia/southeast-asia/article/3379689/k-pop-star-rain-faces-calls-cancel-myanmar-show-avoid-being-propaganda-tool",
+   "data": "2026-12-29T10:05:08+00:00"
   },
   {
    "area": "latam",
@@ -5472,13 +5486,6 @@
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "Aitana Sánchez-Gijón y Maxi Iglesias, Kim Kardashian y Lewis Hamilton, Ester Expósito y Mbappé y otras parejas sorprendentes de 2026",
-   "link": "https://elpais.com/gente/2026-12-29/aitana-sanchez-gijon-y-maxi-iglesias-kim-kardashian-y-lewis-hamilton-ester-exposito-y-mbappe-y-otras-parejas-sorprendentes-de-2026.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
    "titolo": "La Oreja de Van Gogh: dentro de una gira que convirtió lo imposible en una hazaña",
    "link": "https://elpais.com/cultura/2026-12-29/la-oreja-de-van-gogh-dentro-de-una-gira-que-convirtio-lo-imposible-en-una-hazana.html",
    "data": "2026-12-29T04:30:01+00:00"
@@ -5682,13 +5689,6 @@
   {
    "area": "latam",
    "testata": "Infobae América",
-   "titolo": "Así los científicos del MIT transforman residuos plásticos en vitaminas y proteínas comestibles",
-   "link": "https://www.infobae.com/tecno/2026/12/29/asi-los-cientificos-del-mit-transforman-residuos-plasticos-en-vitaminas-y-proteinas-comestibles/",
-   "data": "2026-12-29T09:00:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
    "titolo": "De herramientas de vuelo a reguladores térmicos: el secreto que esconden las alas de los murciélagos",
    "link": "https://www.infobae.com/america/ciencia-america/2026/12/29/de-herramientas-de-vuelo-a-reguladores-termicos-el-secreto-que-esconden-las-alas-de-los-murcielagos/",
    "data": "2026-12-29T09:00:01+00:00"
@@ -5709,17 +5709,24 @@
   },
   {
    "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Así los científicos del MIT transforman residuos plásticos en vitaminas y proteínas comestibles",
+   "link": "https://www.infobae.com/tecno/2026/12/29/asi-los-cientificos-del-mit-transforman-residuos-plasticos-en-vitaminas-y-proteinas-comestibles/",
+   "data": "2026-12-29T09:00:01+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "El País América",
    "titolo": "Ataque de EE UU a Cuba, en vivo | La UE muestra su “preocupación” por el ataque, pero evita condenarlo",
    "link": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
-   "data": "2026-12-29T09:35:37+00:00"
+   "data": "2026-12-29T09:56:59+00:00"
   },
   {
-   "area": "mena",
-   "testata": "The New Arab",
-   "titolo": "Ex-army spokesman named head of communications for Israeli govt",
-   "link": "https://www.newarab.com/news/ex-army-spokesman-named-head-communications-israeli-govt",
-   "data": "2026-12-27T21:51:48+00:00"
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Aitana Sánchez-Gijón y Maxi Iglesias, Kim Kardashian y Lewis Hamilton, Ester Expósito y Mbappé y otras parejas sorprendentes de 2026",
+   "link": "https://elpais.com/gente/2026-12-29/aitana-sanchez-gijon-y-maxi-iglesias-kim-kardashian-y-lewis-hamilton-ester-exposito-y-mbappe-y-otras-parejas-sorprendentes-de-2026.html",
+   "data": "2026-12-29T10:03:25+00:00"
   },
   {
    "area": "mena",
@@ -5780,15 +5787,15 @@
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "World Cup history, Ronaldo's title and Salah's shock move: Arab sport's defining moments of 2026",
-   "link": "https://www.thenationalnews.com/sport/2026/12/28/world-cup-history-ronaldos-title-and-salahs-shock-move-arab-sports-defining-moments-of-2026/",
+   "titolo": "Will the driverless revolution leave wheelchair users behind?",
+   "link": "https://www.thenationalnews.com/news/us/2026/12/28/will-the-driverless-revolution-leave-wheelchair-users-behind/",
    "data": "2026-12-28T03:00:00+00:00"
   },
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Will the driverless revolution leave wheelchair users behind?",
-   "link": "https://www.thenationalnews.com/news/us/2026/12/28/will-the-driverless-revolution-leave-wheelchair-users-behind/",
+   "titolo": "World Cup history, Ronaldo's title and Salah's shock move: Arab sport's defining moments of 2026",
+   "link": "https://www.thenationalnews.com/sport/2026/12/28/world-cup-history-ronaldos-title-and-salahs-shock-move-arab-sports-defining-moments-of-2026/",
    "data": "2026-12-28T03:00:00+00:00"
   },
   {
@@ -6385,13 +6392,6 @@
    "titolo": "Iran brokers temporary truce between Iraq and Kataib Hezbollah",
    "link": "https://www.newarab.com/news/iran-brokers-temporary-truce-between-iraq-and-kataib-hezbollah",
    "data": "2026-12-28T13:07:59+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Middle East Eye",
-   "titolo": "The voice of genocide in Gaza: Daniel Hagari named Israel's new national spokesperson",
-   "link": "https://www.middleeasteye.net/news/israel-names-daniel-hagari-armys-voice-during-gaza-genocide-national-spokesperson",
-   "data": "2026-12-28T13:17:03+00:00"
   },
   {
    "area": "mena",
@@ -7039,13 +7039,6 @@
   },
   {
    "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-   "link": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
-   "data": "2026-12-28T23:01:08+00:00"
-  },
-  {
-   "area": "mena",
    "testata": "Middle East Eye",
    "titolo": "Palestinian detainee hospitalized after stabbing by Israeli soldiers during arrest, local media reports",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-detainee-hospitalized-after-stabbing-israeli-soldiers-during",
@@ -7060,24 +7053,10 @@
   },
   {
    "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "British couple imprisoned in Iran plead for international help",
-   "link": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
-   "data": "2026-12-28T23:34:13+00:00"
-  },
-  {
-   "area": "mena",
    "testata": "Nawaat",
    "titolo": "نقاشات مهرجان نواة: الإبداع في تونس، معركة مبدئية من أجل الوجود",
    "link": "https://nawaat.org/2026/12/29/%d9%86%d9%82%d8%a7%d8%b4%d8%a7%d8%aa-%d9%85%d9%87%d8%b1%d8%ac%d8%a7%d9%86-%d9%86%d9%88%d8%a7%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9-%d9%81%d9%8a-%d8%aa%d9%88%d9%86%d8%b3%d8%8c-%d9%85%d8%b9/",
    "data": "2026-12-28T23:40:32+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
-   "data": "2026-12-29T00:00:00+00:00"
   },
   {
    "area": "mena",
@@ -7613,10 +7592,24 @@
   },
   {
    "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Seven killed as ethnic violence flares in India’s Manipur",
+   "link": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+   "data": "2026-12-29T09:17:09+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Kingdom Holding sells $2 billion in global stocks including Citi, Meta and Uber",
    "link": "https://www.thenationalnews.com/business/markets/2026/12/29/kingdom-holding-sells-2-billion-in-global-stocks-including-citi-meta-and-uber/",
    "data": "2026-12-29T09:25:08+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "The New Arab",
+   "titolo": "Drone attack kills Indian seafarer in Hormuz",
+   "link": "https://www.newarab.com/news/drone-attack-kills-indian-seafarer-hormuz",
+   "data": "2026-12-29T09:31:00+00:00"
   },
   {
    "area": "mena",
@@ -7626,18 +7619,53 @@
    "data": "2026-12-29T09:33:52+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "Ocasio-Cortez warns military intervention in Cuba would result in ‘more suffering’",
-   "link": "https://thehill.com/homenews/house/6303207-alexandria-ocasio-cortez-military-intervention-cuba-suffering/",
-   "data": "2026-12-27T21:59:15+00:00"
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Black Sun, Crusader cross: How far-right symbols spread across borders",
+   "link": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
+   "data": "2026-12-29T09:38:12+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "Democrats lay groundwork for investigating Trump from every angle",
-   "link": "https://thehill.com/homenews/house/6301480-democrats-investigate-trump-second-term/",
-   "data": "2026-12-27T22:00:00+00:00"
+   "area": "mena",
+   "testata": "The National (Abu Dhabi, filogovernativo)",
+   "titolo": "UAE sends aid convoy to Gaza under Dh37 million winter relief drive",
+   "link": "https://www.thenationalnews.com/news/uae/2026/12/29/uae-sends-aid-convoy-to-gaza-under-dh37-million-winter-relief-drive/",
+   "data": "2026-12-29T09:42:05+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+   "link": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+   "data": "2026-12-29T09:43:25+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "The New Arab",
+   "titolo": "Azmi Bishara rejects Pro-Netanyahu TV's claims of 'Iranian plot'",
+   "link": "https://www.newarab.com/news/azmi-bishara-rejects-pro-netanyahu-tvs-claims-iranian-plot",
+   "data": "2026-12-29T09:52:58+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "The National (Abu Dhabi, filogovernativo)",
+   "titolo": "Dubai New Year's Eve fireworks: Watch from the water for Dh150",
+   "link": "https://www.thenationalnews.com/lifestyle/things-to-do/2026/12/29/dubai-new-years-eve-fireworks-watch-from-the-water-for-dh150/",
+   "data": "2026-12-29T09:54:02+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "China Tells Firms to Boost Cybersecurity After AI Hacking",
+   "link": "https://english.aawsat.com/node/5358030",
+   "data": "2026-12-29T09:56:44+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "With killing of doctor, death toll of Israel's genocide in Gaza exceeds 75,000",
+   "link": "https://www.middleeasteye.net/news/gaza-genocide-death-toll-exceeds-75000-israel-kills-doctor",
+   "data": "2026-12-29T10:02:09+00:00"
   },
   {
    "area": "nordamerica",
@@ -7697,13 +7725,6 @@
   },
   {
    "area": "nordamerica",
-   "testata": "NPR Politics",
-   "titolo": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-   "data": "2026-12-28T06:31:56+00:00"
-  },
-  {
-   "area": "nordamerica",
    "testata": "War on the Rocks",
    "titolo": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
    "link": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
@@ -7722,20 +7743,6 @@
    "titolo": "A timeline of U.S.-Cuba tensions from revolution to Trump's energy blockade",
    "link": "https://www.pbs.org/newshour/politics/a-timeline-of-u-s-cuba-tensions-from-revolution-to-trumps-energy-blockade",
    "data": "2026-12-28T09:43:40+00:00"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "NPR Politics",
-   "titolo": "SNAP and Medicaid changes could affect millions. What can the new Congress do?",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6045925/snap-and-medicaid-changes-could-affect-millions-what-can-the-new-congress-do",
-   "data": "2026-12-28T09:45:13+00:00"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "NPR Politics",
-   "titolo": "Christa Pike, more botched executions and a firing squad: How death row took center stage in 2026",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
-   "data": "2026-12-28T10:00:00+00:00"
   },
   {
    "area": "nordamerica",
@@ -7771,13 +7778,6 @@
    "titolo": "Lawfare Daily: Ryan Fedasiuk on AI, China, and Export Controls",
    "link": "https://www.lawfaremedia.org/article/lawfare-daily--ryan-fedasiuk-on-ai--china--and-export-controls",
    "data": "2026-12-28T11:00:11+00:00"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "NPR Politics",
-   "titolo": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
-   "data": "2026-12-28T11:48:20+00:00"
   },
   {
    "area": "nordamerica",
@@ -8312,6 +8312,34 @@
    "data": "2026-12-29T09:00:28+00:00"
   },
   {
+   "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "4 million Americans lack a vote in Congress. Their delegates want change",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6062165/4-million-americans-lack-a-vote-in-congress-their-delegates-want-change",
+   "data": "2026-12-29T09:43:07+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+   "data": "2026-12-29T10:00:00+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "What the first Muslim U.S. senator will mean to these American Muslims",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
+   "data": "2026-12-29T10:00:00+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+   "data": "2026-12-29T10:00:00+00:00"
+  },
+  {
    "area": "trasversale",
    "testata": "The Guardian World",
    "titolo": "Political newcomer Saičić declares victory in Serbia’s presidential election",
@@ -8394,13 +8422,6 @@
    "titolo": "Extreme snowfall kills at least nine in Kashmir region",
    "link": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
    "data": "2026-12-28T09:36:50+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "NPR World",
-   "titolo": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
-   "data": "2026-12-28T09:49:18+00:00"
   },
   {
    "area": "trasversale",
@@ -8702,13 +8723,6 @@
    "titolo": "Flight disruptions ripple across Americas after U.S. attack on Cuba",
    "link": "https://www.pbs.org/newshour/world/flight-disruptions-ripple-across-americas-after-u-s-attack-on-cuba",
    "data": "2026-12-28T19:36:12+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "The Guardian World",
-   "titolo": "London has had biggest exodus of residents among global capitals, says OECD",
-   "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-   "data": "2026-12-28T19:39:02+00:00"
   },
   {
    "area": "trasversale",
@@ -9084,13 +9098,6 @@
   {
    "area": "trasversale",
    "testata": "The Guardian World",
-   "titolo": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
-   "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "data": "2026-12-29T08:51:46+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "The Guardian World",
    "titolo": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
    "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
    "data": "2026-12-29T08:56:50+00:00"
@@ -9122,6 +9129,27 @@
    "titolo": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
    "link": "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition",
    "data": "2026-12-29T09:29:37+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "NPR World",
+   "titolo": "U.S. strike on Cuba draws global criticism",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
+   "data": "2026-12-29T09:44:45+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
+   "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "data": "2026-12-29T09:55:55+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "Special educational needs overhaul in England is postcode lottery, minister says",
+   "link": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister",
+   "data": "2026-12-29T09:57:43+00:00"
   }
  ]
 }

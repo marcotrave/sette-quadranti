@@ -1,5 +1,104 @@
 [
  {
+  "data": "2026-12-29",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Iraq: le forze antiterrorismo arrestano gran parte del consiglio della Shura di Kataib Hezbollah, poi una tregua temporanea con la milizia mediata da Badr e, secondo The New Arab, da Teheran",
+    "sintesi": "Secondo fonti di sicurezza citate da Asharq Al-Awsat, il 26 dicembre un'unità congiunta del Servizio antiterrorismo e dell'intelligence irachena irrompe in una casa a sud-ovest di Baghdad dove si riuniva il consiglio della Shura di Kataib Hezbollah, la milizia filoiraniana che rifiuta il disarmo, e arresta circa 14 persone, tra cui due iraniani e due libanesi; l'ordine sarebbe partito dal premier Ali al-Zaidi subito dopo la rivendicazione degli attacchi al Kuwait da parte della milizia, che non ha confermato identità e ruoli dei fermati. Il 27-28 dicembre la tensione cala: per Shafaq News Hadi al-Amiri, leader dell'organizzazione Badr e figura di punta del Quadro di coordinamento sciita al governo, ottiene da al-Zaidi la liberazione di alcuni detenuti, mentre The New Arab attribuisce la tregua temporanea a pressioni e mediazione iraniane. Il governo mantiene le forze schierate e la richiesta di consegna delle armi resta aperta.",
+    "natura": "fatto",
+    "quando": "2026-12-28",
+    "fonti": [
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "titolo": "Baghdad Arrests Kataib Hezbollah Shura Council Members as Confessions Shed Light on Tanker Attacks",
+      "url": "https://english.aawsat.com/features/5357791-baghdad-arrests-kataib-hezbollah-shura-council-members-confessions-shed-light"
+     },
+     {
+      "nome": "Shafaq News",
+      "titolo": "Kataib Hezbollah standoff eases, but Tehran remains central to the outcome",
+      "url": "https://shafaq.com/en/Report/Kataib-Hezbollah-standoff-eases-but-Tehran-remains-central-to-the-outcome"
+     },
+     {
+      "nome": "The New Arab (proprietà qatariota) (dal feed)",
+      "titolo": "Iran brokers temporary truce between Iraq and Kataib Hezbollah",
+      "url": "https://www.newarab.com/news/iran-brokers-temporary-truce-between-iraq-and-kataib-hezbollah"
+     }
+    ]
+   },
+   {
+    "titolo": "Gaza: per il ministero della Sanità i morti della guerra arrivano a 75.000, di cui oltre 1.800 dopo la tregua dell'ottobre 2025",
+    "sintesi": "Il 28 dicembre il ministero della Sanità di Gaza, che opera sotto l'autorità di Hamas e i cui dati l'ONU considera affidabili, annuncia che i palestinesi uccisi dall'ottobre 2023 sono 75.000, con 176.810 feriti; il numero 75.000 è un infermiere colpito da spari israeliani nel nord di Gaza City. Dal cessate il fuoco dell'ottobre 2025 i morti sono circa 1.850. Secondo l'AP l'esercito israeliano sostiene di colpire miliziani che violano la tregua; il conteggio non distingue tra civili e combattenti.",
+    "natura": "fatto",
+    "quando": "2026-12-28",
+    "fonti": [
+     {
+      "nome": "AP",
+      "titolo": "Palestinian death toll from the Israel-Hamas war reaches 75,000, authorities say",
+      "url": "https://apnews.com/article/israel-palestinians-hamas-war-death-toll-caae1c4f5e21e59d72c222e2c4868425"
+     },
+     {
+      "nome": "France 24 (AFP)",
+      "titolo": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+      "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+     }
+    ]
+   },
+   {
+    "titolo": "Guerra Houthi-Arabia Saudita: ucciso a Taiz il generale Hamdi Shukri, comandante della Quarta regione militare che guidava l'offensiva per rompere l'assedio; gli Houthi rivendicano",
+    "sintesi": "Il 28 dicembre la presidenza yemenita annuncia la morte del generale Hamdi Shukri, comandante della Quarta regione militare e della Seconda divisione delle Brigate dei Giganti, caduto mentre guidava l'operazione per rompere l'assedio houthi di Taiz; è l'ufficiale di grado più alto ucciso da quando i combattimenti sono ripresi a luglio. Il portavoce militare houthi Yahya Saree rivendica di averlo colpito il 27 dicembre sul fronte di Hayfan; la presidenza non ha precisato le circostanze. Per Maged al-Madhaji, presidente del Sana'a Center, la presa houthi del monte Sabir sopra la città, il 24 dicembre, aveva già aumentato la pressione su Taiz.",
+    "natura": "fatto",
+    "quando": "2026-12-28",
+    "fonti": [
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Yemeni army commander leading troops against Houthis killed in Taiz",
+      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz"
+     },
+     {
+      "nome": "Yemen Monitor (in arabo)",
+      "titolo": "الرئاسة اليمنية تنعي مقتل اللواء حمدي شكري خلال قيادته معارك كسر حصار تعز",
+      "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192332"
+     },
+     {
+      "nome": "Euronews (in arabo)",
+      "titolo": "رقعة المواجهة تتّسع في اليمن بـ 1023 عملية.. والحوثيون يعلنون اغتيال قائد عسكري بارز",
+      "url": "http://arabic.euronews.com/2026/12/28/yemen-conflict-escalates-houthis-kill-senior-military-commander-saudi-arabia"
+     },
+     {
+      "nome": "RFI (con Sana'a Center)",
+      "titolo": "Yemen's Houthis seize key peak overlooking besieged city",
+      "url": "https://www.rfi.fr/en/middle-east/20261224-yemen-s-houthis-seize-key-peak-overlooking-besieged-city"
+     }
+    ]
+   },
+   {
+    "titolo": "Hormuz: altre due petroliere colpite al largo dell'Oman, un marittimo ferito; gli Stati Uniti distruggono un drone navale dei Pasdaran e Teheran pone la fine del blocco come condizione per trattare",
+    "sintesi": "Il 28 dicembre, secondo il centro britannico UKMTO, due petroliere vengono colpite da proiettili non identificati nello Stretto di Hormuz, una a 9 miglia a est di Kumzar con un membro dell'equipaggio ferito, l'altra a 7 miglia a nord di Khasab mentre usciva dal Golfo, senza vittime né perdite in mare. Lo stesso giorno il Comando centrale statunitense (CENTCOM) afferma di aver distrutto un drone navale lanciato dai Pasdaran (IRGC) che, secondo Washington, tentava di posare mine; Teheran sostiene invece che le petroliere colpite hanno urtato mine in un'area interdetta. Il portavoce degli Esteri iraniano Esmaeil Baghaei conferma la proposta americana di colloqui diretti firmata dal vicepresidente JD Vance e dal segretario al Tesoro Scott Bessent, ma esclude negoziati senza la revoca di sanzioni e blocco navale.",
+    "natura": "fatto",
+    "quando": "2026-12-28",
+    "fonti": [
+     {
+      "nome": "Iran International (opposizione, finanziamenti contestati)",
+      "titolo": "UKMTO reports second tanker strike off Oman in a day",
+      "url": "https://www.iranintl.com/en/202612283114"
+     },
+     {
+      "nome": "Gulf News (Dubai, filogovernativo)",
+      "titolo": "Middle East war live: Trump claims control of Hormuz as two tankers hit off Oman",
+      "url": "http://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Trump's secret letter to Iran: Tehran rejects offer of direct talks to avert renewed war",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/28/trumps-secret-letter-to-iran-tehran-rejects-offer-for-direct-talks-to-avert-renewed-war"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-29_mena"
+ },
+ {
   "data": "2026-12-28",
   "area": "nordamerica",
   "voci": [

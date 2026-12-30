@@ -1,26 +1,74 @@
 {
- "El Universal (Messico)": [
-  "https://www.eluniversal.com.mx/"
+ "Haaretz (Israele)": [
+  "https://www.haaretz.com/"
  ],
- "Milenio (Messico)": [
-  "https://www.milenio.com/"
+ "Jerusalem Post (Israele)": [
+  "https://www.jpost.com/"
  ],
- "Aristegui Noticias (Messico)": [
-  "https://aristeguinoticias.com/"
+ "Israel Hayom (Israele)": [
+  "https://www.israelhayom.com/"
  ],
- "La Jornada (Messico)": [
-  "https://www.jornada.com.mx/"
+ "i24NEWS (Israele)": [
+  "https://www.i24news.tv/en"
  ],
- "El Financiero (Messico)": [
-  "https://www.elfinanciero.com.mx/"
+ "Shafaq News (Iraq)": [
+  "https://shafaq.com/en"
  ],
- "Expansión Política (Messico)": [
-  "https://politica.expansion.mx/"
+ "Rudaw (Kurdistan iracheno)": [
+  "https://www.rudaw.net/english"
  ],
- "Nexos (Messico)": [
-  "https://www.nexos.com.mx/"
+ "Kurdistan24": [
+  "https://www.kurdistan24.net/en"
  ],
- "Pie de Página (Messico)": [
-  "https://piedepagina.mx/"
+ "Al-Masdar Online (Yemen)": [
+  "https://al-masdaronline.net/"
+ ],
+ "South24 (Yemen)": [
+  "https://south24.net/news/"
+ ],
+ "IranWire": [
+  "https://iranwire.com/en/"
+ ],
+ "Tasnim (Iran, voce ufficiale)": [
+  "https://www.tasnimnews.com/en"
+ ],
+ "IRNA (Iran, voce ufficiale)": [
+  "https://en.irna.ir/"
+ ],
+ "Tehran Times": [
+  "https://www.tehrantimes.com/"
+ ],
+ "Naharnet (Libano)": [
+  "https://www.naharnet.com/"
+ ],
+ "Syria Direct": [
+  "https://syriadirect.org/"
+ ],
+ "SANA (Siria, voce ufficiale)": [
+  "https://sana.sy/en/"
+ ],
+ "WAFA (Palestina, voce ufficiale)": [
+  "https://english.wafa.ps/"
+ ],
+ "Al-Quds (Palestina)": [
+  "https://www.alquds.com/en"
+ ],
+ "Gulf News (Dubai)": [
+  "https://gulfnews.com/"
+ ],
+ "Arab News (Arabia Saudita)": [
+  "https://www.arabnews.com/"
+ ],
+ "Libya Observer": [
+  "https://libyaobserver.ly/"
+ ],
+ "Libya Herald": [
+  "https://libyaherald.com/"
+ ],
+ "Ahram Online (Egitto)": [
+  "https://english.ahram.org.eg/"
+ ],
+ "Jordan Times": [
+  "https://jordantimes.com/"
  ]
 }

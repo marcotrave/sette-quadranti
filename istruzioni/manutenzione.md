@@ -98,3 +98,6 @@ sessioni o ricerche "extended", stima il costo e chiedi.
   - contesto.py elenca le istituzioni già usate ma non blocca le ripetizioni: se il 23/12 ce ne sono ancora, mettere il
     divieto in tools/salva.py.
 - Feed in errore da settimane (23 su 118 al 9/12): da riparare o sostituire in tools/feed.json.
+  Il 30/12: Il Post spostato su /mondo/feed/, tolti 21 feed (11 che rifiutano il raccoglitore, 10 senza feed pubblico),
+  aggiunte 11 testate africane. Restano da verificare il finanziamento di Ethiopia Insight e, prima di aggiungerli,
+  proprietà di Somali Guardian e firme di Sudan War Monitor. Strumento: azione «Cerca feed» con tools/cerca_feed.json.

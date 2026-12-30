@@ -1,14 +1,7 @@
 {
- "generato": "2026-12-30T09:35:53.928261+00:00",
+ "generato": "2026-12-30T09:56:40.109296+00:00",
  "ore": 36,
  "voci": [
-  {
-   "area": "africa",
-   "testata": "Daily Maverick",
-   "titolo": "PEOPLE OF THE YEAR 2026: Sports Team of the Year runners-up: Bafana Bafana",
-   "link": "https://www.dailymaverick.co.za/article/2026-12-28-sports-team-of-the-year-runners-up-bafana-bafana/",
-   "data": "2026-12-28T21:36:40+00:00"
-  },
   {
    "area": "africa",
    "testata": "Mail & Guardian",
@@ -120,13 +113,6 @@
    "titolo": "PEOPLE OF THE YEAR 2026: Community Champion of the Year runner-up: Gerard Bester",
    "link": "https://www.dailymaverick.co.za/article/2026-12-29-community-champion-of-the-year-runner-up-gerard-bester/",
    "data": "2026-12-29T09:28:57+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Radio Tamazuj",
-   "titolo": "Opinion| The politics of loyalty: Generals, Gogrial and the crisis of Kiir’s leadership",
-   "link": "https://www.radiotamazuj.org/en/news/article/opinion-the-politics-of-loyalty-generals-gogrial-and-the-crisis-of-kiirs-leadership",
-   "data": "2026-12-29T09:36:26+00:00"
   },
   {
    "area": "africa",
@@ -263,24 +249,10 @@
   },
   {
    "area": "africa",
-   "testata": "Actualite.cd",
-   "titolo": "Kinshasa : l’INA dénonce l’interpellation de trois membres de son personnel après une intervention policière dans son bâtiment sur l’avenue du Commerce",
-   "link": "https://actualite.cd/2026/12/29/kinshasa-lina-denonce-linterpellation-de-trois-membres-de-son-personnel-apres-une",
-   "data": "2026-12-29T17:11:50+00:00"
-  },
-  {
-   "area": "africa",
    "testata": "RFI Afrique",
    "titolo": "Cameroun: douze militaires tués dans une attaque du groupe Iswap dans le nord du pays",
    "link": "https://www.rfi.fr/fr/afrique/20261229-cameroun-douze-militaires-tu%C3%A9s-dans-une-attaque-du-groupe-iswap-dans-le-nord-du-pays",
    "data": "2026-12-29T18:04:39+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Actualite.cd",
-   "titolo": "Kinshasa : le CAFCO renforce les capacités des femmes en prise de parole publique et en plaidoyer",
-   "link": "https://actualite.cd/2026/12/29/kinshasa-le-cafco-renforce-les-capacites-des-femmes-en-prise-de-parole-publique-et-en",
-   "data": "2026-12-29T18:32:36+00:00"
   },
   {
    "area": "africa",
@@ -473,13 +445,6 @@
   },
   {
    "area": "africa",
-   "testata": "Premium Times",
-   "titolo": "Appeal court overturns Suswam’s victory in Benue APC senatorial primary",
-   "link": "https://www.premiumtimesng.com/regional/north-central/935625-appeal-court-overturns-suswams-victory-in-benue-apc-senatorial-primary.html",
-   "data": "2026-12-30T06:22:53+00:00"
-  },
-  {
-   "area": "africa",
    "testata": "The Conversation Africa",
    "titolo": "From praise-singers to hypemen: how Nigeria turned flattery into a business",
    "link": "https://theconversation.com/from-praise-singers-to-hypemen-how-nigeria-turned-flattery-into-a-business-297799",
@@ -540,13 +505,6 @@
    "titolo": "Innovation : la RDC annonce 58 millions USD pour transformer les inventions locales en opportunités économiques à l’horizon 2030",
    "link": "https://actualite.cd/2026/12/30/innovation-la-rdc-annonce-58-millions-usd-pour-transformer-les-inventions-locales-en",
    "data": "2026-12-30T07:21:53+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Premium Times",
-   "titolo": "Red Cross supported search, recovery operations after Owerri plane crash – Official",
-   "link": "https://www.premiumtimesng.com/business/business-news/935636-red-cross-supported-search-recovery-operations-after-owerri-plane-crash-official.html",
-   "data": "2026-12-30T07:26:03+00:00"
   },
   {
    "area": "africa",
@@ -676,6 +634,55 @@
   },
   {
    "area": "africa",
+   "testata": "Premium Times",
+   "titolo": "2027: Inside Tinubu’s human rights and freedoms scorecard",
+   "link": "https://www.premiumtimesng.com/news/top-news/935686-2027-inside-tinubus-human-rights-and-freedoms-scorecard.html",
+   "data": "2026-12-30T09:42:26+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Actualite.cd",
+   "titolo": "RDC : plus de 3,2 millions de voyageurs dépistés dans les postes de contrôle Ebola du parc des Virunga",
+   "link": "https://actualite.cd/2026/12/30/rdc-plus-de-32-millions-de-voyageurs-depistes-dans-les-postes-de-controle-ebola-du-parc",
+   "data": "2026-12-30T09:42:48+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Radio Tamazuj",
+   "titolo": "Sudanese refugees in Chad’s Mara Camp decry food, water shortages",
+   "link": "https://www.radiotamazuj.org/en/news/article/sudanese-refugees-in-chads-mara-camp-decry-food-water-shortages",
+   "data": "2026-12-30T09:43:48+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Actualite.cd",
+   "titolo": "Palais de Marbre : « Évacuer n’est ni libérer ni rendre justice », les avocats Bernard Maingain et Hervé Diakiese exigent des preuves de vie et une enquête internationale",
+   "link": "https://actualite.cd/2026/12/30/palais-de-marbre-evacuer-nest-ni-liberer-ni-rendre-justice-les-avocats-bernard-maingain",
+   "data": "2026-12-30T09:46:48+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Premium Times",
+   "titolo": "Peter Obi speaks on controversial Fidelity Bank letter, but questions remain",
+   "link": "https://www.premiumtimesng.com/news/headlines/935704-peter-obi-speaks-on-controversial-fidelity-bank-letter-but-questions-remain.html",
+   "data": "2026-12-30T09:48:59+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "The Africa Report",
+   "titolo": "Who are the Mahamid, the Arabs declared persona non grata by Niger leader Tiani?",
+   "link": "https://www.theafricareport.com/440829/who-are-the-mahamid-the-arabs-declared-persona-non-grata-by-niger-leader-tiani/",
+   "data": "2026-12-30T09:49:01+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "The Africa Report",
+   "titolo": "Liberia President Boakai approves $5.7bn infrastructure deal",
+   "link": "https://www.theafricareport.com/440832/liberia-president-boakai-approves-5-7bn-infrastructure-deal/",
+   "data": "2026-12-30T09:50:31+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "Daily Maverick",
    "titolo": "POWER SUBSIDIES: Nersa weighs confidential Eskom deals as hundreds of jobs hang in balance",
    "link": "https://www.dailymaverick.co.za/article/2026-12-30-nersa-weighs-confidential-eskom-deals-as-hundreds-of-jobs-hang-in-balance/",
@@ -792,13 +799,6 @@
    "titolo": "Структуры Потанина получили контроль над крупнейшим независимым провайдером IT-инфраструктуры в России",
    "link": "https://novayagazeta.eu/articles/2026/12/29/struktury-potanina-poluchili-kontrol-nad-krupneishim-nezavisimym-provaiderom-it-infrastruktury-v-rossii-news",
    "data": "2026-12-29T08:04:12+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "Meduza",
-   "titolo": "Russian police tried to force an 18-year-old woman to sign a military contract and go to war in Ukraine",
-   "link": "https://meduza.io/en/news/2026/12/29/russian-police-tried-to-force-an-18-year-old-woman-to-sign-a-military-contract-and-go-to-war-in-ukraine",
-   "data": "2026-12-29T08:29:33+00:00"
   },
   {
    "area": "europa",
@@ -1943,6 +1943,13 @@
   },
   {
    "area": "europa",
+   "testata": "Rapporteur (ex Euractiv)",
+   "titolo": "Brazil seeks retaliation as EU delays lifting poultry ban",
+   "link": "https://www.rapporteur.com/news/brazil-seeks-retaliation-as-eu-delays-lifting-poultry-ban/",
+   "data": "2026-12-30T09:24:44+00:00"
+  },
+  {
+   "area": "europa",
    "testata": "Novaya Gazeta Europe",
    "titolo": "Путин выступил против приглашения Польши, Италии, ЕС и НАТО на переговоры по Украине",
    "link": "https://novayagazeta.eu/articles/2026/12/30/putin-vystupil-protiv-priglasheniia-polshi-italii-es-i-nato-na-peregovory-po-ukraine-news",
@@ -1954,6 +1961,27 @@
    "titolo": "«Да здравствует сложность, да здравствует связь, да здравствует способность распознавать лица в любой толпе»",
    "link": "https://novayagazeta.eu/articles/2026/12/30/da-zdravstvuet-slozhnost-da-zdravstvuet-sviaz-da-zdravstvuet-sposobnost-raspoznavat-litsa-v-liuboi-tolpe",
    "data": "2026-12-30T09:34:19+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "Meduza",
+   "titolo": "Russia made it harder than ever to avoid the military draft in 2026. With year-round conscription and electronic summonses blocking travel abroad, is there still a way out in 2027?",
+   "link": "https://meduza.io/en/feature/2026/12/30/russia-made-it-harder-than-ever-to-avoid-the-military-draft-in-2026-with-year-round-conscription-and-electronic-summonses-blocking-travel-abroad-is-there-still-a-way-out-in-2027",
+   "data": "2026-12-30T09:46:33+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "Novaya Gazeta Europe",
+   "titolo": "Кремль угрожал Маску ударами по спутникам Starlink, если он не ограничит предоставление связи для украинских операций — WSJ",
+   "link": "https://novayagazeta.eu/articles/2026/12/30/kreml-ugrozhal-masku-udarami-po-sputnikam-starlink-esli-on-ne-ogranichit-predostavlenie-sviazi-dlia-ukrainskikh-operatsii-wsj-news",
+   "data": "2026-12-30T09:53:44+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "The Moscow Times",
+   "titolo": "2026 Expected to Be Russia’s Hottest Year on Record, Meteorologist Says",
+   "link": "https://www.themoscowtimes.com/2026/12/30/2026-expected-to-be-russias-hottest-year-on-record-meteorologist-says-a812640",
+   "data": "2026-12-30T09:53:58+00:00"
   },
   {
    "area": "globale",
@@ -2073,13 +2101,6 @@
    "titolo": "How Satish Dhawan transformed India’s fledgling space effort at ISRO into a world-class programme",
    "link": "https://scroll.in/article/1097669/how-satish-dhawan-transformed-indias-fledgling-space-effort-at-isro-into-a-world-class-programme?utm_source=rss&utm_medium=public",
    "data": "2026-12-29T03:00:01+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Yonhap",
-   "titolo": "Banks' household mortgage lending rates fall for 1st time in 7 months in Nov.",
-   "link": "https://en.yna.co.kr/view/AEN20261229002300320",
-   "data": "2026-12-29T03:00:26+00:00"
   },
   {
    "area": "indopacifico",
@@ -2882,20 +2903,6 @@
   {
    "area": "indopacifico",
    "testata": "South China Morning Post",
-   "titolo": "Musk’s SpaceX plans moon internet network with hundreds of satellites",
-   "link": "https://www.scmp.com/news/world/united-states-canada/article/3379734/spacex-seeks-us-approval-lunarlink-satellite-network-around-moon",
-   "data": "2026-12-29T22:21:41+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "South China Morning Post",
-   "titolo": "US Congress talked tough on China but passed few bills",
-   "link": "https://www.scmp.com/news/us/diplomacy/article/3379735/us-congress-talked-tough-china-passed-few-bills",
-   "data": "2026-12-29T22:31:21+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "South China Morning Post",
    "titolo": "North Korea’s Kim condemns US attack on Cuba as ‘gravest form of violation of sovereignty’",
    "link": "https://www.scmp.com/news/asia/east-asia/article/3379736/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports",
    "data": "2026-12-29T22:55:02+00:00"
@@ -3392,13 +3399,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Devolve not divide",
-   "link": "https://www.dawn.com/news/2054713/devolve-not-divide",
-   "data": "2026-12-30T04:14:31+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "The Irrawaddy",
    "titolo": "Myanmar 2026: A Year of Counterfeit Legitimacy",
    "link": "https://www.irrawaddy.com/opinion/commentary/myanmar-2026-a-year-of-counterfeit-legitimacy.html",
@@ -3770,13 +3770,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "CNA Singapore",
-   "titolo": "Singapore sees 6% rise in new blood donors in 2026, but retaining donors remains a challenge",
-   "link": "https://www.channelnewsasia.com/singapore/blood-donations-new-donors-rise-challenges-6742636",
-   "data": "2026-12-30T07:16:28+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "Dinos sign outfielder Park Kun-woo",
    "link": "https://en.yna.co.kr/view/AEN20261230006700315",
@@ -3809,13 +3802,6 @@
    "titolo": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
    "link": "https://www.dawn.com/news/2054751/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say",
    "data": "2026-12-30T07:25:07+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "CNA Singapore",
-   "titolo": "Singapore travellers favour year-end getaways in Asia for better value",
-   "link": "https://www.channelnewsasia.com/singapore/year-end-travel-asia-japan-china-south-korea-6742571",
-   "data": "2026-12-30T07:26:55+00:00"
   },
   {
    "area": "indopacifico",
@@ -4162,24 +4148,59 @@
   },
   {
    "area": "indopacifico",
+   "testata": "CNA Singapore",
+   "titolo": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
+   "link": "https://www.channelnewsasia.com/business/pakistan-central-bank-says-financial-firms-may-suspend-online-services-due-cyber-risks-6742941",
+   "data": "2026-12-30T09:30:38+00:00"
+  },
+  {
+   "area": "indopacifico",
    "testata": "Dawn",
    "titolo": "PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC free trade agreement",
    "link": "https://www.dawn.com/news/2054763/pm-thanks-mbs-after-saudi-cabinet-authorises-signing-of-pakistan-gcc-free-trade-agreement",
    "data": "2026-12-30T09:31:24+00:00"
   },
   {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Detenido en Argentina un hombre acusado de matar a sus dos hijos mellizos de un mes",
-   "link": "https://elpais.com/argentina/2026-12-28/detenido-en-argentina-un-hombre-acusado-de-matar-a-sus-dos-hijos-mellizos-de-un-mes.html",
-   "data": "2026-12-28T22:00:43+00:00"
+   "area": "indopacifico",
+   "testata": "Yonhap",
+   "titolo": "Samsung SDI to take full ownership of U.S. battery JV with Stellantis",
+   "link": "https://en.yna.co.kr/view/AEN20261230008400320",
+   "data": "2026-12-30T09:31:53+00:00"
   },
   {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Más de 75.000 palestinos han muerto en Gaza desde octubre 2023",
-   "link": "https://elpais.com/internacional/2026-12-28/mas-de-75000-palestinos-han-muerto-en-gaza-desde-octubre-2023.html",
-   "data": "2026-12-28T22:04:49+00:00"
+   "area": "indopacifico",
+   "testata": "CNA Singapore",
+   "titolo": "Belgian and Dutch banks continue to limit services due to cyber threats",
+   "link": "https://www.channelnewsasia.com/business/belgian-and-dutch-banks-continue-limit-services-due-cyber-threats-6742936",
+   "data": "2026-12-30T09:33:01+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Scroll",
+   "titolo": "Bengal trucker’s killing: HC orders forensic examination of alleged discrepancies in post-mortem",
+   "link": "https://scroll.in/latest/1098100/bengal-truckers-killing-hc-orders-forensic-examination-of-alleged-discrepancies-in-post-mortem?utm_source=rss&utm_medium=public",
+   "data": "2026-12-30T09:33:55+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "South China Morning Post",
+   "titolo": "Cathay Pacific flight to Sapporo diverted to Taipei after passenger falls ill",
+   "link": "https://www.scmp.com/news/hong-kong/transport/article/3379830/cathay-pacific-flight-sapporo-diverted-taipei-after-passenger-falls-ill",
+   "data": "2026-12-30T09:51:23+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Dawn",
+   "titolo": "Turkiye removes Russian air defence systems from country",
+   "link": "https://www.dawn.com/news/2054766/turkiye-removes-russian-air-defence-systems-from-country",
+   "data": "2026-12-30T09:52:28+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "South China Morning Post",
+   "titolo": "Turkey’s Russian S-400 defence systems have left the country, removing hurdle for F-35s",
+   "link": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s",
+   "data": "2026-12-30T09:54:59+00:00"
   },
   {
    "area": "latam",
@@ -4212,55 +4233,6 @@
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "El nuevo Congreso se prepara para pararle los pies a Trump en Cuba e Irán",
-   "link": "https://elpais.com/us/2026-12-29/el-nuevo-congreso-se-prepara-para-pararle-los-pies-a-trump-en-cuba-e-iran.html",
-   "data": "2026-12-29T04:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Frank O. Mora, ex subsecretario adjunto del Pentágono: “No se trata de los drones, sino de hacer que Cuba haga concesiones”",
-   "link": "https://elpais.com/us/2026-12-29/frank-o-mora-ex-subsecretario-adjunto-del-pentagono-no-se-trata-de-los-drones-sino-de-hacer-que-cuba-haga-concesiones.html",
-   "data": "2026-12-29T04:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Cuba: el trofeo que Trump necesita y Rubio no puede perder",
-   "link": "https://elpais.com/us/2026-12-29/cuba-el-trofeo-que-trump-necesita-y-rubio-no-puede-perder.html",
-   "data": "2026-12-29T04:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Estados Unidos está presentando cargos penales contra más migrantes que cruzan la frontera y desborda los tribunales federales",
-   "link": "https://elpais.com/us/migracion/2026-12-29/estados-unidos-esta-presentando-cargos-penales-contra-mas-migrantes-que-cruzan-la-frontera-y-desborda-los-tribunales-federales.html",
-   "data": "2026-12-29T04:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Roberta Lajous: “El Gobierno cubano no ve a México como un mediador con Estados Unidos”",
-   "link": "https://elpais.com/mexico/2026-12-22/roberta-lajous-el-gobierno-cubano-no-ve-a-mexico-como-un-mediador.html",
-   "data": "2026-12-29T04:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Paraguay cierra el año golpeado por las peores inundaciones en décadas: 33 muertos y 200.000 desplazados",
-   "link": "https://elpais.com/america/2026-12-29/paraguay-cierra-el-ano-golpeado-por-las-peores-inundaciones-en-decadas-33-muertos-y-200000-desplazados.html",
-   "data": "2026-12-29T04:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Trump intenta abrir la puerta económica en La Habana ante los límites de una transición política",
-   "link": "https://elpais.com/us/2026-12-29/trump-intenta-abrir-la-puerta-economica-en-la-habana-ante-los-limites-de-una-transicion-politica.html",
-   "data": "2026-12-29T04:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
    "titolo": "El dengue, un síntoma de la desigualdad en Ciudad de Panamá",
    "link": "https://elpais.com/america-futura/2026-12-29/el-dengue-un-sintoma-de-la-desigualdad-en-ciudad-de-panama.html",
    "data": "2026-12-29T04:30:00+00:00"
@@ -4268,22 +4240,8 @@
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "Alberto Soler, psicólogo: “El juego libre es una especie en peligro de extinción”",
-   "link": "https://elpais.com/mamas-papas/2026-12-29/alberto-soler-psicologo-el-juego-libre-es-una-especie-en-peligro-de-extincion.html",
-   "data": "2026-12-29T04:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "12 bolsos de diseñadores independientes que van a convertirse en los próximos iconos",
-   "link": "https://elpais.com/smoda/moda/2026-12-29/12-bolsos-de-disenadores-independientes-que-van-a-convertirse-en-los-proximos-iconos.html",
-   "data": "2026-12-29T04:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "¡Que vuelva el canapé! Seis bocados de 10 en pan de molde para Nochevieja",
-   "link": "https://elpais.com/gastronomia/el-comidista/2026-12-29/que-vuelva-el-canape-seis-bocados-de-10-en-pan-de-molde-para-nochevieja.html",
+   "titolo": "El nuevo Congreso se prepara para pararle los pies a Trump en Cuba e Irán",
+   "link": "https://elpais.com/us/2026-12-29/el-nuevo-congreso-se-prepara-para-pararle-los-pies-a-trump-en-cuba-e-iran.html",
    "data": "2026-12-29T04:30:00+00:00"
   },
   {
@@ -4296,6 +4254,20 @@
   {
    "area": "latam",
    "testata": "El País América",
+   "titolo": "Trump intenta abrir la puerta económica en La Habana ante los límites de una transición política",
+   "link": "https://elpais.com/us/2026-12-29/trump-intenta-abrir-la-puerta-economica-en-la-habana-ante-los-limites-de-una-transicion-politica.html",
+   "data": "2026-12-29T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Estados Unidos está presentando cargos penales contra más migrantes que cruzan la frontera y desborda los tribunales federales",
+   "link": "https://elpais.com/us/migracion/2026-12-29/estados-unidos-esta-presentando-cargos-penales-contra-mas-migrantes-que-cruzan-la-frontera-y-desborda-los-tribunales-federales.html",
+   "data": "2026-12-29T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
    "titolo": "David Kabanda, el abogado que desafía a los gigantes del agronegocio en África: “Es David contra Goliat”",
    "link": "https://elpais.com/planeta-futuro/2026-12-29/david-kabanda-el-abogado-que-desafia-a-los-gigantes-del-agronegocio-en-africa-es-david-contra-goliat.html",
    "data": "2026-12-29T04:30:00+00:00"
@@ -4303,29 +4275,8 @@
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "Cuba: ¿y ahora qué?",
-   "link": "https://elpais.com/opinion/2026-12-29/cuba-y-ahora-que.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Cuba: la invasión deseada y la negociación trunca",
-   "link": "https://elpais.com/opinion/2026-12-29/cuba-la-invasion-deseada-y-la-negociacion-trunca.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "La Oreja de Van Gogh: dentro de una gira que convirtió lo imposible en una hazaña",
-   "link": "https://elpais.com/cultura/2026-12-29/la-oreja-de-van-gogh-dentro-de-una-gira-que-convirtio-lo-imposible-en-una-hazana.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Cuidado con picotear a altas horas de la noche: así impacta a la salud metabólica y hepática",
-   "link": "https://elpais.com/salud-y-bienestar/2026-12-29/cuidado-con-picotear-a-altas-horas-de-la-noche-asi-impacta-a-la-salud-metabolica-y-hepatica.html",
+   "titolo": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
+   "link": "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html",
    "data": "2026-12-29T04:30:01+00:00"
   },
   {
@@ -4338,120 +4289,15 @@
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
-   "link": "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html",
+   "titolo": "Cuidado con picotear a altas horas de la noche: así impacta a la salud metabólica y hepática",
+   "link": "https://elpais.com/salud-y-bienestar/2026-12-29/cuidado-con-picotear-a-altas-horas-de-la-noche-asi-impacta-a-la-salud-metabolica-y-hepatica.html",
    "data": "2026-12-29T04:30:01+00:00"
   },
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "El Santander y JP Morgan suman cinco años consecutivos al frente de la banca de inversión en España",
-   "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/el-santander-y-jp-morgan-suman-cinco-anos-consecutivos-al-frente-de-la-banca-de-inversion-en-espana.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Carta desesperada a los dirigentes de Vox",
-   "link": "https://elpais.com/opinion/2026-12-29/carta-desesperada-a-los-dirigentes-de-vox.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Está sonando su canción",
-   "link": "https://elpais.com/opinion/2026-12-29/esta-sonando-su-cancion.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Falsa neutralidad",
-   "link": "https://elpais.com/opinion/2026-12-29/falsa-neutralidad.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "El Roto: el pacto",
-   "link": "https://elpais.com/opinion/2026-12-29/el-roto-el-pacto.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "El mundo se acaba y la gente solo piensa en adelgazar",
-   "link": "https://elpais.com/opinion/2026-12-29/el-mundo-se-acaba-y-la-gente-solo-piensa-en-adelgazar.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Puedes verlo todo y no ver nada",
-   "link": "https://elpais.com/opinion/2026-12-29/puedes-verlo-todo-y-no-ver-nada.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "La risa que dan los ricos",
-   "link": "https://elpais.com/espana/madrid/2026-12-29/la-risa-que-dan-los-ricos.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Danny Boyle, cineasta: “Los jóvenes se alzarán contra los gigantes tecnológicos y nos librarán de esta pesadilla”",
-   "link": "https://elpais.com/cultura/cine/2026-12-29/danny-boyle-cineasta-los-jovenes-se-alzaran-contra-los-gigantes-tecnologicos-y-nos-libraran-de-esta-pesadilla.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "La mirada más extraña de la televisión: cinco series para entender el sello Nathan Fielder, antes del éxito de ‘Puedes verlo todo’",
-   "link": "https://elpais.com/television/series/2026-12-29/la-mirada-mas-extrana-de-la-television-cinco-series-para-entender-el-sello-nathan-fielder-antes-del-exito-de-puedes-verlo-todo.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Selena Millares: “La memoria tiene una compañera constante, que es la esperanza”",
-   "link": "https://elpais.com/cultura/2026-12-29/selena-millares-la-memoria-tiene-una-companera-constante-que-es-la-esperanza.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Los videojuegos pulsan el botón de la política",
-   "link": "https://elpais.com/cultura/2026-12-29/los-videojuegos-pulsan-el-boton-de-la-politica.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "‘Atenas y Esparta’, dos modelos intemporales",
-   "link": "https://elpais.com/babelia/2026-12-29/atenas-y-esparta-dos-modelos-intemporales.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Aparición súbita de Flaubert",
-   "link": "https://elpais.com/cultura/2026-12-29/aparicion-subita-de-flaubert.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Cuatro propósitos sexuales para el 2027",
-   "link": "https://elpais.com/estilo-de-vida/2026-12-29/cuatro-propositos-sexuales-para-el-2027.html",
-   "data": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Carlos Moreno, urbanista: “Hay que dejar de creer que el mercado resolverá la ciudad”",
-   "link": "https://elpais.com/proyecto-tendencias/2026-12-29/carlos-moreno-urbanista-hay-que-dejar-de-creer-que-el-mercado-resolvera-la-ciudad.html",
+   "titolo": "La Oreja de Van Gogh: dentro de una gira que convirtió lo imposible en una hazaña",
+   "link": "https://elpais.com/cultura/2026-12-29/la-oreja-de-van-gogh-dentro-de-una-gira-que-convirtio-lo-imposible-en-una-hazana.html",
    "data": "2026-12-29T04:30:01+00:00"
   },
   {
@@ -4464,15 +4310,15 @@
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "La velocidad de Adeyemi deja al Barcelona sin tiempo para echar de menos a Lamine Yamal",
-   "link": "https://elpais.com/deportes/futbol/2026-12-29/la-velocidad-de-adeyemi-deja-al-barcelona-sin-tiempo-para-echar-de-menos-a-lamine-yamal.html",
+   "titolo": "‘Atenas y Esparta’, dos modelos intemporales",
+   "link": "https://elpais.com/babelia/2026-12-29/atenas-y-esparta-dos-modelos-intemporales.html",
    "data": "2026-12-29T04:30:01+00:00"
   },
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "“El ciclismo femenino ya ha despegado, y seguirá acelerando”",
-   "link": "https://elpais.com/deportes/ciclismo/2026-12-29/el-ciclismo-femenino-ya-ha-despegado-y-seguira-acelerando.html",
+   "titolo": "Los Punsetes: “El odio es un tema muy adecuado para el arte, igual que el amor. Cuanto más intenso, más bonito”",
+   "link": "https://elpais.com/icon/2026-12-29/los-punsetes-el-odio-es-un-tema-muy-adecuado-para-el-arte-igual-que-el-amor-cuanto-mas-intenso-mas-bonito.html",
    "data": "2026-12-29T04:30:01+00:00"
   },
   {
@@ -4499,16 +4345,9 @@
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "Finlandia y la OTAN refuerzan la vigilancia tras la segunda entrada de misiles en suelo europeo en apenas un mes",
-   "link": "https://elpais.com/internacional/2026-12-29/finlandia-y-la-otan-refuerzan-la-vigilancia-tras-la-entrada-del-tercer-misil-en-suelo-europeo-en-apenas-un-mes.html",
-   "data": "2026-12-29T09:56:09+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Is Cuba a threat to US security? How Trump built the case for a military attack on the island",
-   "link": "https://english.elpais.com/international/2026-12-29/is-cuba-a-threat-to-us-security-how-trump-built-the-case-for-a-military-attack-on-the-island.html",
-   "data": "2026-12-29T10:35:46+00:00"
+   "titolo": "Aitana Sánchez-Gijón y Maxi Iglesias, Kim Kardashian y Lewis Hamilton, Ester Expósito y Mbappé y otras parejas sorprendentes de 2026",
+   "link": "https://elpais.com/gente/2026-12-29/aitana-sanchez-gijon-y-maxi-iglesias-kim-kardashian-y-lewis-hamilton-ester-exposito-y-mbappe-y-otras-parejas-sorprendentes-de-2026.html",
+   "data": "2026-12-29T10:03:25+00:00"
   },
   {
    "area": "latam",
@@ -4527,9 +4366,9 @@
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "Muere Julián Herranz, el cardenal español que trabajó para siete papas, a los 96 años en Roma",
-   "link": "https://elpais.com/sociedad/2026-12-29/muere-julian-herranz-el-cardenal-espanol-que-trabajo-para-siete-papas-a-los-96-anos-en-roma.html",
-   "data": "2026-12-29T11:07:44+00:00"
+   "titolo": "Thousands march in Havana against US attack: ‘This confirms they do not wish the Cuban nation well’",
+   "link": "https://english.elpais.com/international/2026-12-29/thousands-march-in-havana-against-us-attack-this-confirms-they-do-not-wish-the-cuban-nation-well.html",
+   "data": "2026-12-29T11:23:45+00:00"
   },
   {
    "area": "latam",
@@ -4575,13 +4414,6 @@
   },
   {
    "area": "latam",
-   "testata": "El País América",
-   "titolo": "Mongolia entroniza a un niño de 11 años como líder budista espiritual",
-   "link": "https://elpais.com/internacional/2026-12-29/mongolia-entroniza-a-un-nino-de-11-anos-como-lider-budista-espiritual.html",
-   "data": "2026-12-29T12:39:39+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Infobae América",
    "titolo": "Rodeada y sin aliados cercanos: Cuba no tiene buenas opciones",
    "link": "https://www.infobae.com/america/the-new-york-times/2026/12/29/rodeada-y-sin-aliados-cercanos-cuba-no-tiene-buenas-opciones/",
@@ -4607,13 +4439,6 @@
    "titolo": "Estados Unidos destruyó un dron marítimo iraní sospechoso de colocar minas en Ormuz",
    "link": "https://www.infobae.com/america/mundo/2026/12/29/estados-unidos-destruyo-un-dron-maritimo-irani-sospechoso-de-colocar-minas-en-ormuz/",
    "data": "2026-12-29T13:01:32+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "From the Himalayan avalanche to wildfires in Spain and extreme global heat: Climate change shapes 2026",
-   "link": "https://english.elpais.com/climate/2026-12-29/from-the-himalayan-avalanche-to-wildfires-in-spain-and-extreme-global-heat-climate-change-shapes-2026.html",
-   "data": "2026-12-29T13:03:11+00:00"
   },
   {
    "area": "latam",
@@ -4736,24 +4561,10 @@
   },
   {
    "area": "latam",
-   "testata": "El País América",
-   "titolo": "Sebastião Alves Langa, pintar Mozambique para llevarlo siempre consigo",
-   "link": "https://elpais.com/planeta-futuro/2026-12-29/sebastiao-alves-langa-pintar-mozambique-para-llevarlo-siempre-consigo.html",
-   "data": "2026-12-29T15:00:00+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "La Silla Vacía",
    "titolo": "Colombia no tiene suficientes datos para explicar la brecha laboral de género",
    "link": "https://www.lasillavacia.com/red-de-expertos/red-de-las-mujeres/colombia-no-tiene-suficientes-datos-para-explicar-la-brecha-laboral-de-genero/",
    "data": "2026-12-29T15:00:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Cuba’s power labyrinth: Who really runs the island?",
-   "link": "https://english.elpais.com/international/2026-12-29/cubas-power-labyrinth-who-really-runs-the-island.html",
-   "data": "2026-12-29T15:04:36+00:00"
   },
   {
    "area": "latam",
@@ -4799,13 +4610,6 @@
   },
   {
    "area": "latam",
-   "testata": "El País América",
-   "titolo": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
-   "link": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
-   "data": "2026-12-29T16:17:24+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Infobae América",
    "titolo": "TPS para salvadoreños cierra 2026 en el limbo: Efectos en empleos, pensiones y licencias",
    "link": "https://www.infobae.com/el-salvador/2026/12/29/tps-para-salvadorenos-cierra-2026-en-el-limbo-efectos-en-empleos-pensiones-y-licencias/",
@@ -4838,6 +4642,13 @@
    "titolo": "Adolescente de 14 años fue baleado dentro de su casa en Costa Rica y trasladado en condición crítica al hospital",
    "link": "https://www.infobae.com/costa-rica/2026/12/29/adolescente-de-14-anos-fue-baleado-dentro-de-su-casa-en-costa-rica-y-trasladado-en-condicion-critica-al-hospital/",
    "data": "2026-12-29T16:47:02+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Danny Boyle, filmmaker: ‘Young people will rise up against the tech giants and free us from this nightmare’",
+   "link": "https://english.elpais.com/culture/2026-12-29/danny-boyle-filmmaker-young-people-will-rise-up-against-the-tech-giants-and-free-us-from-this-nightmare.html",
+   "data": "2026-12-29T17:08:11+00:00"
   },
   {
    "area": "latam",
@@ -4897,13 +4708,6 @@
   },
   {
    "area": "latam",
-   "testata": "El País América",
-   "titolo": "Elon Musk quiere encender internet en la Luna: SpaceX lanza Lunarlink",
-   "link": "https://elpais.com/economia/2026-12-29/elon-musk-quiere-encender-internet-en-la-luna-spacex-lanza-lunarlink.html",
-   "data": "2026-12-29T17:39:23+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "CIPER",
    "titolo": "Informe de la PDI descartó presencia de droga en el decomiso que originó el caso de la histórica incautación de “narcomaderas”",
    "link": "https://www.ciperchile.cl/2026/12/29/informe-de-la-pdi-descarto-presencia-de-droga-en-el-decomiso-que-origino-el-caso-de-la-historica-incautacion-de-narcomaderas/?utm_source=rss&utm_medium=rss&utm_campaign=informe-de-la-pdi-descarto-presencia-de-droga-en-el-decomiso-que-origino-el-caso-de-la-historica-incautacion-de-narcomaderas",
@@ -4960,13 +4764,6 @@
   },
   {
    "area": "latam",
-   "testata": "El País América",
-   "titolo": "Así es ‘Max’, el cachorro que un donante anónimo ha regalado al Papa",
-   "link": "https://elpais.com/internacional/2026-12-29/asi-es-max-el-cachorro-del-papa.html",
-   "data": "2026-12-29T18:46:01+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Infobae América",
    "titolo": "Quienes usan sus vehículos para trabajar en EEUU tendrán una nueva deducción desde enero de 2027",
    "link": "https://www.infobae.com/estados-unidos/2026/12/29/quienes-usan-sus-vehiculos-para-trabajar-en-eeuu-tendran-una-nueva-deduccion-desde-enero-de-2027/",
@@ -5009,13 +4806,6 @@
   },
   {
    "area": "latam",
-   "testata": "El País América",
-   "titolo": "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba",
-   "link": "https://elpais.com/america/2026-12-29/la-onu-escenifica-el-aislamiento-internacional-de-trump-en-su-ataque-a-cuba.html",
-   "data": "2026-12-29T19:20:19+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Infobae América",
    "titolo": "Emergencias de Navidad y fin de año han cobrado la vida de 125 personas en El Salvador",
    "link": "https://www.infobae.com/el-salvador/2026/12/29/emergencias-de-navidad-y-fin-de-ano-han-cobrado-la-vida-de-125-personas-en-el-salvador/",
@@ -5041,6 +4831,13 @@
    "titolo": "Fiscales del Ministerio Público de Guatemala sufren una emboscada que deja a un custodio herido en Suchitepéquez",
    "link": "https://www.infobae.com/guatemala/2026/12/29/fiscales-del-ministerio-publico-de-guatemala-sufren-una-emboscada-que-deja-a-un-custodio-herido-en-suchitepequez/",
    "data": "2026-12-29T19:55:31+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Los Golden State Warriors fichan a Anthony Davis procedente de los Wizards a cambio de Draymond Green y Kristap Porzingis",
+   "link": "https://elpais.com/deportes/baloncesto/2026-12-29/los-golden-state-warriors-fichan-a-anthony-davis-procedente-de-los-wizards-a-cambio-de-draymond-green-y-kristap-porzingis.html",
+   "data": "2026-12-29T19:56:44+00:00"
   },
   {
    "area": "latam",
@@ -5093,17 +4890,17 @@
   },
   {
    "area": "latam",
+   "testata": "El País América",
+   "titolo": "‘Madame Borges,’ the samurai who devoted her life to the Argentine literary genius and died without a will",
+   "link": "https://english.elpais.com/culture/2026-12-29/madame-borges-the-samurai-who-devoted-her-life-to-the-argentine-literary-genius-and-died-without-a-will.html",
+   "data": "2026-12-29T20:11:38+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "MercoPress",
    "titolo": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "link": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
    "data": "2026-12-29T20:27:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "El Gobierno cubano aumenta la vigilancia domiciliaria y las detenciones de activistas y opositores tras el ataque de Estados Unidos",
-   "link": "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html",
-   "data": "2026-12-29T20:32:58+00:00"
   },
   {
    "area": "latam",
@@ -5160,13 +4957,6 @@
    "titolo": "“Juntos Somos Más Fuertes”: cuatro empresas peruanas articulan herramientas digitales, prevención y apoyo financiero frente a El Niño",
    "link": "https://www.infobae.com/america/inhouse/2026/12/29/juntos-somos-mas-fuertes-cuatro-empresas-peruanas-articulan-herramientas-digitales-prevencion-y-apoyo-financiero-frente-a-el-nino/",
    "data": "2026-12-29T21:44:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Un juez argentino dicta la inhibición de bienes de Manuel Adorni y le impide salir del país",
-   "link": "https://elpais.com/argentina/2026-12-29/un-juez-argentino-dicta-la-inhibicion-de-bienes-de-manuel-adorni-y-le-impide-salir-del-pais.html",
-   "data": "2026-12-29T21:46:11+00:00"
   },
   {
    "area": "latam",
@@ -5300,13 +5090,6 @@
    "titolo": "Colombia queda como el único apoyo de Estados Unidos en el Consejo de Seguridad tras el ataque a Cuba",
    "link": "https://elpais.com/america-colombia/2026-12-29/colombia-queda-como-el-unico-apoyo-de-estados-unidos-en-el-consejo-de-seguridad-tras-el-ataque-a-cuba.html",
    "data": "2026-12-29T23:22:10+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Nuevo juicio contra el periodista José Rubén Zamora por presunta obstrucción de la justicia en Guatemala",
-   "link": "https://elpais.com/america/2026-12-29/nuevo-juicio-contra-el-periodista-jose-ruben-zamora-por-presunta-obstruccion-de-la-justicia-en-guatemala.html",
-   "data": "2026-12-29T23:49:48+00:00"
   },
   {
    "area": "latam",
@@ -5520,6 +5303,20 @@
   },
   {
    "area": "latam",
+   "testata": "El País América",
+   "titolo": "La crisis de Cuba reabre la incertidumbre sobre Taiwán, gran centro global de fabricación de chips para la IA",
+   "link": "https://elpais.com/economia/2026-12-30/la-crisis-de-cuba-reabre-la-incertidumbre-sobre-taiwan-gran-centro-global-de-fabricacion-de-chips-para-la-ia.html",
+   "data": "2026-12-30T04:15:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Goldman Sachs apuesta por vender en 2027 su plataforma logística Newdock por 1.000 millones",
+   "link": "https://cincodias.elpais.com/companias/2026-12-30/goldman-sachs-apuesta-por-vender-en-2027-su-plataforma-logistica-newdock-por-1000-millones.html",
+   "data": "2026-12-30T04:15:00+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "Infobae América",
    "titolo": "Extienden alertas por 48 horas ante lluvias, riesgo de inundaciones en Honduras",
    "link": "https://www.infobae.com/honduras/2026/12/30/extienden-alertas-por-48-horas-ante-lluvias-riesgo-de-inundaciones-en-honduras/",
@@ -5542,8 +5339,232 @@
   {
    "area": "latam",
    "testata": "El País América",
+   "titolo": "De las briquetas a la energía solar, y ahora la IA: cómo un secador de alimentos combate el desperdicio en Uganda",
+   "link": "https://elpais.com/planeta-futuro/2026-12-30/de-las-briquetas-a-la-energia-solar-y-ahora-la-ia-como-un-secador-de-alimentos-combate-el-desperdicio-en-uganda.html",
+   "data": "2026-12-30T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Menú de Nochevieja en formato bufé para no pisar la cocina en la cena",
+   "link": "https://elpais.com/gastronomia/el-comidista/2026-12-30/menu-de-nochevieja-en-formato-bufe-para-no-pisar-la-cocina-en-la-cena.html",
+   "data": "2026-12-30T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "48 horas en un obrador sin gluten intentando preparar el panetone perfecto en plena campaña de Navidad: “Hay mucho trabajo y tiempo detrás”",
+   "link": "https://elpais.com/gastronomia/2026-12-30/48-horas-en-un-obrador-sin-gluten-intentando-preparar-el-panetone-perfecto-en-plena-campana-de-navidad-hay-mucho-trabajo-y-tiempo-detras.html",
+   "data": "2026-12-30T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "El mundo no empeora, mejora: 42 buenas noticias para empezar 2027 con optimismo",
+   "link": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-12-30/el-mundo-no-empeora-mejora-42-buenas-noticias-para-empezar-2027-con-optimismo.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Cuando Samoa decretó saltarse el 30 de diciembre para pasar a la Nochevieja, y otras paradojas de fin de año",
+   "link": "https://elpais.com/icon-design/2026-12-30/cuando-samoa-decreto-saltarse-el-30-de-diciembre-para-pasar-a-la-nochevieja-y-otras-paradojas-de-fin-de-ano.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "¿Por qué la batería del móvil dura cada vez menos si los teléfonos son más inteligentes?",
+   "link": "https://elpais.com/tecnologia/2026-12-30/por-que-la-bateria-del-movil-dura-cada-vez-menos-si-los-telefonos-son-mas-inteligentes.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Del médico sexy de Noah Wyle a los gánsteres de ‘The Gentlemen’: las 12 series que han marcado el estilo masculino en 2026",
+   "link": "https://elpais.com/icon/2026-12-30/del-medico-sexy-de-noah-wyle-a-los-gansteres-de-the-gentlemen-las-12-series-que-han-marcado-el-estilo-masculino-en-2026.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
    "titolo": "Karen Miga, madre del genoma humano: “Habrá personas con peor atención sanitaria porque no tendrán acceso a su propia información genética”",
    "link": "https://elpais.com/ciencia/2026-12-30/karen-miga-madre-del-genoma-humano-habra-personas-con-peor-atencion-sanitaria-porque-no-tendran-acceso-a-su-propia-informacion-genetica.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Ancianas en minifalda generadas por IA para venderte suplementos: “Tengo 86 años, pero mis piernas 46”",
+   "link": "https://elpais.com/smoda/belleza/2026-12-30/ancianas-en-minifalda-generadas-por-ia-para-venderte-suplementos-tengo-86-anos-pero-mis-piernas-46.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "El país de la UE que más refugiados ucranios acoge por habitante afronta las tensiones de la integración",
+   "link": "https://elpais.com/internacional/europa/informada/2026-12-30/el-pais-de-la-ue-que-mas-refugiados-ucranios-acoge-por-habitante-afronta-las-tensiones-de-la-integracion.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Del petróleo a los intereses inmobiliarios: diferencias y similitudes entre los ataques de Estados Unidos a Venezuela y a Cuba",
+   "link": "https://elpais.com/videos/2026-12-30/del-petroleo-a-los-intereses-inmobiliarios-diferencias-y-similitudes-entre-los-ataques-de-estados-unidos-a-venezuela-y-a-cuba.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Los ataques aéreos y con drones ya suponen cuatro de cada diez episodios de violencia política en el mundo",
+   "link": "https://elpais.com/internacional/2026-12-30/los-ataques-aereos-y-con-drones-ya-suponen-cuatro-de-cada-diez-episodios-de-violencia-politica-en-el-mundo.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Europa busca retomar la cooperación con las juntas militares del Sahel ante el avance de Rusia y China en África",
+   "link": "https://elpais.com/internacional/2026-12-30/europa-busca-retomar-la-cooperacion-con-las-juntas-militares-del-sahel-ante-el-avance-de-rusia-y-china-en-africa.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Esteban Beltrán, poeta y director de Amnistía Internacional: “El gobierno de PP y Vox puede significar un retroceso en derechos humanos”",
+   "link": "https://elpais.com/espana/2026-12-30/esteban-beltran-poeta-y-director-de-amnistia-internacional-el-gobierno-de-pp-y-vox-puede-significar-un-retroceso-en-derechos-humanos.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Ciberataques, burbuja de la IA o crisis climáticas: por dónde pueden venir los sobresaltos para el inversor en 2027",
+   "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/ciberataques-burbuja-de-la-ia-o-crisis-climaticas-por-donde-pueden-venir-los-sobresaltos-para-el-inversor-en-2027.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "El oro defrauda como refugio en un año convulso y se desploma más del 30% desde sus máximos",
+   "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/el-oro-defrauda-como-refugio-en-un-ano-convulso-y-se-desploma-mas-del-30-desde-sus-maximos.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "La vida propia y la utopía ajena",
+   "link": "https://elpais.com/opinion/2026-12-30/la-vida-propia-y-la-utopia-ajena.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "El Roto: hombre del año",
+   "link": "https://elpais.com/opinion/2026-12-30/el-roto-hombre-del-ano.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "La última Nochevieja en que fuimos jóvenes",
+   "link": "https://elpais.com/opinion/2026-12-30/la-ultima-nochevieja-en-que-fuimos-jovenes.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Pongan a régimen al trol",
+   "link": "https://elpais.com/opinion/2026-12-30/pongan-a-regimen-al-trol.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Una lengua muerta y 32 bombas",
+   "link": "https://elpais.com/opinion/2026-12-30/una-lengua-muerta-y-32-bombas.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "El enigma Cormac McCarthy: desentrañar al ser humano que narró el abismo",
+   "link": "https://elpais.com/cultura/2026-12-30/el-enigma-cormac-mccarthy-desentranar-al-ser-humano-que-narro-el-abismo.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "‘Fact check’ a la María Antonieta de Sofia Coppola",
+   "link": "https://elpais.com/gente/2026-12-30/fact-check-a-la-maria-antonieta-de-sofia-coppola.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Marta de la Fuente, artista: “Todo es política, elegir qué pintar ya es algo reivindicativo y yo suelo retratar mujeres”",
+   "link": "https://elpais.com/cultura/2026-12-30/marta-de-la-fuente-artista-todo-es-politica-elegir-que-pintar-ya-es-algo-reivindicativo-y-yo-suelo-retratar-mujeres.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "La mansión en una atalaya de Zarautz que debe demolerse podrá acabar con una multa millonaria a todos los implicados",
+   "link": "https://elpais.com/espana/2026-12-30/la-mansion-en-una-atalaya-de-zarautz-que-debe-demolerse-podra-acabar-con-una-multa-millonaria-a-todos-los-implicados.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Habla el exilio artístico cubano que se levantó contra el régimen: “Esta es una lucha a corazón, cada día sueño con volver”",
+   "link": "https://elpais.com/cultura/2026-12-30/habla-el-exilio-artistico-cubano-que-se-levanto-contra-el-regimen-esta-es-una-lucha-a-corazon-cada-dia-sueno-con-volver.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Los viajes favoritos de 2026 de los colaboradores de El Viajero",
+   "link": "https://elpais.com/elviajero/2026-12-30/los-viajes-favoritos-de-2026-de-los-colaboradores-de-el-viajero.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Viaje al corazón relojero de Japón: tecnología futurista y paisajes ancestrales",
+   "link": "https://elpais.com/icon/2026-12-30/viaje-al-corazon-relojero-de-japon-tecnologia-futurista-y-paisajes-ancestrales.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Queridos Regalos Reyes Magos: 18 ideas de regalo para amantes de la moda",
+   "link": "https://elpais.com/smoda/moda/2026-12-30/queridos-regalos-reyes-magos-18-ideas-de-regalo-para-amantes-de-la-moda.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Más movimiento y menos machacarse: el futuro del ejercicio busca vivir mejor",
+   "link": "https://elpais.com/smoda/bienestar/2026-12-30/mas-movimiento-y-menos-machacarse-el-futuro-del-ejercicio-busca-vivir-mejor.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "LeBron James se resiste a poner final a su reinado y entra en el selecto club de jugadores que alcanzan los 42 años",
+   "link": "https://elpais.com/deportes/baloncesto/2026-12-30/lebron-james-se-resiste-a-poner-final-a-su-reinado-y-entra-en-el-selecto-club-de-jugadores-que-alcanzan-los-42-anos.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Lo que asoma por debajo de los casos de Endrick y Thiago Pitarch: un Real Madrid de dos velocidades",
+   "link": "https://elpais.com/deportes/futbol/2026-12-30/lo-que-asoma-por-debajo-de-los-casos-de-endrick-y-thiago-pitarch-un-real-madrid-de-dos-velocidades.html",
+   "data": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "El Fulham se hunde aferrado al extraño Arbeloa",
+   "link": "https://elpais.com/deportes/futbol/2026-12-30/el-fulham-se-hunde-aferrado-al-extrano-arbeloa.html",
    "data": "2026-12-30T04:30:01+00:00"
   },
   {
@@ -5647,13 +5668,6 @@
   {
    "area": "latam",
    "testata": "Infobae América",
-   "titolo": "Stephen Graham recordó la crisis que vivió antes de filmar con Al Pacino: “Creo que estoy teniendo un ataque de pánico”",
-   "link": "https://www.infobae.com/entretenimiento/2026/12/30/stephen-graham-recordo-la-crisis-que-vivio-antes-de-filmar-con-al-pacino-creo-que-estoy-teniendo-un-ataque-de-panico/",
-   "data": "2026-12-30T09:00:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
    "titolo": "Descubren que una espada vikinga con el nombre mal escrito es una falsificación de hace mil años",
    "link": "https://www.infobae.com/america/mundo/2026/12/30/descubren-que-una-espada-vikinga-con-el-nombre-mal-escrito-es-una-falsificacion-de-hace-mil-anos/",
    "data": "2026-12-30T09:00:01+00:00"
@@ -5664,6 +5678,111 @@
    "titolo": "Un estudio sugiere que los meteoritos del borde del sistema solar trajeron el carbono a la Tierra",
    "link": "https://www.infobae.com/america/ciencia-america/2026/12/30/un-estudio-sugiere-que-los-meteoritos-del-borde-del-sistema-solar-trajeron-el-carbono-a-la-tierra/",
    "data": "2026-12-30T09:00:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Stephen Graham recordó la crisis que vivió antes de filmar con Al Pacino: “Creo que estoy teniendo un ataque de pánico”",
+   "link": "https://www.infobae.com/entretenimiento/2026/12/30/stephen-graham-recordo-la-crisis-que-vivio-antes-de-filmar-con-al-pacino-creo-que-estoy-teniendo-un-ataque-de-panico/",
+   "data": "2026-12-30T09:00:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "“Un ataque dirigido a Washington”: Trump reafirma su autoridad y usa Cuba como órdago a los demócratas",
+   "link": "https://elpais.com/america/2026-12-30/un-ataque-dirigido-a-washington-trump-reafirma-su-autoridad-y-usa-cuba-como-ordago-a-los-democratas.html",
+   "data": "2026-12-30T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra",
+   "link": "https://elpais.com/us/2026-12-30/la-proxima-batalla-de-trump-es-en-el-congreso-busca-bloquear-la-resolucion-de-poderes-de-guerra.html",
+   "data": "2026-12-30T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Roberto Veiga, sobre una propuesta de transición tras el ataque a Cuba: “Hay potencial social suficiente para asumir la reconstrucción”",
+   "link": "https://elpais.com/us/2026-12-30/roberto-veiga-sobre-una-propuesta-de-transicion-tras-el-ataque-a-cuba-hay-potencial-social-suficiente-para-asumir-la-reconstruccion.html",
+   "data": "2026-12-30T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Trump necesita una victoria; el régimen cubano, sobrevivir",
+   "link": "https://elpais.com/america/2026-12-30/trump-necesita-una-victoria-el-regimen-cubano-sobrevivir.html",
+   "data": "2026-12-30T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Las mejores imágenes de 2026 en América",
+   "link": "https://elpais.com/america/2026-12-30/las-mejores-imagenes-de-2026-en-america.html",
+   "data": "2026-12-30T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Más de dos millones de personas en la playa de Copacabana: así se hace la mayor fiesta de fin de año del mundo",
+   "link": "https://elpais.com/america/2026-12-30/mas-de-dos-millones-de-personas-en-la-playa-de-copacabana-asi-se-hace-la-mayor-fiesta-de-fin-de-ano-del-mundo.html",
+   "data": "2026-12-30T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "La vice de Milei critica al Gobierno y abre la puerta a una candidatura en 2027",
+   "link": "https://elpais.com/argentina/2026-12-30/la-vice-de-milei-critica-al-gobierno-y-abre-la-puerta-a-una-candidatura-en-2027.html",
+   "data": "2026-12-30T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Perú estudia cerrar el Museo de la Memoria con un informe que no recomienda cerrarlo",
+   "link": "https://elpais.com/america/2026-12-30/peru-estudia-cerrar-el-museo-de-la-memoria-con-un-informe-que-no-recomienda-cerrarlo.html",
+   "data": "2026-12-30T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Tres periodistas asesinados y un atentado en el cierre del año: las difíciles condiciones para informar en Colombia",
+   "link": "https://elpais.com/america-colombia/2026-12-30/tres-periodistas-asesinados-y-un-atentado-en-el-cierre-del-ano-las-dificiles-condiciones-para-informar-en-colombia.html",
+   "data": "2026-12-30T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Una denuncia de la expareja de Cerimedo desde el exilio enfrenta a periodistas con el Gobierno de Paz",
+   "link": "https://elpais.com/america/2026-12-30/una-denuncia-de-la-expareja-de-cerimedo-desde-el-exilio-enfrenta-a-periodistas-con-el-gobierno-de-paz.html",
+   "data": "2026-12-30T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "La contaminación del Mapocho pone a prueba al Estado chileno",
+   "link": "https://elpais.com/america-futura/2026-12-30/la-contaminacion-del-mapocho-pone-a-prueba-al-estado-chileno.html",
+   "data": "2026-12-30T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Karla Ceceña, la creadora que pasea por las historias enterradas de Ciudad de México",
+   "link": "https://elpais.com/mexico/2026-12-30/karla-cecena-la-creadora-que-pasea-por-las-historias-enterradas-de-ciudad-de-mexico.html",
+   "data": "2026-12-30T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "El liderazgo refundido y mezquino",
+   "link": "https://elpais.com/america/2026-12-30/el-liderazgo-refundido-y-mezquino.html",
+   "data": "2026-12-30T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "¿Quién nos juzga y quién nos gobierna cuando decide el algoritmo?",
+   "link": "https://elpais.com/america/2026-12-30/quien-nos-juzga-y-quien-nos-gobierna-cuando-decide-el-algoritmo.html",
+   "data": "2026-12-30T09:30:00+00:00"
   },
   {
    "area": "mena",
@@ -6486,13 +6605,6 @@
   },
   {
    "area": "mena",
-   "testata": "Al-Monitor",
-   "titolo": "Exclusive-Iran boosts arms and cash to Iraqi militia ally facing government pressure",
-   "link": "https://www.al-monitor.com/originals/2026/12/exclusive-iran-boosts-arms-and-cash-iraqi-militia-ally-facing-government-pressure",
-   "data": "2026-12-29T15:46:31+00:00"
-  },
-  {
-   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Google says hacker exploited employee credentials to 'obtain copies of code'",
    "link": "https://www.thenationalnews.com/future/technology/2026/12/29/google-hack-gemini-4-hydrogen-carbon-exfiltration/",
@@ -6612,20 +6724,6 @@
   },
   {
    "area": "mena",
-   "testata": "Middle East Eye",
-   "titolo": "Trump says Iran ‘desperate’ for war to end, blames Democrats for obstructing deal",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-iran-desperate-war-end-blames-democrats-obstructing-deal",
-   "data": "2026-12-29T16:54:37+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Middle East Eye",
-   "titolo": "After Gaza exposes manpower limits, Israel plans army of robots to replace soldiers in combat",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/after-gaza-exposes-manpower-limits-israel-plans-army-robots-replace",
-   "data": "2026-12-29T16:56:26+00:00"
-  },
-  {
-   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Iraq sentences 15 more ISIS members transferred from Syria to life in jail",
    "link": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-sentences-15-more-isis-members-transferred-from-syria-to-life-in-jail/",
@@ -6665,13 +6763,6 @@
    "titolo": "Tesla's Self-Driving Vehicles Shape the Future of Mobility in Riyadh",
    "link": "https://english.aawsat.com/node/5358212",
    "data": "2026-12-29T17:18:01+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Middle East Eye",
-   "titolo": "Yemeni government forces say they have ‘neutralised’ 863 Houthi fighters",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-say-they-have-neutralised-863-houthi-fighters",
-   "data": "2026-12-29T17:27:09+00:00"
   },
   {
    "area": "mena",
@@ -7675,11 +7766,60 @@
    "data": "2026-12-30T09:23:18+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "Schumer calls for Rubio, Hegseth to testify under oath over Cuba strikes",
-   "link": "https://thehill.com/homenews/senate/6304951-schumer-demands-rubio-hegseth-testimony/",
-   "data": "2026-12-28T21:37:19+00:00"
+   "area": "mena",
+   "testata": "The National (Abu Dhabi, filogovernativo)",
+   "titolo": "Hezbollah riots block roads in Beirut ahead of New Year celebrations",
+   "link": "https://www.thenationalnews.com/news/mena/2026/12/30/hezbollah-riots-block-roads-in-beirut-ahead-of-new-year-celebrations/",
+   "data": "2026-12-30T09:27:39+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "The New Arab",
+   "titolo": "Palestinian woman dies after developing cancer in Israeli prison",
+   "link": "https://www.newarab.com/news/palestinian-woman-dies-after-developing-cancer-israeli-prison",
+   "data": "2026-12-30T09:32:32+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "The New Arab",
+   "titolo": "Hezbollah suspects Israeli 'sabotage' behind south Beirut blasts",
+   "link": "https://www.newarab.com/news/hezbollah-suspects-israeli-sabotage-behind-south-beirut-blasts",
+   "data": "2026-12-30T09:36:59+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "Iraqi PM Orders Integration of ‘Al-Nujaba’ into PMF",
+   "link": "https://english.aawsat.com/node/5358422",
+   "data": "2026-12-30T09:38:07+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Palestinian citizen of Israel dies during police raid in Tayibe",
+   "link": "https://www.middleeasteye.net/news/palestinian-citizen-israel-dies-during-police-raid-tayibe",
+   "data": "2026-12-30T09:38:49+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "Former Israeli minister calls on Israeli students to insult and 'condemn' lawmakers who work with non-Jews",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/former-israeli-minister-calls-israeli-students-insult-and-condemn",
+   "data": "2026-12-30T09:41:52+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al-Monitor",
+   "titolo": "UAE orders trial of flydubai co-pilot on hijacking, attempted murder charges",
+   "link": "https://www.al-monitor.com/originals/2026/12/uae-orders-trial-flydubai-co-pilot-hijacking-attempted-murder-charges",
+   "data": "2026-12-30T09:46:26+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Middle East Eye",
+   "titolo": "How Spain's right-wing shift exposes contradictions in Morocco's foreign policy",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/how-spains-right-wing-shift-exposes-contradictions-moroccos-foreign",
+   "data": "2026-12-30T09:55:04+00:00"
   },
   {
    "area": "nordamerica",
@@ -7687,13 +7827,6 @@
    "titolo": "Cuban president says US attacks constitute attempted ‘genocide’",
    "link": "https://thehill.com/policy/international/6305077-cuban-president-us-attacks-attempted-genocide/",
    "data": "2026-12-28T22:44:01+00:00"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "NPR Politics",
-   "titolo": "Cubans in Florida rejoice, see glimmer of hope in U.S. strike",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-   "data": "2026-12-28T23:12:47+00:00"
   },
   {
    "area": "nordamerica",
@@ -7729,13 +7862,6 @@
    "titolo": "‘A very large wager’: Rubio places a political bet on Cuba",
    "link": "https://www.politico.com/news/2026/12/28/rubio-cuba-strikes-2028-presidential-race-01228963",
    "data": "2026-12-29T00:02:40+00:00"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "NPR Politics",
-   "titolo": "Meet the first Hmong American elected to statewide office in the U.S.",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6089041/meet-the-first-hmong-american-elected-to-statewide-office-in-the-u-s",
-   "data": "2026-12-29T00:45:06+00:00"
   },
   {
    "area": "nordamerica",
@@ -7796,13 +7922,6 @@
   {
    "area": "nordamerica",
    "testata": "NPR Politics",
-   "titolo": "4 million Americans lack a vote in Congress. Their delegates want change",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6062165/4-million-americans-lack-a-vote-in-congress-their-delegates-want-change",
-   "data": "2026-12-29T09:43:07+00:00"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "NPR Politics",
    "titolo": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
    "data": "2026-12-29T10:00:00+00:00"
@@ -7812,13 +7931,6 @@
    "testata": "NPR Politics",
    "titolo": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-   "data": "2026-12-29T10:00:00+00:00"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "NPR Politics",
-   "titolo": "What the first Muslim U.S. senator will mean to these American Muslims",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
    "data": "2026-12-29T10:00:00+00:00"
   },
   {
@@ -8417,6 +8529,34 @@
    "data": "2026-12-30T09:19:23+00:00"
   },
   {
+   "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "Colorado's lone GOP congressional win could offer insight for future campaigns",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6085580/colorados-lone-gop-congressional-win-could-offer-insight-for-future-campaigns",
+   "data": "2026-12-30T09:42:00+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "Southern Democrats bring progressive views, conservative values to new Congress",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6077476/southern-democrats-bring-progressive-views-conservative-values-to-new-congress",
+   "data": "2026-12-30T09:42:49+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "Judge denies group's motion to stop Trump administration's plan to approve new mines",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6078862/judge-denies-groups-motion-to-stop-trump-administrations-plan-to-approve-new-mines",
+   "data": "2026-12-30T09:43:06+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "NPR Politics",
+   "titolo": "Over 1,000 small businesses ask new Democrat-led Congress for tariff relief",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6054015/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief",
+   "data": "2026-12-30T09:43:15+00:00"
+  },
+  {
    "area": "trasversale",
    "testata": "BBC World",
    "titolo": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
@@ -8471,20 +8611,6 @@
    "titolo": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
    "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
    "data": "2026-12-29T09:24:16+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "NPR World",
-   "titolo": "U.S. strike on Cuba draws global criticism",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
-   "data": "2026-12-29T09:44:45+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "NPR World",
-   "titolo": "Morning news brief",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
-   "data": "2026-12-29T09:44:54+00:00"
   },
   {
    "area": "trasversale",
@@ -8607,38 +8733,10 @@
   },
   {
    "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
-   "link": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
-   "data": "2026-12-29T14:43:12+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "Crans-Montana fire: One year on, survivors struggle to rebuild",
-   "link": "https://www.france24.com/en/video/20261229-crans-montana-fire-one-year-on-survivors-struggle-to-rebuild",
-   "data": "2026-12-29T14:46:42+00:00"
-  },
-  {
-   "area": "trasversale",
    "testata": "Il Post Esteri",
    "titolo": "Il re di Spagna ha incaricato il leader del Partito Popolare Alberto Núñez Feijóo di formare un governo",
    "link": "https://www.ilpost.it/2026/12/29/spagna-feijoo-governo-incarico/",
    "data": "2026-12-29T14:46:59+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "Russian strikes kill three in battered southern Ukrainian city",
-   "link": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
-   "data": "2026-12-29T14:47:37+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "From wildfires to floods: The growing cost of the climate crisis",
-   "link": "https://www.france24.com/en/video/20261229-from-wildfires-to-floods-the-growing-cost-of-the-climate-crisis",
-   "data": "2026-12-29T14:49:26+00:00"
   },
   {
    "area": "trasversale",
@@ -8660,13 +8758,6 @@
    "titolo": "France's oldest person, Madeleine Dellamonica, dies aged 114",
    "link": "https://www.rfi.fr/en/france/20261229-france-s-oldest-person-madeleine-dellamonica-dies-aged-114",
    "data": "2026-12-29T15:33:44+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "Cuba: Protests against US strikes held around the world",
-   "link": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
-   "data": "2026-12-29T15:45:19+00:00"
   },
   {
    "area": "trasversale",
@@ -9195,13 +9286,6 @@
   },
   {
    "area": "trasversale",
-   "testata": "BBC World",
-   "titolo": "Adoption rights campaigner Philomena Lee dies",
-   "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-   "data": "2026-12-30T05:07:00+00:00"
-  },
-  {
-   "area": "trasversale",
    "testata": "The Guardian World",
    "titolo": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
    "link": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
@@ -9234,13 +9318,6 @@
    "titolo": "PSG ready to make a move for Juventus' Turkish prodigy Kenan Yildiz",
    "link": "https://www.france24.com/en/tv-shows/sports/20261230-psg-ready-to-make-a-move-for-juventus-turkish-prodigy-kenan-yildiz",
    "data": "2026-12-30T06:59:55+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "The Guardian World",
-   "titolo": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
-   "link": "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
-   "data": "2026-12-30T07:00:15+00:00"
   },
   {
    "area": "trasversale",
@@ -9335,13 +9412,6 @@
   },
   {
    "area": "trasversale",
-   "testata": "The Guardian World",
-   "titolo": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-   "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-   "data": "2026-12-30T09:04:28+00:00"
-  },
-  {
-   "area": "trasversale",
    "testata": "France 24",
    "titolo": "France's National Assembly website down after cyberattack",
    "link": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack",
@@ -9353,6 +9423,76 @@
    "titolo": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
    "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
    "data": "2026-12-30T09:19:03+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "Cuban diaspora reacts to strikes",
+   "link": "https://www.france24.com/en/cuban-diaspora-reacts-to-strikes",
+   "data": "2026-12-30T09:28:34+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "Donald Trump defends Cuba strikes at Summit",
+   "link": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
+   "data": "2026-12-30T09:29:33+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "Ukraine: Blasts ring out across Kyiv",
+   "link": "https://www.france24.com/en/ukraine-blasts-ring-out-across-kyiv",
+   "data": "2026-12-30T09:30:39+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "Widespread power cuts as Russia strikes ahead of truce",
+   "link": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
+   "data": "2026-12-30T09:31:58+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "‘You’re risking your life’: experts give new year warning against buying weight-loss drugs from unregulated sellers",
+   "link": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
+   "data": "2026-12-30T09:33:30+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "Tanker hit at Saudi Arabian port",
+   "link": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+   "data": "2026-12-30T09:34:05+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "NPR World",
+   "titolo": "Historian shares what Cubans want for the island's future",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
+   "data": "2026-12-30T09:42:29+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "NPR World",
+   "titolo": "U.N. Security Council members condemn U.S. strikes on Cuba",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6095401/u-n-security-council-members-condemn-u-s-strikes-on-cuba",
+   "data": "2026-12-30T09:42:33+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+   "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+   "data": "2026-12-30T09:46:54+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "BBC World",
+   "titolo": "Adoption rights campaigner Philomena Lee dies",
+   "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+   "data": "2026-12-30T09:54:11+00:00"
   }
  ]
 }

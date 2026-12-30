@@ -8,7 +8,7 @@ verifica quali rispondono con un feed valido e recente. Scrive raccolta/cerca_fe
 gli indirizzi trovati si propongono a Marco.
 Come raccogli.py ci si presenta per quello che si è; un rifiuto (403, 429) si annota e si rispetta.
 """
-import os, re, sys, html
+import os, re, sys, html, json
 from datetime import datetime, timezone
 from urllib.parse import urljoin, urlparse
 
@@ -17,21 +17,9 @@ from raccogli import scarica, analizza  # stesso User-Agent e stesso parser dell
 
 RADICE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 
-# testata: pagine da cui partire (la prima è la homepage)
-DA_CERCARE = {
-    'Kyodo': ['https://english.kyodonews.net/'],
-    'Observer Research Foundation': ['https://www.orfonline.org/', 'https://www.orfonline.org/research'],
-    'Ojo Público': ['https://ojo-publico.com/'],
-    'The Wire': ['https://thewire.in/', 'https://thewire.in/category/diplomacy/all'],
-    'El Faro': ['https://elfaro.net/', 'https://elfaro.net/es'],
-    'ISS Africa': ['https://issafrica.org/', 'https://issafrica.org/iss-today'],
-    'Carnegie Middle East Center': ['https://carnegieendowment.org/middle-east',
-                                    'https://carnegieendowment.org/middle-east/diwan'],
-    'Carnegie Politika': ['https://carnegieendowment.org/russia-eurasia/politika'],
-    'Africa Is a Country': ['https://africasacountry.com/'],
-    "SEAE (Servizio europeo per l'azione esterna)": ['https://www.eeas.europa.eu/eeas/press-material_en',
-                                                      'https://www.eeas.europa.eu/'],
-}
+# Elenco da verificare in tools/cerca_feed.json: {testata: [pagine da cui partire, la prima è la homepage]}
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cerca_feed.json'), encoding='utf-8') as _f:
+    DA_CERCARE = json.load(_f)
 
 COMUNI = ['/feed', '/feed/', '/rss', '/rss/', '/rss.xml', '/feed.xml', '/atom.xml', '/index.xml', '/feeds/all.rss',
           '/rss/all', '/en/rss.xml']
@@ -95,6 +83,8 @@ def main():
             if n:
                 validi += 1
                 righe.append(f'- VALIDO {u} — {n} voci, ultima {info}')
+                if validi >= 2:
+                    break
             else:
                 righe.append(f'  - {u}: {info}')
         if not validi:

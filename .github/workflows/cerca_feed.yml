@@ -1,7 +1,7 @@
 name: Cerca feed
 
 # Da lanciare a mano (decisione di Marco, 30/12): cerca gli indirizzi nuovi dei feed che non funzionano più
-# (elenco in tools/cerca_feed.py) e scrive raccolta/cerca_feed.md. Non modifica tools/feed.json.
+# (elenco in tools/cerca_feed.json) e scrive raccolta/cerca_feed.md. Non modifica tools/feed.json.
 on:
   workflow_dispatch:
 

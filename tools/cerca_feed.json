@@ -1,71 +1,41 @@
 {
- "Japan Times": [
-  "https://www.japantimes.co.jp/"
+ "The Daily Star (Dacca)": [
+  "https://www.thedailystar.net/",
+  "https://www.thedailystar.net/news/bangladesh",
+  "https://www.thedailystar.net/news/bangladesh/politics"
  ],
- "NHK World": [
-  "https://www3.nhk.or.jp/nhkworld/en/news/"
+ "CBC (indirizzi alternativi)": [
+  "https://www.cbc.ca/rss/",
+  "https://www.cbc.ca/news/politics"
  ],
- "Mainichi (inglese)": [
-  "https://mainichi.jp/english/"
+ "Radio-Canada (Info)": [
+  "https://ici.radio-canada.ca/info"
  ],
- "Nippon.com": [
-  "https://www.nippon.com/en/"
+ "CTV News": [
+  "https://www.ctvnews.ca/"
  ],
- "Prothom Alo (inglese)": [
-  "https://en.prothomalo.com/"
+ "Global News": [
+  "https://globalnews.ca/"
  ],
- "Dhaka Tribune": [
-  "https://www.dhakatribune.com/"
+ "La Presse (Montréal)": [
+  "https://www.lapresse.ca/"
  ],
- "bdnews24": [
-  "https://bdnews24.com/"
+ "Le Devoir": [
+  "https://www.ledevoir.com/"
  ],
- "The Business Standard (Dacca)": [
-  "https://www.tbsnews.net/"
+ "National Post": [
+  "https://nationalpost.com/"
  ],
- "New Age (Dacca)": [
-  "https://www.newagebd.net/"
+ "Policy Options (IRPP)": [
+  "https://policyoptions.irpp.org/"
  ],
- "ThePrint (India)": [
-  "https://theprint.in/"
+ "Canadian Global Affairs Institute": [
+  "https://www.cgai.ca/"
  ],
- "Hindustan Times": [
-  "https://www.hindustantimes.com/"
+ "Macdonald-Laurier Institute": [
+  "https://macdonaldlaurier.ca/"
  ],
- "Carnegie India": [
-  "https://carnegieendowment.org/india"
- ],
- "The Express Tribune (Karachi)": [
-  "https://tribune.com.pk/"
- ],
- "Amu TV (Afghanistan)": [
-  "https://amu.tv/"
- ],
- "TOLOnews (Afghanistan)": [
-  "https://tolonews.com/"
- ],
- "Myanmar Now": [
-  "https://myanmar-now.org/en/"
- ],
- "DVB (Myanmar)": [
-  "https://english.dvb.no/"
- ],
- "Bangkok Post": [
-  "https://www.bangkokpost.com/"
- ],
- "Free Malaysia Today": [
-  "https://www.freemalaysiatoday.com/"
- ],
- "Tempo English (Indonesia)": [
-  "https://en.tempo.co/"
- ],
- "Taipei Times": [
-  "https://www.taipeitimes.com/"
- ],
- "VnExpress International": [
-  "https://e.vnexpress.net/"
- ],
- "Sixth Tone (Cina)": [
-  "https://www.sixthtone.com/"
+ "CIPS – Università di Ottawa": [
+  "https://www.cips-cepi.ca/"
  ]
 }

@@ -1,6 +1,36 @@
 [
  {
   "data": "2026-12-30",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti-Cuba: i democratici fissano al 5 gennaio il voto della Camera su una risoluzione congiunta sui poteri di guerra, che Trump dovrebbe bloccare con il veto",
+    "sintesi": "Il 29 dicembre il deputato Gregory Meeks, prossimo presidente della commissione Esteri della Camera, annuncia che i democratici, maggioranza in entrambe le Camere dal 3 gennaio, puntano a votare il 5 gennaio una risoluzione congiunta sui poteri di guerra per vietare nuove ostilità contro Cuba, preparata con il senatore Chris Coons, prossimo presidente della commissione Esteri del Senato. A differenza di una risoluzione concorrente, quella congiunta ha forza di legge ma può essere respinta con il veto presidenziale: Meeks prevede il veto del presidente Donald Trump e un successivo voto dei repubblicani sull'eventuale superamento. Il leader democratico Chuck Schumer aveva promesso il 28 dicembre una risoluzione analoga al Senato e audizioni sotto giuramento dei responsabili dell'amministrazione.",
+    "natura": "fatto",
+    "quando": "2026-12-29",
+    "fonti": [
+     {
+      "nome": "Politico",
+      "titolo": "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes",
+      "url": "https://www.politico.com/news/2026/12/29/dems-cuba-trump-war-powers-01229613"
+     },
+     {
+      "nome": "The Hill (dal feed)",
+      "titolo": "House to vote next week on Cuba war powers resolution limiting Trump",
+      "url": "https://thehill.com/homenews/house/6306450-house-democrats-plan-cuba-war-powers-resolution/"
+     },
+     {
+      "nome": "PBS NewsHour (testo AP)",
+      "titolo": "Democrats vow to restrain Trump on Cuba once they take power in Congress",
+      "url": "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-30_nordamerica"
+ },
+ {
+  "data": "2026-12-30",
   "area": "mena",
   "voci": [
    {

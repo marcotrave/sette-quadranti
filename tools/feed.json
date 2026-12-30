@@ -508,6 +508,78 @@
   "home": "https://theconversation.com/africa"
  },
  {
+  "area": "africa",
+  "testata": "Ayin (Sudan, inglese)",
+  "feed": "https://3ayin.com/en/feed/",
+  "home": "https://3ayin.com/en/"
+ },
+ {
+  "area": "africa",
+  "testata": "Ayin (Sudan, arabo)",
+  "feed": "https://3ayin.com/feed",
+  "home": "https://3ayin.com/"
+ },
+ {
+  "area": "africa",
+  "testata": "Sudans Post",
+  "feed": "https://www.sudanspost.com/feed/",
+  "home": "https://www.sudanspost.com/"
+ },
+ {
+  "area": "africa",
+  "testata": "Addis Fortune",
+  "feed": "https://addisfortune.news/feed/",
+  "home": "https://addisfortune.news/"
+ },
+ {
+  "area": "africa",
+  "testata": "Ethiopia Insight",
+  "feed": "https://www.ethiopia-insight.com/feed/",
+  "home": "https://www.ethiopia-insight.com/"
+ },
+ {
+  "area": "africa",
+  "testata": "Capital (Addis Abeba)",
+  "feed": "https://capitalethiopia.com/feed/",
+  "home": "https://www.capitalethiopia.com/"
+ },
+ {
+  "area": "africa",
+  "testata": "Daily Trust",
+  "feed": "https://dailytrust.com/feed/",
+  "home": "https://dailytrust.com/"
+ },
+ {
+  "area": "africa",
+  "testata": "Studio Tamani",
+  "feed": "https://www.studiotamani.org/feed/",
+  "home": "https://www.studiotamani.org/"
+ },
+ {
+  "area": "africa",
+  "testata": "Lefaso.net",
+  "feed": "https://lefaso.net/spip.php?page=backend",
+  "home": "https://lefaso.net/"
+ },
+ {
+  "area": "africa",
+  "testata": "The Citizen (Tanzania)",
+  "feed": "https://www.thecitizen.co.tz/tanzania/rss.xml",
+  "home": "https://www.thecitizen.co.tz/"
+ },
+ {
+  "area": "africa",
+  "testata": "The Independent (Uganda)",
+  "feed": "https://www.independent.co.ug/feed/",
+  "home": "https://www.independent.co.ug/"
+ },
+ {
+  "area": "africa",
+  "testata": "Garowe Online",
+  "feed": "https://www.garoweonline.com/feed/en",
+  "home": "https://www.garoweonline.com/"
+ },
+ {
   "area": "globale",
   "testata": "UN News",
   "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",

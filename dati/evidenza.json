@@ -1,13 +1,14 @@
 [
  {
-  "titolo": "Stati Uniti-Cuba: attacco militare e rottura delle relazioni",
-  "area": "latam",
-  "attiva": true,
-  "aperta": "2026-12-29",
+  "ordine": 13,
   "punto": [
    -82.35,
    23.13
   ],
+  "titolo": "Stati Uniti-Cuba: attacco militare e rottura delle relazioni",
+  "area": "latam",
+  "attiva": true,
+  "aperta": "2026-12-29",
   "cronologia": [
    {
     "data": "2026-12-28",
@@ -22,10 +23,27 @@
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169081"
      }
     ]
+   },
+   {
+    "data": "2026-12-29",
+    "testo": "Alla riunione d'urgenza del Consiglio di sicurezza gli Stati Uniti restano isolati: Russia, Cina e Francia parlano di violazione del diritto internazionale, il Regno Unito non appoggia il raid e solo la Colombia lo difende; nessuna decisione. La sera a Mar-a-Lago Trump riunisce i governi dello «Scudo delle Americhe», rivendica una «dottrina Monroe rafforzata» e avverte che la pazienza con Cuba «non è illimitata»; l'Avana nega di avere armi offensive e di trattare con Washington. I democratici fissano al 5 gennaio il voto della Camera su una risoluzione sui poteri di guerra.",
+    "fonti": [
+     {
+      "nome": "Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+     },
+     {
+      "nome": "EFE (via Infobae)",
+      "url": "https://www.infobae.com/america/agencias/2026/12/30/milei-y-bukele-respaldan-las-acciones-de-trump-en-cuba-y-defienden-su-politica-regional"
+     },
+     {
+      "nome": "Politico",
+      "url": "https://www.politico.com/news/2026/12/29/dems-cuba-trump-war-powers-01229613"
+     }
+    ]
    }
   ],
-  "id": "usa-cuba",
-  "ordine": 13
+  "id": "usa-cuba"
  },
  {
   "ordine": 11,
@@ -949,6 +967,20 @@
       "url": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/192332"
      }
     ]
+   },
+   {
+    "data": "2026-12-29",
+    "testo": "Gli Houthi rivendicano attacchi a depositi energetici di Najran e Jazan, a una stazione di pompaggio Aramco a est di Yanbu e all'aeroporto di Abha, non confermati da Riad, e ordinano l'evacuazione dei sette porti sauditi del mar Rosso, da Gedda a NEOM, minacciando le navi dirette lì. Li presentano come ritorsione per i raid su Ras Isa e su Mocha, dove secondo il loro ministero della Sanità sono morte 37 persone; il governo yemenita riconosciuto nega di aver colpito civili.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+     },
+     {
+      "nome": "Al-Monitor (testo Reuters)",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-airstrike-kills-28-mocha"
+     }
+    ]
    }
   ],
   "id": "yemen-arabia-saudita"
@@ -1745,6 +1777,20 @@
       "url": "http://www.aa.com.tr/en/africa/over-3-500-displaced-in-eastern-sudan-in-2-days-amid-worsening-insecurity-un/4173962"
      }
     ]
+   },
+   {
+    "data": "2026-12-29",
+    "testo": "La Lega araba, in sessione straordinaria dei ministri degli Esteri, approva all'unanimità la risoluzione proposta da Khartoum che condanna gli attacchi attribuiti all'Etiopia, riconosce al Sudan il diritto alla difesa individuale o collettiva e chiede ad Addis Abeba di allontanare le RSF dal confine; l'Etiopia nega ogni sostegno alle RSF.",
+    "fonti": [
+     {
+      "nome": "Sudan Tribune",
+      "url": "https://sudantribune.net/article/322896"
+     },
+     {
+      "nome": "RFI",
+      "url": "https://www.rfi.fr/fr/afrique/20261229-soudan-la-ligue-arabe-condamne-%C3%A0-l-unanimit%C3%A9-l-agression-%C3%A9thiopienne"
+     }
+    ]
    }
   ],
   "id": "guerra-sudan"
@@ -1851,6 +1897,20 @@
      {
       "nome": "Ufficio del comandante in capo delle forze armate del Myanmar (voce ufficiale)",
       "url": "http://www.cincds.gov.mm/tatmadaw-columns-completely-recapture-mindat-township-and-surrounding-areas-chin-state-temporarily"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-29",
+    "testo": "Il governo militare tiene dal 28 al 30 dicembre in nove città consultazioni regionali verso la Conferenza di pace dell'Unione del 5-9 febbraio 2027, senza invitare Kachin Independence Army, Karen National Union e Arakan Army; il 29 la sessione di Loikaw viene sospesa dopo un attacco di droni e razzi artigianali non rivendicato, senza vittime secondo i partecipanti.",
+    "fonti": [
+     {
+      "nome": "The Irrawaddy (Myanmar, in esilio)",
+      "url": "https://www.irrawaddy.com/news/burma/myanmar-regimes-peace-conference-in-loikaw-halted-by-attack.html"
+     },
+     {
+      "nome": "Eleven Media (Yangon)",
+      "url": "https://elevenmyanmar.com/news/kayah-state-peace-conference-targeted-in-suicide-drone-attack"
      }
     ]
    }
@@ -3254,6 +3314,20 @@
      {
       "nome": "Gulf News (Dubai, filogovernativo)",
       "url": "http://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-29",
+    "testo": "Il Parlamento sudcoreano estende fino a fine 2027 la missione navale Cheonghae e ne allarga l'area alle acque a sud dell'Oman, con un aereo da pattugliamento e mezzi antimine; Teheran avverte che Seul ne porterà le conseguenze. La Marina dei Pasdaran sostiene che altre tre petroliere hanno urtato mine nello Stretto su rotte «non autorizzate», senza identificarle.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "url": "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-navy-says-3-tankers-hit-sea-mines-in-strait-of-hormuz/4174120"
      }
     ]
    }

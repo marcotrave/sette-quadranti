@@ -1,0 +1,34 @@
+name: Cerca feed
+
+# Da lanciare a mano (decisione di Marco, 30/12): cerca gli indirizzi nuovi dei feed che non funzionano più
+# (elenco in tools/cerca_feed.py) e scrive raccolta/cerca_feed.md. Non modifica tools/feed.json.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: raccolta
+  cancel-in-progress: false
+
+jobs:
+  cerca:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cerca i feed
+        run: python3 tools/cerca_feed.py
+      - name: Pubblica il risultato
+        run: |
+          git config user.name "Sette quadranti (raccolta)"
+          git config user.email "noreply@github.com"
+          git add raccolta/cerca_feed.md
+          if git diff --cached --quiet; then echo "Niente di nuovo"; exit 0; fi
+          git commit -q -m "Ricerca feed $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1

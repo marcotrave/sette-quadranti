@@ -1,13 +1,13 @@
-# Raccolta feed — 2026-12-30 22:28 UTC
+# Raccolta feed — 2026-12-30 22:43 UTC
 
-Feed funzionanti: 134 su 139. Voci delle ultime 36 ore: 2354.
+Feed funzionanti: 131 su 140. Voci delle ultime 36 ore: 2311.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
 | africa | Actualite.cd | OK | 10 | 10 |  |
 | africa | Addis Fortune | OK | 0 | 12 |  |
 | africa | African Arguments | OK | 1 | 10 |  |
-| africa | Amani Africa | ERRORE | 0 | 0 | URLError: <urlopen error timed out> |
+| africa | Amani Africa | ERRORE | 0 | 0 | HTTPError: HTTP Error 415: Unsupported Media Type |
 | africa | Ayin (Sudan, arabo) | OK | 2 | 30 |  |
 | africa | Ayin (Sudan, inglese) | OK | 1 | 21 |  |
 | africa | Capital (Addis Abeba) | OK | 4 | 4 |  |
@@ -15,7 +15,7 @@ Feed funzionanti: 134 su 139. Voci delle ultime 36 ore: 2354.
 | africa | Daily Trust | OK | 14 | 14 |  |
 | africa | Ethiopia Insight | OK | 0 | 9 |  |
 | africa | Garowe Online | OK | 15 | 30 |  |
-| africa | Lefaso.net | OK | 47 | 83 |  |
+| africa | Lefaso.net | ERRORE | 0 | 0 | HTTPError: HTTP Error 415: Unsupported Media Type |
 | africa | Mail & Guardian | OK | 3 | 50 | (feed scoperto: https://mg.co.za/atom/) |
 | africa | Premium Times | OK | 15 | 15 |  |
 | africa | RFI Afrique | OK | 20 | 23 |  |
@@ -39,7 +39,7 @@ Feed funzionanti: 134 su 139. Voci delle ultime 36 ore: 2354.
 | europa | Novaya Gazeta Europe | OK | 48 | 100 |  |
 | europa | OC Media | OK | 13 | 16 |  |
 | europa | OSW | OK | 0 | 10 |  |
-| europa | RFE/RL | OK | 11 | 20 | (feed scoperto: https://www.rferl.org/api/) |
+| europa | RFE/RL | OK | 10 | 20 | (feed scoperto: https://www.rferl.org/api/) |
 | europa | Rapporteur (ex Euractiv) | OK | 14 | 100 |  |
 | europa | The Moscow Times | OK | 13 | 50 |  |
 | europa | The Times of Central Asia | OK | 10 | 10 |  |
@@ -54,7 +54,7 @@ Feed funzionanti: 134 su 139. Voci delle ultime 36 ore: 2354.
 | globale | Security Council Report | OK | 1 | 10 |  |
 | globale | UN News | OK | 7 | 30 |  |
 | indopacifico | Amu TV (Afghanistan, in esilio) | OK | 10 | 10 |  |
-| indopacifico | Asia Pacific Report | OK | 3 | 50 |  |
+| indopacifico | Asia Pacific Report | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
 | indopacifico | CNA Singapore | OK | 20 | 20 |  |
 | indopacifico | Dawn | OK | 27 | 27 |  |
 | indopacifico | Focus Taiwan (agenzia statale) | OK | 23 | 41 |  |
@@ -63,27 +63,27 @@ Feed funzionanti: 134 su 139. Voci delle ultime 36 ore: 2354.
 | indopacifico | Islands Business | OK | 3 | 12 |  |
 | indopacifico | Japan Times | OK | 30 | 30 |  |
 | indopacifico | Lowy Interpreter | OK | 0 | 50 |  |
-| indopacifico | Myanmar Now (in esilio) | OK | 3 | 10 |  |
+| indopacifico | Myanmar Now (in esilio) | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | indopacifico | Nippon.com | OK | 2 | 20 |  |
 | indopacifico | Rappler | OK | 10 | 10 |  |
-| indopacifico | Scroll | OK | 32 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
+| indopacifico | Scroll | OK | 31 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
 | indopacifico | South China Morning Post | OK | 50 | 50 |  |
 | indopacifico | Taipei Times (gruppo Liberty Times, vicino al DPP) | OK | 50 | 50 |  |
 | indopacifico | The Daily Star | OK | 0 | 10 |  |
 | indopacifico | The Diplomat | OK | 20 | 96 |  |
 | indopacifico | The Irrawaddy | OK | 5 | 10 |  |
 | indopacifico | Yonhap | OK | 70 | 94 |  |
-| latam | 14ymedio (Cuba) | OK | 28 | 169 |  |
+| latam | 14ymedio (Cuba) | OK | 27 | 169 |  |
 | latam | Agência Brasil | OK | 10 | 10 |  |
 | latam | Agência Pública | OK | 1 | 10 |  |
 | latam | Animal Político | ERRORE | 0 | 0 | HTTPError: HTTP Error 530: <none> |
 | latam | CIPER | OK | 11 | 16 |  |
-| latam | Confidencial | OK | 8 | 60 |  |
+| latam | Confidencial | OK | 9 | 60 |  |
 | latam | Divergentes (Nicaragua) | OK | 1 | 10 |  |
 | latam | El Comercio (Quito) | OK | 20 | 20 |  |
 | latam | El Diario (Venezuela) | OK | 12 | 12 |  |
 | latam | El País América | OK | 76 | 107 |  |
-| latam | Expansión Política (Messico) | OK | 29 | 47 |  |
+| latam | Expansión Política (Messico) | OK | 30 | 47 |  |
 | latam | Granma (Cuba, voce ufficiale) | OK | 28 | 30 |  |
 | latam | InSight Crime | OK | 2 | 11 |  |
 | latam | Infobae América | OK | 100 | 100 |  |
@@ -99,17 +99,17 @@ Feed funzionanti: 134 su 139. Voci delle ultime 36 ore: 2354.
 | latam | Pie de Página (Messico) | OK | 0 | 10 |  |
 | latam | Plaza Pública (Guatemala) | OK | 1 | 10 |  |
 | latam | Poder360 (Brasile) | OK | 10 | 10 |  |
-| latam | Razón Pública | OK | 0 | 10 |  |
+| latam | Razón Pública | ERRORE | 0 | 0 | feed vuoto o non riconosciuto |
 | latam | Runrunes (Venezuela) | OK | 8 | 8 |  |
 | mena | Al Jazeera | OK | 25 | 25 |  |
 | mena | Al-Monitor | OK | 20 | 20 |  |
 | mena | Al-Quds (Gerusalemme Est) | OK | 30 | 30 |  |
 | mena | Amwaj.media | OK | 5 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 91 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 90 | 300 |  |
 | mena | Enab Baladi | OK | 6 | 20 |  |
 | mena | IRNA (Iran, voce ufficiale) | OK | 30 | 30 |  |
-| mena | IranWire (in esilio) | OK | 0 | 329 |  |
+| mena | IranWire (in esilio) | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | mena | Israel Hayom (destra, vicino a Netanyahu) | OK | 10 | 10 |  |
 | mena | Kurdistan24 (Erbil, vicina al KDP) | OK | 48 | 87 |  |
 | mena | Libya Herald | OK | 9 | 50 |  |
@@ -119,17 +119,18 @@ Feed funzionanti: 134 su 139. Voci delle ultime 36 ore: 2354.
 | mena | Nawaat | OK | 4 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
 | mena | Shafaq News (Iraq) | OK | 25 | 25 |  |
-| mena | Syria Direct | OK | 0 | 10 |  |
+| mena | Syria Direct | ERRORE | 0 | 0 | HTTPError: HTTP Error 415: Unsupported Media Type |
 | mena | The National (Abu Dhabi, filogovernativo) | OK | 87 | 100 |  |
 | mena | The New Arab | OK | 66 | 102 |  |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 9 | 15 |  |
-| nordamerica | CBC Politics | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
-| nordamerica | CBC World | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
 | nordamerica | Defense One | OK | 3 | 23 |  |
+| nordamerica | Global News (Canada) | OK | 10 | 10 |  |
 | nordamerica | Lawfare | OK | 3 | 3 |  |
+| nordamerica | Macdonald-Laurier Institute (Ottawa, conservatore) | OK | 1 | 150 |  |
 | nordamerica | NPR Politics | OK | 10 | 10 |  |
 | nordamerica | PBS NewsHour Politics | OK | 7 | 20 |  |
+| nordamerica | Policy Options (IRPP, Montréal) | OK | 0 | 25 |  |
 | nordamerica | Politico | OK | 2 | 30 |  |
 | nordamerica | Responsible Statecraft (Quincy) | OK | 5 | 30 |  |
 | nordamerica | The Hill | OK | 100 | 100 |  |
@@ -142,4 +143,4 @@ Feed funzionanti: 134 su 139. Voci delle ultime 36 ore: 2354.
 | trasversale | NPR World | OK | 10 | 10 |  |
 | trasversale | PBS NewsHour | OK | 20 | 20 |  |
 | trasversale | RFI (en) | OK | 10 | 22 |  |
-| trasversale | The Guardian World | OK | 30 | 45 |  |
+| trasversale | The Guardian World | OK | 31 | 45 |  |

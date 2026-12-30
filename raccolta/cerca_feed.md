@@ -1,272 +1,298 @@
-# Ricerca dei feed — 2026-12-30 17:42 UTC
+# Ricerca dei feed — 2026-12-30 22:20 UTC
 
 Per ogni testata: pagine lette, feed candidati e quelli che rispondono con voci (numero, data più recente).
 Gli indirizzi validi vanno proposti a Marco prima di cambiare tools/feed.json.
 
-## Haaretz (Israele)
-- pagina https://www.haaretz.com/: letta, 1464985 byte, titolo «Haaretz | Israel News, the Middle East and the Jewish World », 3 link a feed
-  - https://www.haaretz.com/#icn-rss: nessuna voce (text/html)
-  - https://www.haaretz.com/haaretz-labels/2023-03-05/ty-article-labels/.premium/soil-full-of-surprises-a-fungus-which-feeds-plants-can-save-the-planet/00000186-b173-dfef-a9c6-f57308490000: nessuna voce (text/html)
-  - https://www.haaretz.com/feed: HTTPError: HTTP Error 404: Not Found
-  - https://www.haaretz.com/feed/: HTTPError: HTTP Error 404: Not Found
-  - https://www.haaretz.com/rss: HTTPError: HTTP Error 404: Not Found
-  - https://www.haaretz.com/rss/: HTTPError: HTTP Error 404: Not Found
-  - https://www.haaretz.com/rss.xml: HTTPError: HTTP Error 404: Not Found
-  - https://www.haaretz.com/feed.xml: HTTPError: HTTP Error 404: Not Found
-  - https://www.haaretz.com/atom.xml: HTTPError: HTTP Error 404: Not Found
-  - https://www.haaretz.com/index.xml: HTTPError: HTTP Error 404: Not Found
-  - https://www.haaretz.com/feeds/all.rss: HTTPError: HTTP Error 404: Not Found
-  - https://www.haaretz.com/rss/all: HTTPError: HTTP Error 404: Not Found
-  - https://www.haaretz.com/en/rss.xml: HTTPError: HTTP Error 404: Not Found
-- nessun feed valido tra 13 indirizzi provati
+## Japan Times
+- pagina https://www.japantimes.co.jp/: letta, 330771 byte, titolo «The Japan Times - News On Japan, Business News, Opinion, Spo», 1 link a feed
+- VALIDO https://www.japantimes.co.jp/feed/ — 30 voci, ultima 2026-12-30
+- VALIDO https://www.japantimes.co.jp/feed — 30 voci, ultima 2026-12-30
 
-## Jerusalem Post (Israele)
-- pagina https://www.jpost.com/: letta, 778145 byte, titolo «The Jerusalem Post - All News from the Middle East, Israel, », 1 link a feed
-  - https://www.jpost.com/rss: nessuna voce (text/html)
-  - https://www.jpost.com/feed: HTTPError: HTTP Error 404: Not Found
-  - https://www.jpost.com/feed/: HTTPError: HTTP Error 404: Not Found
-  - https://www.jpost.com/rss/: nessuna voce (text/html)
-  - https://www.jpost.com/rss.xml: HTTPError: HTTP Error 404: Not Found
-  - https://www.jpost.com/feed.xml: HTTPError: HTTP Error 404: Not Found
-  - https://www.jpost.com/atom.xml: HTTPError: HTTP Error 404: Not Found
-  - https://www.jpost.com/index.xml: HTTPError: HTTP Error 404: Not Found
-  - https://www.jpost.com/feeds/all.rss: HTTPError: HTTP Error 404: Not Found
-  - https://www.jpost.com/rss/all: HTTPError: HTTP Error 404: Not Found
-  - https://www.jpost.com/en/rss.xml: HTTPError: HTTP Error 404: Not Found
+## NHK World
+- pagina https://www3.nhk.or.jp/nhkworld/en/news/: TimeoutError: The read operation timed out
+  - https://www3.nhk.or.jp/feed: TimeoutError: The read operation timed out
+  - https://www3.nhk.or.jp/feed/: HTTPError: HTTP Error 404: Not Found
+  - https://www3.nhk.or.jp/rss: TimeoutError: The read operation timed out
+  - https://www3.nhk.or.jp/rss/: HTTPError: HTTP Error 404: Not Found
+  - https://www3.nhk.or.jp/rss.xml: TimeoutError: The read operation timed out
+  - https://www3.nhk.or.jp/feed.xml: TimeoutError: The read operation timed out
+  - https://www3.nhk.or.jp/atom.xml: TimeoutError: The read operation timed out
+  - https://www3.nhk.or.jp/index.xml: TimeoutError: The read operation timed out
+  - https://www3.nhk.or.jp/feeds/all.rss: TimeoutError: The read operation timed out
+  - https://www3.nhk.or.jp/rss/all: HTTPError: HTTP Error 404: Not Found
+  - https://www3.nhk.or.jp/en/rss.xml: HTTPError: HTTP Error 404: Not Found
 - nessun feed valido tra 11 indirizzi provati
 
-## Israel Hayom (Israele)
-- pagina https://www.israelhayom.com/: HTTPError: HTTP Error 403: Forbidden
-- VALIDO https://www.israelhayom.com/feed — 10 voci, ultima 2026-12-30
-- VALIDO https://www.israelhayom.com/feed/ — 10 voci, ultima 2026-12-30
+## Mainichi (inglese)
+- pagina https://mainichi.jp/english/: letta, 52321 byte, titolo «The Mainichi - Japan Daily News», 1 link a feed
+  - https://mainichi.jp/english/rss/: nessuna voce (text/html)
+  - https://mainichi.jp/feed: HTTPError: HTTP Error 404: Not Found
+  - https://mainichi.jp/feed/: HTTPError: HTTP Error 404: Not Found
+  - https://mainichi.jp/rss: nessuna voce (text/html)
+  - https://mainichi.jp/rss/: nessuna voce (text/html)
+  - https://mainichi.jp/rss.xml: HTTPError: HTTP Error 404: Not Found
+  - https://mainichi.jp/feed.xml: HTTPError: HTTP Error 404: Not Found
+  - https://mainichi.jp/atom.xml: HTTPError: HTTP Error 404: Not Found
+  - https://mainichi.jp/index.xml: HTTPError: HTTP Error 404: Not Found
+  - https://mainichi.jp/feeds/all.rss: HTTPError: HTTP Error 404: Not Found
+  - https://mainichi.jp/rss/all: HTTPError: HTTP Error 404: Not Found
+  - https://mainichi.jp/en/rss.xml: HTTPError: HTTP Error 404: Not Found
+- nessun feed valido tra 12 indirizzi provati
 
-## i24NEWS (Israele)
-- pagina https://www.i24news.tv/en: letta, 227848 byte, titolo «i24NEWS - Breaking news from the Middle East, Israel and aro», 0 link a feed
-  - https://www.i24news.tv/feed: HTTPError: HTTP Error 404: Not Found
-  - https://www.i24news.tv/feed/: HTTPError: HTTP Error 404: Not Found
-  - https://www.i24news.tv/rss: HTTPError: HTTP Error 404: Not Found
-  - https://www.i24news.tv/rss/: HTTPError: HTTP Error 404: Not Found
-  - https://www.i24news.tv/rss.xml: HTTPError: HTTP Error 404: Not Found
-  - https://www.i24news.tv/feed.xml: HTTPError: HTTP Error 404: Not Found
-  - https://www.i24news.tv/atom.xml: nessuna voce (text/html)
-  - https://www.i24news.tv/index.xml: nessuna voce (text/html)
-  - https://www.i24news.tv/feeds/all.rss: nessuna voce (text/html)
-  - https://www.i24news.tv/rss/all: nessuna voce (text/html)
-  - https://www.i24news.tv/en/rss.xml: nessuna voce (text/html)
+## Nippon.com
+- pagina https://www.nippon.com/en/: letta, 103250 byte, titolo «Nippon.com | Your Doorway to Japan», 2 link a feed
+- VALIDO https://www.nippon.com/list/feed/rss_en — 20 voci, ultima 2026-12-30
+  - https://www.nippon.com/feed: HTTPError: HTTP Error 404: Not Found
+  - https://www.nippon.com/feed/: HTTPError: HTTP Error 404: Not Found
+  - https://www.nippon.com/rss: HTTPError: HTTP Error 404: Not Found
+  - https://www.nippon.com/rss/: HTTPError: HTTP Error 404: Not Found
+  - https://www.nippon.com/rss.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.nippon.com/feed.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.nippon.com/atom.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.nippon.com/index.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.nippon.com/feeds/all.rss: HTTPError: HTTP Error 404: Not Found
+  - https://www.nippon.com/rss/all: HTTPError: HTTP Error 404: Not Found
+  - https://www.nippon.com/en/rss.xml: HTTPError: HTTP Error 404: Not Found
+
+## Prothom Alo (inglese)
+- pagina https://en.prothomalo.com/: letta, 1786508 byte, titolo «English Newspaper | Most Popular English News in BD | Protho», 0 link a feed
+  - https://en.prothomalo.com/feed: nessuna voce (text/xml)
+  - https://en.prothomalo.com/feed/: nessuna voce (text/xml)
+  - https://en.prothomalo.com/rss: HTTPError: HTTP Error 404: Not Found
+  - https://en.prothomalo.com/rss/: HTTPError: HTTP Error 404: Not Found
+  - https://en.prothomalo.com/rss.xml: HTTPError: HTTP Error 404: Not Found
+  - https://en.prothomalo.com/feed.xml: HTTPError: HTTP Error 404: Not Found
+  - https://en.prothomalo.com/atom.xml: HTTPError: HTTP Error 404: Not Found
+  - https://en.prothomalo.com/index.xml: HTTPError: HTTP Error 404: Not Found
+  - https://en.prothomalo.com/feeds/all.rss: HTTPError: HTTP Error 404: Not Found
+  - https://en.prothomalo.com/rss/all: HTTPError: HTTP Error 404: Not Found
+  - https://en.prothomalo.com/en/rss.xml: HTTPError: HTTP Error 404: Not Found
 - nessun feed valido tra 11 indirizzi provati
 
-## Shafaq News (Iraq)
-- pagina https://shafaq.com/en: letta, 372096 byte, titolo «Shafaq News | Latest breaking news in Iraq and the world», 14 link a feed
-- VALIDO https://shafaq.com/en?rss=1 — 25 voci, ultima 2026-12-30
-- VALIDO https://shafaq.com/en/Kurdistan?rss=1 — 25 voci, ultima 2026-12-30
-
-## Rudaw (Kurdistan iracheno)
-- pagina https://www.rudaw.net/english: letta, 731336 byte, titolo «Rudaw | News, Politics, Culture», 0 link a feed
-  - https://www.rudaw.net/feed: nessuna voce (text/html)
-  - https://www.rudaw.net/feed/: nessuna voce (text/html)
-  - https://www.rudaw.net/rss: nessuna voce (text/html)
-  - https://www.rudaw.net/rss/: nessuna voce (text/html)
-  - https://www.rudaw.net/rss.xml: HTTPError: HTTP Error 404: Not Found
-  - https://www.rudaw.net/feed.xml: HTTPError: HTTP Error 404: Not Found
-  - https://www.rudaw.net/atom.xml: HTTPError: HTTP Error 404: Not Found
-  - https://www.rudaw.net/index.xml: HTTPError: HTTP Error 404: Not Found
-  - https://www.rudaw.net/feeds/all.rss: HTTPError: HTTP Error 404: Not Found
-  - https://www.rudaw.net/rss/all: nessuna voce (text/html)
-  - https://www.rudaw.net/en/rss.xml: HTTPError: HTTP Error 404: Not Found
+## Dhaka Tribune
+- pagina https://www.dhakatribune.com/: HTTPError: HTTP Error 403: Forbidden
+  - https://www.dhakatribune.com/feed: HTTPError: HTTP Error 403: Forbidden
+  - https://www.dhakatribune.com/feed/: HTTPError: HTTP Error 403: Forbidden
+  - https://www.dhakatribune.com/rss: HTTPError: HTTP Error 403: Forbidden
+  - https://www.dhakatribune.com/rss/: HTTPError: HTTP Error 403: Forbidden
+  - https://www.dhakatribune.com/rss.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://www.dhakatribune.com/feed.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://www.dhakatribune.com/atom.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://www.dhakatribune.com/index.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://www.dhakatribune.com/feeds/all.rss: HTTPError: HTTP Error 403: Forbidden
+  - https://www.dhakatribune.com/rss/all: HTTPError: HTTP Error 403: Forbidden
+  - https://www.dhakatribune.com/en/rss.xml: HTTPError: HTTP Error 403: Forbidden
 - nessun feed valido tra 11 indirizzi provati
 
-## Kurdistan24
-- pagina https://www.kurdistan24.net/en: letta, 211015 byte, titolo «Kurdistan24», 0 link a feed
-  - https://www.kurdistan24.net/feed: nessuna voce (text/html)
-  - https://www.kurdistan24.net/feed/: nessuna voce (text/html)
-  - https://www.kurdistan24.net/rss: nessuna voce (text/html)
-  - https://www.kurdistan24.net/rss/: nessuna voce (text/html)
-  - https://www.kurdistan24.net/rss.xml: nessuna voce (text/html)
-  - https://www.kurdistan24.net/feed.xml: nessuna voce (text/html)
-  - https://www.kurdistan24.net/atom.xml: nessuna voce (text/html)
-  - https://www.kurdistan24.net/index.xml: nessuna voce (text/html)
-  - https://www.kurdistan24.net/feeds/all.rss: nessuna voce (text/html)
-  - https://www.kurdistan24.net/rss/all: nessuna voce (text/html)
-- VALIDO https://www.kurdistan24.net/en/rss.xml — 87 voci, ultima 2026-12-30
-
-## Al-Masdar Online (Yemen)
-- pagina https://al-masdaronline.net/: letta, 114 byte, titolo «-», 0 link a feed
-  - https://al-masdaronline.net/feed: nessuna voce (text/html)
-  - https://al-masdaronline.net/feed/: nessuna voce (text/html)
-  - https://al-masdaronline.net/rss: nessuna voce (text/html)
-  - https://al-masdaronline.net/rss/: nessuna voce (text/html)
-  - https://al-masdaronline.net/rss.xml: nessuna voce (text/html)
-  - https://al-masdaronline.net/feed.xml: nessuna voce (text/html)
-  - https://al-masdaronline.net/atom.xml: nessuna voce (text/html)
-  - https://al-masdaronline.net/index.xml: nessuna voce (text/html)
-  - https://al-masdaronline.net/feeds/all.rss: nessuna voce (text/html)
-  - https://al-masdaronline.net/rss/all: nessuna voce (text/html)
-  - https://al-masdaronline.net/en/rss.xml: nessuna voce (text/html)
+## bdnews24
+- pagina https://bdnews24.com/: letta, 347076 byte, titolo «bdnews24.com - Latest News | বাংলা খবর ও সর্বশেষ সংবাদ», 0 link a feed
+  - https://bdnews24.com/feed: nessuna voce (text/html)
+  - https://bdnews24.com/feed/: nessuna voce (text/html)
+  - https://bdnews24.com/rss: nessuna voce (text/html)
+  - https://bdnews24.com/rss/: nessuna voce (text/html)
+  - https://bdnews24.com/rss.xml: nessuna voce (text/html)
+  - https://bdnews24.com/feed.xml: nessuna voce (text/html)
+  - https://bdnews24.com/atom.xml: nessuna voce (text/html)
+  - https://bdnews24.com/index.xml: nessuna voce (text/html)
+  - https://bdnews24.com/feeds/all.rss: nessuna voce (text/html)
+  - https://bdnews24.com/rss/all: nessuna voce (text/html)
+  - https://bdnews24.com/en/rss.xml: nessuna voce (text/html)
 - nessun feed valido tra 11 indirizzi provati
 
-## South24 (Yemen)
-- pagina https://south24.net/news/: letta, 93793 byte, titolo «مركز سوث24», 0 link a feed
-  - https://south24.net/feed: HTTPError: HTTP Error 404: Not Found
-  - https://south24.net/feed/: HTTPError: HTTP Error 404: Not Found
-  - https://south24.net/rss: HTTPError: HTTP Error 404: Not Found
-  - https://south24.net/rss/: HTTPError: HTTP Error 404: Not Found
-  - https://south24.net/rss.xml: HTTPError: HTTP Error 404: Not Found
-  - https://south24.net/feed.xml: HTTPError: HTTP Error 404: Not Found
-  - https://south24.net/atom.xml: HTTPError: HTTP Error 404: Not Found
-  - https://south24.net/index.xml: HTTPError: HTTP Error 404: Not Found
-  - https://south24.net/feeds/all.rss: HTTPError: HTTP Error 404: Not Found
-  - https://south24.net/rss/all: HTTPError: HTTP Error 404: Not Found
-  - https://south24.net/en/rss.xml: HTTPError: HTTP Error 404: Not Found
+## The Business Standard (Dacca)
+- pagina https://www.tbsnews.net/: letta, 239729 byte, titolo «The Business Standard | Bangladesh Newspapers | English Dail», 0 link a feed
+  - https://www.tbsnews.net/feed: HTTPError: HTTP Error 404: Not Found
+  - https://www.tbsnews.net/feed/: HTTPError: HTTP Error 404: Not Found
+  - https://www.tbsnews.net/rss: HTTPError: HTTP Error 404: Not Found
+  - https://www.tbsnews.net/rss/: HTTPError: HTTP Error 404: Not Found
+- VALIDO https://www.tbsnews.net/rss.xml — 10 voci, ultima 2021-11-12
+  - https://www.tbsnews.net/feed.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.tbsnews.net/atom.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.tbsnews.net/index.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.tbsnews.net/feeds/all.rss: HTTPError: HTTP Error 404: Not Found
+  - https://www.tbsnews.net/rss/all: HTTPError: HTTP Error 404: Not Found
+  - https://www.tbsnews.net/en/rss.xml: HTTPError: HTTP Error 404: Not Found
+
+## New Age (Dacca)
+- pagina https://www.newagebd.net/: HTTPError: HTTP Error 403: Forbidden
+  - https://www.newagebd.net/feed: HTTPError: HTTP Error 403: Forbidden
+  - https://www.newagebd.net/feed/: HTTPError: HTTP Error 403: Forbidden
+  - https://www.newagebd.net/rss: HTTPError: HTTP Error 403: Forbidden
+  - https://www.newagebd.net/rss/: HTTPError: HTTP Error 403: Forbidden
+  - https://www.newagebd.net/rss.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://www.newagebd.net/feed.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://www.newagebd.net/atom.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://www.newagebd.net/index.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://www.newagebd.net/feeds/all.rss: HTTPError: HTTP Error 403: Forbidden
+  - https://www.newagebd.net/rss/all: HTTPError: HTTP Error 403: Forbidden
+  - https://www.newagebd.net/en/rss.xml: HTTPError: HTTP Error 403: Forbidden
 - nessun feed valido tra 11 indirizzi provati
 
-## IranWire
-- pagina https://iranwire.com/en/: letta, 138317 byte, titolo «IranWire», 3 link a feed
-- VALIDO https://iranwire.com/en/feed/ — 329 voci, ultima 2026-12-24
-- VALIDO https://iranwire.com/feed/ — 928 voci, ultima 2026-12-30
-
-## Tasnim (Iran, voce ufficiale)
-- pagina https://www.tasnimnews.com/en: URLError: <urlopen error [Errno -2] Name or service not known>
-  - https://www.tasnimnews.com/feed: URLError: <urlopen error [Errno -2] Name or service not known>
-  - https://www.tasnimnews.com/feed/: URLError: <urlopen error [Errno -2] Name or service not known>
-  - https://www.tasnimnews.com/rss: URLError: <urlopen error [Errno -2] Name or service not known>
-  - https://www.tasnimnews.com/rss/: URLError: <urlopen error [Errno -2] Name or service not known>
-  - https://www.tasnimnews.com/rss.xml: URLError: <urlopen error [Errno -2] Name or service not known>
-  - https://www.tasnimnews.com/feed.xml: URLError: <urlopen error [Errno -2] Name or service not known>
-  - https://www.tasnimnews.com/atom.xml: URLError: <urlopen error [Errno -2] Name or service not known>
-  - https://www.tasnimnews.com/index.xml: URLError: <urlopen error [Errno -2] Name or service not known>
-  - https://www.tasnimnews.com/feeds/all.rss: URLError: <urlopen error [Errno -2] Name or service not known>
-  - https://www.tasnimnews.com/rss/all: URLError: <urlopen error [Errno -2] Name or service not known>
-  - https://www.tasnimnews.com/en/rss.xml: URLError: <urlopen error [Errno -2] Name or service not known>
+## ThePrint (India)
+- pagina https://theprint.in/: letta, 1853 byte, titolo «Just a moment…», 0 link a feed
+  - https://theprint.in/feed: nessuna voce (text/html)
+  - https://theprint.in/feed/: nessuna voce (text/html)
+  - https://theprint.in/rss: nessuna voce (text/html)
+  - https://theprint.in/rss/: nessuna voce (text/html)
+  - https://theprint.in/rss.xml: HTTPError: HTTP Error 404: Not Found
+  - https://theprint.in/feed.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://theprint.in/atom.xml: HTTPError: HTTP Error 404: Not Found
+  - https://theprint.in/index.xml: HTTPError: HTTP Error 404: Not Found
+  - https://theprint.in/feeds/all.rss: nessuna voce (text/html)
+  - https://theprint.in/rss/all: nessuna voce (text/html)
+  - https://theprint.in/en/rss.xml: HTTPError: HTTP Error 404: Not Found
 - nessun feed valido tra 11 indirizzi provati
 
-## IRNA (Iran, voce ufficiale)
-- pagina https://en.irna.ir/: letta, 6137 byte, titolo «», 0 link a feed
-  - https://en.irna.ir/feed: nessuna voce (text/html)
-  - https://en.irna.ir/feed/: nessuna voce (text/html)
-- VALIDO https://en.irna.ir/rss — 30 voci, ultima 2026-12-30
-  - https://en.irna.ir/rss/: nessuna voce (text/html)
-  - https://en.irna.ir/rss.xml: nessuna voce (text/html)
-  - https://en.irna.ir/feed.xml: nessuna voce (text/html)
-  - https://en.irna.ir/atom.xml: nessuna voce (text/html)
-  - https://en.irna.ir/index.xml: nessuna voce (text/html)
-  - https://en.irna.ir/feeds/all.rss: nessuna voce (text/html)
-  - https://en.irna.ir/rss/all: nessuna voce (text/html)
-  - https://en.irna.ir/en/rss.xml: nessuna voce (text/html)
+## Hindustan Times
+- pagina https://www.hindustantimes.com/: letta, 1090379 byte, titolo «Hindustan Times: Breaking News, Latest News, India News, Wor», 4 link a feed
+  - https://www.hindustantimes.com/rss: nessuna voce (text/html)
+  - https://www.hindustantimes.com/games/quiz/feed: nessuna voce (text/html)
+  - https://www.hindustantimes.com/feed: HTTPError: HTTP Error 410: Gone
+  - https://www.hindustantimes.com/feed/: HTTPError: HTTP Error 410: Gone
+  - https://www.hindustantimes.com/rss/: nessuna voce (text/html)
+  - https://www.hindustantimes.com/rss.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.hindustantimes.com/feed.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.hindustantimes.com/atom.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.hindustantimes.com/index.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.hindustantimes.com/feeds/all.rss: HTTPError: HTTP Error 404: Not Found
+  - https://www.hindustantimes.com/rss/all: HTTPError: HTTP Error 404: Not Found
+  - https://www.hindustantimes.com/en/rss.xml: HTTPError: HTTP Error 404: Not Found
+- nessun feed valido tra 12 indirizzi provati
 
-## Tehran Times
-- pagina https://www.tehrantimes.com/: letta, 92470 byte, titolo «Tehran Times», 2 link a feed
-  - https://www.tehrantimes.com/rss-help: nessuna voce (text/html)
-  - https://www.tehrantimes.com/feed: HTTPError: HTTP Error 404: Not Found
-  - https://www.tehrantimes.com/feed/: HTTPError: HTTP Error 404: Not Found
-- VALIDO https://www.tehrantimes.com/rss — 30 voci, ultima 2026-12-30
-- VALIDO https://www.tehrantimes.com/rss/ — 30 voci, ultima 2026-12-30
-
-## Naharnet (Libano)
-- pagina https://www.naharnet.com/: letta, 87081 byte, titolo «Naharnet — Lebanon's leading news destination», 28 link a feed
-- VALIDO https://www.naharnet.com/tags/lebanon/en/feed.atom — 10 voci, ultima 2026-12-30
-- VALIDO https://www.naharnet.com/tags/middle-east/en/feed.atom — 10 voci, ultima 2026-12-30
-
-## Syria Direct
-- pagina https://syriadirect.org/: letta, 170542 byte, titolo «Syria News: Independent Reporting and Analysis - Syria Direc», 4 link a feed
-- VALIDO https://syriadirect.org/feed/ — 10 voci, ultima 2026-12-27
-  - https://syriadirect.org/comments/feed/: nessuna voce (application/rss+xml)
-- VALIDO https://syriadirect.org/feed — 10 voci, ultima 2026-12-27
-
-## SANA (Siria, voce ufficiale)
-- pagina https://sana.sy/en/: letta, 219355 byte, titolo «SANA – Syrian Arab News Agency | Syria News», 4 link a feed
-- VALIDO https://sana.sy/en/feed/ — 10 voci, ultima 2026-12-16
-  - https://sana.sy/en/comments/feed/: nessuna voce (application/rss+xml)
-- VALIDO https://sana.sy/feed — 150 voci, ultima 2026-12-30
-
-## WAFA (Palestina, voce ufficiale)
-- pagina https://english.wafa.ps/: letta, 101749 byte, titolo «Palestinian News &amp; Information Agency-WAFA», 0 link a feed
-  - https://english.wafa.ps/feed: HTTPError: HTTP Error 404: Not Found
-  - https://english.wafa.ps/feed/: HTTPError: HTTP Error 404: Not Found
-  - https://english.wafa.ps/rss: HTTPError: HTTP Error 404: Not Found
-  - https://english.wafa.ps/rss/: HTTPError: HTTP Error 404: Not Found
-  - https://english.wafa.ps/rss.xml: HTTPError: HTTP Error 404: Not Found
-  - https://english.wafa.ps/feed.xml: HTTPError: HTTP Error 404: Not Found
-  - https://english.wafa.ps/atom.xml: HTTPError: HTTP Error 404: Not Found
-  - https://english.wafa.ps/index.xml: HTTPError: HTTP Error 404: Not Found
-  - https://english.wafa.ps/feeds/all.rss: HTTPError: HTTP Error 404: Not Found
-  - https://english.wafa.ps/rss/all: HTTPError: HTTP Error 404: Not Found
-  - https://english.wafa.ps/en/rss.xml: HTTPError: HTTP Error 404: Not Found
+## Carnegie India
+- pagina https://carnegieendowment.org/india: letta, 245252 byte, titolo «Carnegie India | Carnegie Endowment for International Peace», 0 link a feed
+  - https://carnegieendowment.org/feed: nessuna voce (text/html)
+  - https://carnegieendowment.org/feed/: nessuna voce (text/html)
+  - https://carnegieendowment.org/rss: nessuna voce (text/html)
+  - https://carnegieendowment.org/rss/: nessuna voce (text/html)
+  - https://carnegieendowment.org/rss.xml: HTTPError: HTTP Error 404: Not Found
+  - https://carnegieendowment.org/feed.xml: HTTPError: HTTP Error 404: Not Found
+  - https://carnegieendowment.org/atom.xml: HTTPError: HTTP Error 404: Not Found
+  - https://carnegieendowment.org/index.xml: HTTPError: HTTP Error 404: Not Found
+  - https://carnegieendowment.org/feeds/all.rss: HTTPError: HTTP Error 404: Not Found
+  - https://carnegieendowment.org/rss/all: nessuna voce (text/html)
+  - https://carnegieendowment.org/en/rss.xml: nessuna voce (text/html)
 - nessun feed valido tra 11 indirizzi provati
 
-## Al-Quds (Palestina)
-- pagina https://www.alquds.com/en: letta, 179145 byte, titolo «جريدة القدس», 2 link a feed
-- VALIDO https://www.alquds.com/en/rss — 30 voci, ultima 2026-12-30
-- VALIDO https://www.alquds.com/feed — 30 voci, ultima 2026-12-30
-
-## Gulf News (Dubai)
-- pagina https://gulfnews.com/: letta, 1328096 byte, titolo «Gulf News: Latest UAE news, Dubai news, Business, travel new», 0 link a feed
-- VALIDO https://gulfnews.com/feed — 26 voci, ultima 2026-12-30
-- VALIDO https://gulfnews.com/feed/ — 26 voci, ultima 2026-12-30
-
-## Arab News (Arabia Saudita)
-- pagina https://www.arabnews.com/: HTTPError: HTTP Error 403: Forbidden
-  - https://www.arabnews.com/feed: HTTPError: HTTP Error 403: Forbidden
-  - https://www.arabnews.com/feed/: HTTPError: HTTP Error 403: Forbidden
-  - https://www.arabnews.com/rss: HTTPError: HTTP Error 403: Forbidden
-  - https://www.arabnews.com/rss/: HTTPError: HTTP Error 403: Forbidden
-  - https://www.arabnews.com/rss.xml: HTTPError: HTTP Error 403: Forbidden
-  - https://www.arabnews.com/feed.xml: HTTPError: HTTP Error 403: Forbidden
-  - https://www.arabnews.com/atom.xml: HTTPError: HTTP Error 403: Forbidden
-  - https://www.arabnews.com/index.xml: HTTPError: HTTP Error 403: Forbidden
-  - https://www.arabnews.com/feeds/all.rss: HTTPError: HTTP Error 403: Forbidden
-  - https://www.arabnews.com/rss/all: HTTPError: HTTP Error 403: Forbidden
-  - https://www.arabnews.com/en/rss.xml: HTTPError: HTTP Error 403: Forbidden
+## The Express Tribune (Karachi)
+- pagina https://tribune.com.pk/: letta, 427761 byte, titolo «International News, Latest News, Breaking News | The Express», 1 link a feed
+  - https://tribune.com.pk/rss: nessuna voce (text/html)
+  - https://tribune.com.pk/feed: HTTPError: HTTP Error 403: Forbidden
+  - https://tribune.com.pk/feed/: HTTPError: HTTP Error 403: Forbidden
+  - https://tribune.com.pk/rss/: nessuna voce (text/html)
+  - https://tribune.com.pk/rss.xml: HTTPError: HTTP Error 404: Not Found
+  - https://tribune.com.pk/feed.xml: HTTPError: HTTP Error 404: Not Found
+  - https://tribune.com.pk/atom.xml: HTTPError: HTTP Error 404: Not Found
+  - https://tribune.com.pk/index.xml: HTTPError: HTTP Error 404: Not Found
+  - https://tribune.com.pk/feeds/all.rss: HTTPError: HTTP Error 404: Not Found
+  - https://tribune.com.pk/rss/all: nessuna voce (text/html)
+  - https://tribune.com.pk/en/rss.xml: HTTPError: HTTP Error 404: Not Found
 - nessun feed valido tra 11 indirizzi provati
 
-## Libya Observer
-- pagina https://libyaobserver.ly/: letta, 156653 byte, titolo «The Libya Observer | The Libya Observer», 0 link a feed
-  - https://libyaobserver.ly/feed: HTTPError: HTTP Error 404: Not Found
-  - https://libyaobserver.ly/feed/: HTTPError: HTTP Error 404: Not Found
-  - https://libyaobserver.ly/rss: HTTPError: HTTP Error 404: Not Found
-  - https://libyaobserver.ly/rss/: HTTPError: HTTP Error 404: Not Found
-  - https://libyaobserver.ly/rss.xml: HTTPError: HTTP Error 404: Not Found
-  - https://libyaobserver.ly/feed.xml: HTTPError: HTTP Error 404: Not Found
-  - https://libyaobserver.ly/atom.xml: HTTPError: HTTP Error 404: Not Found
-  - https://libyaobserver.ly/index.xml: HTTPError: HTTP Error 404: Not Found
-  - https://libyaobserver.ly/feeds/all.rss: HTTPError: HTTP Error 404: Not Found
-  - https://libyaobserver.ly/rss/all: HTTPError: HTTP Error 404: Not Found
-  - https://libyaobserver.ly/en/rss.xml: HTTPError: HTTP Error 404: Not Found
+## Amu TV (Afghanistan)
+- pagina https://amu.tv/: letta, 218071 byte, titolo «Amu TV», 4 link a feed
+- VALIDO https://amu.tv/feed/ — 10 voci, ultima 2026-12-30
+  - https://amu.tv/comments/feed/: nessuna voce (application/rss+xml)
+- VALIDO https://amu.tv/feed — 10 voci, ultima 2026-12-30
+
+## TOLOnews (Afghanistan)
+- pagina https://tolonews.com/: HTTPError: HTTP Error 403: Forbidden
+  - https://tolonews.com/feed: HTTPError: HTTP Error 403: Forbidden
+  - https://tolonews.com/feed/: HTTPError: HTTP Error 403: Forbidden
+  - https://tolonews.com/rss: HTTPError: HTTP Error 403: Forbidden
+  - https://tolonews.com/rss/: HTTPError: HTTP Error 403: Forbidden
+  - https://tolonews.com/rss.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://tolonews.com/feed.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://tolonews.com/atom.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://tolonews.com/index.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://tolonews.com/feeds/all.rss: HTTPError: HTTP Error 403: Forbidden
+  - https://tolonews.com/rss/all: HTTPError: HTTP Error 403: Forbidden
+  - https://tolonews.com/en/rss.xml: HTTPError: HTTP Error 403: Forbidden
 - nessun feed valido tra 11 indirizzi provati
 
-## Libya Herald
-- pagina https://libyaherald.com/: letta, 97387 byte, titolo «Libya Herald - The Independent Libya daily online», 4 link a feed
-- VALIDO https://libyaherald.com/rss.xml — 50 voci, ultima 2026-12-30
-  - https://libyaherald.com/rss: nessuna voce (text/html)
-  - https://libyaherald.com/#ai:lucide:rss: nessuna voce (text/html)
-- VALIDO https://libyaherald.com/feed — 50 voci, ultima 2026-12-30
+## Myanmar Now
+- pagina https://myanmar-now.org/en/: letta, 167915 byte, titolo «Home - Myanmar Now», 3 link a feed
+- VALIDO https://myanmar-now.org/en/feed/ — 10 voci, ultima 2026-12-30
+  - https://myanmar-now.org/en/wp-content/plugins/youtube-feed-pro/vendor/smashballoon/framework/Packages/Blocks/css/sb-elementor.css?ver=1.0.0: nessuna voce (text/css)
+- VALIDO https://myanmar-now.org/feed — 1 voci, ultima 2026-01-26
 
-## Ahram Online (Egitto)
-- pagina https://english.ahram.org.eg/: HTTPError: HTTP Error 403: Forbidden
-  - https://english.ahram.org.eg/feed: HTTPError: HTTP Error 403: Forbidden
-  - https://english.ahram.org.eg/feed/: HTTPError: HTTP Error 403: Forbidden
-  - https://english.ahram.org.eg/rss: HTTPError: HTTP Error 403: Forbidden
-  - https://english.ahram.org.eg/rss/: HTTPError: HTTP Error 403: Forbidden
-  - https://english.ahram.org.eg/rss.xml: HTTPError: HTTP Error 403: Forbidden
-  - https://english.ahram.org.eg/feed.xml: HTTPError: HTTP Error 403: Forbidden
-  - https://english.ahram.org.eg/atom.xml: HTTPError: HTTP Error 403: Forbidden
-  - https://english.ahram.org.eg/index.xml: HTTPError: HTTP Error 403: Forbidden
-  - https://english.ahram.org.eg/feeds/all.rss: HTTPError: HTTP Error 403: Forbidden
-  - https://english.ahram.org.eg/rss/all: HTTPError: HTTP Error 403: Forbidden
-  - https://english.ahram.org.eg/en/rss.xml: HTTPError: HTTP Error 403: Forbidden
+## DVB (Myanmar)
+- pagina https://english.dvb.no/: letta, 483009 byte, titolo «Home - DVB», 6 link a feed
+- VALIDO https://english.dvb.no/feed/ — 10 voci, ultima 2026-12-30
+  - https://english.dvb.no/comments/feed/: nessuna voce (application/rss+xml)
+  - https://english.dvb.no/home-4/feed/: nessuna voce (application/rss+xml)
+- VALIDO https://english.dvb.no/feed — 10 voci, ultima 2026-12-30
+
+## Bangkok Post
+- pagina https://www.bangkokpost.com/: letta, 190316 byte, titolo «Bangkok Post - The world’s window in Thailand | Breaking new», 1 link a feed
+  - https://www.bangkokpost.com/digitalproduct/rss: nessuna voce (text/html)
+  - https://www.bangkokpost.com/feed: HTTPError: HTTP Error 404: Not Found
+  - https://www.bangkokpost.com/feed/: HTTPError: HTTP Error 404: Not Found
+  - https://www.bangkokpost.com/rss: nessuna voce (text/html)
+  - https://www.bangkokpost.com/rss/: nessuna voce (text/html)
+  - https://www.bangkokpost.com/rss.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.bangkokpost.com/feed.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.bangkokpost.com/atom.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.bangkokpost.com/index.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.bangkokpost.com/feeds/all.rss: HTTPError: HTTP Error 404: Not Found
+  - https://www.bangkokpost.com/rss/all: HTTPError: HTTP Error 404: Not Found
+  - https://www.bangkokpost.com/en/rss.xml: nessuna voce (text/html)
+- nessun feed valido tra 12 indirizzi provati
+
+## Free Malaysia Today
+- pagina https://www.freemalaysiatoday.com/: letta, 604168 byte, titolo «Free Malaysia Today | Current Affairs, Business, Economy, Li», 10 link a feed
+- VALIDO https://www.freemalaysiatoday.com/feeds/rss/headlines — 50 voci, ultima 2026-12-30
+- VALIDO https://www.freemalaysiatoday.com/feeds/atom/headlines — 50 voci, ultima 2026-12-30
+
+## Tempo English (Indonesia)
+- pagina https://en.tempo.co/: HTTPError: HTTP Error 403: Forbidden
+  - https://en.tempo.co/feed: HTTPError: HTTP Error 403: Forbidden
+  - https://en.tempo.co/feed/: HTTPError: HTTP Error 403: Forbidden
+  - https://en.tempo.co/rss: HTTPError: HTTP Error 403: Forbidden
+  - https://en.tempo.co/rss/: HTTPError: HTTP Error 403: Forbidden
+  - https://en.tempo.co/rss.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://en.tempo.co/feed.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://en.tempo.co/atom.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://en.tempo.co/index.xml: HTTPError: HTTP Error 403: Forbidden
+  - https://en.tempo.co/feeds/all.rss: HTTPError: HTTP Error 403: Forbidden
+  - https://en.tempo.co/rss/all: HTTPError: HTTP Error 403: Forbidden
+  - https://en.tempo.co/en/rss.xml: HTTPError: HTTP Error 403: Forbidden
 - nessun feed valido tra 11 indirizzi provati
 
-## Jordan Times
-- pagina https://jordantimes.com/: HTTPError: HTTP Error 403: Forbidden
-  - https://jordantimes.com/feed: HTTPError: HTTP Error 403: Forbidden
-  - https://jordantimes.com/feed/: HTTPError: HTTP Error 403: Forbidden
-  - https://jordantimes.com/rss: HTTPError: HTTP Error 403: Forbidden
-  - https://jordantimes.com/rss/: HTTPError: HTTP Error 403: Forbidden
-  - https://jordantimes.com/rss.xml: HTTPError: HTTP Error 403: Forbidden
-  - https://jordantimes.com/feed.xml: HTTPError: HTTP Error 403: Forbidden
-  - https://jordantimes.com/atom.xml: HTTPError: HTTP Error 403: Forbidden
-  - https://jordantimes.com/index.xml: HTTPError: HTTP Error 403: Forbidden
-  - https://jordantimes.com/feeds/all.rss: HTTPError: HTTP Error 403: Forbidden
-  - https://jordantimes.com/rss/all: HTTPError: HTTP Error 403: Forbidden
-  - https://jordantimes.com/en/rss.xml: HTTPError: HTTP Error 403: Forbidden
+## Taipei Times
+- pagina https://www.taipeitimes.com/: letta, 82706 byte, titolo «Taipei Times», 1 link a feed
+- VALIDO https://www.taipeitimes.com/xml/index.rss — 50 voci, ultima 2026-12-31
+  - https://www.taipeitimes.com/feed: HTTPError: HTTP Error 404: Not Found
+  - https://www.taipeitimes.com/feed/: HTTPError: HTTP Error 404: Not Found
+  - https://www.taipeitimes.com/rss: HTTPError: HTTP Error 404: Not Found
+  - https://www.taipeitimes.com/rss/: HTTPError: HTTP Error 404: Not Found
+  - https://www.taipeitimes.com/rss.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.taipeitimes.com/feed.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.taipeitimes.com/atom.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.taipeitimes.com/index.xml: HTTPError: HTTP Error 404: Not Found
+  - https://www.taipeitimes.com/feeds/all.rss: HTTPError: HTTP Error 404: Not Found
+  - https://www.taipeitimes.com/rss/all: HTTPError: HTTP Error 404: Not Found
+  - https://www.taipeitimes.com/en/rss.xml: HTTPError: HTTP Error 404: Not Found
+
+## VnExpress International
+- pagina https://e.vnexpress.net/: letta, 298995 byte, titolo «VnExpress International - Latest Vietnam news, business, spo», 1 link a feed
+  - https://e.vnexpress.net/rss: nessuna voce (text/html)
+  - https://e.vnexpress.net/feed: HTTPError: HTTP Error 406: Not Acceptable
+  - https://e.vnexpress.net/feed/: HTTPError: HTTP Error 406: Not Acceptable
+  - https://e.vnexpress.net/rss/: nessuna voce (text/html)
+  - https://e.vnexpress.net/rss.xml: nessuna voce (text/html)
+  - https://e.vnexpress.net/feed.xml: HTTPError: HTTP Error 406: Not Acceptable
+  - https://e.vnexpress.net/atom.xml: HTTPError: HTTP Error 406: Not Acceptable
+  - https://e.vnexpress.net/index.xml: HTTPError: HTTP Error 406: Not Acceptable
+  - https://e.vnexpress.net/feeds/all.rss: HTTPError: HTTP Error 406: Not Acceptable
+  - https://e.vnexpress.net/rss/all: HTTPError: HTTP Error 404: Not Found
+  - https://e.vnexpress.net/en/rss.xml: HTTPError: HTTP Error 406: Not Acceptable
 - nessun feed valido tra 11 indirizzi provati
+
+## Sixth Tone (Cina)
+- pagina https://www.sixthtone.com/: letta, 170963 byte, titolo «Fresh voices from today&#x27;s China | Sixth Tone», 2 link a feed
+- VALIDO http://www.sixthtone.com/rss/index.xml — 51 voci, ultima senza date
+  - https://www.sixthtone.com/feed: HTTPError: HTTP Error 404: Not Found
+  - https://www.sixthtone.com/feed/: HTTPError: HTTP Error 404: Not Found
+- VALIDO https://www.sixthtone.com/rss — 51 voci, ultima senza date
 

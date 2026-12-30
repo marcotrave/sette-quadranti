@@ -502,6 +502,24 @@
   "home": "https://www.elcomercio.com/"
  },
  {
+  "area": "latam",
+  "testata": "Expansión Política (Messico)",
+  "feed": "https://politica.expansion.mx/rss",
+  "home": "https://politica.expansion.mx/"
+ },
+ {
+  "area": "latam",
+  "testata": "Pie de Página (Messico)",
+  "feed": "https://piedepagina.mx/feed/",
+  "home": "https://piedepagina.mx/"
+ },
+ {
+  "area": "latam",
+  "testata": "Nexos (Messico)",
+  "feed": "https://www.nexos.com.mx/feed/",
+  "home": "https://www.nexos.com.mx/"
+ },
+ {
   "area": "africa",
   "testata": "Radio Okapi (emittente della missione ONU)",
   "feed": "https://www.radiookapi.net/rss.xml",

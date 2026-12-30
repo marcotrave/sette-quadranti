@@ -419,18 +419,6 @@
  },
  {
   "area": "nordamerica",
-  "testata": "CBC World",
-  "feed": "https://www.cbc.ca/webfeed/rss/rss-world",
-  "home": "https://www.cbc.ca/news/world"
- },
- {
-  "area": "nordamerica",
-  "testata": "CBC Politics",
-  "feed": "https://www.cbc.ca/webfeed/rss/rss-politics",
-  "home": "https://www.cbc.ca/news/politics"
- },
- {
-  "area": "nordamerica",
   "testata": "War on the Rocks",
   "feed": "https://warontherocks.com/feed/",
   "home": "https://warontherocks.com/"
@@ -818,6 +806,24 @@
   "testata": "PBS NewsHour Politics",
   "feed": "https://www.pbs.org/newshour/feeds/rss/politics",
   "home": "https://www.pbs.org/newshour/politics"
+ },
+ {
+  "area": "nordamerica",
+  "testata": "Global News (Canada)",
+  "feed": "https://globalnews.ca/feed/",
+  "home": "https://globalnews.ca/"
+ },
+ {
+  "area": "nordamerica",
+  "testata": "Policy Options (IRPP, Montréal)",
+  "feed": "https://policyoptions.irpp.org/feed/",
+  "home": "https://policyoptions.irpp.org/"
+ },
+ {
+  "area": "nordamerica",
+  "testata": "Macdonald-Laurier Institute (Ottawa, conservatore)",
+  "feed": "https://macdonaldlaurier.ca/feed/",
+  "home": "https://macdonaldlaurier.ca/"
  },
  {
   "area": "trasversale",

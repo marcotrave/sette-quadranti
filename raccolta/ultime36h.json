@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-30T07:55:37.603356+00:00",
+ "generato": "2026-12-30T08:02:06.807526+00:00",
  "ore": 36,
  "voci": [
   {
@@ -127,13 +127,6 @@
    "titolo": "Dangote wants to end Africa’s fuel imports and quadruple his empire",
    "link": "https://www.theafricareport.com/440734/dangote-wants-to-end-africas-fuel-imports-and-quadruple-his-empire/",
    "data": "2026-12-29T07:00:00+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Amani Africa",
-   "titolo": "The impact of regional fragmentation on peacemaking in Sudan",
-   "link": "https://amaniafrica-et.org/the-impact-of-regional-fragmentation-on-peacemaking-in-sudan/",
-   "data": "2026-12-29T07:05:55+00:00"
   },
   {
    "area": "africa",
@@ -1397,13 +1390,6 @@
   },
   {
    "area": "europa",
-   "testata": "Ukrainska Pravda",
-   "titolo": "Trump confirms Ukraine-Russia prisoner swap of 700 for 700 on 30-31 December",
-   "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069948/",
-   "data": "2026-12-29T15:57:00+00:00"
-  },
-  {
-   "area": "europa",
    "testata": "Kyiv Independent",
    "titolo": "'The worst is now behind them' — Ukraine returns 25 children and teenagers from Russian-occupied territory",
    "link": "https://kyivindependent.com/the-worst-is-now-behind-them-ukraine-returns-25-children-and-teenagers-from-russian-occupied-territory/",
@@ -1695,6 +1681,13 @@
    "titolo": "Russia will raise tariffs on coffee, seafood, and sweets from ‘unfriendly’ countries in the new year",
    "link": "https://meduza.io/en/news/2026/12/30/russia-will-raise-tariffs-on-coffee-seafood-and-sweets-from-unfriendly-countries-in-the-new-year",
    "data": "2026-12-29T21:11:07+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "Ukrainska Pravda",
+   "titolo": "Head of Zelenskyy's office: Ukraine often debunks Russia's fabricated claims of battlefield successes for US officials",
+   "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069989/",
+   "data": "2026-12-29T21:23:00+00:00"
   },
   {
    "area": "europa",
@@ -3287,20 +3280,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "CNA Singapore",
-   "titolo": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
-   "link": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
-   "data": "2026-12-30T02:52:48+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "CNA Singapore",
-   "titolo": "Santos goalkeeper Diogenes missing after speedboat accident",
-   "link": "https://www.channelnewsasia.com/sport/santos-goalkeeper-diogenes-missing-after-speedboat-accident-6742336",
-   "data": "2026-12-30T02:57:25+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "Watchdog rejects Naver Financial-Dunamu merger over competition concerns",
    "link": "https://en.yna.co.kr/view/AEN20261230003500320",
@@ -3340,13 +3319,6 @@
    "titolo": "S. Korea selects 10 won-yuan direct trading market makers for 2027",
    "link": "https://en.yna.co.kr/view/AEN20261230002100320",
    "data": "2026-12-30T03:00:25+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "CNA Singapore",
-   "titolo": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
-   "link": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371",
-   "data": "2026-12-30T03:02:52+00:00"
   },
   {
    "area": "indopacifico",
@@ -3494,13 +3466,6 @@
    "titolo": "Devolve not divide",
    "link": "https://www.dawn.com/news/2054713/devolve-not-divide",
    "data": "2026-12-30T04:14:31+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Rappler",
-   "titolo": "Silay mayor, 11 others ordered suspended over P500-M city hall project",
-   "link": "https://www.rappler.com/philippines/visayas/silay-negros-occidental-mayor-joedith-gallego-suspended-city-hall-project/",
-   "data": "2026-12-30T04:14:58+00:00"
   },
   {
    "area": "indopacifico",
@@ -4043,24 +4008,45 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "At least 5 killed, 14 injured in roof collapse in Sheikhupura",
-   "link": "https://www.dawn.com/news/2054749/at-least-5-killed-14-injured-in-roof-collapse-in-sheikhupura",
-   "data": "2026-12-30T07:48:14+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "Working holiday visas for Italy open to young Hongkongers from January 1",
    "link": "https://www.scmp.com/news/hong-kong/society/article/3379800/working-holiday-visas-italy-open-young-hongkongers-january-1",
    "data": "2026-12-30T07:52:33+00:00"
   },
   {
-   "area": "latam",
-   "testata": "MercoPress",
-   "titolo": "Four F-35s, 32 bombs, nine minutes: how the US strike on Havana unfolded",
-   "link": "https://en.mercopress.com/2026/12/28/four-f-35s-32-bombs-nine-minutes-how-the-us-strike-on-havana-unfolded?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "data": "2026-12-28T19:57:00+00:00"
+   "area": "indopacifico",
+   "testata": "CNA Singapore",
+   "titolo": "4,000 NTUC Health profiles potentially exposed in cybersecurity incident",
+   "link": "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681",
+   "data": "2026-12-30T07:54:14+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "CNA Singapore",
+   "titolo": "Cafes with animals from otters to owls under scrutiny in Japan",
+   "link": "https://www.channelnewsasia.com/east-asia/japan-cafes-animals-otters-owls-scrutiny-6742706",
+   "data": "2026-12-30T07:56:16+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "CNA Singapore",
+   "titolo": "Russia fires missiles on Kyiv, hours before New Year truce",
+   "link": "https://www.channelnewsasia.com/world/ukraine-invasion-russia-kyiv-new-year-truce-6742761",
+   "data": "2026-12-30T07:56:46+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Dawn",
+   "titolo": "At least 5 killed, 14 injured in roof collapse in Sheikhupura",
+   "link": "https://www.dawn.com/news/2054749/at-least-5-killed-14-injured-in-roof-collapse-in-sheikhupura",
+   "data": "2026-12-30T08:00:28+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Rappler",
+   "titolo": "Chen, Baekhyun, Xiumin no longer part of EXO by January 2027",
+   "link": "https://www.rappler.com/people/artists/chen-baekhyun-xiumin-exo-exit-january-2027/",
+   "data": "2026-12-30T08:00:51+00:00"
   },
   {
    "area": "latam",
@@ -5626,15 +5612,15 @@
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Trump's grip on Washington weakens after a year of political setbacks",
-   "link": "https://www.thenationalnews.com/news/us/2026/12/29/trumps-grip-on-washington-weakens-after-a-year-of-political-setbacks/",
+   "titolo": "Investing or speculating? Know which side of the line your money is on",
+   "link": "https://www.thenationalnews.com/business/money/2026/12/29/investing-or-speculating-know-which-side-of-the-line-your-money-is-on/",
    "data": "2026-12-29T03:00:00+00:00"
   },
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Investing or speculating? Know which side of the line your money is on",
-   "link": "https://www.thenationalnews.com/business/money/2026/12/29/investing-or-speculating-know-which-side-of-the-line-your-money-is-on/",
+   "titolo": "Trump's grip on Washington weakens after a year of political setbacks",
+   "link": "https://www.thenationalnews.com/news/us/2026/12/29/trumps-grip-on-washington-weakens-after-a-year-of-political-setbacks/",
    "data": "2026-12-29T03:00:00+00:00"
   },
   {
@@ -7367,18 +7353,25 @@
    "data": "2026-12-30T07:52:10+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "PBS NewsHour Politics",
-   "titolo": "WATCH: After U.S. strikes on Cuba, Trump tells regime it would be 'foolish' to retaliate",
-   "link": "https://www.pbs.org/newshour/politics/watch-after-u-s-strikes-on-cuba-trump-tells-regime-it-would-be-foolish-to-retaliate",
-   "data": "2026-12-28T19:56:42+00:00"
+   "area": "mena",
+   "testata": "The National (Abu Dhabi, filogovernativo)",
+   "titolo": "Abu Dhabi rent index: How much can prices rise, how is it calculated and what notice period is required?",
+   "link": "https://www.thenationalnews.com/news/uae/2026/12/30/abu-dhabi-rent-index-how-much-can-prices-rise-how-is-it-calculated-and-what-notice-period-is-required/",
+   "data": "2026-12-30T07:55:34+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Breaking Defense",
-   "titolo": "Army leadership changes, autonomous warfare and the XM30: 2027 preview",
-   "link": "https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/",
-   "data": "2026-12-28T20:00:00+00:00"
+   "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "Man City Frustrated at Everton, Leeds Move Fourth with Rout of Hull",
+   "link": "https://english.aawsat.com/node/5358374",
+   "data": "2026-12-30T07:57:40+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "Türkiye Says Its Russian S-400 Defense Systems Have Left Country",
+   "link": "https://english.aawsat.com/node/5358375",
+   "data": "2026-12-30T08:00:46+00:00"
   },
   {
    "area": "nordamerica",

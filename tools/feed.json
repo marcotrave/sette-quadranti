@@ -352,6 +352,42 @@
   "home": "https://fulcrum.sg/"
  },
  {
+  "area": "indopacifico",
+  "testata": "Japan Times",
+  "feed": "https://www.japantimes.co.jp/feed/",
+  "home": "https://www.japantimes.co.jp/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "Nippon.com",
+  "feed": "https://www.nippon.com/list/feed/rss_en",
+  "home": "https://www.nippon.com/en/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "Amu TV (Afghanistan, in esilio)",
+  "feed": "https://amu.tv/feed/",
+  "home": "https://amu.tv/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "Myanmar Now (in esilio)",
+  "feed": "https://myanmar-now.org/en/feed/",
+  "home": "https://myanmar-now.org/en/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "Free Malaysia Today",
+  "feed": "https://www.freemalaysiatoday.com/feeds/rss/headlines",
+  "home": "https://www.freemalaysiatoday.com/"
+ },
+ {
+  "area": "indopacifico",
+  "testata": "Taipei Times (gruppo Liberty Times, vicino al DPP)",
+  "feed": "https://www.taipeitimes.com/xml/index.rss",
+  "home": "https://www.taipeitimes.com/"
+ },
+ {
   "area": "nordamerica",
   "testata": "The Hill",
   "feed": "https://thehill.com/feed/",

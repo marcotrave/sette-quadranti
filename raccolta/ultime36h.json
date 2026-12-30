@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-30T16:19:00.703212+00:00",
+ "generato": "2026-12-30T16:25:20.783374+00:00",
  "ore": 36,
  "voci": [
   {
@@ -900,6 +900,13 @@
   },
   {
    "area": "africa",
+   "testata": "Radio Dabanga",
+   "titolo": "Drone attacks target Gedaref, El Showak, and Khashm El Girba as sites in Ethiopia also struck",
+   "link": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-target-gedaref-el-showak-and-khashm-el-girba-as-sites-in-ethiopia-also-struck",
+   "data": "2026-12-30T09:19:00+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "Garowe Online",
    "titolo": "Ethiopia Rejects Arab League Resolution on Sudan",
    "link": "https://www.garoweonline.com/en/world/africa/ethiopia-rejects-arab-league-resolution-on-sudan",
@@ -1348,13 +1355,6 @@
   },
   {
    "area": "africa",
-   "testata": "Premium Times",
-   "titolo": "Protesters clash during UK demonstrations over US airstrikes on Cuba",
-   "link": "https://www.premiumtimesng.com/foreign/935761-protesters-clash-during-uk-demonstrations-over-us-airstrikes-on-cuba.html",
-   "data": "2026-12-30T12:36:09+00:00"
-  },
-  {
-   "area": "africa",
    "testata": "The Citizen (Tanzania)",
    "titolo": "20 commercial units saved as fire destroys Dodoma bar",
    "link": "https://www.thecitizen.co.tz/tanzania/news/national/20-commercial-units-saved-as-fire-destroys-dodoma-bar-11264756",
@@ -1772,6 +1772,13 @@
    "titolo": "Centenaire de Bobo-Dioulasso : A travers son 5e essai, Moussa Sanou invite les Bobolais à repenser l'avenir de Sya",
    "link": "https://lefaso.net/Centenaire-de-Bobo-Dioulasso-A-travers-son-5e-essai-Moussa-Sanou-invite-les",
    "data": "2026-12-30T16:09:00+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Premium Times",
+   "titolo": "NPFL: Rangers players injured in road accident after Plateau United defeat",
+   "link": "https://www.premiumtimesng.com/sports/football/935847-npfl-rangers-players-injured-in-road-accident-after-plateau-united-defeat.html",
+   "data": "2026-12-30T16:21:50+00:00"
   },
   {
    "area": "europa",
@@ -2784,8 +2791,8 @@
   {
    "area": "europa",
    "testata": "The Moscow Times",
-   "titolo": "At Least 10 Killed in Ukrainian Strike on Kursk Region",
-   "link": "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641",
+   "titolo": "At Least 15 Killed in Ukrainian Strike on Kursk Region",
+   "link": "https://www.themoscowtimes.com/2026/12/30/at-least-15-killed-in-ukrainian-strike-on-kursk-region-a812641",
    "data": "2026-12-30T10:45:10+00:00"
   },
   {
@@ -3347,20 +3354,6 @@
    "titolo": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
    "data": "2026-12-30T12:00:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "The Irrawaddy",
-   "titolo": "Myanmar Regime Leader to Visit Hong Kong",
-   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/myanmar-regime-leader-to-visit-hong-kong.html",
-   "data": "2026-12-29T04:22:05+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Scroll",
-   "titolo": "Indian infrastructure is being built for the inauguration photo-op – not for the long term",
-   "link": "https://scroll.in/article/1097969/indian-infrastructure-is-being-built-for-the-inauguration-photo-op-not-much-longer?utm_source=rss&utm_medium=public",
-   "data": "2026-12-29T04:24:26+00:00"
   },
   {
    "area": "indopacifico",
@@ -5583,13 +5576,6 @@
   },
   {
    "area": "latam",
-   "testata": "Le Nouvelliste (Haiti)",
-   "titolo": "On the Road to Elections, the Registers",
-   "link": "https://lenouvelliste.com/en/article/275338/on-the-road-to-elections-the-registers",
-   "data": "2026-12-29T04:21:51+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "El País América",
    "titolo": "El dengue, un síntoma de la desigualdad en Ciudad de Panamá",
    "link": "https://elpais.com/america-futura/2026-12-29/el-dengue-un-sintoma-de-la-desigualdad-en-ciudad-de-panama.html",
@@ -5713,6 +5699,13 @@
    "titolo": "Dany Laferrière: Toussaint Confronts Bonaparte (continued)",
    "link": "https://lenouvelliste.com/en/article/275364/dany-laferriere-toussaint-confronts-bonaparte-continued",
    "data": "2026-12-29T05:04:18+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "México cierra 2026 con menos homicidios en casi dos décadas, entre alertas de extorsión y reclasificación",
+   "link": "https://politica.expansion.mx/presidencia/2026/mexico-cierra-2026-con-menos-homicidios-dolosos",
+   "data": "2026-12-29T05:59:15+00:00"
   },
   {
    "area": "latam",
@@ -5877,10 +5870,24 @@
   },
   {
    "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "México–Estados Unidos: seguridad, economía y China, 2026-2027",
+   "link": "https://politica.expansion.mx/voces/2026/12/29/mexico-estados-unidos-seguridad-economia-y-china-2026-2027",
+   "data": "2026-12-29T12:01:24+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "La República (Perù)",
    "titolo": "Presidenta Fujimori ordena reposición del teniente general PNP Augusto Ríos Tiravanti",
    "link": "https://larepublica.pe/politica/2026/12/28/presidenta-fujimori-ordena-reposicion-del-teniente-general-pnp-augusto-rios-tiravanti-hnews-945378",
    "data": "2026-12-29T12:03:29+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "Lo peor de 2026 en Seguridad: gobernar con comunicados",
+   "link": "https://politica.expansion.mx/voces/2026/12/29/lo-peor-de-2026-en-seguridad-gobernar-con-comunicados",
+   "data": "2026-12-29T12:05:05+00:00"
   },
   {
    "area": "latam",
@@ -6087,6 +6094,13 @@
   },
   {
    "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "Pese al enojo de Trump, Sheinbaum mantiene apoyo a Cuba y lleva defensa de la isla a la ONU",
+   "link": "https://politica.expansion.mx/presidencia/2026/12/29/sheinbaum-reitera-apoyo-cuba-onu-respuesta-donald-trump",
+   "data": "2026-12-29T16:19:06+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "El Diario (Venezuela)",
    "titolo": "La central flotante Filiz Sultan llegó al Zulia para reforzar el sistema eléctrico",
    "link": "https://eldiario.com/2026/12/29/filiz-sultan-zulia-2/",
@@ -6185,6 +6199,13 @@
   },
   {
    "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "\"Más bienestar y menos inseguridad\": El pronóstico de Claudia Sheinbaum para México en 2027",
+   "link": "https://politica.expansion.mx/presidencia/2026/12/29/claudia-sheinbaum-mexico-2027-bienestar-seguridad",
+   "data": "2026-12-29T17:16:46+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "El País América",
    "titolo": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
    "link": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html",
@@ -6248,10 +6269,24 @@
   },
   {
    "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "¿Quién era el Unicornio Negro, asesinado en Veracruz?",
+   "link": "https://politica.expansion.mx/mexico/2026/12/29/quien-era-unicornio-negro-asesinado-en-veracruz",
+   "data": "2026-12-29T18:10:48+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "La República (Perù)",
    "titolo": "Título del 34: luego de más de 90 años, nuevo documento se suma a la polémica entre Alianza Lima y Universitario de Deportes",
    "link": "https://larepublica.pe/deportes/2024/11/17/titulo-del-34-tras-90-anos-nuevo-documento-se-suma-a-la-polemica-entre-alianza-lima-y-universitario-de-deportes-1646348",
    "data": "2026-12-29T18:16:28+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "Las enfermeras ya podrán recetar más antibióticos y anticonceptivos en México; estos son los medicamentos que se agregan",
+   "link": "https://politica.expansion.mx/mexico/2026/12/29/enfermeras-podran-recetar-mas-medicamentos-en-mexico",
+   "data": "2026-12-29T18:19:58+00:00"
   },
   {
    "area": "latam",
@@ -6269,27 +6304,6 @@
   },
   {
    "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "El presidente dominicano viaja a Florida por reunión del Escudo de las Américas en medio de la tensión entre Estados Unidos y Cuba",
-   "link": "https://www.infobae.com/republica-dominicana/2026/12/29/el-presidente-dominicano-viaja-a-florida-por-reunion-del-escudo-de-las-americas-en-medio-de-la-tension-entre-estados-unidos-y-cuba/",
-   "data": "2026-12-29T18:33:50+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Incendio en La Koquimba se reactivó y ya consumió 15 manzanas en Dipilto, Nicaragua",
-   "link": "https://www.infobae.com/nicaragua/2026/12/29/incendio-en-la-koquimba-se-reactivo-y-ya-consumio-15-manzanas-en-dipilto-nicaragua/",
-   "data": "2026-12-29T18:35:36+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Conductor perdió la vida tras estrellarse contra un muro, en un año marcado por los siniestros viales en El Salvador",
-   "link": "https://www.infobae.com/el-salvador/2026/12/29/conductor-perdio-la-vida-tras-estrellarse-contra-un-muro-en-un-ano-marcado-por-los-siniestros-viales-en-el-salvador/",
-   "data": "2026-12-29T18:38:00+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Runrunes (Venezuela)",
    "titolo": "Reuters: círculo de Trump domina contratos petroleros en Venezuela tras caída de Maduro",
    "link": "https://runrun.es/noticias/628774/reuters-circulo-de-trump-domina-contratos-petroleros-en-venezuela-tras-caida-de-maduro/",
@@ -6301,13 +6315,6 @@
    "titolo": "Musk, Zuckerberg y Sam Altman comparecerán ante el Congreso de EE. UU. por la regulación de la inteligencia artificial",
    "link": "https://larepublica.pe/mundo/2026/12/29/musk-zuckerberg-y-sam-altman-compareceran-ante-el-congreso-de-ee-uu-por-la-regulacion-de-la-inteligencia-artificial-819540",
    "data": "2026-12-29T18:39:36+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Panamá suma nuevos operativos antidrogas en aeropuerto, puertos y en la provincia de Bocas del Toro",
-   "link": "https://www.infobae.com/panama/2026/12/29/panama-suma-nuevos-operativos-antidrogas-en-aeropuerto-puertos-y-en-la-provincia-de-bocas-del-toro/",
-   "data": "2026-12-29T18:40:59+00:00"
   },
   {
    "area": "latam",
@@ -6343,6 +6350,13 @@
    "titolo": "CONADEH denuncia incumplimiento de recomendaciones a Honduras por conflicto minero",
    "link": "https://www.infobae.com/honduras/2026/12/29/conadeh-denuncia-incumplimiento-de-recomendaciones-a-honduras-por-conflicto-minero/",
    "data": "2026-12-29T18:49:08+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "Morena sale en defensa de Cuba y convoca a un mitin en la CDMX en medio de las tensiones con EU",
+   "link": "https://politica.expansion.mx/mexico/2026/12/29/morena-convoca-a-mitin-solidario-con-cuba-3-de-enero",
+   "data": "2026-12-29T18:50:40+00:00"
   },
   {
    "area": "latam",
@@ -6626,6 +6640,13 @@
   },
   {
    "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "La nueva Ley Catastral en México traerá cambios en casas, terrenos y predial en 2027: así impactará a propietarios",
+   "link": "https://politica.expansion.mx/mexico/2026/12/29/cambios-predial-2027-nueva-ley-catastral-mexico",
+   "data": "2026-12-29T20:05:54+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "La República (Perù)",
    "titolo": "Es falso que Max, el cachorro del Papa León XIV, provenga del Perú: el Vaticano aclaró su origen",
    "link": "https://larepublica.pe/verificador/2026/12/29/es-falso-que-max-el-cachorro-del-papa-leon-xiv-provenga-del-peru-el-vaticano-aclaro-su-origen-2757436",
@@ -6679,6 +6700,20 @@
    "titolo": "Federación de Bádminton justifica demora de las 12 canchas con argumentos geopolíticos, pero no presenta pruebas del retraso",
    "link": "https://larepublica.pe/deportes/2026/12/29/federacion-de-badminton-justifica-demora-de-las-12-canchas-con-argumentos-geopoliticos-pero-no-presenta-pruebas-del-retraso-1208053",
    "data": "2026-12-29T20:17:04+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "'El Mencho' murió y sus operadores cayeron: los capos mexicanos detenidos en 2026",
+   "link": "https://politica.expansion.mx/mexico/2026/12/29/capos-detenidos-mexico-2026",
+   "data": "2026-12-29T20:18:43+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "México lleva a la ONU su postura sobre Cuba y pide terminar con el embargo de EU",
+   "link": "https://politica.expansion.mx/mexico/2026/12/29/mexico-lleva-a-la-onu-su-postura-sobre-cuba-y-pide-terminar-con-el-embargo-de-eu",
+   "data": "2026-12-29T20:20:31+00:00"
   },
   {
    "area": "latam",
@@ -6766,6 +6801,13 @@
   },
   {
    "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "“Vamos a aplicar la ley en el uso de pirotecnia”, advierte Brugada; sanciones en CDMX superan los 5,000 pesos",
+   "link": "https://politica.expansion.mx/cdmx/2026/12/29/vamos-a-aplicar-la-ley-en-el-uso-de-pirotecnia-brugada",
+   "data": "2026-12-29T21:29:16+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "CIPER",
    "titolo": "Superintendencia establece que contaminación del río Mapocho en 2025 también provino de Anglo American",
    "link": "https://www.ciperchile.cl/2026/12/29/superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american/?utm_source=rss&utm_medium=rss&utm_campaign=superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american",
@@ -6812,6 +6854,13 @@
    "titolo": "La Habana, el día después: entre metáforas, miedo y esperanza",
    "link": "https://www.14ymedio.com/cuba/habana-dia-despues-metaforas-miedo_1_1135118.html",
    "data": "2026-12-29T21:49:34+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "Hay una infracción en CDMX que puede mandarte al Torito sin necesidad de haber tomado una sola gota de alcohol",
+   "link": "https://politica.expansion.mx/cdmx/2026/12/29/multa-por-arrancones-cdmx-arresto-torito",
+   "data": "2026-12-29T21:49:51+00:00"
   },
   {
    "area": "latam",
@@ -7046,6 +7095,13 @@
   },
   {
    "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "José Ramón López Beltrán vuelve a la polémica: de sus mensajes sobre Cuba a las imágenes en Ámsterdam",
+   "link": "https://politica.expansion.mx/mexico/2026/12/29/jose-ramon-lopez-beltran-polemica-cuba-amsterdam",
+   "data": "2026-12-30T00:01:50+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "La República (Perù)",
    "titolo": "Said Palao deja sin palabras a su hija con lujoso regalo navideño y graba su conmovedora reacción",
    "link": "https://larepublica.pe/espectaculos/2026/12/29/said-palao-deja-sin-palabras-a-su-hija-con-lujoso-regalo-navideno-y-graba-su-conmovedora-reaccion-2119813",
@@ -7137,10 +7193,10 @@
   },
   {
    "area": "latam",
-   "testata": "El Comercio (Quito)",
-   "titolo": "Carlos Cortez asume como nuevo gobernador de Esmeraldas",
-   "link": "https://www.elcomercio.com/actualidad/politica/carlos-cortez-asume-nuevo-gobernador-esmeraldas-2026/",
-   "data": "2026-12-30T00:56:50+00:00"
+   "testata": "Expansión Política (Messico)",
+   "titolo": "México cuenta con 1,592 connacionales en Cuba: así opera la protección consular tras el ataque de EU",
+   "link": "https://politica.expansion.mx/mexico/2026/12/29/asi-opera-la-proteccion-consular-en-cuba-tras-ataque-de-eu",
+   "data": "2026-12-30T00:50:37+00:00"
   },
   {
    "area": "latam",
@@ -7162,6 +7218,13 @@
    "titolo": "Régimen condena a “potencias ofensivas y agresivas” en tibio comunicado sobre Cuba",
    "link": "https://confidencial.digital/noticias/regimen-condena-a-potencias-ofensivas-y-agresivas-en-tibio-comunicado-sobre-cuba/",
    "data": "2026-12-30T01:09:02+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "Hoy No Circula: estos autos descansan el miércoles 30 de diciembre en CDMX y Edomex",
+   "link": "https://politica.expansion.mx/cdmx/2026/12/29/hoy-no-circula-miercoles-30-diciembre-cdmx-edomex",
+   "data": "2026-12-30T01:09:17+00:00"
   },
   {
    "area": "latam",
@@ -7337,6 +7400,13 @@
    "titolo": "Presidente de Guatemala vincula los crímenes recientes con los desafíos pendientes del Estado tras la firma de los Acuerdos de Paz",
    "link": "https://www.infobae.com/guatemala/2026/12/30/presidente-de-guatemala-vincula-los-crimenes-recientes-con-los-desafios-pendientes-del-estado-tras-la-firma-de-los-acuerdos-de-paz/",
    "data": "2026-12-30T02:16:20+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "''Duele que usen al pueblo'': el ataque de EU divide a cubanos que viven en México",
+   "link": "https://politica.expansion.mx/mexico/2026/12/29/ataque-de-eu-divide-a-cubanos-que-viven-en-mexico",
+   "data": "2026-12-30T02:21:36+00:00"
   },
   {
    "area": "latam",
@@ -7739,6 +7809,13 @@
   },
   {
    "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "Alejandra Frausto deja la Secretaría de Turismo de la CDMX",
+   "link": "https://politica.expansion.mx/cdmx/2026/12/29/alejandra-frausto-deja-la-secretaria-de-turismo-de-la-cdmx",
+   "data": "2026-12-30T04:33:28+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "La República (Perù)",
    "titolo": "Corte de luz en Lima este 30 de diciembre por hasta 9 horas: Conoce qué distritos se verán afectados",
    "link": "https://larepublica.pe/sociedad/2026/12/29/corte-de-luz-en-lima-este-30-de-diciembre-por-hasta-9-horas-conoce-que-distritos-se-veran-afectados-528003",
@@ -7799,6 +7876,13 @@
    "titolo": "Milei backs Cuba strike at Shield of the Americas dinner with Trump",
    "link": "https://en.mercopress.com/2026/12/30/milei-backs-cuba-strike-at-shield-of-the-americas-dinner-with-trump?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
    "data": "2026-12-30T05:51:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "La ofensiva de Trump contra Cuba pone a prueba los límites de la cooperación de Sheinbaum con EU",
+   "link": "https://politica.expansion.mx/mexico/2026/12/29/ataque-eu-cuba-desafio-diplomatico-para-mexico",
+   "data": "2026-12-30T05:59:37+00:00"
   },
   {
    "area": "latam",
@@ -8201,6 +8285,13 @@
   },
   {
    "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "2027 en Seguridad y Justicia para México: tres relojes, cero sincronía",
+   "link": "https://politica.expansion.mx/voces/2026/12/30/2027-en-seguridad-y-justicia-para-mexico-tres-relojes-cero-sincronia",
+   "data": "2026-12-30T12:05:06+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "La República (Perù)",
    "titolo": "Temblor en Perú hoy EN VIVO, miércoles 30 de diciembre: último sismo, magnitud y epicentro según el IGP",
    "link": "https://larepublica.pe/sociedad/2026/12/30/temblor-en-peru-hoy-en-vivo-miercoles-30-de-diciembre-ultimo-sismo-magnitud-y-epicentro-segun-el-igp-2887124",
@@ -8219,13 +8310,6 @@
    "titolo": "Sanguinetti ve una esperanza en el operativo de EEUU en Cuba: “Que alumbre la caída del totalitarismo”",
    "link": "https://www.infobae.com/america/america-latina/2026/12/30/sanguinetti-ve-una-esperanza-en-el-operativo-de-eeuu-en-cuba-que-alumbre-la-caida-del-totalitarismo/",
    "data": "2026-12-30T12:17:19+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "La Nación (Buenos Aires)",
-   "titolo": "Cuáles son los tres signos con “menos suerte” en enero de 2027 en la Argentina, según la inteligencia artificial",
-   "link": "https://www.lanacion.com.ar/tecnologia/cuales-son-los-tres-signos-con-menos-suerte-en-enero-de-2027-en-la-argentina-segun-la-inteligencia-nid30122026/",
-   "data": "2026-12-30T12:17:30+00:00"
   },
   {
    "area": "latam",
@@ -9356,13 +9440,6 @@
   },
   {
    "area": "latam",
-   "testata": "La Nación (Buenos Aires)",
-   "titolo": "Operaba casinos ilegales, prometía como premios helicópteros, viajes a Cancún y autos: su casa tenía una custodia especial",
-   "link": "https://www.lanacion.com.ar/seguridad/operaba-casinos-ilegales-prometia-como-premios-helicopteros-viajes-a-cancun-y-autos-su-casa-era-nid30122026/",
-   "data": "2026-12-30T14:44:38+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "El Comercio (Quito)",
    "titolo": "Neymar y Real Madrid se unen al luto por el arquero del Santos de Brasil",
    "link": "https://www.elcomercio.com/deportes/futbol/neymar-real-madrid-diogenes-santos-luto/",
@@ -9980,13 +10057,6 @@
   {
    "area": "latam",
    "testata": "La Nación (Buenos Aires)",
-   "titolo": "Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversaciones” con el régimen cubano",
-   "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-trump-afirmo-que-rubio-mantiene-muy-buenas-conversaciones-con-el-nid30122026/",
-   "data": "2026-12-30T15:40:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "La Nación (Buenos Aires)",
    "titolo": "El fiscal apeló la decisión de Lijo de autorizar a Piccirillo a cumplir prisión domiciliaria en un country",
    "link": "https://www.lanacion.com.ar/politica/el-fiscal-apelo-la-decision-de-lijo-de-autorizar-a-piccirillo-a-cumplir-prision-domiciliaria-en-un-nid30122026/",
    "data": "2026-12-30T15:40:25+00:00"
@@ -10095,13 +10165,6 @@
    "titolo": "Videoanálisis | Cuba: la brecha generacional que divide al exilio cubano en Miami",
    "link": "https://elpais.com/us/2026-12-30/videoanalisis-cuba-la-brecha-generacional-que-divide-al-exilio-cubano-en-miami.html",
    "data": "2026-12-30T15:55:51+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "La Nación (Buenos Aires)",
-   "titolo": "Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto a Cuba”, dijo el Presidente",
-   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid30122026/",
-   "data": "2026-12-30T15:55:54+00:00"
   },
   {
    "area": "latam",
@@ -10252,6 +10315,13 @@
   },
   {
    "area": "latam",
+   "testata": "La Nación (Buenos Aires)",
+   "titolo": "SUAF de Anses: el monto de las asignaciones familiares en enero de 2027",
+   "link": "https://www.lanacion.com.ar/economia/suaf-de-anses-el-monto-de-las-asignaciones-familiares-en-enero-de-2027-nid29122026/",
+   "data": "2026-12-30T16:12:36+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "Granma (Cuba, voce ufficiale)",
    "titolo": "Carrera San Silvestre despide el calendario deportivo",
    "link": "http://www.granma.cu/deportes/2026-12-30/carrera-san-silvestre-despide-el-calendario-deportivo-30-12-2026-11-12-52",
@@ -10263,6 +10333,27 @@
    "titolo": "Llegó de Italia a los 18 años, compró un molino y aprovechó sus motores para fabricar 24 toneladas de hielo al día en Argentina",
    "link": "https://larepublica.pe/mundo/2026/12/27/llego-de-italia-a-los-18-anos-compro-un-molino-y-aprovecho-sus-motores-para-fabricar-24-toneladas-de-hielo-al-dia-en-argentina-2342196",
    "data": "2026-12-30T16:13:19+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Panamá reporta más de USD 54 millones recuperados por blanqueo de capitales",
+   "link": "https://www.infobae.com/panama/2026/12/30/panama-reporta-mas-de-usd-54-millones-recuperados-por-blanqueo-de-capitales/",
+   "data": "2026-12-30T16:13:38+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "La Nación (Buenos Aires)",
+   "titolo": "Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto a Cuba”, dijo el Presidente",
+   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid30122026/",
+   "data": "2026-12-30T16:14:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "La Nación (Buenos Aires)",
+   "titolo": "Operaba casinos ilegales, prometía como premios helicópteros, viajes a Cancún y autos: su casa tenía una custodia especial",
+   "link": "https://www.lanacion.com.ar/seguridad/operaba-casinos-ilegales-prometia-como-premios-helicopteros-viajes-a-cancun-y-autos-su-casa-era-nid30122026/",
+   "data": "2026-12-30T16:14:02+00:00"
   },
   {
    "area": "latam",
@@ -10280,10 +10371,66 @@
   },
   {
    "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "El periodista guatemalteco José Rubén Zamora irá a juicio por conspiración tras lograr el cierre en su primer caso",
+   "link": "https://www.infobae.com/guatemala/2026/12/30/el-periodista-guatemalteco-jose-ruben-zamora-ira-a-juicio-por-conspiracion-tras-lograr-el-cierre-en-su-primer-caso/",
+   "data": "2026-12-30T16:15:48+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Chile cierra 2026 con su peor producción de cobre en 23 años",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/30/chile-cierra-2026-con-su-peor-produccion-de-cobre-en-23-anos/",
+   "data": "2026-12-30T16:16:54+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "La República (Perù)",
    "titolo": "En Perú se toma como mate y en EE. UU. su extracto da sabor a Coca-Cola: el país es el único exportador legal de hoja de coca",
    "link": "https://larepublica.pe/mundo/2026/12/24/en-peru-es-una-infusion-ancestral-y-en-ee-uu-da-sabor-a-una-de-las-gaseosas-mas-famosas-del-mundo-la-hoja-de-coca-303840",
    "data": "2026-12-30T16:17:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "¿Qué temas abordó Honduras en el encuentro convocado por Donald Trump?",
+   "link": "https://www.infobae.com/honduras/2026/12/30/que-temas-abordo-honduras-en-el-encuentro-convocado-por-donald-trump/",
+   "data": "2026-12-30T16:18:27+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El Comercio (Quito)",
+   "titolo": "Incendio estructural se registra en el centro de Guayaquil",
+   "link": "https://www.elcomercio.com/actualidad/guayaquil/incendio-estructural-centro-guayaquil/",
+   "data": "2026-12-30T16:18:53+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "La República (Perù)",
+   "titolo": "Alianza Lima - Géminis: fecha, hora y canal del partido por la fecha 1 de la Fase 2 de la Liga Peruana de Vóley 2026-27",
+   "link": "https://larepublica.pe/deportes/2026/12/30/alianza-lima-geminis-fecha-hora-y-canal-del-partido-por-la-fecha-1-de-la-fase-2-de-la-liga-peruana-de-voley-202627-2274090",
+   "data": "2026-12-30T16:19:53+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "La Nación (Buenos Aires)",
+   "titolo": "Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversaciones” con el régimen cubano",
+   "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-trump-afirmo-que-rubio-mantiene-muy-buenas-conversaciones-con-el-nid30122026/",
+   "data": "2026-12-30T16:20:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "La República (Perù)",
+   "titolo": "Pakistán instaló tantos paneles solares en los tejados que la demanda de electricidad de su red cayó por debajo de los niveles de 2021",
+   "link": "https://larepublica.pe/mundo/2026/12/30/pakistan-instalo-tantos-paneles-solares-en-los-tejados-que-la-demanda-de-electricidad-de-su-red-cayo-por-debajo-de-los-niveles-de-2021-1264890",
+   "data": "2026-12-30T16:21:38+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Expansión Política (Messico)",
+   "titolo": "Reducción a 40 horas, rentas e impuestos: los cambios que entran en vigor en 2027",
+   "link": "https://politica.expansion.mx/mexico/2026/12/30/jornada-laboral-rentas-impuestos-cambios-en-mexico-2027",
+   "data": "2026-12-31T05:59:51+00:00"
   },
   {
    "area": "mena",
@@ -11729,13 +11876,6 @@
   },
   {
    "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-   "link": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-   "data": "2026-12-30T09:16:55+00:00"
-  },
-  {
-   "area": "mena",
    "testata": "Asharq Al-Awsat (saudita, allineato)",
    "titolo": "UAE Orders Trial of flydubai Co-Pilot on Hijacking, Attempted Murder Charges",
    "link": "https://english.aawsat.com/node/5358415",
@@ -11859,13 +11999,6 @@
    "titolo": "Turkey says its Russian S-400 defence systems have left",
    "link": "https://www.newarab.com/news/turkey-says-its-russian-s-400-defence-systems-have-left",
    "data": "2026-12-30T10:14:36+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Jazeera",
-   "titolo": "Amsterdam protesters condemn US military strikes on Cuba",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-   "data": "2026-12-30T10:15:46+00:00"
   },
   {
    "area": "mena",
@@ -12674,6 +12807,13 @@
   },
   {
    "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+   "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+   "data": "2026-12-30T15:56:32+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Russian LNG exports rise 12.5% in 2026 days before EU ban",
    "link": "https://www.thenationalnews.com/business/energy/2026/12/30/russian-lng-exports-rise-125-in-2026-days-before-eu-ban/",
@@ -12687,17 +12827,31 @@
    "data": "2026-12-30T16:06:33+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Responsible Statecraft (Quincy)",
-   "titolo": "Trump will fail in Cuba for the same reason he failed in Iran",
-   "link": "https://responsiblestatecraft.org/cuba-attack-trump/",
-   "data": "2026-12-29T05:05:03+00:00"
+   "area": "mena",
+   "testata": "The New Arab",
+   "titolo": "Cuba vows never to 'kneel' before US in wake of airstrike",
+   "link": "https://www.newarab.com/news/cuba-vows-never-kneel-us-wake-airstrike",
+   "data": "2026-12-30T16:21:15+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Jazeera",
+   "titolo": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+   "link": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+   "data": "2026-12-30T16:23:27+00:00"
   },
   {
    "area": "nordamerica",
    "testata": "Responsible Statecraft (Quincy)",
    "titolo": "Why Europeans should be very afraid of Trump's Cuba attack",
    "link": "https://responsiblestatecraft.org/europe-trump-cuba-attack/",
+   "data": "2026-12-29T05:05:03+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Responsible Statecraft (Quincy)",
+   "titolo": "Trump will fail in Cuba for the same reason he failed in Iran",
+   "link": "https://responsiblestatecraft.org/cuba-attack-trump/",
    "data": "2026-12-29T05:05:03+00:00"
   },
   {
@@ -13562,6 +13716,13 @@
    "data": "2026-12-30T16:12:59+00:00"
   },
   {
+   "area": "nordamerica",
+   "testata": "PBS NewsHour Politics",
+   "titolo": "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
+   "link": "https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument",
+   "data": "2026-12-30T16:22:17+00:00"
+  },
+  {
    "area": "trasversale",
    "testata": "RFI (en)",
    "titolo": "Côte d’Ivoire to deploy 750 soldiers to Haiti in fight against armed gangs",
@@ -13584,13 +13745,6 @@
   },
   {
    "area": "trasversale",
-   "testata": "The Guardian World",
-   "titolo": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-   "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
-   "data": "2026-12-29T12:08:45+00:00"
-  },
-  {
-   "area": "trasversale",
    "testata": "DW",
    "titolo": "Hasina's failed return poses a dilemma for India",
    "link": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf",
@@ -13609,6 +13763,13 @@
    "titolo": "French jobseekers face uncertain 2027 as employment agency cuts staff",
    "link": "https://www.rfi.fr/en/france/20261229-french-jobseekers-face-uncertain-2027-as-employment-agency-cuts-staff",
    "data": "2026-12-29T12:43:59+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
+   "link": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+   "data": "2026-12-29T13:28:39+00:00"
   },
   {
    "area": "trasversale",
@@ -13742,13 +13903,6 @@
    "titolo": "Life goes on in Havana the day after",
    "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
    "data": "2026-12-29T21:41:24+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "The Guardian World",
-   "titolo": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
-   "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-   "data": "2026-12-29T21:59:52+00:00"
   },
   {
    "area": "trasversale",
@@ -13941,13 +14095,6 @@
   },
   {
    "area": "trasversale",
-   "testata": "The Guardian World",
-   "titolo": "US isolated as UN security council members condemn attack on Cuba",
-   "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-   "data": "2026-12-30T06:05:02+00:00"
-  },
-  {
-   "area": "trasversale",
    "testata": "BBC World",
    "titolo": "'The space mission that's kept me awake at night'",
    "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
@@ -13980,13 +14127,6 @@
    "titolo": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
    "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
    "data": "2026-12-30T07:09:20+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "BBC World",
-   "titolo": "Trump says US talking to Cuba 'on daily basis' after strikes",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "data": "2026-12-30T07:34:28+00:00"
   },
   {
    "area": "trasversale",
@@ -14256,6 +14396,13 @@
   },
   {
    "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "New York on the Potomac: Big Apple politicians will have outsize role in DC",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/new-york-schumer-jeffries-trump-washington",
+   "data": "2026-12-30T12:00:20+00:00"
+  },
+  {
+   "area": "trasversale",
    "testata": "BBC World",
    "titolo": "Six dead during US East Coast storm as West Coast braces for own disruption",
    "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
@@ -14516,7 +14663,7 @@
   {
    "area": "trasversale",
    "testata": "The Guardian World",
-   "titolo": "DSA statement praising Cuban regime draws criticism from some Democrats",
+   "titolo": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
    "link": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
    "data": "2026-12-30T15:37:27+00:00"
   },
@@ -14526,13 +14673,6 @@
    "titolo": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
    "link": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
    "data": "2026-12-30T15:40:00+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "The Guardian World",
-   "titolo": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-   "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-   "data": "2026-12-30T15:41:22+00:00"
   },
   {
    "area": "trasversale",
@@ -14589,6 +14729,20 @@
    "titolo": "French PM Lecornu blames AI for 'wave' of cyberattacks after parliament site hit",
    "link": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
    "data": "2026-12-30T16:12:07+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "BBC World",
+   "titolo": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+   "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+   "data": "2026-12-30T16:12:12+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "The Guardian World",
+   "titolo": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+   "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+   "data": "2026-12-30T16:15:11+00:00"
   }
  ]
 }

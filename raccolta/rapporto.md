@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-30 16:19 UTC
+# Raccolta feed — 2026-12-30 16:25 UTC
 
-Feed funzionanti: 117 su 121. Voci delle ultime 36 ore: 2084.
+Feed funzionanti: 120 su 124. Voci delle ultime 36 ore: 2106.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -19,7 +19,7 @@ Feed funzionanti: 117 su 121. Voci delle ultime 36 ore: 2084.
 | africa | Mail & Guardian | OK | 3 | 50 | (feed scoperto: https://mg.co.za/atom/) |
 | africa | Premium Times | OK | 15 | 15 |  |
 | africa | RFI Afrique | OK | 22 | 23 |  |
-| africa | Radio Dabanga | OK | 4 | 12 |  |
+| africa | Radio Dabanga | OK | 5 | 12 |  |
 | africa | Radio Okapi (emittente della missione ONU) | OK | 0 | 30 |  |
 | africa | Radio Tamazuj | OK | 12 | 12 |  |
 | africa | Sahelien | OK | 0 | 10 |  |
@@ -61,11 +61,11 @@ Feed funzionanti: 117 su 121. Voci delle ultime 36 ore: 2084.
 | indopacifico | Islands Business | OK | 12 | 12 |  |
 | indopacifico | Lowy Interpreter | OK | 0 | 50 |  |
 | indopacifico | Rappler | OK | 10 | 10 |  |
-| indopacifico | Scroll | OK | 39 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
+| indopacifico | Scroll | OK | 38 | 100 | (feed scoperto: https://feeds.feedburner.com/ScrollinArticles.rss) |
 | indopacifico | South China Morning Post | OK | 50 | 50 |  |
 | indopacifico | The Daily Star | OK | 0 | 10 |  |
 | indopacifico | The Diplomat | OK | 16 | 96 |  |
-| indopacifico | The Irrawaddy | OK | 9 | 10 |  |
+| indopacifico | The Irrawaddy | OK | 8 | 10 |  |
 | indopacifico | Yonhap | OK | 94 | 94 |  |
 | latam | 14ymedio (Cuba) | OK | 23 | 169 |  |
 | latam | Agência Brasil | OK | 10 | 10 |  |
@@ -77,17 +77,20 @@ Feed funzionanti: 117 su 121. Voci delle ultime 36 ore: 2084.
 | latam | El Comercio (Quito) | OK | 20 | 20 |  |
 | latam | El Diario (Venezuela) | OK | 12 | 12 |  |
 | latam | El País América | OK | 90 | 113 |  |
+| latam | Expansión Política (Messico) | OK | 21 | 47 |  |
 | latam | Granma (Cuba, voce ufficiale) | OK | 23 | 28 |  |
 | latam | InSight Crime | OK | 2 | 11 |  |
 | latam | Infobae América | OK | 100 | 100 |  |
 | latam | La Nación (Buenos Aires) | OK | 88 | 88 |  |
-| latam | La República (Perù) | OK | 192 | 200 |  |
+| latam | La República (Perù) | OK | 194 | 200 |  |
 | latam | La Silla Vacía | OK | 9 | 10 |  |
 | latam | Latinoamérica21 | OK | 2 | 10 |  |
-| latam | Le Nouvelliste (Haiti) | OK | 10 | 26 |  |
+| latam | Le Nouvelliste (Haiti) | OK | 9 | 26 |  |
 | latam | MercoPress | OK | 5 | 10 |  |
+| latam | Nexos (Messico) | OK | 0 | 10 |  |
 | latam | Nueva Sociedad | ERRORE | 0 | 0 | HTTPError: HTTP Error 500: Internal Server Error |
 | latam | Perfil (Buenos Aires) | OK | 50 | 50 |  |
+| latam | Pie de Página (Messico) | OK | 0 | 10 |  |
 | latam | Plaza Pública (Guatemala) | OK | 1 | 10 |  |
 | latam | Poder360 (Brasile) | OK | 10 | 10 |  |
 | latam | Razón Pública | OK | 0 | 10 |  |
@@ -103,7 +106,7 @@ Feed funzionanti: 117 su 121. Voci delle ultime 36 ore: 2084.
 | mena | Nawaat | OK | 4 | 10 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
 | mena | The National (Abu Dhabi, filogovernativo) | OK | 100 | 100 |  |
-| mena | The New Arab | OK | 67 | 105 |  |
+| mena | The New Arab | OK | 68 | 106 |  |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 5 | 15 |  |
 | nordamerica | CBC Politics | ERRORE | 0 | 0 | TimeoutError: The read operation timed out |
@@ -111,7 +114,7 @@ Feed funzionanti: 117 su 121. Voci delle ultime 36 ore: 2084.
 | nordamerica | Defense One | OK | 3 | 23 |  |
 | nordamerica | Lawfare | OK | 2 | 2 |  |
 | nordamerica | NPR Politics | OK | 10 | 10 |  |
-| nordamerica | PBS NewsHour Politics | OK | 2 | 20 |  |
+| nordamerica | PBS NewsHour Politics | OK | 3 | 20 |  |
 | nordamerica | Politico | OK | 1 | 30 |  |
 | nordamerica | Responsible Statecraft (Quincy) | OK | 6 | 30 |  |
 | nordamerica | The Hill | OK | 94 | 100 |  |
@@ -124,4 +127,4 @@ Feed funzionanti: 117 su 121. Voci delle ultime 36 ore: 2084.
 | trasversale | NPR World | OK | 10 | 10 |  |
 | trasversale | PBS NewsHour | OK | 20 | 20 |  |
 | trasversale | RFI (en) | OK | 9 | 22 |  |
-| trasversale | The Guardian World | OK | 31 | 45 |  |
+| trasversale | The Guardian World | OK | 30 | 45 |  |

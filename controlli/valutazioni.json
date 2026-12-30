@@ -675,5 +675,38 @@
    "Al-Zaidi sfida Kataib Hezbollah e consegna a Teheran la tregua"
   ],
   "note": "Verificate: arresto di 10 dirigenti su 14 e del segretario di Huquq, legge antiterrorismo senza cauzione, smentita di fonti di sicurezza (Al Khaleej 27/12); mediazione di al-Amiri e rifiuto di scuse e rimozioni, ordine della sala operativa (Shafaq 27/12); Kurdistan24 26/12 (gran parte dei fermati liberi, due capi su tre in custodia); viaggio di al-Amiri del 26/12, 13 droni, 700 milioni (Shafaq, The National); Rezaei segretario del Consiglio supremo e al-Daami (Asharq Al-Awsat 27/12); Najaf e smentita iraniana (Al Jazeera 27/12); raid di Dhi Qar del 21/12 (Al Jazeera, Al-Monitor, Israel Hayom); al-Zaidi premier da maggio e brigate sciolte il 15/12. Accuse: attacco al Kuwait rivendicato dalla milizia, petroliere senza colpevole nominato e smentita iraniana riportata: regola rispettata. Difetto minore non corretto: Al Khaleej e Al Jazeera citate nel testo senza orientamento dichiarato. Titolo: il pubblicato dice chi fa che cosa e la conseguenza (Teheran arbitro), è la tesi del primo paragrafo e non contiene nomi tecnici; le alternative o ripetono la tesi con meno forza o introducono un nome (Kataib Hezbollah) oscuro al lettore: tenuto."
+ },
+ {
+  "data": "2026-12-30",
+  "voti": {
+   "fonti": 3,
+   "completezza": 5,
+   "prospettiva": 4,
+   "struttura": 3,
+   "regole": 3,
+   "stile": 4
+  },
+  "media": 3.7,
+  "giri": 2,
+  "correzioni": [
+   "Fonti (accuse): la condanna di Hasina è in contumacia e lei la respinge, la colpevolezza non va data per fatto: «crimini contro l'umanità commessi nella repressione» → «crimini contro l'umanità legati alla repressione»",
+   "Struttura: l'attacco «Il 28 dicembre l'ex premier…» ricalcava quelli del 28/12 e 29/12 («Il 27 dicembre…», «Il 26 dicembre…»): «Il 28 dicembre l'ex premier bangladese Sheikh Hasina è rimasta cinque minuti sulla linea di confine tra Petrapole e Benapole, scortata da agenti indiani, poi è tornata indietro» → «Scortata da agenti indiani, l'ex premier bangladese Sheikh Hasina è rimasta il 28 dicembre cinque minuti sulla linea di confine tra Petrapole e Benapole, poi è tornata indietro»",
+   "Struttura: frase che annuncia il paragrafo tolta: «Il conto si allunga sull'acqua. Il trattato del 1996…» → «Il trattato del 1996…»",
+   "Regole (attribuzione vietata): «e Nuova Delhi dichiarava ancora aperto l'invito» → «e secondo Nuova Delhi l'invito restava aperto»",
+   "Regole (termine improprio): «Dacca ha firmato a sua volta l'acquisto» → «Dacca ha firmato l'acquisto»",
+   "Regole (carica alla prima menzione): «con il governo di Tarique Rahman» → «con il governo del premier Tarique Rahman»",
+   "Stile: «La ripartizione della stagione secca allo sbarramento di Farakka comincia il 1° gennaio» → «La ripartizione dell'acqua per la stagione secca, allo sbarramento di Farakka, comincia il 1° gennaio»",
+   "Stile: «Ogni leva che l'India tiene alzata» → «Ogni leva che l'India continua a usare»"
+  ],
+  "non_verificabili": [
+   "[6] The Business Standard: la convocazione di Trivedi il 29/12 è confermata da altre testate (Daily Jagran), ma la formula «evento inscenato» non è stata ritrovata in un testo aperto",
+   "[5] Ittefaq: domanda sul protocollo di sicurezza a chi non ha documenti validi, non ricercata (budget)"
+  ],
+  "titoli": [
+   "Cinque minuti al confine uniscono Dacca contro Nuova Delhi",
+   "Gli agenti indiani di Hasina allargano lo spazio della Cina",
+   "Al confine di Benapole l'India perde il suo interlocutore"
+  ],
+  "note": "Titolo pubblicato mantenuto: la scorta è un'immagine concreta ed esatta (agenti indiani, elicottero della polizia di frontiera) e condensa la tesi, l'unità dei partiti bangladesi contro l'India; «cinque minuti» è più evocativo ma attribuisce l'effetto alla durata e non all'assistenza indiana, le altre due spostano la tesi su Cina o nominano un valico poco noto. Difetti minori non corretti (voti già a 4): «ritentare il rientro a gennaio» [1] — Prothom Alo dice solo nuove date, il mese viene da Al Jazeera («next month»); la data del 17/11/2025 e il rifiuto delle accuse non sono in bdnews24 [4], che dice solo «a novembre»; Pechino ha ribadito il principio di non ingerenza, il testo scrive «opporsi alle ingerenze»; Al Jazeera [11] senza orientamento dichiarato (emittente finanziata dal Qatar). Verificati: cinque minuti sulla linea zero e cancelli chiusi [1], voli indiani ed elicottero BSF al ritorno [2], trattato del 1996 rinnovabile solo per consenso e rinvio alla Commissione congiunta [3], replica indiana e lettera del 24/12 [7], 44 partiti il 28/12 nella residenza del premier [12], firma dei J-10CE il 24/12 [16], 20 aerei per circa 2,3 miliardi e Pekua [17], Bergman, invito aperto e Khan [11], Kean e Kabir [4]. Ricerche: 13 ricerche e 11 aperture."
  }
 ]

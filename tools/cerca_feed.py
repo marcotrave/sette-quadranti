@@ -75,8 +75,12 @@ def main():
         for p in pagine:
             try:
                 corpo, _ = scarica(p, timeout=20)
-                righe.append(f'- pagina {p}: letta')
-                cand += candidati(corpo.decode('utf-8', 'replace'), p)
+                pag = corpo.decode('utf-8', 'replace')
+                tit = re.search(r'<title[^>]*>(.*?)</title>', pag, re.S | re.I)
+                c = candidati(pag, p)
+                righe.append(f'- pagina {p}: letta, {len(corpo)} byte, titolo «{(tit.group(1).strip()[:60] if tit else "-")}», '
+                             f'{len(c)} link a feed')
+                cand += c
             except Exception as e:
                 righe.append(f'- pagina {p}: {type(e).__name__}: {str(e)[:80]}')
         home = pagine[0]
@@ -91,6 +95,8 @@ def main():
             if n:
                 validi += 1
                 righe.append(f'- VALIDO {u} — {n} voci, ultima {info}')
+            else:
+                righe.append(f'  - {u}: {info}')
         if not validi:
             righe.append(f'- nessun feed valido tra {len(visti)} indirizzi provati')
         righe.append('')

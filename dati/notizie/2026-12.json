@@ -269,6 +269,59 @@
  },
  {
   "data": "2026-12-30",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "ONU: alla riunione d'urgenza del Consiglio di sicurezza sull'attacco a Cuba gli Stati Uniti restano isolati, solo la Colombia li difende; nessuna decisione",
+    "sintesi": "Il 29 dicembre il Consiglio di sicurezza discute per oltre tre ore, su richiesta di Cuba, Russia e Cina, l'attacco americano all'Avana e chiude senza alcun atto. Russia, Cina e Francia definiscono il raid una violazione del diritto internazionale, come il segretario generale António Guterres, che chiede a tutti di fermare l'azione militare, alla sua probabile ultima seduta prima della scadenza del mandato il 31 dicembre; il Regno Unito sostiene di non aver visto prove che lo giustifichino e non lo appoggia, il Brasile giudica la spiegazione americana una «finzione», mentre solo la Colombia difende l'operazione. L'ambasciatore statunitense Mike Waltz rivendica un'azione per proteggere il territorio nazionale da droni cubani a 90 miglia dalla Florida, senza nuove prove; l'ambasciatore cubano Ernesto Soberón nega che l'isola abbia armi offensive.",
+    "natura": "fatto",
+    "quando": "2026-12-29",
+    "fonti": [
+     {
+      "nome": "Guardian",
+      "titolo": "US isolated as UN security council members condemn attack on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+     },
+     {
+      "nome": "NOS",
+      "titolo": "Ook bij spoedvergadering VN-Veiligheidsraad kritiek op Amerikaanse aanval op Cuba",
+      "url": "https://nos.nl/artikel/2645795-ook-bij-spoedvergadering-vn-veiligheidsraad-kritiek-op-amerikaanse-aanval-op-cuba"
+     },
+     {
+      "nome": "CBC",
+      "titolo": "U.S. strike on Cuba draws criticism at UN Security Council emergency meeting",
+      "url": "https://cbc.ca/news/world/livestory/trump-us-cuba-strike-international-response-9.7476232"
+     },
+     {
+      "nome": "Xinhua (agenzia di Stato cinese)",
+      "titolo": "Russia, China condemn U.S. strikes on Cuba at UN Security Council",
+      "url": "https://english.news.cn/20261230/4d7682f1a80944769b8dd4c0d86382fa/c.html"
+     }
+    ]
+   },
+   {
+    "titolo": "ONU: il Consiglio di sicurezza adotta all'unanimità una dichiarazione presidenziale che lega il traffico di droga in Africa al finanziamento del terrorismo",
+    "sintesi": "Il 28 dicembre il Consiglio di sicurezza adotta la dichiarazione presidenziale S/PRST/2026/6, che segue il dibattito dell'8 dicembre: esprime preoccupazione per i traffici di cocaina, cannabis ed eroina, per la crescita dei consumi locali e della produzione di droghe sintetiche, soprattutto in Africa occidentale e nel Sahel, e per i legami, in alcuni casi, con il finanziamento del terrorismo. Il testo chiede agli Stati di indagare e perseguire le reti di facilitatori, riconosce il ruolo dell'Unione africana e delle organizzazioni regionali e invita il segretario generale a valutare informazioni aggiuntive quando il narcotraffico aggrava minacce alla pace già esistenti; non prevede sanzioni né nuove missioni.",
+    "natura": "fatto",
+    "quando": "2026-12-28",
+    "fonti": [
+     {
+      "nome": "ONU, Meetings Coverage (comunicato SC/16559)",
+      "titolo": "Security Council Adopts Presidential Statement Addressing Drug Trafficking Threat to Peace, Security in Africa",
+      "url": "https://press.un.org/en/2026/sc16559.doc.htm"
+     },
+     {
+      "nome": "PressAfrik (Dakar)",
+      "titolo": "Afrique : l’ONU reconnaît le lien entre narcotrafic, groupes armés et prolongation des conflits",
+      "url": "http://www.pressafrik.com/%E2%80%8BAfrique-l-ONU-reconnait-le-lien-entre-narcotrafic-groupes-armes-et-prolongation-des-conflits_a316858.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-30_globale"
+ },
+ {
+  "data": "2026-12-30",
   "area": "europa",
   "voci": [
    {

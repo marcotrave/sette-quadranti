@@ -49,7 +49,7 @@ def prova(url):
     if not voci:
         return None, f'nessuna voce ({tipo.split(";")[0] or "tipo ignoto"})'
     date = sorted([v['data'] for v in voci if v.get('data')], reverse=True)
-    ultima = date[0][:10] if date else 'senza date'
+    ultima = str(date[0])[:10] if date else 'senza date'
     return len(voci), ultima
 
 

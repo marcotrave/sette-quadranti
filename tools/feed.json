@@ -430,6 +430,78 @@
   "home": "https://razonpublica.com/"
  },
  {
+  "area": "latam",
+  "testata": "14ymedio (Cuba)",
+  "feed": "https://www.14ymedio.com/rss/",
+  "home": "https://www.14ymedio.com/"
+ },
+ {
+  "area": "latam",
+  "testata": "Granma (Cuba, voce ufficiale)",
+  "feed": "https://www.granma.cu/feed",
+  "home": "https://www.granma.cu/"
+ },
+ {
+  "area": "latam",
+  "testata": "Le Nouvelliste (Haiti)",
+  "feed": "https://lenouvelliste.com/rss.xml",
+  "home": "https://lenouvelliste.com/"
+ },
+ {
+  "area": "latam",
+  "testata": "El Diario (Venezuela)",
+  "feed": "https://eldiario.com/feed/",
+  "home": "https://eldiario.com/"
+ },
+ {
+  "area": "latam",
+  "testata": "Runrunes (Venezuela)",
+  "feed": "https://runrun.es/feed/",
+  "home": "https://runrun.es/"
+ },
+ {
+  "area": "latam",
+  "testata": "Divergentes (Nicaragua)",
+  "feed": "https://www.divergentes.com/feed/",
+  "home": "https://www.divergentes.com/"
+ },
+ {
+  "area": "latam",
+  "testata": "Plaza Pública (Guatemala)",
+  "feed": "https://www.plazapublica.com.gt/feed/",
+  "home": "https://www.plazapublica.com.gt/"
+ },
+ {
+  "area": "latam",
+  "testata": "La República (Perù)",
+  "feed": "https://larepublica.pe/rss/home.xml",
+  "home": "https://larepublica.pe/"
+ },
+ {
+  "area": "latam",
+  "testata": "La Nación (Buenos Aires)",
+  "feed": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/",
+  "home": "https://www.lanacion.com.ar/"
+ },
+ {
+  "area": "latam",
+  "testata": "Perfil (Buenos Aires)",
+  "feed": "https://www.perfil.com/feed",
+  "home": "https://www.perfil.com/"
+ },
+ {
+  "area": "latam",
+  "testata": "Poder360 (Brasile)",
+  "feed": "https://www.poder360.com.br/feed/",
+  "home": "https://www.poder360.com.br/"
+ },
+ {
+  "area": "latam",
+  "testata": "El Comercio (Quito)",
+  "feed": "https://www.elcomercio.com/feed",
+  "home": "https://www.elcomercio.com/"
+ },
+ {
   "area": "africa",
   "testata": "Radio Okapi (emittente della missione ONU)",
   "feed": "https://www.radiookapi.net/rss.xml",

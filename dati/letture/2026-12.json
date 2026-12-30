@@ -37,6 +37,24 @@
  },
  {
   "data": "2026-12-30",
+  "area": "europa",
+  "titolo": "Serbia, Saičić chiude l'era Vučić ma non avvicina Bruxelles",
+  "fonte": {
+   "nome": "SRF – Schweizer Radio und Fernsehen (News International)",
+   "titolo": "Präsidentenwahl in Serbien - Der neue Präsident ist alles andere als ein Proeuropäer",
+   "prospettiva": "Svizzera, servizio pubblico radiotelevisivo di lingua tedesca; analisi del corrispondente",
+   "lingua": "tedesco",
+   "autore": "Peter Balzli",
+   "qualifica": "corrispondente della SRF per l'Austria e l'Europa orientale",
+   "data": "2026-12-28",
+   "url": "https://www.srf.ch/news/international/praesidentenwahl-in-serbien-der-neue-praesident-ist-alles-andere-als-ein-proeuropaeer"
+  },
+  "testo": "Secondo Peter Balzli, corrispondente della radiotelevisione svizzera SRF, l'elezione di Radomir Saičić alla presidenza serba chiude i dodici anni dell'ex presidente Aleksandar Vučić, ma non è una svolta europeista. Il candidato della Lista studentesca, nata dalle proteste e creduta progressista in Occidente, è un conservatore nazionalista e religioso: considera il Kosovo territorio serbo temporaneamente occupato come, per Balzli, gran parte dei serbi, ha definito fittizio il confine con la Bosnia ed Erzegovina e respinge le sanzioni alla Russia anche per la dipendenza dal gas di Mosca. Sono i due ostacoli all'adesione. Il valore del voto è interno: Saičić promette di restituire poteri a governo e Parlamento. Con presidenza e maggioranza assoluta il movimento può riformare in fretta ma concentra il potere, e Belgrado resterà in bilico tra Est e Ovest.",
+  "perche": "Corregge la lettura che identifica il movimento studentesco con l'europeismo; ma Balzli non dice quale linea tenga il governo della Lista su Kosovo e Russia, né quanto un presidente che promette di cedere poteri possa orientare la politica estera.",
+  "id": "2026-12-30_europa"
+ },
+ {
+  "data": "2026-12-30",
   "area": "africa",
   "titolo": "Sudan, senza un'intesa tra i vicini nessuna mediazione può reggere",
   "fonte": {

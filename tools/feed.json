@@ -214,6 +214,60 @@
   "home": "https://sanaacenter.org/"
  },
  {
+  "area": "mena",
+  "testata": "Shafaq News (Iraq)",
+  "feed": "https://shafaq.com/en?rss=1",
+  "home": "https://shafaq.com/en"
+ },
+ {
+  "area": "mena",
+  "testata": "Kurdistan24 (Erbil, vicina al KDP)",
+  "feed": "https://www.kurdistan24.net/en/rss.xml",
+  "home": "https://www.kurdistan24.net/en"
+ },
+ {
+  "area": "mena",
+  "testata": "IranWire (in esilio)",
+  "feed": "https://iranwire.com/en/feed/",
+  "home": "https://iranwire.com/en/"
+ },
+ {
+  "area": "mena",
+  "testata": "IRNA (Iran, voce ufficiale)",
+  "feed": "https://en.irna.ir/rss",
+  "home": "https://en.irna.ir/"
+ },
+ {
+  "area": "mena",
+  "testata": "Israel Hayom (destra, vicino a Netanyahu)",
+  "feed": "https://www.israelhayom.com/feed",
+  "home": "https://www.israelhayom.com/"
+ },
+ {
+  "area": "mena",
+  "testata": "Naharnet (Libano)",
+  "feed": "https://www.naharnet.com/tags/lebanon/en/feed.atom",
+  "home": "https://www.naharnet.com/"
+ },
+ {
+  "area": "mena",
+  "testata": "Syria Direct",
+  "feed": "https://syriadirect.org/feed/",
+  "home": "https://syriadirect.org/"
+ },
+ {
+  "area": "mena",
+  "testata": "Al-Quds (Gerusalemme Est)",
+  "feed": "https://www.alquds.com/en/rss",
+  "home": "https://www.alquds.com/en"
+ },
+ {
+  "area": "mena",
+  "testata": "Libya Herald",
+  "feed": "https://libyaherald.com/rss.xml",
+  "home": "https://libyaherald.com/"
+ },
+ {
   "area": "indopacifico",
   "testata": "Dawn",
   "feed": "https://www.dawn.com/feeds/home",

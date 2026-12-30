@@ -269,6 +269,82 @@
  },
  {
   "data": "2026-12-30",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Ucraina: missili balistici russi su Kyiv poche ore prima della tregua di Capodanno, cinque civili uccisi a Zaporižžja; lo scambio di 700 prigionieri per parte su due giorni",
+    "sintesi": "Poco dopo la mezzanotte del 30 dicembre la Russia lancia missili balistici su Kyiv: secondo il sindaco Vitali Klitschko uno colpisce un edificio dei servizi sociali sulla riva orientale del Dnipro e i detriti di un drone cadono su un complesso di garage, mentre gran parte del trasporto elettrico urbano era già sospesa il 29 per le difficoltà della rete. Il 29 dicembre, secondo le autorità locali citate dall'AFP, almeno cinque civili vengono uccisi negli attacchi su Zaporižžja. La seconda delle tre tregue di 48 ore mediate dagli Stati Uniti deve partire alle 23:01 ora di Kyiv del 30 dicembre; il negoziatore russo Vladimir Medinsky conferma che lo scambio di 700 prigionieri per parte si svolgerà tra il 30 e il 31.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Russia attacks Kyiv with ballistic missiles, strikes building",
+      "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+     },
+     {
+      "nome": "Guardian",
+      "titolo": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire",
+      "url": "http://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+      "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
+     }
+    ]
+   },
+   {
+    "titolo": "Russia: Putin firma la legge che gli permette di imporre per decreto restrizioni a internet e alle comunicazioni senza passare dal Parlamento",
+    "sintesi": "Il 29 dicembre il presidente russo Vladimir Putin firma la legge, approvata dalla Duma la settimana precedente, che gli consente di fissare con propri decreti «particolarità di regolazione» nei settori delle comunicazioni, dell'uso delle informazioni e delle tecnologie informatiche, invocando la tutela della «sovranità e sicurezza» della Russia e senza bisogno di un voto parlamentare. Secondo Novaya Gazeta Europe la formulazione permette di introdurre quasi ogni restrizione, comprese quelle sulla telefonia e sul traffico internet estero; un emendamento separato gli dà anche il potere di autorizzare il trattamento di dati personali.",
+    "natura": "fatto",
+    "quando": "2026-12-29",
+    "fonti": [
+     {
+      "nome": "Novaya Gazeta Europe (russa indipendente)",
+      "titolo": "Путин подписал закон о собственных сверхполномочиях в области ограничений на интернет и связь",
+      "url": "https://novayagazeta.eu/articles/2026/12/29/putin-podpisal-zakon-o-sobstvennykh-sverkhpolnomochiiakh-v-oblasti-ogranichenii-na-internet-i-sviaz-news"
+     },
+     {
+      "nome": "The Moscow Times (edizione russa)",
+      "titolo": "Госдума разрешила Путину единолично устанавливать любые ограничения",
+      "url": "https://ru.themoscowtimes.com/2026/12/24/gosduma-razreshila-putinu-edinolichno-ustanavlivat-lyubye-ogranicheniya-na-a814953"
+     }
+    ]
+   },
+   {
+    "titolo": "Italia-Ucraina: il governo proroga per il 2027 il decreto sugli aiuti a Kyiv, ma con l'impegno politico chiesto dalla Lega di non mandare nuove armi fino alle elezioni",
+    "sintesi": "Il 29 dicembre il Consiglio dei ministri approva il decreto-legge che proroga per tutto il 2027 la possibilità di inviare aiuti, anche militari, all'Ucraina, con un testo identico a quello dell'anno precedente. Il vicepremier Matteo Salvini, leader della Lega, sostiene di aver ottenuto dalla presidente del Consiglio Giorgia Meloni l'impegno, non scritto nel decreto, a non autorizzare nuove forniture di armi fino alla fine della legislatura, mentre quelle già approvate proseguono; il sottosegretario Giovanbattista Fazzolari presenta l'intesa come una questione di calendario, perché il prossimo pacchetto non sarebbe comunque partito prima della fine del 2027. Le elezioni potrebbero tenersi tra maggio e giugno 2027.",
+    "natura": "fatto",
+    "quando": "2026-12-29",
+    "fonti": [
+     {
+      "nome": "ANSA",
+      "titolo": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina",
+      "url": "http://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html"
+     },
+     {
+      "nome": "Il Post",
+      "titolo": "Il governo ha approvato il decreto sulle armi all'Ucraina, con un nuovo compromesso",
+      "url": "https://www.ilpost.it/2026/12/29/decreto-ucraina-compromesso-elezioni"
+     },
+     {
+      "nome": "Ukrainska Pravda",
+      "titolo": "Italy rules out new types of weapons for Ukraine until late 2027",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069935"
+     },
+     {
+      "nome": "Reuters (via US News)",
+      "titolo": "Italy to Hold off on Military Aid to Ukraine Until After 2027 Elections",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-29/italy-to-hold-off-on-military-aid-to-ukraine-until-after-2027-elections"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-30_europa"
+ },
+ {
+  "data": "2026-12-30",
   "area": "africa",
   "voci": [
    {

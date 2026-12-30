@@ -272,8 +272,8 @@
   "area": "europa",
   "voci": [
    {
-    "titolo": "Ucraina: missili balistici russi su Kyiv poche ore prima della tregua di Capodanno, cinque civili uccisi a Zaporižžja; lo scambio di 700 prigionieri per parte su due giorni",
-    "sintesi": "Poco dopo la mezzanotte del 30 dicembre la Russia lancia missili balistici su Kyiv: secondo il sindaco Vitali Klitschko uno colpisce un edificio dei servizi sociali sulla riva orientale del Dnipro e i detriti di un drone cadono su un complesso di garage, mentre gran parte del trasporto elettrico urbano era già sospesa il 29 per le difficoltà della rete. Il 29 dicembre, secondo le autorità locali citate dall'AFP, almeno cinque civili vengono uccisi negli attacchi su Zaporižžja. La seconda delle tre tregue di 48 ore mediate dagli Stati Uniti deve partire alle 23:01 ora di Kyiv del 30 dicembre; il negoziatore russo Vladimir Medinsky conferma che lo scambio di 700 prigionieri per parte si svolgerà tra il 30 e il 31.",
+    "titolo": "Ucraina: missili balistici russi su Kyiv poche ore prima della tregua di Capodanno, civili uccisi a Zaporižžja; lo scambio di 700 prigionieri per parte su due giorni",
+    "sintesi": "Poco dopo la mezzanotte del 30 dicembre la Russia lancia missili balistici su Kyiv: secondo il sindaco Vitali Klitschko uno colpisce un edificio dei servizi sociali sulla riva orientale del Dnipro e i detriti di un drone cadono su un complesso di garage, mentre gran parte del trasporto elettrico urbano era già sospesa il 29 per le difficoltà della rete. Il 29 dicembre gli attacchi su Zaporižžja uccidono almeno tre civili secondo Al Jazeera, cinque secondo il conteggio dell'AFP sulle dichiarazioni delle autorità locali. La seconda delle tre tregue di 48 ore mediate dagli Stati Uniti deve partire alle 23:01 ora di Kyiv del 30 dicembre; il negoziatore russo Vladimir Medinsky conferma che lo scambio di 700 prigionieri per parte si svolgerà tra il 30 e il 31.",
     "natura": "fatto",
     "quando": "2026-12-30",
     "fonti": [
@@ -291,6 +291,11 @@
       "nome": "Al Jazeera",
       "titolo": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
       "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
+     },
+     {
+      "nome": "Gulf News (testo AFP)",
+      "titolo": "Russia Launches Missile Strikes on Kyiv Hours Before New Year Ceasefire",
+      "url": "http://gulfnews.com/world/europe/russia-fires-missiles-on-kyiv-hours-before-new-year-truce-1.500799968"
      }
     ]
    },
@@ -307,7 +312,6 @@
      },
      {
       "nome": "The Moscow Times (edizione russa)",
-      "titolo": "Госдума разрешила Путину единолично устанавливать любые ограничения",
       "url": "https://ru.themoscowtimes.com/2026/12/24/gosduma-razreshila-putinu-edinolichno-ustanavlivat-lyubye-ogranicheniya-na-a814953"
      }
     ]

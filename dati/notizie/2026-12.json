@@ -24,7 +24,8 @@
       "titolo": "Democrats vow to restrain Trump on Cuba once they take power in Congress",
       "url": "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress"
      }
-    ]
+    ],
+    "importanza": 14
    }
   ],
   "id": "2026-12-30_nordamerica"
@@ -64,7 +65,8 @@
       "titolo": "The Perennial Problem of the Houthis",
       "url": "https://sanaacenter.org/publications/perspectives-and-analyses/28342"
      }
-    ]
+    ],
+    "importanza": 1
    },
    {
     "titolo": "Iraq: il premier al-Zaidi incontra il capo di Kataib Hezbollah, la milizia riconferma l'accordo sulle armi e si annunciano intese per integrare le fazioni entro giugno 2027",
@@ -92,7 +94,8 @@
       "titolo": "Iraq’s Disarmament Path Begins with Reform of the PMF",
       "url": "http://carnegieendowment.org/middle-east/diwan/2026/09/iraqs-disarmament-path-begins-with-pmf-reform"
      }
-    ]
+    ],
+    "importanza": 9
    },
    {
     "titolo": "Hormuz: Seul estende la missione navale fino a sud dell'Oman con mezzi antimine, Teheran avverte che ne pagherà le conseguenze; i Pasdaran sostengono che altre tre petroliere hanno urtato mine",
@@ -120,7 +123,8 @@
       "titolo": "Iran’s Revolutionary Guard Navy says 3 tankers hit sea mines in Strait of Hormuz",
       "url": "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-navy-says-3-tankers-hit-sea-mines-in-strait-of-hormuz/4174120"
      }
-    ]
+    ],
+    "importanza": 4
    }
   ],
   "id": "2026-12-30_mena"
@@ -160,7 +164,8 @@
       "titolo": "El Escudo de las Américas: la trampa de Tucídides invertida",
       "url": "https://latinoamerica21.com/es/el-escudo-de-las-americas-la-trampa-de-tucidides-invertida"
      }
-    ]
+    ],
+    "importanza": 8
    },
    {
     "titolo": "Cuba: dopo l'attacco americano il governo arresta oppositori e blocca attivisti in casa, per Cubalex dicembre è il mese più repressivo dal 2022",
@@ -183,7 +188,8 @@
       "titolo": "ONG denuncia 16 detenciones de opositores en Cuba tras el ataque de EEUU en La Habana",
       "url": "https://www.swissinfo.ch/spa/ong-denuncia-16-detenciones-de-opositores-en-cuba-tras-el-ataque-de-eeuu-en-la-habana/92612643"
      }
-    ]
+    ],
+    "importanza": 11
    },
    {
     "titolo": "Brasile-UE: il governo Lula avvia la Legge di reciprocità contro Bruxelles per il blocco su pollame e miele, a rischio l'equilibrio dell'accordo Mercosur",
@@ -201,7 +207,8 @@
       "titolo": "Brasil aciona Lei de Reciprocidade contra a União Europeia",
       "url": "https://www.brasildefato.com.br/2026/12/29/brasil-aciona-lei-de-reciprocidade-contra-a-uniao-europeia"
      }
-    ]
+    ],
+    "importanza": 15
    }
   ],
   "id": "2026-12-30_latam"
@@ -241,7 +248,8 @@
       "titolo": "Sheikh Hasina’s Return Gambit: The Politics of Legitimacy and Survival",
       "url": "https://www.orfonline.org/research/sheikh-hasina-s-return-gambit-the-politics-of-legitimacy-and-survival"
      }
-    ]
+    ],
+    "importanza": 5
    },
    {
     "titolo": "Corea del Nord: Kim Jong Un condanna l'attacco americano a Cuba ma offre a Trump rapporti se Washington accetta lo status nucleare, e conferma il rifiuto «incondizionato» della Corea del Sud",
@@ -264,7 +272,8 @@
       "titolo": "Kim Jong Un Offers Better U.S. Ties If Hostile Policy Dropped, Vows to Ignore Seoul",
       "url": "https://en.sedaily.com/politics/2026/12/30/kim-jong-un-offers-better-us-ties-if-hostile-policy-dropped"
      }
-    ]
+    ],
+    "importanza": 12
    },
    {
     "titolo": "Myanmar: il governo militare avvia in nove città le consultazioni di pace verso la conferenza di febbraio, droni e razzi interrompono quella di Loikaw",
@@ -292,7 +301,8 @@
       "titolo": "Seen from Myanmar: ASEAN at 60, Myanmar at 30",
       "url": "https://fulcrum.sg/article/aseanfocus/seen-from-myanmar-asean-at-60-myanmar-at-30"
      }
-    ]
+    ],
+    "importanza": 10
    }
   ],
   "id": "2026-12-30_indopacifico"
@@ -326,7 +336,8 @@
       "nome": "Xinhua (agenzia di Stato cinese)",
       "url": "https://english.news.cn/20261230/4d7682f1a80944769b8dd4c0d86382fa/c.html"
      }
-    ]
+    ],
+    "importanza": 7
    },
    {
     "titolo": "ONU: il Consiglio di sicurezza adotta una dichiarazione presidenziale che lega il traffico di droga in Africa al finanziamento del terrorismo",
@@ -344,7 +355,8 @@
       "titolo": "Afrique : l’ONU reconnaît le lien entre narcotrafic, groupes armés et prolongation des conflits",
       "url": "http://www.pressafrik.com/%E2%80%8BAfrique-l-ONU-reconnait-le-lien-entre-narcotrafic-groupes-armes-et-prolongation-des-conflits_a316858.html"
      }
-    ]
+    ],
+    "importanza": 17
    }
   ],
   "id": "2026-12-30_globale"
@@ -379,7 +391,8 @@
       "titolo": "Russia Launches Missile Strikes on Kyiv Hours Before New Year Ceasefire",
       "url": "http://gulfnews.com/world/europe/russia-fires-missiles-on-kyiv-hours-before-new-year-truce-1.500799968"
      }
-    ]
+    ],
+    "importanza": 3
    },
    {
     "titolo": "Russia: Putin firma la legge che gli permette di imporre per decreto restrizioni a internet e alle comunicazioni senza passare dal Parlamento",
@@ -396,7 +409,8 @@
       "nome": "The Moscow Times (edizione russa)",
       "url": "https://ru.themoscowtimes.com/2026/12/24/gosduma-razreshila-putinu-edinolichno-ustanavlivat-lyubye-ogranicheniya-na-a814953"
      }
-    ]
+    ],
+    "importanza": 16
    },
    {
     "titolo": "Italia-Ucraina: il governo proroga per il 2027 il decreto sugli aiuti a Kyiv, ma con l'impegno politico chiesto dalla Lega di non mandare nuove armi fino alle elezioni",
@@ -424,7 +438,8 @@
       "titolo": "Italy to Hold off on Military Aid to Ukraine Until After 2027 Elections",
       "url": "https://www.usnews.com/news/world/articles/2026-12-29/italy-to-hold-off-on-military-aid-to-ukraine-until-after-2027-elections"
      }
-    ]
+    ],
+    "importanza": 13
    }
   ],
   "id": "2026-12-30_europa"
@@ -459,7 +474,8 @@
       "titolo": "The impact of regional fragmentation on peacemaking in Sudan",
       "url": "https://amaniafrica-et.org/the-impact-of-regional-fragmentation-on-peacemaking-in-sudan/"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "Camerun: dodici soldati della Forza multinazionale uccisi in un'imboscata sul lago Ciad, il secondo grave attacco jihadista in una settimana",
@@ -487,7 +503,8 @@
       "titolo": "Fragmented security allows terrorists cross-mobility across Lake Chad and Sahel",
       "url": "https://issafrica.org/iss-today/fragmented-security-allows-terrorists-cross-mobility-across-lake-chad-and-sahel"
      }
-    ]
+    ],
+    "importanza": 6
    },
    {
     "titolo": "Congo-Brazzaville: il presidente Sassou Nguesso grazia gli oppositori Mokoko e Okombi Salissa, in carcere da dieci anni",
@@ -510,7 +527,8 @@
       "titolo": "Congo-Brazzaville : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition graciées par le président Denis Sassou Nguesso",
       "url": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html"
      }
-    ]
+    ],
+    "importanza": 18
    }
   ],
   "id": "2026-12-30_africa"

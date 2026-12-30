@@ -1,74 +1,71 @@
 {
- "Haaretz (Israele)": [
-  "https://www.haaretz.com/"
+ "Japan Times": [
+  "https://www.japantimes.co.jp/"
  ],
- "Jerusalem Post (Israele)": [
-  "https://www.jpost.com/"
+ "NHK World": [
+  "https://www3.nhk.or.jp/nhkworld/en/news/"
  ],
- "Israel Hayom (Israele)": [
-  "https://www.israelhayom.com/"
+ "Mainichi (inglese)": [
+  "https://mainichi.jp/english/"
  ],
- "i24NEWS (Israele)": [
-  "https://www.i24news.tv/en"
+ "Nippon.com": [
+  "https://www.nippon.com/en/"
  ],
- "Shafaq News (Iraq)": [
-  "https://shafaq.com/en"
+ "Prothom Alo (inglese)": [
+  "https://en.prothomalo.com/"
  ],
- "Rudaw (Kurdistan iracheno)": [
-  "https://www.rudaw.net/english"
+ "Dhaka Tribune": [
+  "https://www.dhakatribune.com/"
  ],
- "Kurdistan24": [
-  "https://www.kurdistan24.net/en"
+ "bdnews24": [
+  "https://bdnews24.com/"
  ],
- "Al-Masdar Online (Yemen)": [
-  "https://al-masdaronline.net/"
+ "The Business Standard (Dacca)": [
+  "https://www.tbsnews.net/"
  ],
- "South24 (Yemen)": [
-  "https://south24.net/news/"
+ "New Age (Dacca)": [
+  "https://www.newagebd.net/"
  ],
- "IranWire": [
-  "https://iranwire.com/en/"
+ "ThePrint (India)": [
+  "https://theprint.in/"
  ],
- "Tasnim (Iran, voce ufficiale)": [
-  "https://www.tasnimnews.com/en"
+ "Hindustan Times": [
+  "https://www.hindustantimes.com/"
  ],
- "IRNA (Iran, voce ufficiale)": [
-  "https://en.irna.ir/"
+ "Carnegie India": [
+  "https://carnegieendowment.org/india"
  ],
- "Tehran Times": [
-  "https://www.tehrantimes.com/"
+ "The Express Tribune (Karachi)": [
+  "https://tribune.com.pk/"
  ],
- "Naharnet (Libano)": [
-  "https://www.naharnet.com/"
+ "Amu TV (Afghanistan)": [
+  "https://amu.tv/"
  ],
- "Syria Direct": [
-  "https://syriadirect.org/"
+ "TOLOnews (Afghanistan)": [
+  "https://tolonews.com/"
  ],
- "SANA (Siria, voce ufficiale)": [
-  "https://sana.sy/en/"
+ "Myanmar Now": [
+  "https://myanmar-now.org/en/"
  ],
- "WAFA (Palestina, voce ufficiale)": [
-  "https://english.wafa.ps/"
+ "DVB (Myanmar)": [
+  "https://english.dvb.no/"
  ],
- "Al-Quds (Palestina)": [
-  "https://www.alquds.com/en"
+ "Bangkok Post": [
+  "https://www.bangkokpost.com/"
  ],
- "Gulf News (Dubai)": [
-  "https://gulfnews.com/"
+ "Free Malaysia Today": [
+  "https://www.freemalaysiatoday.com/"
  ],
- "Arab News (Arabia Saudita)": [
-  "https://www.arabnews.com/"
+ "Tempo English (Indonesia)": [
+  "https://en.tempo.co/"
  ],
- "Libya Observer": [
-  "https://libyaobserver.ly/"
+ "Taipei Times": [
+  "https://www.taipeitimes.com/"
  ],
- "Libya Herald": [
-  "https://libyaherald.com/"
+ "VnExpress International": [
+  "https://e.vnexpress.net/"
  ],
- "Ahram Online (Egitto)": [
-  "https://english.ahram.org.eg/"
- ],
- "Jordan Times": [
-  "https://jordantimes.com/"
+ "Sixth Tone (Cina)": [
+  "https://www.sixthtone.com/"
  ]
 }

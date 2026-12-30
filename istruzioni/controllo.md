@@ -38,6 +38,13 @@ automatica né i testi a pagamento. Le ricerche restano con WebSearch.
 7. Crisi in evidenza (criterio in notizie.md): le crisi aperte soddisfano ancora il criterio? Ne manca una evidente?
    Ce n'è una aperta per riempire o che mescola conflitti diversi? Le cronologie registrano sviluppi reali? Se una
    decisione è chiaramente sbagliata correggila; se è discutibile proponila a Marco.
+   Chiusura (decisione di Marco, 30/12): valuta UNA PER UNA tutte le crisi aperte e per ciascuna di' in una riga se si
+   può chiudere, secondo il criterio di notizie.md (si chiude solo se ciò che la teneva aperta si è esaurito; silenzio
+   delle fonti o tregua precaria non bastano), con il fatto più recente che lo prova e la sua fonte (una ricerca per
+   crisi, se serve). Segnala a parte le crisi la cui cronologia non ha voci da più di 7 giorni mentre i fatti
+   continuano: è un difetto della sessione delle notizie, non un motivo per chiuderle. Se una chiusura è chiaramente
+   dovuta, falla (attiva:false, voce finale che dice perché, classifica.py --crisi con le restanti) e dillo a Marco
+   per prima cosa sulle crisi; se è discutibile, proponila.
    Ordine per gravità (python3 tools/classifica.py --crisi): è ancora giusto? Cambialo solo per uno spostamento reale di
    peso, non per le notizie della settimana, e di' a Marco quale crisi hai spostato e perché.
    Classifica delle notizie ("Importanza" in notizie.md): su due giornate, le prime sei rispettano il criterio? Con

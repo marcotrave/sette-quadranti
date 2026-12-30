@@ -136,12 +136,6 @@
   "home": "https://ecfr.eu/"
  },
  {
-  "area": "europa",
-  "testata": "Carnegie Politika",
-  "feed": "https://carnegieendowment.org/russia-eurasia/politika/rss",
-  "home": "https://carnegieendowment.org/russia-eurasia/politika"
- },
- {
   "area": "mena",
   "testata": "Al Jazeera",
   "feed": "https://www.aljazeera.com/xml/rss/all.xml",
@@ -220,22 +214,10 @@
   "home": "https://sanaacenter.org/"
  },
  {
-  "area": "mena",
-  "testata": "Carnegie Middle East Center",
-  "feed": "https://carnegieendowment.org/middle-east/rss",
-  "home": "https://carnegieendowment.org/middle-east"
- },
- {
   "area": "indopacifico",
   "testata": "Dawn",
   "feed": "https://www.dawn.com/feeds/home",
   "home": "https://www.dawn.com/"
- },
- {
-  "area": "indopacifico",
-  "testata": "The Wire",
-  "feed": "https://thewire.in/feed",
-  "home": "https://thewire.in/"
  },
  {
   "area": "indopacifico",
@@ -266,15 +248,6 @@
   "testata": "The Irrawaddy",
   "feed": "https://www.irrawaddy.com/feed",
   "home": "https://www.irrawaddy.com/"
- },
- {
-  "area": "indopacifico",
-  "testata": "Kyodo",
-  "feed": "https://english.kyodonews.net/rss/news.xml",
-  "home": "https://english.kyodonews.net/",
-  "alternativi": [
-   "https://english.kyodonews.net/list/feed/rss4kyodonews-fzone"
-  ]
  },
  {
   "area": "indopacifico",
@@ -323,16 +296,6 @@
   "testata": "ISEAS Fulcrum",
   "feed": "https://fulcrum.sg/feed/",
   "home": "https://fulcrum.sg/"
- },
- {
-  "area": "indopacifico",
-  "testata": "Observer Research Foundation",
-  "feed": "https://www.orfonline.org/feed",
-  "home": "https://www.orfonline.org/",
-  "alternativi": [
-   "https://www.orfonline.org/feed/",
-   "https://www.orfonline.org/rss"
-  ]
  },
  {
   "area": "nordamerica",
@@ -414,12 +377,6 @@
  },
  {
   "area": "latam",
-  "testata": "El Faro",
-  "feed": "https://elfaro.net/es/rss",
-  "home": "https://elfaro.net/"
- },
- {
-  "area": "latam",
   "testata": "Confidencial",
   "feed": "https://confidencial.digital/feed/",
   "home": "https://confidencial.digital/"
@@ -429,16 +386,6 @@
   "testata": "CIPER",
   "feed": "https://www.ciperchile.cl/feed/",
   "home": "https://www.ciperchile.cl/"
- },
- {
-  "area": "latam",
-  "testata": "Ojo Público",
-  "feed": "https://ojo-publico.com/feed",
-  "home": "https://ojo-publico.com/",
-  "alternativi": [
-   "https://ojo-publico.com/rss.xml",
-   "https://ojo-publico.com/feed/"
-  ]
  },
  {
   "area": "latam",
@@ -532,12 +479,6 @@
  },
  {
   "area": "africa",
-  "testata": "Africa Is a Country",
-  "feed": "https://africasacountry.com/feed",
-  "home": "https://africasacountry.com/"
- },
- {
-  "area": "africa",
   "testata": "RFI Afrique",
   "feed": "https://www.rfi.fr/fr/afrique/rss",
   "home": "https://www.rfi.fr/fr/afrique/"
@@ -547,16 +488,6 @@
   "testata": "Sahelien",
   "feed": "https://sahelien.com/feed/",
   "home": "https://sahelien.com/"
- },
- {
-  "area": "africa",
-  "testata": "ISS Africa",
-  "feed": "https://issafrica.org/rss",
-  "home": "https://issafrica.org/iss-today",
-  "alternativi": [
-   "https://issafrica.org/feed",
-   "https://issafrica.org/rss.xml"
-  ]
  },
  {
   "area": "africa",
@@ -653,11 +584,5 @@
   "testata": "AIEA (dichiarazioni del Direttore generale)",
   "feed": "https://www.iaea.org/feeds/dgstatements",
   "home": "https://www.iaea.org/newscenter/statements"
- },
- {
-  "area": "europa",
-  "testata": "SEAE (Servizio europeo per l'azione esterna)",
-  "feed": null,
-  "home": "https://www.eeas.europa.eu/eeas/press-material_en"
  }
 ]

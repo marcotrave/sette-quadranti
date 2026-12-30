@@ -1,6 +1,92 @@
 [
  {
   "data": "2026-12-30",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Cuba-Stati Uniti: a Mar-a-Lago i governi dello «Scudo delle Americhe» sostengono la pressione su l'Avana, Trump rivendica una «dottrina Monroe rafforzata»",
+    "sintesi": "Il 29 dicembre, il giorno dopo l'attacco aereo all'Avana, il presidente statunitense Donald Trump riunisce a Mar-a-Lago i 14 governi della coalizione «Scudo delle Americhe», nata a marzo contro i cartelli: in persona ci sono, tra gli altri, l'argentino Javier Milei, il salvadoregno Nayib Bukele, il boliviano Rodrigo Paz, il dominicano Luis Abinader, il panamense José Raúl Mulino, il guyanese Irfaan Ali e la premier di Trinidad e Tobago Kamla Persad-Bissessar, mentre Cile, Colombia, Perù ed Ecuador mandano vicepresidenti, ministri o ambasciatori. Secondo l'EFE Trump rivendica una «nuova e rafforzata dottrina Monroe», avverte che la pazienza con Cuba «non è illimitata» e sostiene che l'Avana armava droni d'attacco e che il segretario di Stato Marco Rubio tratta con i cubani ogni giorno; il ministro degli Esteri cubano Bruno Rodríguez nega che Cuba abbia sviluppato armi offensive contro gli Stati Uniti e l'ambasciata cubana a Panamá smentisce qualsiasi colloquio. Per Latinoamérica21 la coalizione punta a recuperare con la cooperazione militare l'influenza che la Cina ha guadagnato con il commercio.",
+    "natura": "fatto",
+    "quando": "2026-12-29",
+    "fonti": [
+     {
+      "nome": "EFE (via Infobae)",
+      "titolo": "Milei y Bukele respaldan las acciones de Trump en Cuba y defienden su política regional",
+      "url": "https://www.infobae.com/america/agencias/2026/12/30/milei-y-bukele-respaldan-las-acciones-de-trump-en-cuba-y-defienden-su-politica-regional"
+     },
+     {
+      "nome": "Clarín (Buenos Aires)",
+      "titolo": "Además de Milei, qué presidentes acompañaron a Trump en la cumbre del Escudo de las Américas y qué países mandaron ministros o embajadores",
+      "url": "https://www.clarin.com/mundo/ademas-milei-presidentes-acompanaron-trump-cumbre-escudo-americas-paises-mandaron-ministros-embajadores_0_HjeXb5tACH.html"
+     },
+     {
+      "nome": "RFI (servizio spagnolo)",
+      "titolo": "Escepticismo sobre la existencia de un desarrollado programa de drones cubano",
+      "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261229-escepticismo-sobre-la-existencia-de-un-desarrollado-programa-de-drones-cubano"
+     },
+     {
+      "nome": "La Estrella de Panamá",
+      "titolo": "Cuba agradece el ofrecimiento de Panamá para el diálogo y desmiente que existan conversaciones con EEUU",
+      "url": "https://www.laestrella.com.pa/panama/nacional/cuba-agradece-el-ofrecimiento-de-panama-para-el-dialogo-y-desmiente-que-existan-conversaciones-con-eeuu-IM28240448"
+     },
+     {
+      "nome": "Latinoamérica21",
+      "titolo": "El Escudo de las Américas: la trampa de Tucídides invertida",
+      "url": "https://latinoamerica21.com/es/el-escudo-de-las-americas-la-trampa-de-tucidides-invertida"
+     }
+    ]
+   },
+   {
+    "titolo": "Cuba: dopo l'attacco americano il governo arresta oppositori e blocca attivisti in casa, per Cubalex dicembre è il mese più repressivo dal 2022",
+    "sintesi": "Secondo l'organizzazione cubana per i diritti umani Cubalex, il 28 dicembre, giorno dell'attacco statunitense all'Avana, le forze di sicurezza compiono 38 azioni repressive, tra cui cinque arresti e otto «assedi» domiciliari contro oppositori, giornalisti e difensori dei diritti, oltre a schieramenti armati nelle strade di cinque province e trasferimenti di detenuti politici in luoghi ignoti; con 453 episodi, dicembre è il mese peggiore da quando l'organizzazione li registra. Tra i fermati c'è Manuel Cuesta Morúa, presidente del Consiglio per la transizione democratica a Cuba, preso nella sua casa di Alamar: secondo il Consiglio, 24 ore dopo il suo luogo di detenzione restava ignoto. Per Cubalex lo schema è soprattutto preventivo, per impedire proteste.",
+    "natura": "fatto",
+    "quando": "2026-12-28",
+    "fonti": [
+     {
+      "nome": "Cubalex (organizzazione cubana per i diritti umani)",
+      "titolo": "Represión en Cuba: militarización y riesgos tras ataque de EE. UU.",
+      "url": "https://cubalex.org/2026/12/29/represion-cuba-militarizacion-ataque-eeuu"
+     },
+     {
+      "nome": "DW",
+      "titolo": "Detienen en Cuba a líder opositor tras ataques de EE. UU.",
+      "url": "https://www.dw.com/es/detienen-en-cuba-a-l%C3%ADder-opositor-tras-ataques-de-estados-unidos/a-80316340"
+     },
+     {
+      "nome": "EFE (via Swissinfo)",
+      "titolo": "ONG denuncia 16 detenciones de opositores en Cuba tras el ataque de EEUU en La Habana",
+      "url": "https://www.swissinfo.ch/spa/ong-denuncia-16-detenciones-de-opositores-en-cuba-tras-el-ataque-de-eeuu-en-la-habana/92612643"
+     }
+    ]
+   },
+   {
+    "titolo": "Brasile-UE: il governo Lula avvia la Legge di reciprocità contro Bruxelles per il blocco su pollame e miele, a rischio l'equilibrio dell'accordo Mercosur",
+    "sintesi": "Il 28 dicembre i ministeri brasiliani degli Esteri e dell'Agricoltura chiedono al comitato interministeriale per le contromisure di applicare la Legge di reciprocità economica (n. 15.122/2025) all'Unione europea con il rito accelerato delle contromisure provvisorie; la nota congiunta, resa pubblica il 29, giudica ingiustificato il mantenimento dello stop europeo, in vigore dal 3 settembre, alle importazioni di carne di pollame e miele nonostante l'esito favorevole dell'audit della Commissione, e lamenta un trattamento discriminatorio nell'applicazione del regolamento UE sugli antimicrobici negli allevamenti. Secondo il governo serve a tutelare l'equilibrio delle concessioni dell'accordo Mercosur-UE; le misure, che la legge consente fino alla sospensione di concessioni commerciali e diritti di proprietà intellettuale, non sono ancora state indicate, e Bruxelles dovrebbe riesaminare il dossier l'11 gennaio.",
+    "natura": "fatto",
+    "quando": "2026-12-29",
+    "fonti": [
+     {
+      "nome": "Ministeri brasiliani degli Esteri e dell'Agricoltura (nota congiunta, copia pubblicata da Poder360)",
+      "titolo": "Acionamento da Lei de Reciprocidade Econômica em relação à União Europeia – Nota conjunta MRE/MAPA",
+      "url": "https://static.poder360.com.br/uploads/2026/12/nota-governo-reciprocidade-ue-29dez26.pdf"
+     },
+     {
+      "nome": "Brasil de Fato (sinistra)",
+      "titolo": "Brasil aciona Lei de Reciprocidade contra a União Europeia",
+      "url": "https://www.brasildefato.com.br/2026/12/29/brasil-aciona-lei-de-reciprocidade-contra-a-uniao-europeia"
+     },
+     {
+      "nome": "Exame (San Paolo)",
+      "titolo": "Lei da Reciprocidade: entenda como o Brasil pode retaliar a União Europeia",
+      "url": "https://exame.com/brasil/lei-da-reciprocidade-entenda-como-o-brasil-pode-retaliar-a-uniao-europeia"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-30_latam"
+ },
+ {
+  "data": "2026-12-30",
   "area": "indopacifico",
   "voci": [
    {

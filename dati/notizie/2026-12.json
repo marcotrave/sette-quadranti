@@ -1,6 +1,102 @@
 [
  {
   "data": "2026-12-30",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Guerra Houthi-Arabia Saudita: gli Houthi rivendicano attacchi a Najran, Jazan, Yanbu e Abha e ordinano di evacuare i sette porti sauditi del mar Rosso",
+    "sintesi": "Nella notte del 29 dicembre il portavoce militare degli Houthi Yahya Saree rivendica quattro attacchi in Arabia Saudita, contro depositi energetici a Najran e Jazan, una stazione di pompaggio di Aramco a est di Yanbu, porto chiave dell'export petrolifero sul mar Rosso, e l'aeroporto di Abha; Riad non conferma. Il loro Centro di coordinamento delle operazioni umanitarie chiede l'evacuazione immediata di Gedda, Yanbu, Jazan, Rabigh, NEOM e degli altri porti sauditi del mar Rosso e avverte che le navi che vi si dirigono potranno essere colpite. Gli Houthi presentano gli attacchi come ritorsione per i raid sui porti yemeniti di Ras Isa e su Mocha, dove secondo il loro ministero della Sanità un raid saudita ha ucciso 37 persone; un funzionario del governo yemenita riconosciuto nega che siano stati colpiti civili e il portavoce della coalizione Turki al-Maliki sostiene di aver distrutto officine di missili e droni. Per il Sana'a Center la guerra serve agli Houthi per negoziare la fine del blocco saudita sul nord dello Yemen.",
+    "natura": "fatto",
+    "quando": "2026-12-29",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+     },
+     {
+      "nome": "Al-Quds (Gerusalemme Est)",
+      "titolo": "Houthis target energy facilities in Saudi Arabia and warn against attacking ports",
+      "url": "https://alquds.com/en/posts/534230-houthis-target-energy-facilities-in-saudi-arabia-and-warn-against-attacking"
+     },
+     {
+      "nome": "Al-Monitor (testo Reuters)",
+      "titolo": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-airstrike-kills-28-mocha"
+     },
+     {
+      "nome": "The Times of Israel",
+      "titolo": "Houthis call for evacuation of all Saudi Red Sea ports after strike said to kill 37",
+      "url": "https://www.timesofisrael.com/liveblog_entry/houthis-call-for-evacuation-of-all-saudi-red-sea-ports-after-strike-said-to-kill-37"
+     },
+     {
+      "nome": "Sana'a Center for Strategic Studies",
+      "titolo": "The Perennial Problem of the Houthis",
+      "url": "https://sanaacenter.org/publications/perspectives-and-analyses/28342"
+     }
+    ]
+   },
+   {
+    "titolo": "Iraq: il premier al-Zaidi incontra il capo di Kataib Hezbollah, la milizia riconferma l'accordo sulle armi e si annunciano intese per integrare le fazioni entro giugno 2027",
+    "sintesi": "Il 29 dicembre il primo ministro iracheno Ali al-Zaidi incontra Abu Hussein al-Hamidawi, segretario generale di Kataib Hezbollah, la milizia filoiraniana con cui il governo era allo scontro dopo l'arresto di decine di suoi dirigenti, nella residenza di Hadi al-Amiri, capo dell'Organizzazione Badr che ha mediato. La milizia parla di «esiti positivi» e il 30 dicembre ribadisce il sostegno all'accordo di settembre sul controllo statale delle armi; secondo una fonte di Shafaq News l'intesa prevede l'integrazione dei suoi combattenti in brigate designate entro il 30 giugno 2027 e il rilascio dei detenuti, mentre una fonte governativa citata dall'agenzia statale INA parla di intese per sciogliere i legami organizzativi delle fazioni e assorbirle nelle Forze di mobilitazione popolare. Lo stesso giorno al-Zaidi ordina a due formazioni delle Forze di separarsi da Harakat al-Nujaba.",
+    "natura": "fatto",
+    "quando": "2026-12-29",
+    "fonti": [
+     {
+      "nome": "Shafaq News (Iraq)",
+      "titolo": "Source: Kataib Hezbollah joins disarmament process",
+      "url": "https://shafaq.com/en/Iraq/Source-Kataib-Hezbollah-joins-disarmament-process"
+     },
+     {
+      "nome": "The National (Abu Dhabi, filogovernativo)",
+      "titolo": "Iraqi PM meets Kataib Hezbollah chief in bid to defuse stand-off with government",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/29/iraqi-pm-meets-kataib-hezbollah-chief-in-bid-to-defuse-stand-off-with-government"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "Iraq reaches new understandings on bringing weapons under state control, integrating armed factions",
+      "url": "https://aa.com.tr/en/middle-east/iraq-reaches-new-understandings-on-bringing-weapons-under-state-control-integrating-armed-factions/4174939"
+     },
+     {
+      "nome": "Carnegie Middle East Center (Beirut) – Diwan",
+      "titolo": "Iraq’s Disarmament Path Begins with Reform of the PMF",
+      "url": "http://carnegieendowment.org/middle-east/diwan/2026/09/iraqs-disarmament-path-begins-with-pmf-reform"
+     }
+    ]
+   },
+   {
+    "titolo": "Hormuz: Seul estende la missione navale fino a sud dell'Oman con mezzi antimine, Teheran avverte che ne pagherà le conseguenze; i Pasdaran sostengono che altre tre petroliere hanno urtato mine",
+    "sintesi": "Il 29 dicembre l'Assemblea nazionale sudcoreana approva con 215 voti contro 14 la proroga a fine 2027 dell'unità navale Cheonghae, di base nel golfo di Aden dal 2009, ed estende la sua area alle acque a sud del porto omanita di Duqm, a circa 650 km dallo Stretto di Hormuz, aggiungendo un aereo da pattugliamento P-8 e mezzi antimine senza equipaggio; il voto arriva dopo mesi di pressioni del presidente statunitense Donald Trump, e il governo promette una nuova autorizzazione parlamentare per lo sminamento nello Stretto. Il portavoce del ministero degli Esteri iraniano Esmaeil Baghaei sostiene che la decisione viola il diritto internazionale e che Seul ne porterà la responsabilità. Lo stesso giorno la Marina dei Pasdaran sostiene che tre petroliere hanno urtato mine nello Stretto mentre usavano rotte «non autorizzate» sotto copertura aerea americana, senza identificarle.",
+    "natura": "fatto",
+    "quando": "2026-12-29",
+    "fonti": [
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz"
+     },
+     {
+      "nome": "CNA Singapore",
+      "titolo": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire",
+      "url": "https://www.channelnewsasia.com/east-asia/south-korea-approve-expanded-naval-mission-hormuz-6742151"
+     },
+     {
+      "nome": "Financial News (Seul)",
+      "titolo": "Iran Says South Korea Must Answer for Shortsighted Decision After Troop Extension Vote",
+      "url": "https://en.fnnews.com/news/202612300717395022"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "Iran’s Revolutionary Guard Navy says 3 tankers hit sea mines in Strait of Hormuz",
+      "url": "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-navy-says-3-tankers-hit-sea-mines-in-strait-of-hormuz/4174120"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-30_mena"
+ },
+ {
+  "data": "2026-12-30",
   "area": "latam",
   "voci": [
    {

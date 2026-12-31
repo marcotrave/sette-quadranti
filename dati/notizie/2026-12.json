@@ -77,6 +77,77 @@
  },
  {
   "data": "2026-12-31",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Guerra Houthi-Arabia Saudita: gli Houthi ordinano di evacuare la torre Al Majdoul di Riad, la coalizione intercetta un missile balistico sulla capitale",
+    "sintesi": "Nella notte tra il 30 e il 31 dicembre gli Houthi dichiarano «obiettivo legittimo» la torre commerciale Al Majdoul, 54 piani sulla King Fahd Road di Riad, e invitano a sgomberarla; pochi minuti dopo la protezione civile saudita lancia l'allerta e il portavoce della coalizione a guida saudita Turki al-Maliki annuncia l'intercettazione di un missile balistico diretto verso la regione della capitale, senza notizie di danni. Il 30 dicembre a Taiz, secondo le autorità locali del governo yemenita, un missile ha colpito il quartiere di Umm al-Qura ferendo oltre quaranta civili: il governo accusa gli Houthi, che negano di aver preso di mira la città; secondo il ministero della Sanità degli Houthi, un raid saudita su un'auto nel governatorato di Dhale ha ucciso dodici persone.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "Al-Quds (Gerusalemme Est)",
+      "titolo": "Coalition intercepts ballistic missile towards Riyadh and over forty civilians injured in Taiz",
+      "url": "https://alquds.com/en/posts/534683-coalition-intercepts-ballistic-missile-towards-riyadh-and-over-forty-civilians"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "Saudi-led coalition intercepts Houthi ballistic missile targeting Riyadh region",
+      "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-ballistic-missile-targeting-riyadh-region/4176356"
+     },
+     {
+      "nome": "Al-Quds (Gerusalemme Est)",
+      "titolo": "Violent clashes in Taiz and its surroundings and interception of a missile launched towards Riyadh",
+      "url": "https://alquds.com/en/posts/534681-violent-clashes-in-taiz-and-its-surroundings-and-interception-of-a-missile"
+     }
+    ]
+   },
+   {
+    "titolo": "Libano: un drone israeliano colpisce un autobus a Tripoli, primo attacco nel nord dalla tregua di giugno; l'esercito libanese non trova armi",
+    "sintesi": "Il 30 dicembre un drone israeliano lancia missili contro un autobus con targa siriana sull'autostrada di Beddawi, alle porte di Tripoli, la seconda città del Libano: secondo l'agenzia nazionale libanese NNA non ci sono feriti. L'esercito israeliano sostiene di aver colpito un carico di armi proveniente dalla Siria e destinato a Hezbollah, che accusa di usare veicoli civili; Hezbollah respinge l'accusa come «falsa e infondata» e l'esercito libanese, dopo una prima ispezione, riferisce di non aver trovato armi né munizioni e di aver fermato due cittadini siriani fuggiti dal mezzo. È il primo attacco israeliano nel nord del Paese dalla tregua mediata dagli Stati Uniti a giugno, tre giorni dopo l'uccisione del capo militare di Hezbollah alle porte di Beirut e alla vigilia della fine del mandato dell'UNIFIL.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"
+     },
+     {
+      "nome": "Daily Sabah (testo AFP)",
+      "titolo": "Hezbollah rejects Israel's claims strike targeted arms",
+      "url": "https://www.dailysabah.com/world/mid-east/hezbollah-rejects-israels-claims-strike-targeted-arms"
+     }
+    ]
+   },
+   {
+    "titolo": "Iraq: le brigate di Nujaba passano sotto le Forze di mobilitazione popolare, quattro milizie filoiraniane si impegnano a consegnare le armi allo Stato",
+    "sintesi": "Il 29 dicembre il premier iracheno Ali al-Zaidi ordina alla 12ª brigata e al comando operativo della cintura di Baghdad di recidere i legami con Harakat al-Nujaba, milizia allineata all'Iran, e di passare sotto l'autorità diretta della Commissione delle Forze di mobilitazione popolare (PMF); il 30 Nujaba definisce la decisione «da rispettare» ma si dice ancora parte dell'«Asse della resistenza» guidato da Teheran, senza impegnarsi a disarmare. Lo stesso giorno al-Zaidi ringrazia Kataib Hezbollah, Nujaba, Ansar Allah al-Awfiya e Kataib Sayyid al-Shuhada per l'impegno a mettere le armi sotto il controllo dello Stato secondo la «Carta della sovranità», con scadenza a fine giugno 2027.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Shafaq News (Baghdad)",
+      "titolo": "Al-Zaidi welcomes four factions' pledge for state arm control",
+      "url": "https://www.shafaq.com/en/Iraq/Al-Zaidi-welcomes-four-factions-pledge-for-state-arm-control"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "titolo": "Iraqi PM Orders Integration of 'Al-Nujaba' into PMF",
+      "url": "https://english.aawsat.com/arab-world/5358422-iraqi-pm-orders-integration-%E2%80%98al-nujaba%E2%80%99-pmf"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-31_mena"
+ },
+ {
+  "data": "2026-12-31",
   "area": "latam",
   "voci": [
    {

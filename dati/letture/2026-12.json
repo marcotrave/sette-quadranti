@@ -1,6 +1,24 @@
 [
  {
   "data": "2026-12-31",
+  "area": "latam",
+  "titolo": "Cuba, la CELAC divisa lascia a Washington mano libera nella regione",
+  "fonte": {
+   "nome": "La Nación (Buenos Aires)",
+   "titolo": "Desintegración y silencio: el ataque a Cuba expone la parálisis de América Latina",
+   "prospettiva": "Buenos Aires, quotidiano argentino liberal-conservatore; analisi della corrispondente da Rio de Janeiro",
+   "lingua": "spagnolo",
+   "autore": "Janaína Figueiredo",
+   "qualifica": "giornalista, corrispondente da Rio de Janeiro",
+   "data": "2026-12-28",
+   "url": "https://www.lanacion.com.ar/estados-unidos/desintegracion-y-silencio-el-ataque-a-cuba-expone-la-paralisis-de-america-latina-nid28122026/"
+  },
+  "testo": "Per Janaína Figueiredo l'attacco statunitense a Cuba rivela una regione incapace di una protesta minima. Il presidente uruguayano Yamandú Orsi ha proposto alla CELAC (Comunità degli Stati latinoamericani e caraibici) un testo cauto, che non nominava il presidente statunitense Donald Trump né parlava di attacco militare: lo hanno respinto il presidente colombiano Abelardo De la Espriella, l'Argentina, l'Ecuador e la Bolivia. Secondo l'autrice la paralisi nasce dentro la regione: i governi di destra sostengono Washington per convinzione o per paura di ritorsioni su dazi e visti, Brasile e Messico protestano da soli, e il presidente brasiliano Luiz Inácio Lula da Silva cerca sponde negli Stati Uniti più che tra i vicini. Da seguire: la lettera brasiliana al Consiglio di sicurezza, l'insediamento di Lula il 5 gennaio, il nuovo Congresso statunitense.",
+  "perche": "Sposta lo sguardo dalla forza americana alla frammentazione latinoamericana e documenta il fallimento in sede CELAC; ma è una corrispondenza più che un'analisi compiuta, poggia quasi solo su fonti brasiliane e affida il freno a Trump al Congresso statunitense, cioè fuori dalla regione.",
+  "id": "2026-12-31_latam"
+ },
+ {
+  "data": "2026-12-31",
   "area": "globale",
   "titolo": "Raid su Cuba: per il diritto internazionale è aggressione, non autodifesa preventiva",
   "fonte": {

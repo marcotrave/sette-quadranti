@@ -24,7 +24,8 @@
       "titolo": "Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
       "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response"
      }
-    ]
+    ],
+    "importanza": 9
    },
    {
     "titolo": "Stati Uniti-Iran: a Mar-a-Lago Trump riunisce i vertici della sicurezza nazionale per decidere se riprendere i bombardamenti",
@@ -47,7 +48,8 @@
       "titolo": "Donald Trump weighs renewed Iran strikes as advisers clash over military action",
       "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes"
      }
-    ]
+    ],
+    "importanza": 4
    },
    {
     "titolo": "Stati Uniti-Messico: la responsabile antidroga della Casa Bianca minaccia azioni contro i cartelli «per terra, mare e aria» se il Messico non interviene",
@@ -70,7 +72,8 @@
       "titolo": "No hay alertas sobre una posible intervención de Estados Unidos en México: Sheinbaum",
       "url": "https://www.proceso.com.mx/nacional/2026/12/28/no-hay-alertas-sobre-una-posible-intervencion-de-estados-unidos-en-mexico-sheinbaum-386254.html"
      }
-    ]
+    ],
+    "importanza": 15
    }
   ],
   "id": "2026-12-31_nordamerica"
@@ -100,7 +103,8 @@
       "titolo": "Violent clashes in Taiz and its surroundings and interception of a missile launched towards Riyadh",
       "url": "https://alquds.com/en/posts/534681-violent-clashes-in-taiz-and-its-surroundings-and-interception-of-a-missile"
      }
-    ]
+    ],
+    "importanza": 5
    },
    {
     "titolo": "Libano: un drone israeliano colpisce un autobus a Tripoli, primo attacco nel nord dalla tregua di giugno; l'esercito libanese non trova armi",
@@ -118,7 +122,8 @@
       "titolo": "Hezbollah rejects Israel's claims strike targeted arms",
       "url": "https://www.dailysabah.com/world/mid-east/hezbollah-rejects-israels-claims-strike-targeted-arms"
      }
-    ]
+    ],
+    "importanza": 8
    },
    {
     "titolo": "Iraq: le brigate di Nujaba passano sotto le Forze di mobilitazione popolare, quattro milizie filoiraniane si impegnano a consegnare le armi allo Stato",
@@ -141,7 +146,8 @@
       "titolo": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
       "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah"
      }
-    ]
+    ],
+    "importanza": 12
    }
   ],
   "id": "2026-12-31_mena"
@@ -171,7 +177,8 @@
       "titolo": "La agresión contra Cuba",
       "url": "https://latinoamerica21.com/es/la-agresion-contra-cuba"
      }
-    ]
+    ],
+    "importanza": 14
    },
    {
     "titolo": "Panama: l'ex presidente Ricardo Martinelli condannato in primo grado a dieci anni per riciclaggio nel caso Odebrecht",
@@ -194,7 +201,8 @@
       "titolo": "Martinelli, culpable por el caso Odebrecht en Panamá",
       "url": "https://www.rtve.es/noticias/20261231/ricardo-martinelli-culpable-caso-odebrecht-panama/17379890.shtml"
      }
-    ]
+    ],
+    "importanza": 17
    },
    {
     "titolo": "Brasile: Lula completa il governo del quarto mandato, 41 ministeri con undici affidati ai partiti di centro",
@@ -212,7 +220,8 @@
       "titolo": "Partidos de centro terão 11 dos 41 ministros do Lula 4",
       "url": "https://www.poder360.com.br/poder-governo/partidos-de-centro-terao-11-dos-41-ministros-do-lula-4/"
      }
-    ]
+    ],
+    "importanza": 18
    }
   ],
   "id": "2026-12-31_latam"
@@ -247,7 +256,8 @@
       "titolo": "Pentagon's latest China military report strikes measured tone but retains hardline stance: expert",
       "url": "https://www.globaltimes.cn/page/202612/1377217.shtml"
      }
-    ]
+    ],
+    "importanza": 10
    },
    {
     "titolo": "India: il governo Modi istituisce la Commissione per ridisegnare i collegi, Lok Sabha più grande della metà e un terzo dei seggi alle donne entro il 2029",
@@ -270,7 +280,8 @@
       "titolo": "Who is on Delimitation Commission? Justice Satish Chandra Sharma to head panel, CEC Gyanesh Kumar among members",
       "url": "http://www.moneycontrol.com/news/india/who-is-on-delimitation-commission-justice-satish-chandra-sharma-to-head-panel-cec-gyanesh-kumar-among-members-14114137.html"
      }
-    ]
+    ],
+    "importanza": 16
    }
   ],
   "id": "2026-12-31_indopacifico"
@@ -300,7 +311,8 @@
       "titolo": "Security Council resolution 2790 (2025)",
       "url": "https://mandates.un.org/mandate/S/RES/2790%282025%29"
      }
-    ]
+    ],
+    "importanza": 7
    },
    {
     "titolo": "Commercio: Trump firma il divieto delle auto cinesi negli Stati Uniti almeno fino al 2042 e un dazio del 15% sul rame raffinato dal 1° gennaio",
@@ -323,7 +335,8 @@
       "titolo": "参议员表示中国汽车禁令赋予美国制造商重大责任",
       "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%8F%82%E8%AE%AE%E5%91%98%E8%A1%A8%E7%A4%BA%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E7%A6%81%E4%BB%A4%E8%B5%8B%E4%BA%88%E7%BE%8E%E5%9B%BD%E5%88%B6%E9%80%A0%E5%95%86%E9%87%8D%E5%A4%A7%E8%B4%A3%E4%BB%BB-%E4%B9%94%E7%BD%97%E6%A0%B9%E6%89%B9%E4%B8%AD%E5%9B%BD%E8%BD%A6%E6%9B%B4%E5%A5%BD%E6%9B%B4%E4%BE%BF%E5%AE%9C"
      }
-    ]
+    ],
+    "importanza": 11
    }
   ],
   "id": "2026-12-31_globale"
@@ -353,7 +366,8 @@
       "titolo": "New round of talks on Ukraine to be held in Abu Dhabi in January — Kremlin aide",
       "url": "http://tass.com/politics/2243659"
      }
-    ]
+    ],
+    "importanza": 3
    },
    {
     "titolo": "Francia-Russia: l'aeronautica francese studia regole d'ingaggio per abbattere missili russi sopra l'Ucraina, il Cremlino parla di escalation",
@@ -376,7 +390,8 @@
       "titolo": "Песков назвал заявление Франции о перехвате ракет эскалирующим",
       "url": "http://www.vedomosti.ru/politics/news/2026/12/30/1425208-zayavlenie-frantsii"
      }
-    ]
+    ],
+    "importanza": 13
    }
   ],
   "id": "2026-12-31_europa"
@@ -416,7 +431,8 @@
       "titolo": "The impact of regional fragmentation on peacemaking in Sudan",
       "url": "https://amaniafrica-et.org/the-impact-of-regional-fragmentation-on-peacemaking-in-sudan"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "RD Congo: per il Gruppo di esperti dell'ONU l'esercito rwandese non si è ritirato dall'est ma si è rafforzato, malgrado l'accordo di Washington",
@@ -439,7 +455,8 @@
       "titolo": "Translated transcript of Minister Biruta's interview with RFI on the leaked update to the UN Group of Experts on the DRC",
       "url": "https://www.minaffet.gov.rw/updates/news-details/translated-transcript-of-minister-birutas-interview-with-rfi-on-the-leaked-update-to-the-un-group-of-experts-on-the-drc-what-is-visible-is-the-presence-of-the-fdlr-with-a-genocidal-ideology"
      }
-    ]
+    ],
+    "importanza": 6
    },
    {
     "titolo": "Mozambico: il governo ammette la gravità degli attacchi jihadisti nel nord, 34 decapitati nel Niassa e almeno sei morti in un mercato di Cabo Delgado",
@@ -467,7 +484,8 @@
       "titolo": "Mozambique's army is losing a crucial counter-insurgency battle",
       "url": "https://issafrica.org/iss-today/mozambique-s-army-is-losing-a-crucial-counter-insurgency-battle"
      }
-    ]
+    ],
+    "importanza": 1
    }
   ],
   "id": "2026-12-31_africa"

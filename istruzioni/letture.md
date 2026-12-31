@@ -27,6 +27,9 @@ letture, id "AAAA-MM-GG_area" = {data (oggi), area, titolo, fonte:{nome, titolo,
    comunicato.
 3. Preferisci autori e istituzioni del quadrante. La stessa istituzione non si ripete nello stesso quadrante entro 7
    giorni (tools/contesto.py; decisione di Marco, 25/12); niente analisi già citate nell'editoriale di oggi.
+   Eccezione (decisione di Marco, 31/12): se il quadrante resterebbe altrimenti senza lettura, un'istituzione già usata
+   nei 7 giorni è ammessa una sola volta per settimana e per quadrante, con un autore e un tema diversi dalla lettura
+   precedente; annotalo nella nota.
 4. Riferimenti: le analisi di fonti.md; altre fonti identificabili ammesse come "fonti nuove". Mai AllAfrica.
 
 ## Scrittura
@@ -44,7 +47,7 @@ letture, id "AAAA-MM-GG_area" = {data (oggi), area, titolo, fonte:{nome, titolo,
 ## Passi
 1. Avvio; python3 tools/contesto.py (ultime letture per area, editoriale e notizie di oggi).
 2. Ricognizione dei sette quadranti: per ciascuno guarda python3 tools/raccolta.py <area> (comprende i feed di diversi
-   istituti, ma solo delle ultime 36 ore; non aprirne i link, cerca il titolo con WebSearch) e fai 3-5 ricerche, almeno
+   istituti, ma solo delle ultime 36 ore; aprine i link con mcp__Parallel_Search__web_fetch, vedi comuni.md) e fai 3-5 ricerche, almeno
    una nella lingua della regione; annota il miglior candidato. Per nordamerica, se gli istituti usati negli ultimi 7
    giorni sono esclusi, cerca per nome gli altri dell'elenco e i centri canadesi.
 3. Scegli i quattro migliori, di quadranti diversi: contano solidità dell'argomento e prospettiva della regione, non

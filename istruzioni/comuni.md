@@ -49,6 +49,10 @@ prosegui, riprova al passo successivo e annotalo.
   homepage, indirizzi scritti a mano) vengono rifiutati dopo circa 5 minuti. Non provarci.
 - Per una testata dell'elenco cerca nome + argomento nella sua lingua ("Radio Okapi Uvira") e apri un link dei risultati.
 - Errore temporaneo di WebFetch ("no verdict", "transient", "try again"): riprova UNA volta.
+- Eccezione (decisione di Marco, 31/12): la sessione letture può aprire i link della raccolta e gli indirizzi di
+  articoli trovati in altro modo con mcp__Parallel_Search__web_fetch (caricalo con ToolSearch). Ogni chiamata conta nel
+  tetto delle 95. Il campo publish_date aiuta a scartare i testi vecchi, ma la data da riportare resta quella letta
+  nella pagina.
 - Stato di accesso delle testate: in fondo a fonti.md.
 - Nelle note distingui "non raggiungibile" (il link non si apre al secondo tentativo) da "non trovata dalla ricerca".
 

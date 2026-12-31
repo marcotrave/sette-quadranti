@@ -46,8 +46,10 @@ letture, id "AAAA-MM-GG_area" = {data (oggi), area, titolo, fonte:{nome, titolo,
 
 ## Passi
 1. Avvio; python3 tools/contesto.py (ultime letture per area, editoriale e notizie di oggi).
-2. Ricognizione dei sette quadranti: per ciascuno guarda python3 tools/raccolta.py <area> (comprende i feed di diversi
-   istituti, ma solo delle ultime 36 ore; aprine i link con mcp__Parallel_Search__web_fetch, vedi comuni.md) e fai 3-5 ricerche, almeno
+2. Ricognizione dei sette quadranti: per ciascuno parti da python3 tools/raccolta.py --analisi <area> (solo centri e
+   riviste di analisi, ultimi 10 giorni, 14 per latam; decisione di Marco, 31/12), poi guarda python3 tools/raccolta.py
+   <area> (tutte le testate, ultime 36 ore). Aprine i link con mcp__Parallel_Search__web_fetch (vedi comuni.md) e
+   controlla la data nella pagina. Integra con 3-5 ricerche, almeno
    una nella lingua della regione; annota il miglior candidato. Per nordamerica, se gli istituti usati negli ultimi 7
    giorni sono esclusi, cerca per nome gli altri dell'elenco e i centri canadesi.
 3. Scegli i quattro migliori, di quadranti diversi: contano solidità dell'argomento e prospettiva della regione, non

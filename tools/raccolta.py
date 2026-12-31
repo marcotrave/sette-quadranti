@@ -5,8 +5,10 @@ Uso:
   python3 tools/raccolta.py africa latam            # voci delle ultime 36 ore per area, più recenti prima
   python3 tools/raccolta.py --trasversali           # agenzie e testate internazionali (BBC, DW, France 24, ...)
   python3 tools/raccolta.py --stato                 # quando è stata generata e quali feed non funzionano
+  python3 tools/raccolta.py --analisi mena africa   # solo centri e riviste di analisi, ultimi 10 giorni (14 latam)
 NON aprire i link della raccolta con WebFetch: nelle sessioni senza nessuno presente vengono rifiutati.
-Per leggere l'articolo cercane il titolo con WebSearch e apri il link dei risultati. Un link della raccolta si può
+Per leggere l'articolo cercane il titolo con WebSearch e apri il link dei risultati. Eccezione: la sessione delle
+letture li apre con mcp__Parallel_Search__web_fetch (istruzioni/comuni.md, decisione di Marco del 31/12). Un link della raccolta si può
 citare senza aprirlo solo alle condizioni di istruzioni/notizie.md ("Citare dalla raccolta").
 Le voci senza data vanno verificate."""
 import json, os, sys
@@ -16,7 +18,7 @@ RADICE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'raccolt
 
 
 def main(a):
-    p = os.path.join(RADICE, 'ultime36h.json')
+    p = os.path.join(RADICE, 'analisi.json' if '--analisi' in a else 'ultime36h.json')
     if not os.path.exists(p):
         print('Raccolta assente: procedi solo con la ricerca e annotalo nella nota.'); return
     r = json.load(open(p, encoding='utf-8'))

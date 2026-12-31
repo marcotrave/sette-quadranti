@@ -1,41 +1,114 @@
 {
- "The Daily Star (Dacca)": [
-  "https://www.thedailystar.net/",
-  "https://www.thedailystar.net/news/bangladesh",
-  "https://www.thedailystar.net/news/bangladesh/politics"
+ "ISS Africa (Pretoria)": [
+  "https://issafrica.org/",
+  "https://issafrica.org/iss-today"
  ],
- "CBC (indirizzi alternativi)": [
-  "https://www.cbc.ca/rss/",
-  "https://www.cbc.ca/news/politics"
+ "Carnegie Endowment (Russia Eurasia, Middle East, India, China)": [
+  "https://carnegieendowment.org/",
+  "https://carnegieendowment.org/russia-eurasia/politika",
+  "https://carnegieendowment.org/middle-east/diwan"
  ],
- "Radio-Canada (Info)": [
-  "https://ici.radio-canada.ca/info"
+ "Al Jazeera Centre for Studies": [
+  "https://studies.aljazeera.net/ar",
+  "https://studies.aljazeera.net/en"
  ],
- "CTV News": [
-  "https://www.ctvnews.ca/"
+ "Arab Center Washington DC": [
+  "https://arabcenterdc.org/"
  ],
- "Global News": [
-  "https://globalnews.ca/"
+ "Middle East Institute": [
+  "https://mei.edu/"
  ],
- "La Presse (Montréal)": [
-  "https://www.lapresse.ca/"
+ "Al-Shabaka": [
+  "https://al-shabaka.org/"
  ],
- "Le Devoir": [
-  "https://www.ledevoir.com/"
+ "Al Majalla": [
+  "https://en.majalla.com/",
+  "https://www.majalla.com/"
  ],
- "National Post": [
-  "https://nationalpost.com/"
+ "New Lines Magazine": [
+  "https://newlinesmag.com/"
  ],
- "Policy Options (IRPP)": [
-  "https://policyoptions.irpp.org/"
+ "Observer Research Foundation": [
+  "https://www.orfonline.org/",
+  "https://www.orfonline.org/expert-speak"
  ],
- "Canadian Global Affairs Institute": [
-  "https://www.cgai.ca/"
+ "East Asia Forum": [
+  "https://eastasiaforum.org/"
  ],
- "Macdonald-Laurier Institute": [
-  "https://macdonaldlaurier.ca/"
+ "MERICS": [
+  "https://merics.org/en"
  ],
- "CIPS – Università di Ottawa": [
-  "https://www.cips-cepi.ca/"
+ "CSIS": [
+  "https://www.csis.org/",
+  "https://www.csis.org/analysis"
+ ],
+ "Brookings": [
+  "https://www.brookings.edu/"
+ ],
+ "Council on Foreign Relations": [
+  "https://www.cfr.org/"
+ ],
+ "Just Security": [
+  "https://www.justsecurity.org/"
+ ],
+ "Atlantic Council": [
+  "https://www.atlanticcouncil.org/"
+ ],
+ "Stimson Center": [
+  "https://www.stimson.org/"
+ ],
+ "Chatham House": [
+  "https://www.chathamhouse.org/"
+ ],
+ "Bruegel": [
+  "https://www.bruegel.org/"
+ ],
+ "SWP Berlin": [
+  "https://www.swp-berlin.org/en/"
+ ],
+ "IFRI": [
+  "https://www.ifri.org/en"
+ ],
+ "CIDOB": [
+  "https://www.cidob.org/en"
+ ],
+ "Real Instituto Elcano": [
+  "https://www.realinstitutoelcano.org/en/"
+ ],
+ "Fondation Robert Schuman": [
+  "https://www.robert-schuman.eu/en"
+ ],
+ "Riddle Russia": [
+  "https://ridl.io/"
+ ],
+ "Policy Center for the New South": [
+  "https://www.policycenter.ma/"
+ ],
+ "SAIIA": [
+  "https://saiia.org.za/"
+ ],
+ "ACCORD": [
+  "https://www.accord.org.za/"
+ ],
+ "Rift Valley Institute": [
+  "https://riftvalley.net/"
+ ],
+ "Horn Review": [
+  "https://hornreview.org/"
+ ],
+ "Americas Quarterly": [
+  "https://americasquarterly.org/"
+ ],
+ "Inter-American Dialogue": [
+  "https://thedialogue.org/"
+ ],
+ "CEBRI": [
+  "https://cebri.org/"
+ ],
+ "Fundação FHC": [
+  "https://fundacaofhc.org.br/"
+ ],
+ "Diálogo Político": [
+  "https://dialogopolitico.org/"
  ]
 }

@@ -5,6 +5,8 @@ Gira su GitHub Actions (.github/workflows/raccolta.yml), non nelle sessioni di C
 Legge tools/feed.json, scarica i feed, tiene le voci delle ultime 36 ore e scrive:
   raccolta/ultime36h.json   voci {area, testata, titolo, link, data}
   raccolta/rapporto.md      stato di ogni feed (quante voci, errori, feed scoperto in automatico)
+  raccolta/analisi.json     solo i feed segnati "analisi": true in feed.json, voci degli ultimi 10 giorni (14 per
+                            latam), per la sessione delle letture (decisione di Marco, 31/12)
 Se un feed indicato non risponde o è vuoto, prova a scoprirlo dalla homepage (<link rel="alternate">).
 Solo libreria standard. I sommari pubblicati dai feed NON si salvano: il repository è pubblico e sono testi degli
 editori (decisione di Marco, 17/12).
@@ -19,6 +21,7 @@ from urllib.parse import urljoin
 
 RADICE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 ORE = 36
+GIORNI_ANALISI = {'latam': 14}  # finestra della raccolta per le letture; le altre aree 10 giorni
 UA = 'Mozilla/5.0 (compatible; SetteQuadranti-raccolta/1.0; +https://settequadranti.it/)'
 
 
@@ -126,7 +129,7 @@ def scopri(home):
 
 
 def elabora(f):
-    esito = {'area': f['area'], 'testata': f['testata'], 'feed': f.get('feed'), 'configurato': f.get('feed'), 'voci': [], 'errore': None, 'scoperto': None}
+    esito = {'area': f['area'], 'testata': f['testata'], 'analisi': bool(f.get('analisi')), 'feed': f.get('feed'), 'configurato': f.get('feed'), 'voci': [], 'errore': None, 'scoperto': None}
     # 'alternativi': indirizzi da provare se il feed principale fallisce (feed spostati, varianti con o senza /)
     tentativi = [u for u in [f.get('feed')] + list(f.get('alternativi') or []) if u]
     for url in tentativi + ['__scopri__']:
@@ -156,13 +159,18 @@ def main():
     limite = adesso - timedelta(hours=ORE)
     with ThreadPoolExecutor(max_workers=12) as ex:
         esiti = list(ex.map(elabora, fonti))
-    raccolta, righe = [], []
+    raccolta, righe, analisi = [], [], []
     for e in esiti:
         recenti = [v for v in e['voci'] if v['data'] and v['data'] >= limite]
         senza_data = [v for v in e['voci'] if not v['data']]
         for v in recenti + senza_data[:5]:
             raccolta.append({'area': e['area'], 'testata': e['testata'], 'titolo': v['titolo'], 'link': v['link'],
                              'data': v['data'].isoformat() if v['data'] else None})
+        if e['analisi']:
+            soglia = adesso - timedelta(days=GIORNI_ANALISI.get(e['area'], 10))
+            for v in [v for v in e['voci'] if v['data'] and v['data'] >= soglia] + senza_data[:5]:
+                analisi.append({'area': e['area'], 'testata': e['testata'], 'titolo': v['titolo'], 'link': v['link'],
+                                'data': v['data'].isoformat() if v['data'] else None})
         stato = 'OK' if e['voci'] else 'ERRORE'
         nota = e['errore'] or ''
         if e['voci'] and e['feed'] != e['configurato'] and not e['scoperto']:
@@ -174,10 +182,15 @@ def main():
     os.makedirs(os.path.join(RADICE, 'raccolta'), exist_ok=True)
     with open(os.path.join(RADICE, 'raccolta', 'ultime36h.json'), 'w', encoding='utf-8') as fh:
         json.dump({'generato': adesso.isoformat(), 'ore': ORE, 'voci': raccolta}, fh, ensure_ascii=False, indent=1)
+    analisi.sort(key=lambda v: (v['area'], v['data'] or ''))
+    with open(os.path.join(RADICE, 'raccolta', 'analisi.json'), 'w', encoding='utf-8') as fh:
+        json.dump({'generato': adesso.isoformat(), 'giorni': 10, 'giorni_per_area': GIORNI_ANALISI, 'voci': analisi},
+                  fh, ensure_ascii=False, indent=1)
     ok = sum(1 for e in esiti if e['voci'])
     with open(os.path.join(RADICE, 'raccolta', 'rapporto.md'), 'w', encoding='utf-8') as fh:
         fh.write(f"# Raccolta feed — {adesso.strftime('%Y-%m-%d %H:%M')} UTC\n\n")
-        fh.write(f"Feed funzionanti: {ok} su {len(esiti)}. Voci delle ultime {ORE} ore: {len(raccolta)}.\n\n")
+        fh.write(f"Feed funzionanti: {ok} su {len(esiti)}. Voci delle ultime {ORE} ore: {len(raccolta)}. "
+                 f"Voci di analisi (10-14 giorni): {len(analisi)}.\n\n")
         fh.write('| area | testata | stato | voci ultime 36h | voci nel feed | note |\n|---|---|---|---|---|---|\n')
         fh.write('\n'.join(sorted(righe)) + '\n')
     print(f'{ok}/{len(esiti)} feed funzionanti, {len(raccolta)} voci')

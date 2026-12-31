@@ -43,7 +43,8 @@
   "area": "trasversale",
   "testata": "ISPI",
   "feed": "https://www.ispionline.it/it/feed",
-  "home": "https://www.ispionline.it/it"
+  "home": "https://www.ispionline.it/it",
+  "analisi": true
  },
  {
   "area": "europa",
@@ -121,19 +122,22 @@
   "area": "europa",
   "testata": "Le Grand Continent",
   "feed": "https://legrandcontinent.eu/fr/feed/",
-  "home": "https://legrandcontinent.eu/fr/"
+  "home": "https://legrandcontinent.eu/fr/",
+  "analisi": true
  },
  {
   "area": "europa",
   "testata": "OSW",
   "feed": "https://www.osw.waw.pl/en/rss.xml",
-  "home": "https://www.osw.waw.pl/en"
+  "home": "https://www.osw.waw.pl/en",
+  "analisi": true
  },
  {
   "area": "europa",
   "testata": "ECFR",
   "feed": "https://ecfr.eu/feed/",
-  "home": "https://ecfr.eu/"
+  "home": "https://ecfr.eu/",
+  "analisi": true
  },
  {
   "area": "mena",
@@ -175,7 +179,8 @@
   "area": "mena",
   "testata": "Amwaj.media",
   "feed": "https://amwaj.media/rss",
-  "home": "https://amwaj.media/"
+  "home": "https://amwaj.media/",
+  "analisi": true
  },
  {
   "area": "mena",
@@ -205,13 +210,15 @@
   "area": "mena",
   "testata": "Arab Reform Initiative",
   "feed": "https://www.arab-reform.net/feed/",
-  "home": "https://www.arab-reform.net/"
+  "home": "https://www.arab-reform.net/",
+  "analisi": true
  },
  {
   "area": "mena",
   "testata": "Sana'a Center",
   "feed": "https://sanaacenter.org/feed",
-  "home": "https://sanaacenter.org/"
+  "home": "https://sanaacenter.org/",
+  "analisi": true
  },
  {
   "area": "mena",
@@ -325,13 +332,15 @@
   "area": "indopacifico",
   "testata": "The Diplomat",
   "feed": "https://thediplomat.com/feed/",
-  "home": "https://thediplomat.com/"
+  "home": "https://thediplomat.com/",
+  "analisi": true
  },
  {
   "area": "indopacifico",
   "testata": "Lowy Interpreter",
   "feed": "https://www.lowyinstitute.org/the-interpreter/rss.xml",
-  "home": "https://www.lowyinstitute.org/the-interpreter"
+  "home": "https://www.lowyinstitute.org/the-interpreter",
+  "analisi": true
  },
  {
   "area": "indopacifico",
@@ -349,7 +358,8 @@
   "area": "indopacifico",
   "testata": "ISEAS Fulcrum",
   "feed": "https://fulcrum.sg/feed/",
-  "home": "https://fulcrum.sg/"
+  "home": "https://fulcrum.sg/",
+  "analisi": true
  },
  {
   "area": "indopacifico",
@@ -403,7 +413,8 @@
   "area": "nordamerica",
   "testata": "Lawfare",
   "feed": "https://www.lawfaremedia.org/feeds/articles",
-  "home": "https://www.lawfaremedia.org/"
+  "home": "https://www.lawfaremedia.org/",
+  "analisi": true
  },
  {
   "area": "nordamerica",
@@ -421,13 +432,15 @@
   "area": "nordamerica",
   "testata": "War on the Rocks",
   "feed": "https://warontherocks.com/feed/",
-  "home": "https://warontherocks.com/"
+  "home": "https://warontherocks.com/",
+  "analisi": true
  },
  {
   "area": "nordamerica",
   "testata": "Responsible Statecraft (Quincy)",
   "feed": "https://responsiblestatecraft.org/feed/",
-  "home": "https://responsiblestatecraft.org/"
+  "home": "https://responsiblestatecraft.org/",
+  "analisi": true
  },
  {
   "area": "latam",
@@ -487,25 +500,29 @@
   "area": "latam",
   "testata": "InSight Crime",
   "feed": "https://insightcrime.org/feed/",
-  "home": "https://insightcrime.org/"
+  "home": "https://insightcrime.org/",
+  "analisi": true
  },
  {
   "area": "latam",
   "testata": "Nueva Sociedad",
   "feed": "https://nuso.org/feed/",
-  "home": "https://nuso.org/"
+  "home": "https://nuso.org/",
+  "analisi": true
  },
  {
   "area": "latam",
   "testata": "Latinoamérica21",
   "feed": "https://latinoamerica21.com/feed/",
-  "home": "https://latinoamerica21.com/"
+  "home": "https://latinoamerica21.com/",
+  "analisi": true
  },
  {
   "area": "latam",
   "testata": "Razón Pública",
   "feed": "https://razonpublica.com/feed/",
-  "home": "https://razonpublica.com/"
+  "home": "https://razonpublica.com/",
+  "analisi": true
  },
  {
   "area": "latam",
@@ -595,7 +612,8 @@
   "area": "latam",
   "testata": "Nexos (Messico)",
   "feed": "https://www.nexos.com.mx/feed/",
-  "home": "https://www.nexos.com.mx/"
+  "home": "https://www.nexos.com.mx/",
+  "analisi": true
  },
  {
   "area": "africa",
@@ -661,19 +679,22 @@
   "area": "africa",
   "testata": "Amani Africa",
   "feed": "https://amaniafrica-et.org/feed/",
-  "home": "https://amaniafrica-et.org/"
+  "home": "https://amaniafrica-et.org/",
+  "analisi": true
  },
  {
   "area": "africa",
   "testata": "African Arguments",
   "feed": "https://africanarguments.org/feed/",
-  "home": "https://africanarguments.org/"
+  "home": "https://africanarguments.org/",
+  "analisi": true
  },
  {
   "area": "africa",
   "testata": "The Conversation Africa",
   "feed": "https://theconversation.com/africa/articles.atom",
-  "home": "https://theconversation.com/africa"
+  "home": "https://theconversation.com/africa",
+  "analisi": true
  },
  {
   "area": "africa",
@@ -703,7 +724,8 @@
   "area": "africa",
   "testata": "Ethiopia Insight",
   "feed": "https://www.ethiopia-insight.com/feed/",
-  "home": "https://www.ethiopia-insight.com/"
+  "home": "https://www.ethiopia-insight.com/",
+  "analisi": true
  },
  {
   "area": "africa",
@@ -757,37 +779,43 @@
   "area": "globale",
   "testata": "Security Council Report",
   "feed": "https://www.securitycouncilreport.org/whatsinblue/feed",
-  "home": "https://www.securitycouncilreport.org/"
+  "home": "https://www.securitycouncilreport.org/",
+  "analisi": true
  },
  {
   "area": "globale",
   "testata": "Carbon Brief",
   "feed": "https://www.carbonbrief.org/feed/",
-  "home": "https://www.carbonbrief.org/"
+  "home": "https://www.carbonbrief.org/",
+  "analisi": true
  },
  {
   "area": "globale",
   "testata": "Arms Control Association",
   "feed": "https://www.armscontrol.org/rss.xml",
-  "home": "https://www.armscontrol.org/"
+  "home": "https://www.armscontrol.org/",
+  "analisi": true
  },
  {
   "area": "globale",
   "testata": "SIPRI",
   "feed": "https://www.sipri.org/rss/combined.xml",
-  "home": "https://www.sipri.org/"
+  "home": "https://www.sipri.org/",
+  "analisi": true
  },
  {
   "area": "globale",
   "testata": "IRIS",
   "feed": "https://www.iris-france.org/feed/",
-  "home": "https://www.iris-france.org/"
+  "home": "https://www.iris-france.org/",
+  "analisi": true
  },
  {
   "area": "globale",
   "testata": "Crisis Group",
   "feed": "https://www.crisisgroup.org/rss.xml",
-  "home": "https://www.crisisgroup.org/"
+  "home": "https://www.crisisgroup.org/",
+  "analisi": true
  },
  {
   "area": "trasversale",
@@ -817,13 +845,15 @@
   "area": "nordamerica",
   "testata": "Policy Options (IRPP, Montréal)",
   "feed": "https://policyoptions.irpp.org/feed/",
-  "home": "https://policyoptions.irpp.org/"
+  "home": "https://policyoptions.irpp.org/",
+  "analisi": true
  },
  {
   "area": "nordamerica",
   "testata": "Macdonald-Laurier Institute (Ottawa, conservatore)",
   "feed": "https://macdonaldlaurier.ca/feed/",
-  "home": "https://macdonaldlaurier.ca/"
+  "home": "https://macdonaldlaurier.ca/",
+  "analisi": true
  },
  {
   "area": "trasversale",

@@ -277,6 +277,59 @@
  },
  {
   "data": "2026-12-31",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "ONU-Libano: si chiude dopo quasi cinquant'anni il mandato dell'UNIFIL, i caschi blu hanno un anno per ritirarsi senza una forza che li sostituisca",
+    "sintesi": "Il 31 dicembre scade, come stabilito dalla risoluzione 2790 del Consiglio di sicurezza dell'agosto 2025, il mandato della Forza interinale delle Nazioni Unite in Libano (UNIFIL), schierata nel sud del Paese dal 1978: secondo la dichiarazione del portavoce del segretario generale António Guterres, la missione avvia un ritiro «ordinato e sicuro» da completare entro un anno, continuando nel frattempo le funzioni prioritarie indicate dalle risoluzioni 2790 e 2844. Non è stato concordato alcun dispositivo di sicurezza alternativo e la partenza coincide con la ripresa dei raid israeliani oltre la zona sud: il 30 dicembre un drone ha colpito un autobus vicino a Tripoli, nel nord.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "ONU, portavoce del segretario generale",
+      "titolo": "Statement attributable to the Spokesperson for the Secretary-General – on the conclusion of UNIFIL's mandate",
+      "url": "https://www.un.org/sg/en/content/sg/statements/2026-12-30/statement-attributable-the-spokesperson-for-the-secretary-general-the-conclusion-of-unifils-mandate"
+     },
+     {
+      "nome": "Al Jazeera (dal feed)",
+      "titolo": "Guterres praises UNIFIL mission in Lebanon as peacekeepers' mandate ends",
+      "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends"
+     },
+     {
+      "nome": "Consiglio di sicurezza ONU",
+      "titolo": "Security Council resolution 2790 (2025)",
+      "url": "https://mandates.un.org/mandate/S/RES/2790%282025%29"
+     }
+    ]
+   },
+   {
+    "titolo": "Commercio: Trump firma il divieto delle auto cinesi negli Stati Uniti almeno fino al 2042 e un dazio del 15% sul rame raffinato dal 1° gennaio",
+    "sintesi": "Il 30 dicembre, secondo un funzionario della Casa Bianca citato dalla Reuters, il presidente statunitense Donald Trump firma il Connected Vehicle Security Act, approvato a dicembre con 405 voti contro 7 alla Camera e all'unanimità al Senato: dal 1° gennaio 2027 vieta importazione, produzione e vendita di veicoli progettati o costruiti in Cina, Russia, Iran e Corea del Nord o da loro aziende, almeno fino al 2042 e con proroghe affidate al dipartimento del Commercio, e dal 2030 la componentistica di connessione. Lo stesso giorno un proclama impone dal 1° gennaio un dazio del 15% sulle importazioni di rame raffinato, che salirà al 30% nel 2028. Pechino, che aveva convocato General Motors e altri costruttori americani, ha promesso misure a tutela delle sue aziende.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Reuters (via Centre Daily Times)",
+      "titolo": "Trump signs legislation to ban Chinese cars through at least 2042",
+      "url": "https://www.centredaily.com/news/business/article318806556.html"
+     },
+     {
+      "nome": "Lianhe Zaobao (Singapore, gruppo SPH Media, vicino al governo)",
+      "titolo": "特朗普宣布对精炼铜征关税 禁中国车至2042年",
+      "url": "https://www.zaobao.com.sg/news/world/story20261231-10228878"
+     },
+     {
+      "nome": "Congress.gov",
+      "titolo": "H.R. 8730 - Connected Vehicle Security Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-31_globale"
+ },
+ {
+  "data": "2026-12-31",
   "area": "europa",
   "voci": [
    {

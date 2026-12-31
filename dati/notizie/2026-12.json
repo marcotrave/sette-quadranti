@@ -277,6 +277,59 @@
  },
  {
   "data": "2026-12-31",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Ucraina-Russia: dopo una telefonata Putin-Trump il Cremlino annuncia un nuovo round di negoziati ad Abu Dhabi a gennaio; scatta la tregua di Capodanno",
+    "sintesi": "Il 30 dicembre, dopo una telefonata di una quarantina di minuti chiesta da Mosca, il consigliere del Cremlino Jurij Ušakov annuncia che gli inviati statunitensi Steve Witkoff e Jared Kushner lavorano a un nuovo round di colloqui trilaterali ad Abu Dhabi «già a gennaio», senza data né delegazioni; il presidente statunitense Donald Trump scrive di avere la «forte sensazione» che il presidente russo Vladimir Putin voglia la pace, mentre il presidente ucraino Volodymyr Zelensky replica che Putin vuole solo «infliggere dolore», dopo un attacco notturno con 350 droni e oltre 50 missili che ha lasciato al buio 420.000 utenze. Alle 23:01 ora di Kyiv entra in vigore la seconda tregua di 48 ore; nelle ore precedenti, secondo le autorità russe, un attacco ucraino su Lgov, nella regione di Kursk, ha ucciso almeno quindici persone, dato non verificato in modo indipendente.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "'All he really wants is to inflict pain' — Zelensky rebuffs Trump's claim Putin wants peace",
+      "url": "https://kyivindependent.com/all-he-really-wants-is-to-inflict-pain-zelensky-rebuffs-trumps-claim-putin-wants-peace"
+     },
+     {
+      "nome": "NOS",
+      "titolo": "Nieuw bestand tussen Rusland en Oekraïne ingegaan, na dag vol wapengekletter",
+      "url": "https://nos.nl/artikel/2645921-nieuw-bestand-tussen-rusland-en-oekraine-ingegaan-na-dag-vol-wapengekletter"
+     },
+     {
+      "nome": "TASS (agenzia di Stato russa, voce ufficiale)",
+      "titolo": "New round of talks on Ukraine to be held in Abu Dhabi in January — Kremlin aide",
+      "url": "http://tass.com/politics/2243659"
+     }
+    ]
+   },
+   {
+    "titolo": "Francia-Russia: l'aeronautica francese studia regole d'ingaggio per abbattere missili russi sopra l'Ucraina, il Cremlino parla di escalation",
+    "sintesi": "In un'intervista a Le Figaro pubblicata il 29 dicembre il capo di stato maggiore dell'Aeronautica e dello spazio francese, generale Jérôme Bellanger, conferma che sono allo studio modalità e regole d'ingaggio per intercettare nello spazio aereo ucraino i missili russi diretti verso i Paesi della NATO, per esempio un missile supersonico a poche miglia dal confine polacco; nessuna decisione è stata presa e resta da stabilire come farlo senza diventare parte del conflitto. Il 30 il portavoce del Cremlino Dmitrij Peskov definisce la dichiarazione «abbastanza escalatoria» e auspica che in Francia si sentano «voci sobrie», ricordando che un'idea simile era stata avanzata dalla Polonia a novembre.",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Meduza",
+      "titolo": "France ready to study intercepting Russian missiles over Ukraine, air force chief says, drawing Kremlin rebuke",
+      "url": "https://meduza.io/en/news/2026/12/30/france-ready-to-study-intercepting-russian-missiles-over-ukraine-air-force-chief-says-drawing-kremlin-rebuke"
+     },
+     {
+      "nome": "Ukrainska Pravda",
+      "titolo": "French Air Force chief Bellanger backs proposal to intercept Russian missiles over Ukraine",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070090"
+     },
+     {
+      "nome": "Vedomosti (Mosca)",
+      "titolo": "Песков назвал заявление Франции о перехвате ракет эскалирующим",
+      "url": "http://www.vedomosti.ru/politics/news/2026/12/30/1425208-zayavlenie-frantsii"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-31_europa"
+ },
+ {
+  "data": "2026-12-31",
   "area": "africa",
   "voci": [
    {

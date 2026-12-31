@@ -872,5 +872,96 @@
   "testata": "AIEA (dichiarazioni del Direttore generale)",
   "feed": "https://www.iaea.org/feeds/dgstatements",
   "home": "https://www.iaea.org/newscenter/statements"
+ },
+ {
+  "area": "mena",
+  "testata": "Al Majalla (Londra, proprietà saudita)",
+  "feed": "https://en.majalla.com/rss.xml",
+  "home": "https://en.majalla.com/",
+  "analisi": true
+ },
+ {
+  "area": "mena",
+  "testata": "New Lines Magazine",
+  "feed": "https://newlinesmag.com/feed/",
+  "home": "https://newlinesmag.com/",
+  "analisi": true
+ },
+ {
+  "area": "indopacifico",
+  "testata": "MERICS (Berlino)",
+  "feed": "https://merics.org/en/rss",
+  "home": "https://merics.org/en",
+  "analisi": true
+ },
+ {
+  "area": "nordamerica",
+  "testata": "Council on Foreign Relations",
+  "feed": "https://www.cfr.org/feed/",
+  "home": "https://www.cfr.org/",
+  "analisi": true
+ },
+ {
+  "area": "nordamerica",
+  "testata": "Just Security",
+  "feed": "https://www.justsecurity.org/feed/",
+  "home": "https://www.justsecurity.org/",
+  "analisi": true
+ },
+ {
+  "area": "globale",
+  "testata": "Atlantic Council",
+  "feed": "https://www.atlanticcouncil.org/feed/",
+  "home": "https://www.atlanticcouncil.org/",
+  "analisi": true
+ },
+ {
+  "area": "globale",
+  "testata": "Stimson Center",
+  "feed": "https://www.stimson.org/feed/",
+  "home": "https://www.stimson.org/",
+  "analisi": true
+ },
+ {
+  "area": "europa",
+  "testata": "SWP Berlin",
+  "feed": "https://www.swp-berlin.org/en/rss.xml",
+  "home": "https://www.swp-berlin.org/en/",
+  "analisi": true
+ },
+ {
+  "area": "europa",
+  "testata": "Real Instituto Elcano",
+  "feed": "https://www.realinstitutoelcano.org/en/feed/",
+  "home": "https://www.realinstitutoelcano.org/en/",
+  "analisi": true
+ },
+ {
+  "area": "europa",
+  "testata": "Riddle Russia",
+  "feed": "https://ridl.io/feed/",
+  "home": "https://ridl.io/",
+  "analisi": true
+ },
+ {
+  "area": "africa",
+  "testata": "Policy Center for the New South (Rabat)",
+  "feed": "https://www.policycenter.ma/rss.xml",
+  "home": "https://www.policycenter.ma/",
+  "analisi": true
+ },
+ {
+  "area": "africa",
+  "testata": "SAIIA",
+  "feed": "https://saiia.org.za/feed/",
+  "home": "https://saiia.org.za/",
+  "analisi": true
+ },
+ {
+  "area": "africa",
+  "testata": "Horn Review",
+  "feed": "https://hornreview.org/feed/",
+  "home": "https://hornreview.org/",
+  "analisi": true
  }
 ]

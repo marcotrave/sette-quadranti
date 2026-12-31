@@ -304,15 +304,10 @@
    },
    {
     "titolo": "Commercio: Trump firma il divieto delle auto cinesi negli Stati Uniti almeno fino al 2042 e un dazio del 15% sul rame raffinato dal 1° gennaio",
-    "sintesi": "Il 30 dicembre, secondo un funzionario della Casa Bianca citato dalla Reuters, il presidente statunitense Donald Trump firma il Connected Vehicle Security Act, approvato a dicembre con 405 voti contro 7 alla Camera e all'unanimità al Senato: dal 1° gennaio 2027 vieta importazione, produzione e vendita di veicoli progettati o costruiti in Cina, Russia, Iran e Corea del Nord o da loro aziende, almeno fino al 2042 e con proroghe affidate al dipartimento del Commercio, e dal 2030 la componentistica di connessione. Lo stesso giorno un proclama impone dal 1° gennaio un dazio del 15% sulle importazioni di rame raffinato, che salirà al 30% nel 2028. Pechino, che aveva convocato General Motors e altri costruttori americani, ha promesso misure a tutela delle sue aziende.",
+    "sintesi": "Il 30 dicembre, secondo un funzionario della Casa Bianca citato dalla Reuters, il presidente statunitense Donald Trump firma il Connected Vehicle Security Act, approvato a dicembre con 405 voti contro 7 alla Camera e all'unanimità al Senato: dal 1° gennaio 2027 vieta importazione, produzione e vendita di veicoli progettati o costruiti in Cina, Russia, Iran e Corea del Nord o da loro aziende, almeno fino al 2042 e con proroghe affidate al dipartimento del Commercio, e dal 2030 la componentistica di connessione. Lo stesso giorno un proclama impone dal 1° gennaio un dazio del 15% sulle importazioni di rame raffinato, che salirà al 30% nel 2028. Già all'approvazione del Senato il ministero degli Esteri cinese aveva promesso misure a tutela delle aziende cinesi.",
     "natura": "fatto",
     "quando": "2026-12-30",
     "fonti": [
-     {
-      "nome": "Reuters (via Centre Daily Times)",
-      "titolo": "Trump signs legislation to ban Chinese cars through at least 2042",
-      "url": "https://www.centredaily.com/news/business/article318806556.html"
-     },
      {
       "nome": "Lianhe Zaobao (Singapore, gruppo SPH Media, vicino al governo)",
       "titolo": "特朗普宣布对精炼铜征关税 禁中国车至2042年",
@@ -322,6 +317,11 @@
       "nome": "Congress.gov",
       "titolo": "H.R. 8730 - Connected Vehicle Security Act of 2026",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+     },
+     {
+      "nome": "RFI (servizio cinese)",
+      "titolo": "参议员表示中国汽车禁令赋予美国制造商重大责任",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%8F%82%E8%AE%AE%E5%91%98%E8%A1%A8%E7%A4%BA%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E7%A6%81%E4%BB%A4%E8%B5%8B%E4%BA%88%E7%BE%8E%E5%9B%BD%E5%88%B6%E9%80%A0%E5%95%86%E9%87%8D%E5%A4%A7%E8%B4%A3%E4%BB%BB-%E4%B9%94%E7%BD%97%E6%A0%B9%E6%89%B9%E4%B8%AD%E5%9B%BD%E8%BD%A6%E6%9B%B4%E5%A5%BD%E6%9B%B4%E4%BE%BF%E5%AE%9C"
      }
     ]
    }

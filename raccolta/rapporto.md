@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-31 09:36 UTC
+# Raccolta feed — 2026-12-31 09:37 UTC
 
-Feed funzionanti: 150 su 153. Voci delle ultime 36 ore: 2273. Voci di analisi (10-14 giorni): 332.
+Feed funzionanti: 149 su 153. Voci delle ultime 36 ore: 2265. Voci di analisi (10-14 giorni): 330.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Feed funzionanti: 150 su 153. Voci delle ultime 36 ore: 2273. Voci di analisi (1
 | africa | Daily Trust | OK | 14 | 14 |  |
 | africa | Ethiopia Insight | OK | 0 | 9 |  |
 | africa | Garowe Online | OK | 15 | 30 |  |
-| africa | Horn Review | OK | 8 | 10 |  |
+| africa | Horn Review | ERRORE | 0 | 0 | URLError: <urlopen error timed out> |
 | africa | Lefaso.net | OK | 35 | 76 |  |
 | africa | Mail & Guardian | OK | 4 | 50 | (feed scoperto: https://mg.co.za/atom/) |
 | africa | Policy Center for the New South (Rabat) | OK | 0 | 10 |  |
@@ -91,7 +91,7 @@ Feed funzionanti: 150 su 153. Voci delle ultime 36 ore: 2273. Voci di analisi (1
 | latam | Divergentes (Nicaragua) | OK | 1 | 10 |  |
 | latam | El Comercio (Quito) | OK | 20 | 20 |  |
 | latam | El Diario (Venezuela) | OK | 12 | 12 |  |
-| latam | El País América | OK | 73 | 107 |  |
+| latam | El País América | OK | 73 | 108 |  |
 | latam | Expansión Política (Messico) | OK | 23 | 47 |  |
 | latam | Granma (Cuba, voce ufficiale) | OK | 21 | 30 |  |
 | latam | InSight Crime | OK | 1 | 11 |  |

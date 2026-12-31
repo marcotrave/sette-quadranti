@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-31T09:36:49.839486+00:00",
+ "generato": "2026-12-31T09:37:31.964376+00:00",
  "giorni": 10,
  "giorni_per_area": {
   "latam": 14
@@ -196,52 +196,10 @@
   },
   {
    "area": "africa",
-   "testata": "Horn Review",
-   "titolo": "Reading China’s Position on Ethiopia’s Maritime Access Amid Regional Faultlines",
-   "link": "https://hornreview.org/2026/12/29/reading-chinas-position-on-ethiopias-maritime-access-amid-regional-faultlines/",
-   "data": "2026-12-29T12:37:26+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Horn Review",
-   "titolo": "The Unnamed Enemy in Somalia’s Security press Statement",
-   "link": "https://hornreview.org/2026/12/29/the-unnamed-enemy-in-somalias-security-press-statement/",
-   "data": "2026-12-29T12:41:33+00:00"
-  },
-  {
-   "area": "africa",
    "testata": "The Conversation Africa",
    "titolo": "From praise-singers to hypemen: how Nigeria turned flattery into a business",
    "link": "https://theconversation.com/from-praise-singers-to-hypemen-how-nigeria-turned-flattery-into-a-business-297799",
    "data": "2026-12-30T06:32:31+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Horn Review",
-   "titolo": "Sudan Must Look to Africa, Not the Illusion of Arab Solidarity",
-   "link": "https://hornreview.org/2026/12/30/sudan-must-look-to-africa-not-the-illusion-of-arab-solidarity/",
-   "data": "2026-12-30T06:50:12+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Horn Review",
-   "titolo": "Mogadishu Shouldn’t Expect Peacekeeping Forces to Fight Its Political Battles",
-   "link": "https://hornreview.org/2026/12/30/mogadishu-shouldnt-expect-peacekeeping-forces-to-fight-its-political-battles/",
-   "data": "2026-12-30T06:56:51+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Horn Review",
-   "titolo": "Egypt’s Strategy of Turning Sudan’s War into an Arab Security Solidarity",
-   "link": "https://hornreview.org/2026/12/30/egypts-strategy-of-turning-sudans-war-into-an-arab-security-solidarity/",
-   "data": "2026-12-30T08:24:41+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Horn Review",
-   "titolo": "Porous Borders and Sudan’s Failed Accusations Against Ethiopia",
-   "link": "https://hornreview.org/2026/12/30/porous-borders-and-sudans-failed-accusations-against-ethiopia/",
-   "data": "2026-12-30T08:51:59+00:00"
   },
   {
    "area": "africa",
@@ -252,38 +210,10 @@
   },
   {
    "area": "africa",
-   "testata": "Horn Review",
-   "titolo": "Egypt’s Expanding Grip on Sudan and the Politics of a Regional Proxy War",
-   "link": "https://hornreview.org/2026/12/30/egypts-expanding-grip-on-sudan-and-the-politics-of-a-regional-proxy-war/",
-   "data": "2026-12-30T11:00:49+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Horn Review",
-   "titolo": "Sudan Should Renew Its Approach to Ethiopia",
-   "link": "https://hornreview.org/2026/12/30/is-sudan-repeating-its-old-playbook-against-ethiopia/",
-   "data": "2026-12-30T12:33:37+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Horn Review",
-   "titolo": "Egypt’s Intervention in Sudan and the Making of a Confrontation with Ethiopia",
-   "link": "https://hornreview.org/2026/12/30/egypts-intervention-in-sudan-and-the-making-of-a-confrontation-with-ethiopia/",
-   "data": "2026-12-30T18:04:18+00:00"
-  },
-  {
-   "area": "africa",
    "testata": "African Arguments",
    "titolo": "Scholarships Without Roofs? India’s African Students and the Siddis of Hyderabad",
    "link": "https://africanarguments.org/2026/12/scholarships-without-roofs-indias-african-students-and-the-siddis-of-hyderabad/?utm_source=rss&utm_medium=rss&utm_campaign=scholarships-without-roofs-indias-african-students-and-the-siddis-of-hyderabad",
    "data": "2026-12-30T18:28:33+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Horn Review",
-   "titolo": "Mapping the Proxy Politics Shaping the Ethiopia-Sudan Dynamics",
-   "link": "https://hornreview.org/2026/12/31/mapping-the-proxy-politics-shaping-the-ethiopia-sudan-dynamics/",
-   "data": "2026-12-31T06:27:44+00:00"
   },
   {
    "area": "europa",
@@ -466,6 +396,48 @@
    "titolo": "The road back to democracy in Hungary",
    "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-road-back-to-democracy-in-hungary/",
    "data": "2026-12-21T19:07:30+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Stimson Center",
+   "titolo": "South Asia Infrastructure Tracker Main Dashboard",
+   "link": "https://www.stimson.org/2026/south-asia-infrastructure-tracker-main-dashboard/",
+   "data": "2026-12-21T20:20:31+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Stimson Center",
+   "titolo": "Tutorial: How to use the South Asia Infrastructure Tracker Main Dashboard",
+   "link": "https://www.stimson.org/2026/tutorial-how-to-use-the-south-asia-infrastructure-tracker-main-dashboard/",
+   "data": "2026-12-21T20:21:39+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Stimson Center",
+   "titolo": "SAIT Frequently Asked Questions",
+   "link": "https://www.stimson.org/2026/sait-frequently-asked-questions/",
+   "data": "2026-12-21T20:21:49+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Stimson Center",
+   "titolo": "Methodology for the South Asia Infrastructure Tracker",
+   "link": "https://www.stimson.org/2026/methodology-for-the-south-asia-infrastructure-tracker/",
+   "data": "2026-12-21T20:21:52+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Stimson Center",
+   "titolo": "South Asia Infrastructure Tracker Project Impact Screener",
+   "link": "https://www.stimson.org/2026/south-asia-infrastructure-tracker-project-impact-screener/",
+   "data": "2026-12-21T20:30:10+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Stimson Center",
+   "titolo": "Tutorial: How to Use the South Asia Infrastructure Tracker Project Impact Screener",
+   "link": "https://www.stimson.org/2026/tutorial-how-to-use-the-south-asia-infrastructure-tracker-project-impact-screener/",
+   "data": "2026-12-21T20:32:08+00:00"
   },
   {
    "area": "globale",
@@ -665,6 +637,13 @@
   },
   {
    "area": "globale",
+   "testata": "Stimson Center",
+   "titolo": "Prioritizing Protection of Civilians Across the Future Peace Operations Spectrum",
+   "link": "https://www.stimson.org/2026/prioritizing-protection-of-civilians-across-the-future-peace-operations-spectrum/",
+   "data": "2026-12-24T16:03:34+00:00"
+  },
+  {
+   "area": "globale",
    "testata": "Crisis Group",
    "titolo": "The U.S. and Iran Are at a Stalemate. Here’s a Solution.",
    "link": "https://www.crisisgroup.org/opd/middle-east-north-africa/iran/us-and-iran-are-stalemate-heres-solution",
@@ -683,6 +662,13 @@
    "titolo": "Mon bilan personnel de 2026",
    "link": "https://www.iris-france.org/mon-bilan-personnel-de-2026/",
    "data": "2026-12-28T14:59:42+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Stimson Center",
+   "titolo": "Experts React: What the US Military Strikes on Cuba Mean for Regional and Global Security",
+   "link": "https://www.stimson.org/2026/experts-react-what-the-us-military-strikes-on-cuba-mean-for-regional-and-global-security/",
+   "data": "2026-12-28T17:31:35+00:00"
   },
   {
    "area": "globale",

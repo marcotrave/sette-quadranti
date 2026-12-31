@@ -1,5 +1,81 @@
 [
  {
+  "data": "2026-12-31",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti-Cuba: Trump notifica al Congresso i raid sull'Avana, «limitati e misurati», invocando solo i poteri costituzionali del presidente",
+    "sintesi": "Nella lettera datata 29 dicembre e indirizzata al presidente pro tempore del Senato Chuck Grassley, adempimento previsto entro 48 ore dalla legge sui poteri di guerra del 1973, il presidente statunitense Donald Trump descrive i raid del 28 dicembre sul cantiere navale dell'Avana come colpi di precisione contro gli impianti in cui Cuba svilupperebbe e conserverebbe droni armati, senza forze di terra. Come base giuridica cita soltanto l'articolo II della Costituzione, cioè i poteri di comandante in capo, senza invocare un'autorizzazione del Congresso né una minaccia imminente; annuncia inoltre, senza dettagli, cambiamenti nel dispositivo del Comando Sud e si dice pronto a difendere Guantánamo e l'ambasciata se l'Avana dovesse alzare il livello dello scontro.",
+    "natura": "fatto",
+    "quando": "2026-12-29",
+    "fonti": [
+     {
+      "nome": "Lawfare",
+      "titolo": "Trump Submits to Congress War Powers Report on Cuba Strikes",
+      "url": "https://www.lawfaremedia.org/article/trump-submits-to-congress-war-powers-report-on-cuba-strikes"
+     },
+     {
+      "nome": "PBS NewsHour (testo AP)",
+      "titolo": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+      "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress"
+     },
+     {
+      "nome": "CBS News",
+      "titolo": "Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
+      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-Iran: a Mar-a-Lago Trump riunisce i vertici della sicurezza nazionale per decidere se riprendere i bombardamenti",
+    "sintesi": "Il 30 dicembre, due giorni dopo i raid su Cuba, Trump convoca a Mar-a-Lago il vicepresidente JD Vance, il segretario di Stato Marco Rubio, il segretario alla Difesa Pete Hegseth, il capo di stato maggiore congiunto Dan Caine e il direttore della CIA John Ratcliffe per valutare la ripresa di grandi operazioni contro l'Iran, dopo settimane di attacchi alle navi a Hormuz e nessuna risposta di Teheran alla proposta di colloqui diretti. Secondo funzionari citati da Axios la decisione non è presa e i consiglieri sono divisi tra raid limitati con il blocco navale e il ritorno a una campagna su vasta scala; secondo il New York Times, ripreso dal Guardian, Israele ha alzato lo stato di allerta dopo un incontro a Cincinnati tra Vance e il consigliere per la sicurezza nazionale israeliano Nitzan Alon.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Axios",
+      "titolo": "Trump meets with national security team to weigh fresh strikes on Iran",
+      "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+     },
+     {
+      "nome": "The Guardian (riprende NYT, Axios e Reuters)",
+      "titolo": "Trump reportedly mulling new attacks on Iran",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+     },
+     {
+      "nome": "The Hill (riprende il New York Times)",
+      "titolo": "Donald Trump weighs renewed Iran strikes as advisers clash over military action",
+      "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-Messico: la responsabile antidroga della Casa Bianca minaccia azioni contro i cartelli «per terra, mare e aria» se il Messico non interviene",
+    "sintesi": "Il 30 dicembre, in un'intervista a NewsNation, Sara Carter, direttrice dell'Ufficio per la politica nazionale di controllo della droga (ONDCP) della Casa Bianca, sostiene che le operazioni contro i cartelli potrebbero arrivare «in qualsiasi momento» e che Washington agirà da sola se il governo messicano non controlla il proprio territorio. L'ambasciata del Messico a Washington replica che il Paese combatte la criminalità organizzata con le proprie istituzioni e coopera con gli Stati Uniti senza subordinazione; il 28 dicembre la presidente Claudia Sheinbaum aveva escluso segnali di un intervento americano in Messico.",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "The Hill",
+      "titolo": "Trump administration threatens to strike Mexican cartels at any time",
+      "url": "https://thehill.com/homenews/administration/6308945-trump-ondcp-vows-mexico-cartel-strikes"
+     },
+     {
+      "nome": "La Jornada (Città del Messico, sinistra, vicina al governo)",
+      "titolo": "Si México no se ocupa de su territorio, lo haremos nosotros, amaga Sara Carter",
+      "url": "https://www.jornada.com.mx/noticia/2026/12/30/mundo/si-mexico-no-se-ocupa-de-su-territorio-lo-haremos-nosotros-amaga-sara-carter-zar-antidrogas-de-eu"
+     },
+     {
+      "nome": "Proceso",
+      "titolo": "No hay alertas sobre una posible intervención de Estados Unidos en México: Sheinbaum",
+      "url": "https://www.proceso.com.mx/nacional/2026/12/28/no-hay-alertas-sobre-una-posible-intervencion-de-estados-unidos-en-mexico-sheinbaum-386254.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-31_nordamerica"
+ },
+ {
   "data": "2026-12-30",
   "area": "nordamerica",
   "voci": [

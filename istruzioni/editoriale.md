@@ -3,6 +3,9 @@
 Scrivi solo l'EDITORIALE del giorno, con la sua cartina, sull'area di turno (rotazione in comuni.md). Parti dalle
 notizie della sessione delle 4:47 e dedica lo spazio all'approfondimento. Non modificare notizie, crisi, letture né
 sommari. Budget: al massimo 60 ricerche.
+Per aprire le pagine che WebFetch rifiuta (link delle notizie del giorno o della raccolta, testi primari citati da un
+articolo) usa mcp__Parallel_Search__web_fetch (decisione di Marco, 31/12; vedi comuni.md): ogni chiamata conta nelle 60.
+Se Parallel non è collegato, procedi come prima e annotalo nella nota.
 
 ## Schema
 editoriali, id "AAAA-MM-GG" = {data, area, titolo, sommario, testo, fonti:[{n, nome, titolo, url}], carta, precedente}

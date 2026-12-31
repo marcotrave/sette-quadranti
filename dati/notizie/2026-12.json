@@ -219,6 +219,64 @@
  },
  {
   "data": "2026-12-31",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Cina-Stati Uniti: per il rapporto annuale del Pentagono Pechino affina le opzioni militari contro Taiwan, ma le testate nucleari restano «nell'ordine delle 600»",
+    "sintesi": "Il 29 dicembre il dipartimento della Difesa statunitense trasmette al Congresso il rapporto 2026 sulla potenza militare cinese, relativo al 2025: l'Esercito popolare di liberazione continua a perfezionare tre opzioni per imporre l'unificazione a Taiwan (campagna di attacchi, blocco e sbarco), con circa 3.800 velivoli rilevati nella zona di identificazione aerea dell'isola, il 22% in più del 2024, e con l'esercitazione «Justice Mission-2025», i tiri a fuoco vivo più vicini all'isola dal 1996. Il rapporto non dice se Pechino sarà in grado di invadere Taiwan nel 2027; registra invece un rallentamento della produzione di testate, ferme nell'ordine delle 600, e prevede che la Cina superi la Russia come esportatore di armi. Per il Global Times, quotidiano del Partito comunista, il tono è più misurato ma la linea resta ostile.",
+    "natura": "fatto",
+    "quando": "2026-12-29",
+    "fonti": [
+     {
+      "nome": "Dipartimento della Difesa USA",
+      "titolo": "2026 China Military Power Report",
+      "url": "https://media.defense.gov/2026/Dec/29/2004050646/-1/-1/1/2026-CHINA-MILITARY-POWER-REPORT.PDF"
+     },
+     {
+      "nome": "Taipei Times (gruppo Liberty Times, vicino al DPP)",
+      "titolo": "China still set on using force: Pentagon report",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870386"
+     },
+     {
+      "nome": "RFI (servizio cinese)",
+      "titolo": "美国防部发布「2026中国军力报告」北京持续增强军武且未改变对台动武方针",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261230-%E7%BE%8E%E5%9B%BD%E9%98%B2%E9%83%A8%E5%8F%91%E5%B8%83-2026%E4%B8%AD%E5%9B%BD%E5%86%9B%E5%8A%9B%E6%8A%A5%E5%91%8A-%E5%8C%97%E4%BA%AC%E6%8C%81%E7%BB%AD%E5%A2%9E%E5%BC%BA%E5%86%9B%E6%AD%A6%E4%B8%94%E6%9C%AA%E6%94%B9%E5%8F%98%E5%AF%B9%E5%8F%B0%E5%8A%A8%E6%AD%A6%E6%96%B9%E9%92%88"
+     },
+     {
+      "nome": "Global Times (Pechino, voce ufficiale)",
+      "titolo": "Pentagon's latest China military report strikes measured tone but retains hardline stance: expert",
+      "url": "https://www.globaltimes.cn/page/202612/1377217.shtml"
+     }
+    ]
+   },
+   {
+    "titolo": "India: il governo Modi istituisce la Commissione per ridisegnare i collegi, Lok Sabha più grande della metà e un terzo dei seggi alle donne entro il 2029",
+    "sintesi": "Con una notifica nella Gazzetta ufficiale del 30 dicembre il ministero della Giustizia indiano costituisce, in base al Delimitation Act approvato a dicembre, la Commissione per la delimitazione dei collegi: la presiede l'ex giudice della Corte suprema Satish Chandra Sharma, ne fa parte d'ufficio il capo della Commissione elettorale Gyanesh Kumar e avrà due anni per ridisegnare i collegi della Lok Sabha e delle assemblee statali, che crescono del 50%, riservando un terzo dei seggi alle donne. La quota di seggi di ciascuno Stato resta congelata ai rapporti del censimento 1971 fino al 2051, compromesso che ha attenuato i timori degli Stati del sud; il Partito del Congresso, all'opposizione, contesta la composizione della Commissione, che secondo il leader Rahul Gandhi dà al governo il controllo dell'operazione.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Gazette of India (ministero della Giustizia)",
+      "titolo": "Notification on Delimitation Commission Constitution — S.O. 7024(E)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/279174.pdf"
+     },
+     {
+      "nome": "Scroll (dal feed)",
+      "titolo": "Centre sets up Delimitation Commission with poll chief Gyanesh Kumar as member",
+      "url": "https://scroll.in/latest/1098114/centre-sets-up-delimitation-commission-with-poll-chief-gyanesh-kumar-as-member"
+     },
+     {
+      "nome": "Moneycontrol (Mumbai)",
+      "titolo": "Who is on Delimitation Commission? Justice Satish Chandra Sharma to head panel, CEC Gyanesh Kumar among members",
+      "url": "http://www.moneycontrol.com/news/india/who-is-on-delimitation-commission-justice-satish-chandra-sharma-to-head-panel-cec-gyanesh-kumar-among-members-14114137.html"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-31_indopacifico"
+ },
+ {
+  "data": "2026-12-31",
   "area": "africa",
   "voci": [
    {

@@ -77,6 +77,77 @@
  },
  {
   "data": "2026-12-31",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Cuba-Stati Uniti: l'Avana smentisce trattative con Washington ma ammette contatti, Díaz-Canel esclude la resa",
+    "sintesi": "Il 30 dicembre il viceministro degli Esteri cubano Carlos Fernández de Cossío scrive che tra Cuba e Stati Uniti non c'è «negoziato né dialogo strutturato», pur riconoscendo che le due parti hanno comunicato «come sempre» e che l'Avana è disposta a risolvere le divergenze con il dialogo; replica così al presidente statunitense Donald Trump, che la sera prima a Mar-a-Lago aveva parlato di conversazioni quotidiane del segretario di Stato Marco Rubio con rappresentanti cubani e di condizioni già trasmesse, senza dire quali. Lo stesso giorno il presidente Miguel Díaz-Canel esclude di «inginocchiarsi davanti all'impero». Per il politologo Carlos Ugo Santander su Latinoamérica21, l'intervento militare rischia di rafforzare il regime offrendogli la bandiera della sovranità invece di avviare una transizione.",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Infobae",
+      "titolo": "Cuba negó que haya una negociación en curso con Estados Unidos",
+      "url": "http://www.infobae.com/cuba/2026/12/31/la-dictadura-de-cuba-desafio-a-trump-y-descarto-negociaciones-con-estados-unidos-tras-la-operacion-militar-en-la-habana"
+     },
+     {
+      "nome": "CNN en Español",
+      "titolo": "Conversaciones entre EE.UU. y Cuba, en vivo",
+      "url": "https://cnnespanol.cnn.com/2026/12/30/mundo/live-news/conversaciones-entre-ee-uu-y-cuba-en-vivo-trax"
+     },
+     {
+      "nome": "Latinoamérica21",
+      "titolo": "La agresión contra Cuba",
+      "url": "https://latinoamerica21.com/es/la-agresion-contra-cuba"
+     }
+    ]
+   },
+   {
+    "titolo": "Panama: l'ex presidente Ricardo Martinelli condannato in primo grado a dieci anni per riciclaggio nel caso Odebrecht",
+    "sintesi": "Con una sentenza datata 29 dicembre e comunicata il 30 dall'Organo giudiziario, il Primo tribunale liquidatore delle cause penali di Panama, presieduto dalla giudice Baloisa Marquínez, condanna l'ex presidente Ricardo Martinelli (2009-2014) a 120 mesi di carcere e a una multa di circa 11,25 milioni di dollari per riciclaggio delle tangenti pagate dalla brasiliana Odebrecht per ottenere appalti pubblici; con lui sono condannate altre dieci persone, tra cui ex ministri del suo governo, e undici imputati sono assolti. La sentenza non è definitiva: la difesa può ricorrere in appello e in cassazione. Martinelli, asilato in Colombia dal maggio 2025 e collegato al processo in videoconferenza, si è sempre dichiarato innocente e sostiene che le accuse hanno motivazioni politiche.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "La Prensa (Panama)",
+      "titolo": "Condenan a Ricardo Martinelli y a otras 10 personas por blanqueo de capitales en el caso Odebrecht",
+      "url": "https://www.prensa.com/judiciales/caso-odebrecht-condenan-a-ricardo-martinelli-a-120-meses-de-prision"
+     },
+     {
+      "nome": "AP",
+      "titolo": "Panama's ex-President Martinelli sentenced to 10 years in bribery scandal",
+      "url": "https://apnews.com/article/panama-former-president-martinelli-sentencing-odebrecht-de3bc141f7adad0b6a6851c61099b497"
+     },
+     {
+      "nome": "RTVE",
+      "titolo": "Martinelli, culpable por el caso Odebrecht en Panamá",
+      "url": "https://www.rtve.es/noticias/20261231/ricardo-martinelli-culpable-caso-odebrecht-panama/17379890.shtml"
+     }
+    ]
+   },
+   {
+    "titolo": "Brasile: Lula completa il governo del quarto mandato, 41 ministeri con undici affidati ai partiti di centro",
+    "sintesi": "Il 30 dicembre il presidente brasiliano Luiz Inácio Lula da Silva annuncia gli ultimi 21 ministri e chiude una squadra di 41 dicasteri per il quarto mandato, che comincia il 5 gennaio. Oltre al Partito dei lavoratori (PT, sinistra), entrano i partiti del cosiddetto centrão, PP, MDB, União Brasil e Republicanos, insieme al PSD di Gilberto Kassab: secondo Poder360 undici ministeri vanno a forze di centro, nel tentativo di garantirsi i voti in un Congresso che il governo non controlla. All'Economia va il banchiere Luiz Carlos Trabuco, agli Esteri Audo Faleiro, alla Difesa Márcio Elias Rosa, alla Pubblica sicurezza il vicepresidente Geraldo Alckmin.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Agência Brasil (agenzia pubblica)",
+      "titolo": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa"
+     },
+     {
+      "nome": "Poder360 (dal feed)",
+      "titolo": "Partidos de centro terão 11 dos 41 ministros do Lula 4",
+      "url": "https://www.poder360.com.br/poder-governo/partidos-de-centro-terao-11-dos-41-ministros-do-lula-4/"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-31_latam"
+ },
+ {
+  "data": "2026-12-31",
   "area": "africa",
   "voci": [
    {

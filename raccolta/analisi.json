@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-31T09:32:54.978462+00:00",
+ "generato": "2026-12-31T09:36:49.839486+00:00",
  "giorni": 10,
  "giorni_per_area": {
   "latam": 14
@@ -49,10 +49,52 @@
   },
   {
    "area": "africa",
+   "testata": "Policy Center for the New South (Rabat)",
+   "titolo": "Africa’s Think Tanks: From Research to Policy Impact",
+   "link": "https://www.policycenter.ma/interviews/africas-think-tanks-research-policy-impact",
+   "data": "2026-12-23T13:37:48+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Policy Center for the New South (Rabat)",
+   "titolo": "Conversación con Ana Palacio, exministra de Asuntos Exteriores de España",
+   "link": "https://www.policycenter.ma/interviews/conversacion-con-ana-palacio-exministra-de-asuntos-exteriores-de-espana",
+   "data": "2026-12-23T13:59:02+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Policy Center for the New South (Rabat)",
+   "titolo": "Conversación con Javier Colomina, Representante Especial del Secretario General de la OTAN",
+   "link": "https://www.policycenter.ma/interviews/conversacion-con-javier-colomina-representante-especial-del-secretario-general-de-la",
+   "data": "2026-12-23T14:24:11+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Policy Center for the New South (Rabat)",
+   "titolo": "Building State Capacity for Development",
+   "link": "https://www.policycenter.ma/interviews/building-state-capacity-development",
+   "data": "2026-12-23T15:25:55+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Policy Center for the New South (Rabat)",
+   "titolo": "Small Island States and the Future of Atlantic Cooperation",
+   "link": "https://www.policycenter.ma/interviews/small-island-states-and-future-atlantic-cooperation",
+   "data": "2026-12-23T16:17:23+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "African Arguments",
    "titolo": "Canada’s UAE Deal and Its Complicity in Sudan’s War",
    "link": "https://africanarguments.org/2026/12/canadas-uae-deal-and-its-complicity-in-sudans-war/?utm_source=rss&utm_medium=rss&utm_campaign=canadas-uae-deal-and-its-complicity-in-sudans-war",
    "data": "2026-12-23T16:38:44+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Policy Center for the New South (Rabat)",
+   "titolo": "Agenda 2063: Charting Africa’s Path towards Prosperity",
+   "link": "https://www.policycenter.ma/interviews/agenda-2063-charting-africas-path-towards-prosperity",
+   "data": "2026-12-23T16:49:54+00:00"
   },
   {
    "area": "africa",
@@ -74,6 +116,20 @@
    "titolo": "Constitutions africaines : une étude dans huit pays montre que les quotas de genre comptent davantage que les pronoms",
    "link": "https://theconversation.com/constitutions-africaines-une-etude-dans-huit-pays-montre-que-les-quotas-de-genre-comptent-davantage-que-les-pronoms-299002",
    "data": "2026-12-24T08:57:10+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Policy Center for the New South (Rabat)",
+   "titolo": "Education, Skills and Community Engagement in Africa",
+   "link": "https://www.policycenter.ma/interviews/education-skills-and-community-engagement-africa",
+   "data": "2026-12-24T15:24:15+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Policy Center for the New South (Rabat)",
+   "titolo": "Europe–Afrique : vers un nouveau partenariat énergétique",
+   "link": "https://www.policycenter.ma/interviews/europe-afrique-vers-un-nouveau-partenariat-energetique",
+   "data": "2026-12-24T16:38:18+00:00"
   },
   {
    "area": "africa",
@@ -126,10 +182,66 @@
   },
   {
    "area": "africa",
+   "testata": "Policy Center for the New South (Rabat)",
+   "titolo": "Conversation with Stevens Mokgalapa - Head of International Relations at Build One South Africa",
+   "link": "https://www.policycenter.ma/interviews/conversation-stevens-mokgalapa-head-international-relations-build-one-south-africa",
+   "data": "2026-12-29T11:26:19+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Policy Center for the New South (Rabat)",
+   "titolo": "Sport as a Driver of Economic Transformation in the New South",
+   "link": "https://www.policycenter.ma/interviews/sport-driver-economic-transformation-new-south",
+   "data": "2026-12-29T12:12:40+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Reading China’s Position on Ethiopia’s Maritime Access Amid Regional Faultlines",
+   "link": "https://hornreview.org/2026/12/29/reading-chinas-position-on-ethiopias-maritime-access-amid-regional-faultlines/",
+   "data": "2026-12-29T12:37:26+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "The Unnamed Enemy in Somalia’s Security press Statement",
+   "link": "https://hornreview.org/2026/12/29/the-unnamed-enemy-in-somalias-security-press-statement/",
+   "data": "2026-12-29T12:41:33+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "The Conversation Africa",
    "titolo": "From praise-singers to hypemen: how Nigeria turned flattery into a business",
    "link": "https://theconversation.com/from-praise-singers-to-hypemen-how-nigeria-turned-flattery-into-a-business-297799",
    "data": "2026-12-30T06:32:31+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Sudan Must Look to Africa, Not the Illusion of Arab Solidarity",
+   "link": "https://hornreview.org/2026/12/30/sudan-must-look-to-africa-not-the-illusion-of-arab-solidarity/",
+   "data": "2026-12-30T06:50:12+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Mogadishu Shouldn’t Expect Peacekeeping Forces to Fight Its Political Battles",
+   "link": "https://hornreview.org/2026/12/30/mogadishu-shouldnt-expect-peacekeeping-forces-to-fight-its-political-battles/",
+   "data": "2026-12-30T06:56:51+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Egypt’s Strategy of Turning Sudan’s War into an Arab Security Solidarity",
+   "link": "https://hornreview.org/2026/12/30/egypts-strategy-of-turning-sudans-war-into-an-arab-security-solidarity/",
+   "data": "2026-12-30T08:24:41+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Porous Borders and Sudan’s Failed Accusations Against Ethiopia",
+   "link": "https://hornreview.org/2026/12/30/porous-borders-and-sudans-failed-accusations-against-ethiopia/",
+   "data": "2026-12-30T08:51:59+00:00"
   },
   {
    "area": "africa",
@@ -140,10 +252,38 @@
   },
   {
    "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Egypt’s Expanding Grip on Sudan and the Politics of a Regional Proxy War",
+   "link": "https://hornreview.org/2026/12/30/egypts-expanding-grip-on-sudan-and-the-politics-of-a-regional-proxy-war/",
+   "data": "2026-12-30T11:00:49+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Sudan Should Renew Its Approach to Ethiopia",
+   "link": "https://hornreview.org/2026/12/30/is-sudan-repeating-its-old-playbook-against-ethiopia/",
+   "data": "2026-12-30T12:33:37+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Egypt’s Intervention in Sudan and the Making of a Confrontation with Ethiopia",
+   "link": "https://hornreview.org/2026/12/30/egypts-intervention-in-sudan-and-the-making-of-a-confrontation-with-ethiopia/",
+   "data": "2026-12-30T18:04:18+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "African Arguments",
    "titolo": "Scholarships Without Roofs? India’s African Students and the Siddis of Hyderabad",
    "link": "https://africanarguments.org/2026/12/scholarships-without-roofs-indias-african-students-and-the-siddis-of-hyderabad/?utm_source=rss&utm_medium=rss&utm_campaign=scholarships-without-roofs-indias-african-students-and-the-siddis-of-hyderabad",
    "data": "2026-12-30T18:28:33+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Mapping the Proxy Politics Shaping the Ethiopia-Sudan Dynamics",
+   "link": "https://hornreview.org/2026/12/31/mapping-the-proxy-politics-shaping-the-ethiopia-sudan-dynamics/",
+   "data": "2026-12-31T06:27:44+00:00"
   },
   {
    "area": "europa",
@@ -151,6 +291,13 @@
    "titolo": "Systems over strongmen: Why Europe must fill Libya’s diplomatic vacuum",
    "link": "https://ecfr.eu/article/systems-over-strongmen-why-europe-must-fill-libyas-diplomatic-vacuum/",
    "data": "2026-12-21T10:08:06+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "SWP Berlin",
+   "titolo": "Ausbauen, verhandeln oder anwenden? Europas Strategiedebatte zur Künstlichen Intelligenz",
+   "link": "https://www.swp-berlin.org/en/publication/ausbauen-verhandeln-oder-anwenden-europas-strategiedebatte-zur-kuenstlichen-intelligenz",
+   "data": "2026-12-21T13:23:55+00:00"
   },
   {
    "area": "europa",
@@ -193,6 +340,13 @@
    "titolo": "Ukraine: export constraints exacerbate problems in the agricultural sector",
    "link": "https://www.osw.waw.pl/en/publikacje/analyses/2026-12-22/ukraine-export-constraints-exacerbate-problems-agricultural-sector",
    "data": "2026-12-22T12:00:00+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "SWP Berlin",
+   "titolo": "Eine Frage der Souveränität",
+   "link": "https://www.swp-berlin.org/en/publication/eine-frage-der-souveraenitaet",
+   "data": "2026-12-22T12:08:35+00:00"
   },
   {
    "area": "europa",
@@ -280,6 +434,13 @@
   },
   {
    "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "The DRC is losing its musical soft power, but the country can regain it",
+   "link": "https://www.atlanticcouncil.org/blogs/africasource/the-drc-is-losing-its-musical-soft-power-but-the-country-can-regain-it/",
+   "data": "2026-12-21T15:13:29+00:00"
+  },
+  {
+   "area": "globale",
    "testata": "Security Council Report",
    "titolo": "Secretary-General Selection Process: Consultations and Adoption of a Draft Resolution Recommending a Caretaker Secretary-General*",
    "link": "https://www.securitycouncilreport.org/whatsinblue/2026/12/secretary-general-selection-process-consultations-and-vote-on-a-draft-resolution-recommending-a-caretaker-secretary-general.php",
@@ -301,10 +462,38 @@
   },
   {
    "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "The road back to democracy in Hungary",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-road-back-to-democracy-in-hungary/",
+   "data": "2026-12-21T19:07:30+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "Europe’s phase-out of Russian gas enters its final and toughest phase",
+   "link": "https://www.atlanticcouncil.org/dispatches/europes-phase-out-of-russian-gas-enters-its-final-and-toughest-phase/",
+   "data": "2026-12-21T21:34:32+00:00"
+  },
+  {
+   "area": "globale",
    "testata": "Crisis Group",
    "titolo": "Asia’s Military Modernisation: A Special Series",
    "link": "https://www.crisisgroup.org/sco/asia-pacific/china-united-states/asias-military-modernisation-special-series",
    "data": "2026-12-22T07:45:07+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "The dangerous distance between Anchorage and Miami for Trump’s Ukraine policy",
+   "link": "https://www.atlanticcouncil.org/content-series/inflection-points/the-dangerous-distance-between-anchorage-and-miami-for-trumps-ukraine-policy/",
+   "data": "2026-12-22T12:00:00+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "Memo to South Asia health officials: South Asia must begin with a shared dataset linking climate and maternal health to recover faster from the impacts of El Niño",
+   "link": "https://www.atlanticcouncil.org/content-series/memo-to/memo-to-south-asia-health-officials-on-the-impacts-of-el-nino/",
+   "data": "2026-12-22T14:19:32+00:00"
   },
   {
    "area": "globale",
@@ -350,6 +539,20 @@
   },
   {
    "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "Braw in Foreign Policy on a near sabotage attempt by the Russian shadow fleet",
+   "link": "https://www.atlanticcouncil.org/commentary/braw-in-foreign-policy-on-a-near-sabotage-attempt-by-the-russian-shadow-fleet/",
+   "data": "2026-12-22T21:11:04+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "As Russia probes NATO airspace, Europe debates defending Ukraine’s skies",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-probes-nato-airspace-europe-debates-defending-ukraines-skies/",
+   "data": "2026-12-22T21:50:41+00:00"
+  },
+  {
+   "area": "globale",
    "testata": "Security Council Report",
    "titolo": "Somalia: Vote on AUSSOM Mandate Renewal",
    "link": "https://www.securitycouncilreport.org/whatsinblue/2026/12/somalia-vote-on-aussom-mandate-renewal-2.php",
@@ -364,10 +567,101 @@
   },
   {
    "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "Q&A with Turkish Aerospace Industries’ CEO Mehmet Demiroğlu",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/qa-with-turkish-aerospace-industries-ceo-mehmet-demiroglu/",
+   "data": "2026-12-23T15:00:00+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "Iran war dilemmas confront key regional players",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/iran-war-dilemmas-confront-key-regional-players/",
+   "data": "2026-12-23T15:00:00+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "Russia, China, and the Iran War",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/russia-china-and-the-iran-war/",
+   "data": "2026-12-23T15:00:00+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "The Iran War and an emerging regional order",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-iran-war-and-an-emerging-regional-order/",
+   "data": "2026-12-23T15:00:00+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-defense-industrial-reset-of-tomorrows-battlefield-lessons-learned-from-the-war-with-iran/",
+   "data": "2026-12-23T15:00:00+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "Politics and geopolitics of the Iran War",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/politics-and-geopolitics-of-the-iran-war/",
+   "data": "2026-12-23T15:00:00+00:00"
+  },
+  {
+   "area": "globale",
    "testata": "IRIS",
    "titolo": "La recomposition d’un monde imprévisible. Avec Maurice Gourdault-Montagne",
    "link": "https://www.iris-france.org/la-recomposition-dun-monde-imprevisible-avec-maurice-gourdault-montagne/",
    "data": "2026-12-23T16:35:00+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "Venezuela Reform Tracker",
+   "link": "https://www.atlanticcouncil.org/commentary/trackers-and-data-visualizations/venezuela-reform-tracker/",
+   "data": "2026-12-23T17:20:35+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "The next EU budget should bring gradual EU integration to the Western Balkans",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-next-eu-budget-should-bring-gradual-eu-integration-to-the-western-balkans/",
+   "data": "2026-12-23T18:39:39+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "Why Trump can’t count on a Venezuela model for Cuba",
+   "link": "https://www.atlanticcouncil.org/dispatches/why-trump-cant-count-on-a-venezuela-model-for-cuba/",
+   "data": "2026-12-23T20:43:46+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "Reforming the regulatory environment for small and medium enterprises",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/reforming-the-regulatory-environment-for-small-and-medium-enterprises/",
+   "data": "2026-12-23T21:09:35+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "Syria’s chemical weapons attacks: A breakthrough for justice in France",
+   "link": "https://www.atlanticcouncil.org/dispatches/syrias-chemical-weapons-attacks-a-breakthrough-for-justice-in-france/",
+   "data": "2026-12-23T22:12:06+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "How long could Gulf currencies withstand a prolonged economic shock?",
+   "link": "https://www.atlanticcouncil.org/blogs/menasource/how-long-could-gulf-currencies-withstand-a-prolonged-economic-shock/",
+   "data": "2026-12-24T14:32:10+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "The Atlantic Council’s greatest hits of 2026",
+   "link": "https://www.atlanticcouncil.org/dispatches/the-atlantic-councils-greatest-hits-of-2026/",
+   "data": "2026-12-24T14:53:27+00:00"
   },
   {
    "area": "globale",
@@ -392,10 +686,38 @@
   },
   {
    "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "What’s next after US airstrikes on Cuba?",
+   "link": "https://www.atlanticcouncil.org/content-series/fastthinking/whats-next-after-us-airstrikes-on-cuba/",
+   "data": "2026-12-28T18:31:55+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "On Cuba, what is Trump’s end goal?",
+   "link": "https://www.atlanticcouncil.org/dispatches/on-cuba-what-is-trumps-end-goal/",
+   "data": "2026-12-28T19:06:39+00:00"
+  },
+  {
+   "area": "globale",
    "testata": "Security Council Report",
    "titolo": "Emergency Meeting on US Military Strike in Cuba",
    "link": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php",
    "data": "2026-12-29T02:37:16+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "Europe must act to defend against Russia’s escalating information war",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/europe-must-act-to-defend-against-russias-escalating-information-war/",
+   "data": "2026-12-29T18:19:39+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "The long economic tail of precision military strikes against Cuba",
+   "link": "https://www.atlanticcouncil.org/dispatches/the-long-economic-tail-of-precision-military-strikes-against-cuba/",
+   "data": "2026-12-29T18:57:04+00:00"
   },
   {
    "area": "globale",
@@ -417,6 +739,20 @@
    "titolo": "Les États de la Caraïbe face à la situation cubaine. Pressions américaines et solidarités régionales",
    "link": "https://www.iris-france.org/les-etats-de-la-caraibe-face-a-la-situation-cubaine-pressions-americaines-et-solidarites-regionales/",
    "data": "2026-12-30T18:38:50+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "The real national security threat from Cuba isn’t drones. It’s societal collapse.",
+   "link": "https://www.atlanticcouncil.org/dispatches/the-real-national-security-threat-from-cuba-isnt-drones-its-societal-collapse/",
+   "data": "2026-12-30T21:03:44+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "The Cuba strikes won’t change China’s approach to Taiwan. But Trump’s words might.",
+   "link": "https://www.atlanticcouncil.org/dispatches/the-cuba-strikes-wont-change-chinas-approach-to-taiwan-but-trumps-words-might/",
+   "data": "2026-12-30T23:19:58+00:00"
   },
   {
    "area": "indopacifico",
@@ -1204,6 +1540,20 @@
   },
   {
    "area": "mena",
+   "testata": "New Lines Magazine",
+   "titolo": "Myanmar’s Scam Factories Are Running on Trafficked Workers",
+   "link": "https://newlinesmag.com/reportage/myanmars-scam-factories-are-running-on-trafficked-workers/",
+   "data": "2026-12-21T11:13:49+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "New Lines Magazine",
+   "titolo": "Anything To Declare? The 2026 Christmas Episode",
+   "link": "https://newlinesmag.com/podcast/anything-to-declare-the-2026-christmas-episode/",
+   "data": "2026-12-21T11:14:26+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Amwaj.media",
    "titolo": "UAE ex-commander draws ire in Iran amid signs of escalating shadow war",
    "link": "https://amwaj.media/en/media-monitor/uae-ex-commander-draws-ire-in-iran-amid-signs-of-escalating-shadow-war",
@@ -1211,10 +1561,38 @@
   },
   {
    "area": "mena",
+   "testata": "New Lines Magazine",
+   "titolo": "The Creep of Dispossession in the West Bank",
+   "link": "https://newlinesmag.com/reportage/the-creep-of-dispossession-in-the-west-bank/",
+   "data": "2026-12-22T11:32:47+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "New Lines Magazine",
+   "titolo": "Why Australia’s ‘Sandpapergate’ Scandal Refuses To Die",
+   "link": "https://newlinesmag.com/spotlight/why-australias-sandpapergate-scandal-refuses-to-die/",
+   "data": "2026-12-22T11:46:50+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Amwaj.media",
    "titolo": "Inside story: ‘US strike’ in southern Iraq kills Iranians as shadow war widens",
    "link": "https://amwaj.media/en/media-monitor/inside-story-us-strike-in-southern-iraq-kills-iranians-as-shadow-war-widens",
    "data": "2026-12-22T16:08:45+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "New Lines Magazine",
+   "titolo": "‘If Bibi Isn’t Prime Minister, Let the Country Burn’",
+   "link": "https://newlinesmag.com/argument/if-bibi-isnt-prime-minister-let-the-country-burn/",
+   "data": "2026-12-22T17:22:39+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "New Lines Magazine",
+   "titolo": "Why Mohamed Mounir Is on Every Egyptian Microbus Driver’s Playlist",
+   "link": "https://newlinesmag.com/spotlight/why-mohamed-mounir-is-on-every-microbus-drivers-playlist/",
+   "data": "2026-12-22T21:59:56+00:00"
   },
   {
    "area": "mena",
@@ -1232,6 +1610,20 @@
   },
   {
    "area": "mena",
+   "testata": "New Lines Magazine",
+   "titolo": "Egypt’s Agricultural Expansion Is Flooding Siwa",
+   "link": "https://newlinesmag.com/reportage/egypts-agricultural-expansion-is-flooding-siwa/",
+   "data": "2026-12-23T10:43:47+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "New Lines Magazine",
+   "titolo": "The Port Explosion Indictment Is a Moment of Truth for Lebanon — and Hezbollah",
+   "link": "https://newlinesmag.com/running-notes/the-beirut-port-explosion-indictment-is-a-moment-of-truth-for-lebanon-and-hezbollah/",
+   "data": "2026-12-23T17:34:59+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Amwaj.media",
    "titolo": "Deep Dive: Najaf, Qom and Mojtaba Khamenei’s declined marja status",
    "link": "https://amwaj.media/en/article/deep-dive-najaf-qom-and-mojtaba-khameneis-declined-marja-status",
@@ -1243,6 +1635,13 @@
    "titolo": "After Jurf Al-Sakhar breakthrough, ‘US strike’ ups pressure on Iraq’s PM",
    "link": "https://amwaj.media/en/media-monitor/after-jurf-al-sakhar-breakthrough-us-strike-ups-pressure-on-iraqs-pm",
    "data": "2026-12-24T01:22:16+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "New Lines Magazine",
+   "titolo": "Afrobeats Leaves Nigerian Fans Behind",
+   "link": "https://newlinesmag.com/reportage/afrobeats-leaves-nigerian-fans-behind/",
+   "data": "2026-12-24T10:57:29+00:00"
   },
   {
    "area": "mena",
@@ -1260,10 +1659,38 @@
   },
   {
    "area": "mena",
+   "testata": "New Lines Magazine",
+   "titolo": "Imploring the Sun To Rise Again",
+   "link": "https://newlinesmag.com/essays/imploring-the-sun-to-rise-again/",
+   "data": "2026-12-25T11:13:24+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "New Lines Magazine",
+   "titolo": "A Russian Director Offers an Excoriating Take on His Homeland",
+   "link": "https://newlinesmag.com/review/a-russian-director-offers-an-excoriating-take-on-his-homeland/",
+   "data": "2026-12-28T11:14:31+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "New Lines Magazine",
+   "titolo": "Why a Story of Democracy in Syria Captivated Audiences in 2026",
+   "link": "https://newlinesmag.com/podcast/why-a-story-of-democracy-in-syria-captivated-audiences-in-2026/",
+   "data": "2026-12-28T11:39:14+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Amwaj.media",
    "titolo": "Inside story: Tehran yet to answer US letter seeking direct talks",
    "link": "https://amwaj.media/en/article/inside-story-tehran-yet-to-answer-us-letter-seeking-direct-talks",
    "data": "2026-12-28T18:22:16+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "New Lines Magazine",
+   "titolo": "Nabih Berri’s Break With Hezbollah",
+   "link": "https://newlinesmag.com/argument/nabih-berris-break-with-hezbollah/",
+   "data": "2026-12-29T10:46:21+00:00"
   },
   {
    "area": "mena",
@@ -1285,6 +1712,41 @@
    "titolo": "Syrian Shiites who fled to Karbala live outside Iraq's asylum system",
    "link": "https://amwaj.media/en/article/syrian-shiites-who-fled-to-karbala-live-outside-iraqs-asylum-system",
    "data": "2026-12-30T03:57:47+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "Iran faces a year of big questions and big choices",
+   "link": "https://en.majalla.com/node/335080/politics/iran-faces-year-big-questions-and-big-choices",
+   "data": "2026-12-30T06:00:15+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "Old lessons apply to today’s battle to overcome factionalism",
+   "link": "https://en.majalla.com/node/335081/opinion/old-lessons-apply-today%E2%80%99s-battle-overcome-factionalism",
+   "data": "2026-12-30T06:00:19+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "Starlink in Syria and Lebanon: satellite salvation, data dilemma",
+   "link": "https://en.majalla.com/node/335082/business-economy/starlink-syria-and-lebanon-satellite-salvation-data-dilemma",
+   "data": "2026-12-30T06:00:28+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "Do world leaders avoid leaving their DNA behind?",
+   "link": "https://en.majalla.com/node/335083/science-technology/do-world-leaders-avoid-leaving-their-dna-behind",
+   "data": "2026-12-30T06:00:34+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "New Lines Magazine",
+   "titolo": "The Curious History of Alexandria’s New Year’s Eve Ritual",
+   "link": "https://newlinesmag.com/essays/the-curious-history-of-alexandrias-new-years-eve-ritual/",
+   "data": "2026-12-30T11:32:45+00:00"
   },
   {
    "area": "mena",
@@ -1315,6 +1777,69 @@
    "data": "2026-12-31T01:58:49+00:00"
   },
   {
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "Arabic poetry in 2026: verse in the face of turbulent times",
+   "link": "https://en.majalla.com/node/335098/culture-social-affairs/arabic-poetry-2026-verse-face-turbulent-times",
+   "data": "2026-12-31T06:00:21+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "From Hormuz to Huang: the global economy in 2026",
+   "link": "https://en.majalla.com/node/335099/business-economy/hormuz-huang-global-economy-2026",
+   "data": "2026-12-31T06:00:36+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "Seeing the revolution go up in smoke",
+   "link": "https://en.majalla.com/node/335100/cartoons/seeing-revolution-go-smoke",
+   "data": "2026-12-31T06:00:39+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "Poland is Syria's alternative to military dependence on Russia",
+   "link": "https://en.majalla.com/node/335101/opinion/poland-syrias-alternative-military-dependence-russia",
+   "data": "2026-12-31T06:00:41+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "Will the chorus of criticism put a leash on the US president?",
+   "link": "https://en.majalla.com/node/335102/politics/will-chorus-criticism-put-leash-us-president",
+   "data": "2026-12-31T06:00:50+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "Gaza in 2027: awaiting a new start amid a post-war power battle",
+   "link": "https://en.majalla.com/node/335103/politics/gaza-2027-awaiting-new-start-amid-post-war-power-battle",
+   "data": "2026-12-31T06:01:20+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "What the Next Congress Can Do About Trump’s Tariffs",
+   "link": "https://www.cfr.org/articles/what-the-next-congress-can-do-about-trumps-tariffs",
+   "data": "2026-12-21T12:00:00+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "What Trump Should Do With His Final Two Years in Office",
+   "link": "https://www.cfr.org/articles/what-trump-should-do-with-his-final-two-years-in-office",
+   "data": "2026-12-21T12:41:23+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "How I Got My Career in Foreign Policy: Elliot Ackerman",
+   "link": "https://www.cfr.org/articles/how-i-got-my-career-in-foreign-policy-elliot-ackerman",
+   "data": "2026-12-21T15:39:33+00:00"
+  },
+  {
    "area": "nordamerica",
    "testata": "War on the Rocks",
    "titolo": "A Conversation with Cameron Stanley on AI and the Next Generation of War",
@@ -1334,6 +1859,20 @@
    "titolo": "After killing defense bill, Dems have a historic opportunity",
    "link": "https://responsiblestatecraft.org/ndaa-defense-bill-senate-vote/",
    "data": "2026-12-21T20:43:32+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "Ten Most Significant World Events in 2026",
+   "link": "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026",
+   "data": "2026-12-21T22:07:49+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "AI Hackers, Hormuz, and a “Godzilla” El Niño: The Energy Outlook for 2027",
+   "link": "https://www.cfr.org/podcasts/spillover/ai-hackers-hormuz-and-a-godzilla-el-nino-the-energy-outlook-for-2027",
+   "data": "2026-12-22T00:00:00+00:00"
   },
   {
    "area": "nordamerica",
@@ -1372,6 +1911,20 @@
   },
   {
    "area": "nordamerica",
+   "testata": "Just Security",
+   "titolo": "Stop Calling Russian Sabotage “Hybrid Warfare”",
+   "link": "https://www.justsecurity.org/180349/russian-sabotage-hybrid-warfare-force/?utm_source=rss&utm_medium=rss&utm_campaign=russian-sabotage-hybrid-warfare-force",
+   "data": "2026-12-22T14:38:43+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "A Caretaker Secretary-General Won’t End the UN Leadership Deadlock",
+   "link": "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock",
+   "data": "2026-12-22T17:06:27+00:00"
+  },
+  {
+   "area": "nordamerica",
    "testata": "Responsible Statecraft (Quincy)",
    "titolo": "US-Israel shift to assassinations would put Iran at disadvantage",
    "link": "https://responsiblestatecraft.org/israel-us-assasinations-iran/",
@@ -1400,10 +1953,38 @@
   },
   {
    "area": "nordamerica",
+   "testata": "Just Security",
+   "titolo": "Revamping the Consolidated “Umbrella” Agency",
+   "link": "https://www.justsecurity.org/149055/revamping-consolidated-umbrella-agency/?utm_source=rss&utm_medium=rss&utm_campaign=revamping-consolidated-umbrella-agency",
+   "data": "2026-12-22T22:27:21+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "What Does 2027 Have in Store? Let’s Ask Jim!",
+   "link": "https://www.cfr.org/podcasts/presidents-inbox/what-does-2027-have-in-store-lets-ask-jim",
+   "data": "2026-12-23T00:00:00+00:00"
+  },
+  {
+   "area": "nordamerica",
    "testata": "Macdonald-Laurier Institute (Ottawa, conservatore)",
    "titolo": "The ruling that led us down ‘Charter values’ rabbit hole: Mark Mancini in the National Post",
    "link": "https://macdonaldlaurier.ca/the-ruling-that-led-us-down-charter-values-rabbit-hole-mark-mancini-in-the-national-post/",
    "data": "2026-12-23T00:21:50+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Just Security",
+   "titolo": "Catch Up on 2026 and Look Ahead to 2027 with Just Security Resources",
+   "link": "https://www.justsecurity.org/180441/2026-2027-just-security-resources/?utm_source=rss&utm_medium=rss&utm_campaign=2026-2027-just-security-resources",
+   "data": "2026-12-23T01:21:04+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Just Security",
+   "titolo": "Timeline of Boat Strikes and Related Actions",
+   "link": "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions",
+   "data": "2026-12-23T05:01:50+00:00"
   },
   {
    "area": "nordamerica",
@@ -1439,6 +2020,20 @@
    "titolo": "Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming",
    "link": "https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/",
    "data": "2026-12-23T09:00:31+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "How the War in Ukraine Changed in 2026, in Seven Charts",
+   "link": "https://www.cfr.org/articles/how-the-war-in-ukraine-changed-in-2026-in-seven-charts",
+   "data": "2026-12-23T16:12:32+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "Why Japan Needs a Robust New Security Strategy",
+   "link": "https://www.cfr.org/articles/why-japan-needs-a-robust-new-security-strategy",
+   "data": "2026-12-23T16:20:12+00:00"
   },
   {
    "area": "nordamerica",
@@ -1491,6 +2086,13 @@
   },
   {
    "area": "nordamerica",
+   "testata": "Just Security",
+   "titolo": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
+   "link": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
+   "data": "2026-12-27T12:52:32+00:00"
+  },
+  {
+   "area": "nordamerica",
    "testata": "Responsible Statecraft (Quincy)",
    "titolo": "Washington's 'war on terrorism' memorial is born from a lie",
    "link": "https://responsiblestatecraft.org/war-on-terror-memorial/",
@@ -1509,6 +2111,13 @@
    "titolo": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
    "link": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
    "data": "2026-12-28T08:30:11+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Just Security",
+   "titolo": "Statement of ASIL President Oona A. Hathaway Regarding the Use of Force Against Cuba",
+   "link": "https://www.justsecurity.org/180690/asil-president-statement-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=asil-president-statement-cuba",
+   "data": "2026-12-28T10:36:56+00:00"
   },
   {
    "area": "nordamerica",
@@ -1540,6 +2149,48 @@
   },
   {
    "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "Timeline: U.S.-Cuba Relations",
+   "link": "https://www.cfr.org/articles/us-cuba-relations",
+   "data": "2026-12-28T17:57:33+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "Trump’s ‘Maximum Pressure’ Campaign on Cuba, Explained",
+   "link": "https://www.cfr.org/articles/trumps-maximum-pressure-campaign-on-cuba-explained",
+   "data": "2026-12-28T18:14:51+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Just Security",
+   "titolo": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
+   "link": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
+   "data": "2026-12-28T18:38:07+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "Global Summits to Watch in 2027: A Reorganizing World",
+   "link": "https://www.cfr.org/articles/global-summits-to-watch-in-2027-a-reorganizing-world",
+   "data": "2026-12-28T19:19:07+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "What to Make of the U.S. Strike on Cuba",
+   "link": "https://www.cfr.org/articles/what-to-make-of-the-u-s-strike-on-cuba",
+   "data": "2026-12-28T21:18:37+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "The Lesson Xi and China Will Learn From the U.S. Strike on Cuba",
+   "link": "https://www.cfr.org/articles/the-lesson-xi-and-china-will-learn-from-the-u-s-strike-on-cuba",
+   "data": "2026-12-28T22:29:27+00:00"
+  },
+  {
+   "area": "nordamerica",
    "testata": "Macdonald-Laurier Institute (Ottawa, conservatore)",
    "titolo": "Canada’s new foreign policy is a hedge against America: Matthew Bondy in The Hill Times",
    "link": "https://macdonaldlaurier.ca/canadas-new-foreign-policy-is-a-hedge-against-america-matthew-bondy-in-the-hill-times/",
@@ -1568,6 +2219,20 @@
   },
   {
    "area": "nordamerica",
+   "testata": "Just Security",
+   "titolo": "Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful",
+   "link": "https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=100-internatonal-law-experts-cuba",
+   "data": "2026-12-29T12:21:47+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Just Security",
+   "titolo": "Más de 100 Expertos en Derecho Internacional: El Ataque Contra Cuba es Manifiestamente Ilícito",
+   "link": "https://www.justsecurity.org/180716/expertos-ataque-cuba-manifiestamente-ilicito/?utm_source=rss&utm_medium=rss&utm_campaign=expertos-ataque-cuba-manifiestamente-ilicito",
+   "data": "2026-12-29T12:31:55+00:00"
+  },
+  {
+   "area": "nordamerica",
    "testata": "Responsible Statecraft (Quincy)",
    "titolo": "Why are Trump's Latin American allies staying mum on Cuba?",
    "link": "https://responsiblestatecraft.org/trump-cuba-latin-america/",
@@ -1582,10 +2247,31 @@
   },
   {
    "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "Nigeria Agonistes",
+   "link": "https://www.cfr.org/articles/nigeria-agonistes",
+   "data": "2026-12-29T19:09:28+00:00"
+  },
+  {
+   "area": "nordamerica",
    "testata": "Macdonald-Laurier Institute (Ottawa, conservatore)",
    "titolo": "Canada’s new intelligence strategy overlooks a critical partner: John Gilmour in the Hamilton Spectator",
    "link": "https://macdonaldlaurier.ca/canadas-new-intelligence-strategy-overlooks-a-critical-partner-john-gilmour-in-the-hamilton-spectator/",
    "data": "2026-12-29T21:34:09+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "A Guide to Trump’s Second-Term Military Strikes and Actions",
+   "link": "https://www.cfr.org/articles/guide-trumps-second-term-military-strikes-and-actions",
+   "data": "2026-12-29T21:35:47+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Just Security",
+   "titolo": "The Irrelevant 1962 Cuba Resolution",
+   "link": "https://www.justsecurity.org/180800/the-irrelevant-1962-cuba-resolution/?utm_source=rss&utm_medium=rss&utm_campaign=the-irrelevant-1962-cuba-resolution",
+   "data": "2026-12-29T23:59:47+00:00"
   },
   {
    "area": "nordamerica",
@@ -1610,6 +2296,13 @@
   },
   {
    "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "How Renewed Civil War in Yemen Is Deepening the Humanitarian Crisis",
+   "link": "https://www.cfr.org/articles/how-renewed-civil-war-in-yemen-is-deepening-the-humanitarian-crisis",
+   "data": "2026-12-30T16:05:07+00:00"
+  },
+  {
+   "area": "nordamerica",
    "testata": "Responsible Statecraft (Quincy)",
    "titolo": "No, China is not taking Cuba strikes as a cue to attack Taiwan",
    "link": "https://responsiblestatecraft.org/china-taiwan-cuba/",
@@ -1628,6 +2321,13 @@
    "titolo": "Trump Submits to Congress War Powers Report on Cuba Strikes",
    "link": "https://www.lawfaremedia.org/article/trump-submits-to-congress-war-powers-report-on-cuba-strikes",
    "data": "2026-12-30T20:34:10+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Council on Foreign Relations",
+   "titolo": "Our Favorite Foreign Policy Charts and Maps of 2026",
+   "link": "https://www.cfr.org/articles/our-favorite-foreign-policy-charts-and-maps-of-2026",
+   "data": "2026-12-30T21:52:21+00:00"
   }
  ]
 }

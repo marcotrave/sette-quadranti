@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-31 09:32 UTC
+# Raccolta feed — 2026-12-31 09:36 UTC
 
-Feed funzionanti: 138 su 140. Voci delle ultime 36 ore: 2242. Voci di analisi (10-14 giorni): 232.
+Feed funzionanti: 150 su 153. Voci delle ultime 36 ore: 2273. Voci di analisi (10-14 giorni): 332.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -11,17 +11,20 @@ Feed funzionanti: 138 su 140. Voci delle ultime 36 ore: 2242. Voci di analisi (1
 | africa | Ayin (Sudan, arabo) | OK | 2 | 30 |  |
 | africa | Ayin (Sudan, inglese) | OK | 1 | 21 |  |
 | africa | Capital (Addis Abeba) | OK | 4 | 4 |  |
-| africa | Daily Maverick | OK | 13 | 53 |  |
+| africa | Daily Maverick | OK | 16 | 53 |  |
 | africa | Daily Trust | OK | 14 | 14 |  |
 | africa | Ethiopia Insight | OK | 0 | 9 |  |
 | africa | Garowe Online | OK | 15 | 30 |  |
+| africa | Horn Review | OK | 8 | 10 |  |
 | africa | Lefaso.net | OK | 35 | 76 |  |
 | africa | Mail & Guardian | OK | 4 | 50 | (feed scoperto: https://mg.co.za/atom/) |
+| africa | Policy Center for the New South (Rabat) | OK | 0 | 10 |  |
 | africa | Premium Times | OK | 15 | 15 |  |
 | africa | RFI Afrique | OK | 23 | 23 |  |
 | africa | Radio Dabanga | OK | 8 | 12 |  |
 | africa | Radio Okapi (emittente della missione ONU) | OK | 0 | 30 |  |
 | africa | Radio Tamazuj | OK | 12 | 12 |  |
+| africa | SAIIA | OK | 0 | 30 |  |
 | africa | Sahelien | OK | 0 | 10 |  |
 | africa | Studio Tamani | OK | 7 | 10 |  |
 | africa | Sudans Post | OK | 10 | 10 |  |
@@ -36,22 +39,27 @@ Feed funzionanti: 138 su 140. Voci delle ultime 36 ore: 2242. Voci di analisi (1
 | europa | Le Grand Continent | OK | 7 | 10 |  |
 | europa | Meduza | OK | 27 | 30 |  |
 | europa | Notes from Poland | OK | 1 | 12 |  |
-| europa | Novaya Gazeta Europe | OK | 35 | 100 |  |
+| europa | Novaya Gazeta Europe | OK | 38 | 100 |  |
 | europa | OC Media | OK | 9 | 16 |  |
 | europa | OSW | OK | 0 | 10 |  |
 | europa | RFE/RL | OK | 8 | 20 | (feed scoperto: https://www.rferl.org/api/) |
 | europa | Rapporteur (ex Euractiv) | OK | 11 | 100 |  |
+| europa | Real Instituto Elcano | ERRORE | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
+| europa | Riddle Russia | OK | 0 | 10 |  |
+| europa | SWP Berlin | OK | 0 | 90 |  |
 | europa | The Moscow Times | OK | 7 | 50 |  |
 | europa | The Times of Central Asia | OK | 9 | 10 |  |
 | europa | Ukrainska Pravda | OK | 20 | 20 |  |
 | globale | AIEA (dichiarazioni del Direttore generale) | OK | 0 | 15 |  |
 | globale | AIEA (notizie) | OK | 0 | 15 |  |
 | globale | Arms Control Association | OK | 0 | 10 |  |
+| globale | Atlantic Council | OK | 2 | 100 |  |
 | globale | Carbon Brief | OK | 0 | 12 |  |
 | globale | Crisis Group | OK | 0 | 10 |  |
 | globale | IRIS | OK | 2 | 10 |  |
 | globale | SIPRI | OK | 0 | 10 |  |
 | globale | Security Council Report | OK | 1 | 10 |  |
+| globale | Stimson Center | OK | 0 | 12 |  |
 | globale | UN News | OK | 4 | 30 |  |
 | indopacifico | Amu TV (Afghanistan, in esilio) | OK | 8 | 10 |  |
 | indopacifico | Asia Pacific Report | OK | 4 | 50 |  |
@@ -60,9 +68,10 @@ Feed funzionanti: 138 su 140. Voci delle ultime 36 ore: 2242. Voci di analisi (1
 | indopacifico | Focus Taiwan (agenzia statale) | OK | 34 | 55 |  |
 | indopacifico | Free Malaysia Today | OK | 50 | 50 |  |
 | indopacifico | ISEAS Fulcrum | OK | 4 | 10 |  |
-| indopacifico | Islands Business | OK | 11 | 12 |  |
+| indopacifico | Islands Business | OK | 12 | 12 |  |
 | indopacifico | Japan Times | OK | 30 | 30 |  |
 | indopacifico | Lowy Interpreter | OK | 0 | 50 |  |
+| indopacifico | MERICS (Berlino) | OK | 0 | 20 |  |
 | indopacifico | Myanmar Now (in esilio) | OK | 3 | 10 |  |
 | indopacifico | Nippon.com | OK | 1 | 20 |  |
 | indopacifico | Rappler | OK | 10 | 10 |  |
@@ -82,7 +91,7 @@ Feed funzionanti: 138 su 140. Voci delle ultime 36 ore: 2242. Voci di analisi (1
 | latam | Divergentes (Nicaragua) | OK | 1 | 10 |  |
 | latam | El Comercio (Quito) | OK | 20 | 20 |  |
 | latam | El Diario (Venezuela) | OK | 12 | 12 |  |
-| latam | El País América | OK | 73 | 108 |  |
+| latam | El País América | OK | 73 | 107 |  |
 | latam | Expansión Política (Messico) | OK | 23 | 47 |  |
 | latam | Granma (Cuba, voce ufficiale) | OK | 21 | 30 |  |
 | latam | InSight Crime | OK | 1 | 11 |  |
@@ -102,6 +111,7 @@ Feed funzionanti: 138 su 140. Voci delle ultime 36 ore: 2242. Voci di analisi (1
 | latam | Razón Pública | OK | 0 | 10 |  |
 | latam | Runrunes (Venezuela) | OK | 6 | 8 |  |
 | mena | Al Jazeera | OK | 25 | 25 |  |
+| mena | Al Majalla (Londra, proprietà saudita) | OK | 10 | 10 |  |
 | mena | Al-Monitor | OK | 20 | 20 |  |
 | mena | Al-Quds (Gerusalemme Est) | OK | 30 | 30 |  |
 | mena | Amwaj.media | OK | 6 | 60 |  |
@@ -117,6 +127,7 @@ Feed funzionanti: 138 su 140. Voci delle ultime 36 ore: 2242. Voci di analisi (1
 | mena | Middle East Eye | OK | 20 | 20 |  |
 | mena | Naharnet (Libano) | OK | 7 | 10 |  |
 | mena | Nawaat | OK | 3 | 10 |  |
+| mena | New Lines Magazine | OK | 1 | 20 |  |
 | mena | Sana'a Center | OK | 0 | 20 |  |
 | mena | Shafaq News (Iraq) | OK | 25 | 25 |  |
 | mena | Syria Direct | OK | 0 | 10 |  |
@@ -124,10 +135,12 @@ Feed funzionanti: 138 su 140. Voci delle ultime 36 ore: 2242. Voci di analisi (1
 | mena | The New Arab | OK | 45 | 99 |  |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 6 | 15 |  |
+| nordamerica | Council on Foreign Relations | OK | 2 | 24 |  |
 | nordamerica | Defense One | OK | 3 | 23 |  |
 | nordamerica | Global News (Canada) | OK | 10 | 10 |  |
+| nordamerica | Just Security | OK | 1 | 10 |  |
 | nordamerica | Lawfare | OK | 2 | 2 |  |
-| nordamerica | Macdonald-Laurier Institute (Ottawa, conservatore) | OK | 1 | 150 |  |
+| nordamerica | Macdonald-Laurier Institute (Ottawa, conservatore) | OK | 0 | 150 |  |
 | nordamerica | NPR Politics | OK | 9 | 10 |  |
 | nordamerica | PBS NewsHour Politics | OK | 7 | 20 |  |
 | nordamerica | Policy Options (IRPP, Montréal) | OK | 0 | 25 |  |
@@ -142,5 +155,5 @@ Feed funzionanti: 138 su 140. Voci delle ultime 36 ore: 2242. Voci di analisi (1
 | trasversale | Il Post Esteri | OK | 10 | 10 |  |
 | trasversale | NPR World | OK | 8 | 10 |  |
 | trasversale | PBS NewsHour | OK | 20 | 20 |  |
-| trasversale | RFI (en) | OK | 9 | 22 |  |
+| trasversale | RFI (en) | OK | 10 | 22 |  |
 | trasversale | The Guardian World | OK | 36 | 45 |  |

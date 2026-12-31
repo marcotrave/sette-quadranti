@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-31T09:37:31.964376+00:00",
+ "generato": "2026-12-31T09:53:31.991713+00:00",
  "giorni": 10,
  "giorni_per_area": {
   "latam": 14
@@ -196,10 +196,52 @@
   },
   {
    "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Reading China’s Position on Ethiopia’s Maritime Access Amid Regional Faultlines",
+   "link": "https://hornreview.org/2026/12/29/reading-chinas-position-on-ethiopias-maritime-access-amid-regional-faultlines/",
+   "data": "2026-12-29T12:37:26+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "The Unnamed Enemy in Somalia’s Security press Statement",
+   "link": "https://hornreview.org/2026/12/29/the-unnamed-enemy-in-somalias-security-press-statement/",
+   "data": "2026-12-29T12:41:33+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "The Conversation Africa",
    "titolo": "From praise-singers to hypemen: how Nigeria turned flattery into a business",
    "link": "https://theconversation.com/from-praise-singers-to-hypemen-how-nigeria-turned-flattery-into-a-business-297799",
    "data": "2026-12-30T06:32:31+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Sudan Must Look to Africa, Not the Illusion of Arab Solidarity",
+   "link": "https://hornreview.org/2026/12/30/sudan-must-look-to-africa-not-the-illusion-of-arab-solidarity/",
+   "data": "2026-12-30T06:50:12+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Mogadishu Shouldn’t Expect Peacekeeping Forces to Fight Its Political Battles",
+   "link": "https://hornreview.org/2026/12/30/mogadishu-shouldnt-expect-peacekeeping-forces-to-fight-its-political-battles/",
+   "data": "2026-12-30T06:56:51+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Egypt’s Strategy of Turning Sudan’s War into an Arab Security Solidarity",
+   "link": "https://hornreview.org/2026/12/30/egypts-strategy-of-turning-sudans-war-into-an-arab-security-solidarity/",
+   "data": "2026-12-30T08:24:41+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Porous Borders and Sudan’s Failed Accusations Against Ethiopia",
+   "link": "https://hornreview.org/2026/12/30/porous-borders-and-sudans-failed-accusations-against-ethiopia/",
+   "data": "2026-12-30T08:51:59+00:00"
   },
   {
    "area": "africa",
@@ -210,10 +252,38 @@
   },
   {
    "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Egypt’s Expanding Grip on Sudan and the Politics of a Regional Proxy War",
+   "link": "https://hornreview.org/2026/12/30/egypts-expanding-grip-on-sudan-and-the-politics-of-a-regional-proxy-war/",
+   "data": "2026-12-30T11:00:49+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Sudan Should Renew Its Approach to Ethiopia",
+   "link": "https://hornreview.org/2026/12/30/is-sudan-repeating-its-old-playbook-against-ethiopia/",
+   "data": "2026-12-30T12:33:37+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Egypt’s Intervention in Sudan and the Making of a Confrontation with Ethiopia",
+   "link": "https://hornreview.org/2026/12/30/egypts-intervention-in-sudan-and-the-making-of-a-confrontation-with-ethiopia/",
+   "data": "2026-12-30T18:04:18+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "African Arguments",
    "titolo": "Scholarships Without Roofs? India’s African Students and the Siddis of Hyderabad",
    "link": "https://africanarguments.org/2026/12/scholarships-without-roofs-indias-african-students-and-the-siddis-of-hyderabad/?utm_source=rss&utm_medium=rss&utm_campaign=scholarships-without-roofs-indias-african-students-and-the-siddis-of-hyderabad",
    "data": "2026-12-30T18:28:33+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Mapping the Proxy Politics Shaping the Ethiopia-Sudan Dynamics",
+   "link": "https://hornreview.org/2026/12/31/mapping-the-proxy-politics-shaping-the-ethiopia-sudan-dynamics/",
+   "data": "2026-12-31T06:27:44+00:00"
   },
   {
    "area": "europa",

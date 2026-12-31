@@ -1,6 +1,6 @@
-# Raccolta feed — 2026-12-31 09:37 UTC
+# Raccolta feed — 2026-12-31 09:53 UTC
 
-Feed funzionanti: 149 su 153. Voci delle ultime 36 ore: 2265. Voci di analisi (10-14 giorni): 330.
+Feed funzionanti: 150 su 153. Voci delle ultime 36 ore: 2269. Voci di analisi (10-14 giorni): 340.
 
 | area | testata | stato | voci ultime 36h | voci nel feed | note |
 |---|---|---|---|---|---|
@@ -11,12 +11,12 @@ Feed funzionanti: 149 su 153. Voci delle ultime 36 ore: 2265. Voci di analisi (1
 | africa | Ayin (Sudan, arabo) | OK | 2 | 30 |  |
 | africa | Ayin (Sudan, inglese) | OK | 1 | 21 |  |
 | africa | Capital (Addis Abeba) | OK | 4 | 4 |  |
-| africa | Daily Maverick | OK | 16 | 53 |  |
+| africa | Daily Maverick | OK | 14 | 53 |  |
 | africa | Daily Trust | OK | 14 | 14 |  |
 | africa | Ethiopia Insight | OK | 0 | 9 |  |
 | africa | Garowe Online | OK | 15 | 30 |  |
-| africa | Horn Review | ERRORE | 0 | 0 | URLError: <urlopen error timed out> |
-| africa | Lefaso.net | OK | 35 | 76 |  |
+| africa | Horn Review | OK | 8 | 10 |  |
+| africa | Lefaso.net | OK | 36 | 75 |  |
 | africa | Mail & Guardian | OK | 4 | 50 | (feed scoperto: https://mg.co.za/atom/) |
 | africa | Policy Center for the New South (Rabat) | OK | 0 | 10 |  |
 | africa | Premium Times | OK | 15 | 15 |  |
@@ -37,10 +37,10 @@ Feed funzionanti: 149 su 153. Voci delle ultime 36 ore: 2265. Voci di analisi (1
 | europa | JAMnews | OK | 9 | 10 |  |
 | europa | Kyiv Independent | OK | 15 | 15 | (feed scoperto: https://kyivindependent.com/news-archive/rss/) |
 | europa | Le Grand Continent | OK | 7 | 10 |  |
-| europa | Meduza | OK | 27 | 30 |  |
+| europa | Meduza | OK | 26 | 30 |  |
 | europa | Notes from Poland | OK | 1 | 12 |  |
 | europa | Novaya Gazeta Europe | OK | 38 | 100 |  |
-| europa | OC Media | OK | 9 | 16 |  |
+| europa | OC Media | OK | 10 | 16 |  |
 | europa | OSW | OK | 0 | 10 |  |
 | europa | RFE/RL | OK | 8 | 20 | (feed scoperto: https://www.rferl.org/api/) |
 | europa | Rapporteur (ex Euractiv) | OK | 11 | 100 |  |
@@ -82,23 +82,23 @@ Feed funzionanti: 149 su 153. Voci delle ultime 36 ore: 2265. Voci di analisi (1
 | indopacifico | The Diplomat | OK | 11 | 96 |  |
 | indopacifico | The Irrawaddy | OK | 6 | 10 |  |
 | indopacifico | Yonhap | OK | 102 | 102 |  |
-| latam | 14ymedio (Cuba) | OK | 24 | 170 |  |
+| latam | 14ymedio (Cuba) | OK | 22 | 170 |  |
 | latam | Agência Brasil | OK | 10 | 10 |  |
 | latam | Agência Pública | OK | 0 | 10 |  |
 | latam | Animal Político | ERRORE | 0 | 0 | HTTPError: HTTP Error 530: <none> |
-| latam | CIPER | OK | 10 | 16 |  |
+| latam | CIPER | OK | 9 | 16 |  |
 | latam | Confidencial | OK | 8 | 60 |  |
 | latam | Divergentes (Nicaragua) | OK | 1 | 10 |  |
 | latam | El Comercio (Quito) | OK | 20 | 20 |  |
 | latam | El Diario (Venezuela) | OK | 12 | 12 |  |
-| latam | El País América | OK | 73 | 108 |  |
-| latam | Expansión Política (Messico) | OK | 23 | 47 |  |
+| latam | El País América | OK | 73 | 107 |  |
+| latam | Expansión Política (Messico) | OK | 22 | 47 |  |
 | latam | Granma (Cuba, voce ufficiale) | OK | 21 | 30 |  |
 | latam | InSight Crime | OK | 1 | 11 |  |
 | latam | Infobae América | OK | 100 | 100 |  |
 | latam | La Nación (Buenos Aires) | OK | 93 | 93 |  |
 | latam | La República (Perù) | OK | 200 | 200 |  |
-| latam | La Silla Vacía | OK | 6 | 10 |  |
+| latam | La Silla Vacía | OK | 7 | 10 |  |
 | latam | Latinoamérica21 | OK | 2 | 10 |  |
 | latam | Le Nouvelliste (Haiti) | OK | 13 | 26 |  |
 | latam | MercoPress | OK | 7 | 10 |  |
@@ -116,12 +116,12 @@ Feed funzionanti: 149 su 153. Voci delle ultime 36 ore: 2265. Voci di analisi (1
 | mena | Al-Quds (Gerusalemme Est) | OK | 30 | 30 |  |
 | mena | Amwaj.media | OK | 6 | 60 |  |
 | mena | Arab Reform Initiative | OK | 0 | 1 |  |
-| mena | Asharq Al-Awsat (saudita, allineato) | OK | 88 | 300 |  |
+| mena | Asharq Al-Awsat (saudita, allineato) | OK | 89 | 300 |  |
 | mena | Enab Baladi | OK | 3 | 20 |  |
 | mena | IRNA (Iran, voce ufficiale) | OK | 30 | 30 |  |
 | mena | IranWire (in esilio) | OK | 0 | 329 |  |
 | mena | Israel Hayom (destra, vicino a Netanyahu) | OK | 10 | 10 |  |
-| mena | Kurdistan24 (Erbil, vicina al KDP) | OK | 35 | 83 |  |
+| mena | Kurdistan24 (Erbil, vicina al KDP) | OK | 35 | 82 |  |
 | mena | Libya Herald | OK | 2 | 50 |  |
 | mena | Mada Masr | OK | 1 | 10 |  |
 | mena | Middle East Eye | OK | 20 | 20 |  |
@@ -131,7 +131,7 @@ Feed funzionanti: 149 su 153. Voci delle ultime 36 ore: 2265. Voci di analisi (1
 | mena | Sana'a Center | OK | 0 | 20 |  |
 | mena | Shafaq News (Iraq) | OK | 25 | 25 |  |
 | mena | Syria Direct | OK | 0 | 10 |  |
-| mena | The National (Abu Dhabi, filogovernativo) | OK | 85 | 100 |  |
+| mena | The National (Abu Dhabi, filogovernativo) | OK | 87 | 100 |  |
 | mena | The New Arab | OK | 45 | 99 |  |
 | mena | Ynet | OK | 0 | 4 |  |
 | nordamerica | Breaking Defense | OK | 6 | 15 |  |
@@ -146,14 +146,14 @@ Feed funzionanti: 149 su 153. Voci delle ultime 36 ore: 2265. Voci di analisi (1
 | nordamerica | Policy Options (IRPP, Montréal) | OK | 0 | 25 |  |
 | nordamerica | Politico | OK | 3 | 30 |  |
 | nordamerica | Responsible Statecraft (Quincy) | OK | 4 | 30 |  |
-| nordamerica | The Hill | OK | 85 | 100 |  |
+| nordamerica | The Hill | OK | 83 | 100 |  |
 | nordamerica | War on the Rocks | OK | 0 | 100 |  |
 | trasversale | BBC World | OK | 30 | 30 |  |
 | trasversale | DW | OK | 5 | 12 |  |
 | trasversale | France 24 | OK | 24 | 24 |  |
 | trasversale | ISPI | OK | 0 | 2 |  |
 | trasversale | Il Post Esteri | OK | 10 | 10 |  |
-| trasversale | NPR World | OK | 8 | 10 |  |
+| trasversale | NPR World | OK | 7 | 10 |  |
 | trasversale | PBS NewsHour | OK | 20 | 20 |  |
 | trasversale | RFI (en) | OK | 10 | 22 |  |
 | trasversale | The Guardian World | OK | 36 | 45 |  |

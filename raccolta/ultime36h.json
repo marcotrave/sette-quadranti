@@ -1,21 +1,7 @@
 {
- "generato": "2026-12-31T09:37:31.964376+00:00",
+ "generato": "2026-12-31T09:53:31.991713+00:00",
  "ore": 36,
  "voci": [
-  {
-   "area": "africa",
-   "testata": "Daily Maverick",
-   "titolo": "HOMEWARD BOUND: Eastern Cape’s Christmas miracle — how SAPS hero saves lost toddler",
-   "link": "https://www.dailymaverick.co.za/article/2026-12-29-eastern-capes-christmas-miracle-how-saps-hero-saves-lost-toddler/",
-   "data": "2026-12-29T21:49:50+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Daily Maverick",
-   "titolo": "Sweet surrender: The rise, fall and resurrection of the frozen yoghurt franchise",
-   "link": "https://www.dailymaverick.co.za/article/2026-12-29-the-rise-fall-and-resurrection-of-the-frozen-yoghurt-franchise/",
-   "data": "2026-12-29T21:51:06+00:00"
-  },
   {
    "area": "africa",
    "testata": "Mail & Guardian",
@@ -103,13 +89,6 @@
   {
    "area": "africa",
    "testata": "The Citizen (Tanzania)",
-   "titolo": "Tanzania’s 2026 tech breakthroughs: $90 million startup funding, first satellite and AI push",
-   "link": "https://www.thecitizen.co.tz/tanzania/news/national/tanzania-s-2026-tech-breakthroughs-90-million-startup-funding-first-satellite-and-ai-push-11264020",
-   "data": "2026-12-30T05:00:00+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "The Citizen (Tanzania)",
    "titolo": "Too broke to leave, too grown to stay: Why moving out of home is a reality check for young Tanzanians",
    "link": "https://www.thecitizen.co.tz/tanzania/news/national/too-broke-to-leave-too-grown-to-stay-why-moving-out-of-home-is-a-reality-check-for-young-tanzanians-11264050",
    "data": "2026-12-30T05:15:00+00:00"
@@ -148,6 +127,20 @@
    "titolo": "18 years on air: leaders, activists hail Radio Dabanga as ‘a voice for women in Sudan’",
    "link": "https://www.dabangasudan.org/en/all-news/article/18-years-on-air-leaders-activists-hail-radio-dabanga-as-a-voice-for-women-in-sudan",
    "data": "2026-12-30T06:49:00+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Sudan Must Look to Africa, Not the Illusion of Arab Solidarity",
+   "link": "https://hornreview.org/2026/12/30/sudan-must-look-to-africa-not-the-illusion-of-arab-solidarity/",
+   "data": "2026-12-30T06:50:12+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Mogadishu Shouldn’t Expect Peacekeeping Forces to Fight Its Political Battles",
+   "link": "https://hornreview.org/2026/12/30/mogadishu-shouldnt-expect-peacekeeping-forces-to-fight-its-political-battles/",
+   "data": "2026-12-30T06:56:51+00:00"
   },
   {
    "area": "africa",
@@ -214,10 +207,24 @@
   },
   {
    "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Egypt’s Strategy of Turning Sudan’s War into an Arab Security Solidarity",
+   "link": "https://hornreview.org/2026/12/30/egypts-strategy-of-turning-sudans-war-into-an-arab-security-solidarity/",
+   "data": "2026-12-30T08:24:41+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "Radio Dabanga",
    "titolo": "One killed, seven injured in artillery shelling in Sudan’s Blue Nile state",
    "link": "https://www.dabangasudan.org/en/all-news/article/one-killed-and-seven-injured-in-aartillery-shelling-in-sudans-blue-nile-state",
    "data": "2026-12-30T08:32:00+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Porous Borders and Sudan’s Failed Accusations Against Ethiopia",
+   "link": "https://hornreview.org/2026/12/30/porous-borders-and-sudans-failed-accusations-against-ethiopia/",
+   "data": "2026-12-30T08:51:59+00:00"
   },
   {
    "area": "africa",
@@ -239,13 +246,6 @@
    "titolo": "Ethiopia Rejects Arab League Resolution on Sudan",
    "link": "https://www.garoweonline.com/en/world/africa/ethiopia-rejects-arab-league-resolution-on-sudan",
    "data": "2026-12-30T09:21:26+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Capital (Addis Abeba)",
-   "titolo": "Ethiopia rejects Arab League resolution, denies attacks against Sudan",
-   "link": "https://capitalethiopia.com/2026/12/30/ethiopia-rejects-arab-league-resolution-denies-attacks-against-sudan/",
-   "data": "2026-12-30T09:29:13+00:00"
   },
   {
    "area": "africa",
@@ -452,6 +452,13 @@
   },
   {
    "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Egypt’s Expanding Grip on Sudan and the Politics of a Regional Proxy War",
+   "link": "https://hornreview.org/2026/12/30/egypts-expanding-grip-on-sudan-and-the-politics-of-a-regional-proxy-war/",
+   "data": "2026-12-30T11:00:49+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "Lefaso.net",
    "titolo": "Avis de recrutement d'un Consultant (cabinet d'ingénierie)",
    "link": "https://lefaso.net/Avis-de-recrutement-d-un-Consultant-cabinet-d-ingenierie",
@@ -589,6 +596,13 @@
    "titolo": "Puntland: Suspected Pirates Seize Fishing Dhow Off Durdura",
    "link": "https://www.garoweonline.com/en/news/somalia/puntland-suspected-pirates-seize-fishing-dhow-off-durdura",
    "data": "2026-12-30T12:26:12+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Sudan Should Renew Its Approach to Ethiopia",
+   "link": "https://hornreview.org/2026/12/30/is-sudan-repeating-its-old-playbook-against-ethiopia/",
+   "data": "2026-12-30T12:33:37+00:00"
   },
   {
    "area": "africa",
@@ -778,6 +792,13 @@
    "titolo": "Ethiopia challenges UK stance on RSF offensive into Sudan",
    "link": "https://www.radiotamazuj.org/en/news/article/ethiopia-challenges-uk-stance-on-rsf-offensive-into-sudan",
    "data": "2026-12-30T17:13:21+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Egypt’s Intervention in Sudan and the Making of a Confrontation with Ethiopia",
+   "link": "https://hornreview.org/2026/12/30/egypts-intervention-in-sudan-and-the-making-of-a-confrontation-with-ethiopia/",
+   "data": "2026-12-30T18:04:18+00:00"
   },
   {
    "area": "africa",
@@ -1257,6 +1278,13 @@
   },
   {
    "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Mapping the Proxy Politics Shaping the Ethiopia-Sudan Dynamics",
+   "link": "https://hornreview.org/2026/12/31/mapping-the-proxy-politics-shaping-the-ethiopia-sudan-dynamics/",
+   "data": "2026-12-31T06:27:44+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "Daily Trust",
    "titolo": "Nigeria’s 2027 Proposed Budget And Opportunities For Capital Market Development",
    "link": "https://dailytrust.com/nigerias-2027-proposed-budget-and-opportunities-for-capital-market-development/",
@@ -1432,6 +1460,13 @@
   },
   {
    "area": "africa",
+   "testata": "Capital (Addis Abeba)",
+   "titolo": "U.S. extends AGOA duty-free access through 2028, drops South Africa and Rwanda",
+   "link": "https://capitalethiopia.com/2026/12/31/u-s-extends-agoa-duty-free-access-through-2028-drops-south-africa-and-rwanda/",
+   "data": "2026-12-31T08:29:43+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "The Citizen (Tanzania)",
    "titolo": "Tanzania saves more mothers and children, but healthcare gaps continue to cost lives",
    "link": "https://www.thecitizen.co.tz/tanzania/news/national/tanzania-saves-more-mothers-and-children-but-healthcare-gaps-continue-to-cost-lives-11265356",
@@ -1474,6 +1509,13 @@
   },
   {
    "area": "africa",
+   "testata": "Lefaso.net",
+   "titolo": "Orange Burkina Faso vous souhaite de belles fêtes de fin d'année",
+   "link": "https://lefaso.net/Orange-Burkina-Faso-vous-souhaite-de-belles-fetes-de-fin-d-annee",
+   "data": "2026-12-31T09:00:00+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "Premium Times",
    "titolo": "Enugu governor signs 2027 budget into law",
    "link": "https://www.premiumtimesng.com/regional/ssouth-east/935929-enugu-governor-signs-2027-budget-into-law.html",
@@ -1485,13 +1527,6 @@
    "titolo": "Beni : face à la crise sanitaire et sécuritaire, la morgue de l'hôpital général de référence d’une petite capacité refoule les corps",
    "link": "https://actualite.cd/2026/12/31/beni-face-la-crise-sanitaire-et-securitaire-la-morgue-de-lhopital-general-de-reference",
    "data": "2026-12-31T09:01:55+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "The Citizen (Tanzania)",
-   "titolo": "Tanga road crash claims the life of Brigadier General Makabali after 37 years in uniform",
-   "link": "https://www.thecitizen.co.tz/tanzania/news/national/tanga-road-crash-claims-the-life-of-brigadier-general-makabali-after-37-years-in-uniform-11265440",
-   "data": "2026-12-31T09:05:15+00:00"
   },
   {
    "area": "africa",
@@ -1530,6 +1565,13 @@
   },
   {
    "area": "africa",
+   "testata": "The Citizen (Tanzania)",
+   "titolo": "Tanga road crash claims the life of Brigadier General Makabali after 37 years in uniform",
+   "link": "https://www.thecitizen.co.tz/tanzania/news/national/tanga-road-crash-claims-the-life-of-brigadier-general-makabali-after-37-years-in-uniform-11265440",
+   "data": "2026-12-31T09:29:00+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "Sudans Post",
    "titolo": "CEPO sets January 30 for inaugural Emmanuel Joseph Akile journalism award",
    "link": "https://www.sudanspost.com/cepo-sets-january-30-for-inaugural-emmanuel-joseph-akile-journalism-award/?utm_source=rss&utm_medium=rss&utm_campaign=cepo-sets-january-30-for-inaugural-emmanuel-joseph-akile-journalism-award",
@@ -1541,6 +1583,13 @@
    "titolo": "Somalia: Somaliland Administration Detains 114 Journalists in Hargeisa",
    "link": "https://www.garoweonline.com/en/news/somaliland/somalia-somaliland-administration-detains-114-journalists-in-hargeisa",
    "data": "2026-12-31T09:32:32+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "The Citizen (Tanzania)",
+   "titolo": "Election violence commission gets 90-day extension",
+   "link": "https://www.thecitizen.co.tz/tanzania/news/national/election-violence-commission-gets-90-day-extension-11265486",
+   "data": "2026-12-31T09:33:21+00:00"
   },
   {
    "area": "africa",
@@ -1618,13 +1667,6 @@
    "titolo": "Kazakhstan, Uzbekistan taking steps to defend against Chinese e-commerce encroachment",
    "link": "https://eurasianet.org/kazakhstan-uzbekistan-taking-steps-to-defend-against-chinese-e-commerce-encroachment",
    "data": null
-  },
-  {
-   "area": "europa",
-   "testata": "Meduza",
-   "titolo": "Tech company Yandex sets a new record for surrendering user data to Russian authorities",
-   "link": "https://meduza.io/en/news/2026/12/30/yandex-sets-record-for-giving-user-data-to-russian-authorities-news-outlet-verstka-reports",
-   "data": "2026-12-29T21:37:58+00:00"
   },
   {
    "area": "europa",
@@ -2720,6 +2762,13 @@
   },
   {
    "area": "europa",
+   "testata": "OC Media",
+   "titolo": "Tour bus from Turkey to Tbilisi crashes, killing at least 23",
+   "link": "https://oc-media.org/tour-bus-from-turkey-to-tbilisi-crashes-killing-at-least-23/",
+   "data": "2026-12-31T09:24:26+00:00"
+  },
+  {
+   "area": "europa",
    "testata": "Novaya Gazeta Europe",
    "titolo": "Член СПЧ, главред пропагандистского «Регнума» Марина Ахмедова посвятила скорбный пост погибшим в несуществующей «Льговской области»",
    "link": "https://novayagazeta.eu/articles/2026/12/31/chlen-spch-glavred-propagandistskogo-regnuma-marina-akhmedova-posviatila-skorbnyi-post-pogibshim-v-nesushchestvuiushchei-lgovskoi-oblasti-news",
@@ -2962,13 +3011,6 @@
    "titolo": "Two Taiwan-owned F-16Vs collide at U.S. base during training; pilots unharmed",
    "link": "https://focustaiwan.tw/politics/202612300003",
    "data": "2026-12-30T01:23:38+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Islands Business",
-   "titolo": "Korean government backs emergency water aid for Fiji families",
-   "link": "https://islandsbusiness.com/news-break/korean-government-backs-emergency-water-aid-for-fiji-families/",
-   "data": "2026-12-30T01:47:37+00:00"
   },
   {
    "area": "indopacifico",
@@ -5051,13 +5093,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Cutting power tariffs",
-   "link": "https://www.dawn.com/news/2054906/cutting-power-tariffs",
-   "data": "2026-12-31T04:09:37+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "China takes step closer to clean hydrogen fuel with megawatt-power trial",
    "link": "https://www.scmp.com/news/china/science/article/3379888/china-boosts-sea-hydrogen-production-160-times-megawatt-power-trial",
@@ -5892,7 +5927,7 @@
   {
    "area": "indopacifico",
    "testata": "Japan Times",
-   "titolo": "Parts of Japan to ring in the new year with a major winter storm",
+   "titolo": "Major winter storm to hit parts of Japan over New Year holidays",
    "link": "https://www.japantimes.co.jp/news/2026/12/31/japan/japan-new-year-major-winter-storm/",
    "data": "2026-12-31T09:03:00+00:00"
   },
@@ -5922,7 +5957,7 @@
    "testata": "Free Malaysia Today",
    "titolo": "Man remanded to aid probe into Sri Semantan gold scheme",
    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/31/man-remanded-to-aid-probe-into-sri-semantan-gold-scheme",
-   "data": "2026-12-31T09:21:18+00:00"
+   "data": "2026-12-31T09:21:00+00:00"
   },
   {
    "area": "indopacifico",
@@ -5962,37 +5997,23 @@
   {
    "area": "indopacifico",
    "testata": "Dawn",
-   "titolo": "Rangers claim 'high-value' suspected terrorist arrested in IBO in Karachi's Lyari",
-   "link": "https://www.dawn.com/news/2054974/rangers-claim-high-value-suspected-terrorist-arrested-in-ibo-in-karachis-lyari",
-   "data": "2026-12-31T09:35:55+00:00"
+   "titolo": "2026 in review: Top 10 stories that Dawn readers locked in on",
+   "link": "https://www.dawn.com/news/2054360/2026-in-review-top-10-stories-that-dawn-readers-locked-in-on",
+   "data": "2026-12-31T09:42:14+00:00"
   },
   {
-   "area": "latam",
-   "testata": "CIPER",
-   "titolo": "Superintendencia establece que contaminación del río Mapocho en 2025 también provino de Anglo American",
-   "link": "https://www.ciperchile.cl/2026/12/29/superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american/?utm_source=rss&utm_medium=rss&utm_campaign=superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american",
-   "data": "2026-12-29T21:39:41+00:00"
+   "area": "indopacifico",
+   "testata": "Dawn",
+   "titolo": "Rangers claim 'high-value' terrorist arrested in IBO in Karachi's Lyari",
+   "link": "https://www.dawn.com/news/2054974/rangers-claim-high-value-terrorist-arrested-in-ibo-in-karachis-lyari",
+   "data": "2026-12-31T09:46:32+00:00"
   },
   {
-   "area": "latam",
-   "testata": "14ymedio (Cuba)",
-   "titolo": "La Habana, el día después: entre metáforas, miedo y esperanza",
-   "link": "https://www.14ymedio.com/cuba/habana-dia-despues-metaforas-miedo_1_1135118.html",
-   "data": "2026-12-29T21:49:34+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Expansión Política (Messico)",
-   "titolo": "Hay una infracción en CDMX que puede mandarte al Torito sin necesidad de haber tomado una sola gota de alcohol",
-   "link": "https://politica.expansion.mx/cdmx/2026/12/29/multa-por-arrancones-cdmx-arresto-torito",
-   "data": "2026-12-29T21:49:51+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "14ymedio (Cuba)",
-   "titolo": "El Consejo de Seguridad de la ONU concluye una sesión áspera sin una resolución sobre Cuba",
-   "link": "https://www.14ymedio.com/internacional/consejo-seguridad-onu-concluye-sesion-aspera-sin-resolucion-sobre-cuba_1_1135117.html",
-   "data": "2026-12-29T21:51:13+00:00"
+   "area": "indopacifico",
+   "testata": "Islands Business",
+   "titolo": "Fiji Airways cancels Vancouver–Nadi flight, warns of network delays",
+   "link": "https://islandsbusiness.com/news-break/fiji-airways-cancels-vancouver-nadi-flight-warns-of-network-delays/",
+   "data": "2026-12-31T09:46:37+00:00"
   },
   {
    "area": "latam",
@@ -6910,13 +6931,6 @@
    "titolo": "Precio del dólar hoy en Perú, miércoles 30 de diciembre: revisa el tipo de cambio en bancos y casas de cambio",
    "link": "https://larepublica.pe/economia/precio-del-dolar/2026/12/30/precio-del-dolar-hoy-en-peru-miercoles-30-de-diciembre-revisa-el-tipo-de-cambio-en-bancos-y-casas-de-cambio-313896",
    "data": "2026-12-30T12:12:34+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "Panamá invirtió USD 57,7 millones para hacerle frente a la atención, tratamiento y prevención del VIH",
-   "link": "https://www.infobae.com/panama/2026/12/30/panama-invirtio-usd-577-millones-para-hacerle-frente-a-la-atencion-tratamiento-y-prevencion-del-vih/",
-   "data": "2026-12-30T12:29:53+00:00"
   },
   {
    "area": "latam",
@@ -10189,34 +10203,6 @@
   },
   {
    "area": "latam",
-   "testata": "La República (Perù)",
-   "titolo": "Venezuela iniciará 2027 con más vuelos a EE. UU. y Chile: LATAM, United y American Airlines sumarán 3 rutas directas",
-   "link": "https://larepublica.pe/mundo/2026/12/28/venezuela-iniciara-2027-con-mas-vuelos-a-ee-uu-y-chile-latam-united-y-american-airlines-sumaran-3-rutas-directas-1487864",
-   "data": "2026-12-31T05:38:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "La República (Perù)",
-   "titolo": "Cuba tiene más reservas de cobalto que Estados Unidos, China y Canadá juntos: un metal clave para baterías de autos eléctricos",
-   "link": "https://larepublica.pe/mundo/2026/12/28/cuba-tiene-mas-reservas-de-cobalto-que-estados-unidos-china-y-canada-juntos-un-metal-clave-para-baterias-de-autos-electricos-2500344",
-   "data": "2026-12-31T05:40:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "La República (Perù)",
-   "titolo": "La Niña podría regresar en 2027 tras el super El Niño: NOAA estima un 51% de probabilidad entre julio y septiembre",
-   "link": "https://larepublica.pe/ciencia/2026/12/26/la-nina-podria-regresar-en-2027-tras-el-super-el-nino-noaa-estima-un-51-de-probabilidad-entre-julio-y-septiembre-1297025",
-   "data": "2026-12-31T05:43:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "La República (Perù)",
-   "titolo": "Salió de Perú a los 21 años, estudió en Francia y diseñó una nave espacial 67 años antes de que la NASA llegara a la Luna",
-   "link": "https://larepublica.pe/mundo/2026/12/28/el-peruano-que-a-sus-21-anos-viajo-becado-a-francia-y-luego-ideo-una-nave-espacial-67-anos-antes-de-que-la-nasa-llegara-a-la-luna-950012",
-   "data": "2026-12-31T05:45:00+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "La Nación (Buenos Aires)",
    "titolo": "Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó inundaciones",
    "link": "https://www.lanacion.com.ar/sociedad/las-impactantes-imagenes-de-la-crecida-del-rio-de-la-plata-supero-los-tres-metros-y-provoco-nid30122026/",
@@ -10603,13 +10589,6 @@
   {
    "area": "latam",
    "testata": "La República (Perù)",
-   "titolo": "Préstamo para pagar deudas: Empieza el 2027 libre de preocupaciones",
-   "link": "https://larepublica.pe/publirreportajes/2026/12/28/prestamo-para-pagar-deudas-empieza-el-2027-libre-de-preocupaciones-1142176",
-   "data": "2026-12-31T08:40:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "La República (Perù)",
    "titolo": "Corea del Sur abre su mercado de 51 millones de consumidores a Ecuador: casi 10.000 productos podrán ingresar sin aranceles",
    "link": "https://larepublica.pe/mundo/2026/12/28/corea-del-sur-abre-su-mercado-de-51-millones-de-consumidores-a-ecuador-casi-10000-productos-podran-ingresar-sin-aranceles-2773736",
    "data": "2026-12-31T08:41:00+00:00"
@@ -10673,8 +10652,8 @@
   {
    "area": "latam",
    "testata": "Infobae América",
-   "titolo": "La razón detrás del éxito inesperado del cameo de Dick Clark en Los Simpson",
-   "link": "https://www.infobae.com/entretenimiento/2026/12/31/la-razon-detras-del-exito-inesperado-del-cameo-de-dick-clark-en-los-simpson/",
+   "titolo": "Entre máscaras funerarias y ladrillos de barro: así una muestra reconstruye la desconocida vida de los trabajadores de Luxor",
+   "link": "https://www.infobae.com/america/mundo/2026/12/31/entre-mascaras-funerarias-y-ladrillos-de-barro-asi-una-muestra-reconstruye-la-desconocida-vida-de-los-trabajadores-de-luxor/",
    "data": "2026-12-31T09:00:01+00:00"
   },
   {
@@ -10687,22 +10666,8 @@
   {
    "area": "latam",
    "testata": "Infobae América",
-   "titolo": "Entre máscaras funerarias y ladrillos de barro: así una muestra reconstruye la desconocida vida de los trabajadores de Luxor",
-   "link": "https://www.infobae.com/america/mundo/2026/12/31/entre-mascaras-funerarias-y-ladrillos-de-barro-asi-una-muestra-reconstruye-la-desconocida-vida-de-los-trabajadores-de-luxor/",
-   "data": "2026-12-31T09:00:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "La Nación (Buenos Aires)",
-   "titolo": "Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio occidental”",
-   "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-la-casa-blanca-dijo-que-esta-asegurando-el-hemisferio-occidental-nid31122026/",
-   "data": "2026-12-31T09:00:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "La Nación (Buenos Aires)",
-   "titolo": "Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1° de enero",
-   "link": "https://www.lanacion.com.ar/el-mundo/ano-nuevo-2027-en-vivo-los-festejos-en-la-argentina-y-en-el-mundo-del-31-de-diciembre-y-1-de-enero-nid31122026/",
+   "titolo": "La razón detrás del éxito inesperado del cameo de Dick Clark en Los Simpson",
+   "link": "https://www.infobae.com/entretenimiento/2026/12/31/la-razon-detras-del-exito-inesperado-del-cameo-de-dick-clark-en-los-simpson/",
    "data": "2026-12-31T09:00:01+00:00"
   },
   {
@@ -10710,13 +10675,6 @@
    "testata": "La Nación (Buenos Aires)",
    "titolo": "Stand Up Paddle: el entrenamiento que conquista ríos y lagunas para escapar del gimnasio y reconectar con la naturaleza",
    "link": "https://www.lanacion.com.ar/salud/stand-up-paddle-el-entrenamiento-que-conquista-rios-y-lagunas-para-escapar-del-gimnasio-y-reconectar-nid31122026/",
-   "data": "2026-12-31T09:00:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "La Nación (Buenos Aires)",
-   "titolo": "Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto a Cuba”, dijo el Presidente",
-   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid31122026/",
    "data": "2026-12-31T09:00:01+00:00"
   },
   {
@@ -10809,6 +10767,76 @@
    "titolo": "¿A quién está dirigida la arenga machista de Díaz-Canel?",
    "link": "https://www.14ymedio.com/opinion/a-quien-dirigida-arenga-machista-diaz-canel_1_1135164.html",
    "data": "2026-12-31T09:20:07+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "La República (Perù)",
+   "titolo": "Venezuela iniciará 2027 con más vuelos a EE. UU. y Chile: LATAM, United y American Airlines sumarán 3 rutas directas",
+   "link": "https://larepublica.pe/mundo/2026/12/28/venezuela-iniciara-2027-con-mas-vuelos-a-ee-uu-y-chile-latam-united-y-american-airlines-sumaran-3-rutas-directas-1487864",
+   "data": "2026-12-31T09:38:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "La República (Perù)",
+   "titolo": "Cuba tiene más reservas de cobalto que Estados Unidos, China y Canadá juntos: un metal clave para baterías de autos eléctricos",
+   "link": "https://larepublica.pe/mundo/2026/12/28/cuba-tiene-mas-reservas-de-cobalto-que-estados-unidos-china-y-canada-juntos-un-metal-clave-para-baterias-de-autos-electricos-2500344",
+   "data": "2026-12-31T09:40:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "La República (Perù)",
+   "titolo": "Préstamo para pagar deudas: Empieza el 2027 libre de preocupaciones",
+   "link": "https://larepublica.pe/publirreportajes/2026/12/28/prestamo-para-pagar-deudas-empieza-el-2027-libre-de-preocupaciones-1142176",
+   "data": "2026-12-31T09:40:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "La Nación (Buenos Aires)",
+   "titolo": "Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1° de enero",
+   "link": "https://www.lanacion.com.ar/el-mundo/ano-nuevo-2027-en-vivo-los-festejos-en-la-argentina-y-en-el-mundo-del-31-de-diciembre-y-1-de-enero-nid31122026/",
+   "data": "2026-12-31T09:41:49+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "La República (Perù)",
+   "titolo": "La Niña podría regresar en 2027 tras el super El Niño: NOAA estima un 51% de probabilidad entre julio y septiembre",
+   "link": "https://larepublica.pe/ciencia/2026/12/26/la-nina-podria-regresar-en-2027-tras-el-super-el-nino-noaa-estima-un-51-de-probabilidad-entre-julio-y-septiembre-1297025",
+   "data": "2026-12-31T09:43:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "La Nación (Buenos Aires)",
+   "titolo": "Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto a Cuba”, dijo el Presidente",
+   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid31122026/",
+   "data": "2026-12-31T09:43:16+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "La Nación (Buenos Aires)",
+   "titolo": "Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio occidental”",
+   "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-la-casa-blanca-dijo-que-esta-asegurando-el-hemisferio-occidental-nid31122026/",
+   "data": "2026-12-31T09:44:08+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "La República (Perù)",
+   "titolo": "Salió de Perú a los 21 años, estudió en Francia y diseñó una nave espacial 67 años antes de que la NASA llegara a la Luna",
+   "link": "https://larepublica.pe/mundo/2026/12/28/el-peruano-que-a-sus-21-anos-viajo-becado-a-francia-y-luego-ideo-una-nave-espacial-67-anos-antes-de-que-la-nasa-llegara-a-la-luna-950012",
+   "data": "2026-12-31T09:45:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "La Silla Vacía",
+   "titolo": "Intervencionismo y violación de la soberanía en Cuba",
+   "link": "https://www.lasillavacia.com/red-de-expertos/intervencionismo-y-violacion-de-la-soberania-en-cuba/",
+   "data": "2026-12-31T09:47:06+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "EN VIVO | Año Nuevo 2027 en el mundo",
+   "link": "https://www.infobae.com/america/mundo/2026/12/31/en-vivo-ano-nuevo-2027-en-el-mundo/",
+   "data": "2026-12-31T09:48:41+00:00"
   },
   {
    "area": "mena",
@@ -12121,13 +12149,6 @@
   },
   {
    "area": "mena",
-   "testata": "Al-Monitor",
-   "titolo": "Israel’s Eisenkot stays in hotel as Netanyahu stalls PM residence exit: What to know",
-   "link": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-stays-hotel-netanyahu-stalls-pm-residence-exit-what-know",
-   "data": "2026-12-30T14:51:06+00:00"
-  },
-  {
-   "area": "mena",
    "testata": "Naharnet (Libano)",
    "titolo": "Will Hezbollah block the airport road again?",
    "link": "https://www.naharnet.com/stories/en/324753-will-hezbollah-block-the-airport-road-again",
@@ -12174,13 +12195,6 @@
    "titolo": "Israel strikes 'Hezbollah weapons shipment' in rare attack on north Lebanon",
    "link": "https://www.thenationalnews.com/news/mena/2026/12/30/israel-strikes-hezbollah-weapons-shipment-in-rare-attack-on-north-lebanon/",
    "data": "2026-12-30T15:16:55+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al-Monitor",
-   "titolo": "US-Iran war, Hormuz turmoil, OPEC fractures: 2026 in review",
-   "link": "https://www.al-monitor.com/originals/2026/12/us-iran-war-hormuz-turmoil-opec-fractures-2026-review",
-   "data": "2026-12-30T15:17:37+00:00"
   },
   {
    "area": "mena",
@@ -12618,13 +12632,6 @@
   },
   {
    "area": "mena",
-   "testata": "Shafaq News (Iraq)",
-   "titolo": "Baghdad: Flights to Iran remain suspended",
-   "link": "https://shafaq.com/en/society/Baghdad-Flights-to-Iran-remain-suspended",
-   "data": "2026-12-30T17:54:22+00:00"
-  },
-  {
-   "area": "mena",
    "testata": "Asharq Al-Awsat (saudita, allineato)",
    "titolo": "Executive Committee of the Saudi-Bahraini Coordination Council Meets in Riyadh",
    "link": "https://english.aawsat.com/node/5358604",
@@ -12657,13 +12664,6 @@
    "titolo": "More Than 18,000 Students Enroll in Kurdish Language Classes in Diyarbakir",
    "link": "https://www.kurdistan24.net/en/story/964024/more-than-18000-students-enroll-in-kurdish-language-classes-in-diyarbakir",
    "data": "2026-12-30T18:30:00+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Shafaq News (Iraq)",
-   "titolo": "Source: Nine arrested over Kataib Hezbollah letter",
-   "link": "https://shafaq.com/en/Security/Source-Nine-arrested-over-Kataib-Hezbollah-letter",
-   "data": "2026-12-30T18:35:02+00:00"
   },
   {
    "area": "mena",
@@ -13872,8 +13872,8 @@
   {
    "area": "mena",
    "testata": "The New Arab",
-   "titolo": "Trump mulls new Iran strikes as more tankers hit in Hormuz",
-   "link": "https://www.newarab.com/news/trump-mulls-new-iran-strikes-more-tankers-hit-hormuz",
+   "titolo": "Iran says 'ready for war' as Trump mulls renewed strikes",
+   "link": "https://www.newarab.com/news/iran-says-ready-war-trump-mulls-renewed-strikes",
    "data": "2026-12-31T08:52:15+00:00"
   },
   {
@@ -13933,18 +13933,53 @@
    "data": "2026-12-31T09:30:04+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "Fetterman nabs seat on Senate Foreign Relations panel",
-   "link": "https://thehill.com/homenews/senate/6306766-fetterman-senate-foreign-relations-committee/",
-   "data": "2026-12-29T21:45:48+00:00"
+   "area": "mena",
+   "testata": "Asharq Al-Awsat (saudita, allineato)",
+   "titolo": "Saudi Market Between Earnings Growth and Liquidity Pressures... What Awaits It in 2027?",
+   "link": "https://english.aawsat.com/node/5358785",
+   "data": "2026-12-31T09:38:19+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "Which committee assignments did new Senate Democrats land?",
-   "link": "https://thehill.com/the-120/6306695-schumer-unveils-senate-committee-assignments/",
-   "data": "2026-12-29T21:52:00+00:00"
+   "area": "mena",
+   "testata": "The National (Abu Dhabi, filogovernativo)",
+   "titolo": "Dozens feared dead after avalanche hits Indian-administered Kashmir",
+   "link": "https://www.thenationalnews.com/news/2026/12/31/dozens-feared-dead-after-avalanche-hits-indian-administered-kashmir/",
+   "data": "2026-12-31T09:40:40+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "The National (Abu Dhabi, filogovernativo)",
+   "titolo": "Next stop: Last year – flights taking off in 2027 and landing in 2026",
+   "link": "https://www.thenationalnews.com/travel/2026/12/31/next-stop-last-year-flights-taking-off-in-2027-and-landing-in-2026/",
+   "data": "2026-12-31T09:40:46+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Shafaq News (Iraq)",
+   "titolo": "ISX trades 940B+ shares in 2026",
+   "link": "https://shafaq.com/en/Economy/ISX-trades-940B-shares-in-2026",
+   "data": "2026-12-31T09:41:26+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al-Monitor",
+   "titolo": "Iran says new US attack would threaten the whole region",
+   "link": "https://www.al-monitor.com/originals/2026/12/iran-says-new-us-attack-would-threaten-whole-region",
+   "data": "2026-12-31T09:46:30+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al-Monitor",
+   "titolo": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems",
+   "link": "https://www.al-monitor.com/originals/2026/12/turkey-says-us-must-lift-sanctions-restrictions-after-removal-s-400-systems",
+   "data": "2026-12-31T09:46:30+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Shafaq News (Iraq)",
+   "titolo": "Erbil governor honors Shafaq News for media contributions",
+   "link": "https://shafaq.com/en/Kurdistan/Erbil-governor-honors-Shafaq-News-for-media-contributions",
+   "data": "2026-12-31T09:46:39+00:00"
   },
   {
    "area": "nordamerica",
@@ -14859,13 +14894,6 @@
   {
    "area": "trasversale",
    "testata": "NPR World",
-   "titolo": "Life goes on in Havana the day after",
-   "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-   "data": "2026-12-29T21:41:24+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "NPR World",
    "titolo": "UN Condemns U.S. Strikes while Miami cheers",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
    "data": "2026-12-29T22:11:00+00:00"
@@ -14988,13 +15016,6 @@
    "titolo": "Resident investigated after eight killed in German building collapse",
    "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
    "data": "2026-12-30T11:30:30+00:00"
-  },
-  {
-   "area": "trasversale",
-   "testata": "France 24",
-   "titolo": "New York gears up for iconic New Year’s Eve countdown",
-   "link": "https://www.france24.com/en/new-york-gears-up-for-iconic-new-year-s-eve-countdown",
-   "data": "2026-12-30T11:40:31+00:00"
   },
   {
    "area": "trasversale",
@@ -15811,7 +15832,7 @@
   {
    "area": "trasversale",
    "testata": "BBC World",
-   "titolo": "Cubans tell BBC in Havana they want want lives to improve but question whether US strikes will help",
+   "titolo": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
    "data": "2026-12-31T08:35:33+00:00"
   },
@@ -15839,7 +15860,7 @@
   {
    "area": "trasversale",
    "testata": "The Guardian World",
-   "titolo": "Households warned energy bills will not drop much in April over cost of grid upgrades",
+   "titolo": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
    "link": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
    "data": "2026-12-31T09:14:13+00:00"
   },
@@ -15856,6 +15877,13 @@
    "titolo": "Dozens feared dead after avalanche buries Kashmir village",
    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
    "data": "2026-12-31T09:34:08+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "France 24",
+   "titolo": "Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami'",
+   "link": "https://www.france24.com/en/americas/20261231-ten-events-that-defined-2026-war-in-iran-french-student-protests-and-the-us-midterms-blunami",
+   "data": "2026-12-31T09:39:46+00:00"
   }
  ]
 }

@@ -76,6 +76,97 @@
   "id": "2026-12-31_nordamerica"
  },
  {
+  "data": "2026-12-31",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "Sudan-Etiopia: sciame di droni su Gedaref, Londra accusa le RSF di attaccare dal territorio etiope e Addis Abeba respinge; ucciso un operatore di Al Jazeera",
+    "sintesi": "All'alba del 30 dicembre, secondo testimoni sentiti da Radio Dabanga, le Forze di supporto rapido (RSF) lanciano oltre dieci droni sulla città di Gedaref, sull'aeroporto di Wad Zayed a El Showak e su Khashm El Girba. Lo stesso giorno il ministro degli Esteri britannico Ed Miliband si dice «profondamente preoccupato» per l'offensiva delle RSF nello Stato di Gedaref condotta dal territorio etiope, nonostante l'impegno del premier Abiy Ahmed; il ministero degli Esteri etiope replica che la dichiarazione manca di obiettività e accusa l'esercito sudanese di aver bombardato il 27 dicembre la città etiope di Metema uccidendo decine di civili, bilancio che l'AP non ha potuto verificare. Nella notte del 31 un drone colpisce l'hotel Al-Rabwa di Gedaref: Al Jazeera, emittente finanziata dal Qatar e qui parte direttamente coinvolta, annuncia la morte del suo operatore Al-Tayeb Hassan; nessuno ha rivendicato l'attacco.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Radio Dabanga",
+      "titolo": "Drone attacks target El Gedaref, El Showak, and Khashm El Girba as sites in Ethiopia also struck",
+      "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-target-gedaref-el-showak-and-khashm-el-girba-as-sites-in-ethiopia-also-struck"
+     },
+     {
+      "nome": "GOV.UK (Foreign Office)",
+      "titolo": "Foreign Secretary statement on the Rapid Support Forces offensive into Sudan from Ethiopian territory",
+      "url": "http://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory"
+     },
+     {
+      "nome": "ENA (agenzia di Stato etiope)",
+      "titolo": "Ethiopia Expresses Dismay over UK Foreign Secretary's Statement on Sudan Conflict",
+      "url": "https://www.ena.et/web/eng/w/eng_10169321"
+     },
+     {
+      "nome": "Al Jazeera (Qatar, parte in causa)",
+      "titolo": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan"
+     },
+     {
+      "nome": "Amani Africa (Addis Abeba)",
+      "titolo": "The impact of regional fragmentation on peacemaking in Sudan",
+      "url": "https://amaniafrica-et.org/the-impact-of-regional-fragmentation-on-peacemaking-in-sudan"
+     }
+    ]
+   },
+   {
+    "titolo": "RD Congo: per il Gruppo di esperti dell'ONU l'esercito rwandese non si è ritirato dall'est ma si è rafforzato, malgrado l'accordo di Washington",
+    "sintesi": "Nel rapporto di metà mandato trasmesso il 7 dicembre al Consiglio di sicurezza e reso noto il 30 da Actualite.cd e dall'AFP, il Gruppo di esperti dell'ONU sulla RD Congo sostiene che l'attuazione dell'accordo di pace di Washington è rimasta «limitata»: almeno una divisione rwandese di circa 2.700 uomini sarebbe entrata da Kamanyola, nel Sud Kivu, da luglio, e Kigali continuerebbe a fornire personale e logistica ai ribelli dell'AFC/M23, dal 12 ottobre Fronte per la rifondazione della nazione (FRN) presieduto dall'ex presidente Joseph Kabila. Gli esperti, che coprono il periodo 15 aprile-1° novembre, rilevano anche che le FDLR, il gruppo armato hutu rwandese, hanno continuato a combattere al fianco dell'esercito congolese nel Nord Kivu. Il 9 dicembre, a proposito di una versione trapelata, il ministro degli Esteri rwandese Vincent Biruta si era rifiutato di confermare la presenza di truppe e aveva accusato gli esperti di trascurare la collaborazione tra esercito congolese e FDLR.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Actualite.cd",
+      "titolo": "RDC : l'armée rwandaise a renforcé sa présence dans l'est, selon des experts de l'ONU",
+      "url": "https://actualite.cd/2026/12/30/rdc-larmee-rwandaise-renforce-sa-presence-dans-lest-selon-des-experts-de-lonu"
+     },
+     {
+      "nome": "Actualite.cd",
+      "titolo": "Accord de Washington: sa mise en œuvre est restée « limitée » et l'armée rwandaise ne s'est pas retirée de la RDC",
+      "url": "https://actualite.cd/2026/12/30/accord-de-washington-sa-mise-en-oeuvre-est-restee-limitee-et-larmee-rwandaise-ne-sest"
+     },
+     {
+      "nome": "Ministero degli Esteri rwandese",
+      "titolo": "Translated transcript of Minister Biruta's interview with RFI on the leaked update to the UN Group of Experts on the DRC",
+      "url": "https://www.minaffet.gov.rw/updates/news-details/translated-transcript-of-minister-birutas-interview-with-rfi-on-the-leaked-update-to-the-un-group-of-experts-on-the-drc-what-is-visible-is-the-presence-of-the-fdlr-with-a-genocidal-ideology"
+     }
+    ]
+   },
+   {
+    "titolo": "Mozambico: il governo ammette la gravità degli attacchi jihadisti nel nord, 34 decapitati nel Niassa e almeno sei morti in un mercato di Cabo Delgado",
+    "sintesi": "Il 30 dicembre, nove giorni dopo le prime denunce della Chiesa cattolica, il ministero della Difesa mozambicano riconosce la gravità degli ultimi attacchi nelle province di Cabo Delgado e Niassa e promette di intensificare le operazioni, senza dare bilanci. Secondo il vescovo di Lichinga e la polizia, il 20 dicembre uomini armati attribuiti all'affiliata mozambicana dello Stato islamico hanno assaltato le cappelle di Manlia, nel distretto di Nipepe (Niassa), rapendo una cinquantina di uomini: 34 sono stati trovati decapitati e 16 risultano dispersi, con oltre 1.800 sfollati; la sera di Natale un attacco al mercato di Namacande (Muidumbe) ha ucciso tra sei e otto persone, quattro delle forze di sicurezza. Per l'ISS Africa di Pretoria, già in ottobre l'esercito stava perdendo la battaglia contro l'insurrezione, ora estesa stabilmente al Niassa.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "DW (in portoghese)",
+      "titolo": "Ataques em Niassa provocam milhares de deslocados",
+      "url": "https://www.dw.com/pt-002/ataques-em-niassa-provocam-milhares-de-deslocados/a-80318993"
+     },
+     {
+      "nome": "O País (Maputo)",
+      "titolo": "Ataques a capelas em Niassa fazem 34 mortos e deslocam mais de 1.800 pessoas",
+      "url": "https://opais.co.mz/ataques-a-capelas-em-niassa-fazem-34-mortos-e-deslocam-mais-de-1-800-pessoas"
+     },
+     {
+      "nome": "BBC",
+      "titolo": "Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded",
+      "url": "http://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"
+     },
+     {
+      "nome": "ISS Africa (Pretoria)",
+      "titolo": "Mozambique's army is losing a crucial counter-insurgency battle",
+      "url": "https://issafrica.org/iss-today/mozambique-s-army-is-losing-a-crucial-counter-insurgency-battle"
+     }
+    ]
+   }
+  ],
+  "id": "2026-12-31_africa"
+ },
+ {
   "data": "2026-12-30",
   "area": "nordamerica",
   "voci": [

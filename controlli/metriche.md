@@ -4,7 +4,7 @@ Si aggiorna ogni mattina. Prima di cambiare una regola si guarda la media della 
 
 | giorno | voci | aree ≤1 voce | % voci con 2 fonti | % fonti regionali (aree fragili) | % agenzie/trasversali | % fuori elenco | % fonti dal feed | % voci solo dal feed | ricerche notizie | fonti ed. | voto ed. | letture | letture non in inglese |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-31 | 18 | 0 | 100 | 71 | 21 | 20 | 5 | 0 | 41 | 12 | 3.5 | 3 | 1 |
+| 2026-12-31 | 18 | 0 | 100 | 71 | 21 | 20 | 5 | 0 | 41 | 13 | 3.5 | 4 | 1 |
 | 2026-12-30 | 18 | 1 | 100 | 76 | 23 | 16 | 2 | 0 | 67 | 17 | 3.7 | 4 | 2 |
 | 2026-12-29 | 21 | 0 | 100 | 69 | 26 | 24 | 1 | 0 | 72 | 12 | 4.0 | 4 | 2 |
 | 2026-12-28 | 17 | 0 | 94 | 74 | 15 | 29 | 2 | 0 | 72 | 18 | 4.0 | 4 | 1 |
@@ -32,7 +32,7 @@ Si aggiorna ogni mattina. Prima di cambiare una regola si guarda la media della 
 | % fonti dal feed | 0.7 | 1.9 |
 | % voci solo dal feed | 0.0 | 0.0 |
 | ricerche notizie | 76.4 | 66.6 |
-| fonti ed. | 16.9 | 14.6 |
+| fonti ed. | 16.9 | 14.7 |
 | voto ed. | 3.9 | 3.7 |
-| letture | 4.0 | 3.9 |
+| letture | 4.0 | 4.0 |
 | letture non in inglese | 1.0 | 1.4 |

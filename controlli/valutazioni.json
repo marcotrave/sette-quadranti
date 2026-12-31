@@ -708,5 +708,37 @@
    "Al confine di Benapole l'India perde il suo interlocutore"
   ],
   "note": "Titolo pubblicato mantenuto: la scorta è un'immagine concreta ed esatta (agenti indiani, elicottero della polizia di frontiera) e condensa la tesi, l'unità dei partiti bangladesi contro l'India; «cinque minuti» è più evocativo ma attribuisce l'effetto alla durata e non all'assistenza indiana, le altre due spostano la tesi su Cina o nominano un valico poco noto. Difetti minori non corretti (voti già a 4): «ritentare il rientro a gennaio» [1] — Prothom Alo dice solo nuove date, il mese viene da Al Jazeera («next month»); la data del 17/11/2025 e il rifiuto delle accuse non sono in bdnews24 [4], che dice solo «a novembre»; Pechino ha ribadito il principio di non ingerenza, il testo scrive «opporsi alle ingerenze»; Al Jazeera [11] senza orientamento dichiarato (emittente finanziata dal Qatar). Verificati: cinque minuti sulla linea zero e cancelli chiusi [1], voli indiani ed elicottero BSF al ritorno [2], trattato del 1996 rinnovabile solo per consenso e rinvio alla Commissione congiunta [3], replica indiana e lettera del 24/12 [7], 44 partiti il 28/12 nella residenza del premier [12], firma dei J-10CE il 24/12 [16], 20 aerei per circa 2,3 miliardi e Pekua [17], Bergman, invito aperto e Khan [11], Kean e Kabir [4]. Ricerche: 13 ricerche e 11 aperture."
+ },
+ {
+  "data": "2026-12-31",
+  "voti": {
+   "fonti": 4,
+   "completezza": 3,
+   "prospettiva": 4,
+   "struttura": 3,
+   "regole": 3,
+   "stile": 4
+  },
+  "media": 3.5,
+  "giri": 2,
+  "correzioni": [
+   "Completezza: mancava il senatore repubblicano Mike Lee fra i critici (KSL, nuova fonte [12]); frase divisa per restare sotto le 40 parole: «I repubblicani critici si contano a unità: i deputati Brian Fitzpatrick, … e il senatore John Curtis, che vuole sapere se la minaccia era imminente [6].» → «I repubblicani critici si contano sulle dita di una mano. Alla Camera Brian Fitzpatrick chiede un voto immediato; Thomas Massie e Nancy Mace protestano, ma sono a fine mandato [8]. Al Senato John Curtis vuole sapere se la minaccia era imminente [6], Mike Lee perché non sia stata cercata un'autorizzazione [12].»",
+   "Struttura: l'attacco «Il 29 dicembre il presidente…» ricalcava quelli del 28/12 e 29/12: → ««Limitati, misurati, pianificati»: così il presidente statunitense Donald Trump, in una lettera del 29 dicembre al presidente pro tempore del Senato Chuck Grassley, ha descritto i raid del giorno prima…»",
+   "Struttura: frase che annuncia il paragrafo: «Resta il denaro. Kaine ha promesso di tagliare i fondi…» → «Kaine ha promesso di usare il denaro, tagliando i fondi…»",
+   "Regole (termine improprio): il voto del 5 gennaio è annunciato alla Camera, non al Senato: «il conteggio dei repubblicani al Senato dirà se l'aula ha già i numeri» → «il conteggio dei repubblicani dirà se il Congresso ha già i numeri»",
+   "Regole (qualifica alla prima menzione): «Due esperti di armamenti, Spencer Faragasso e Wim Zwijnenburg» → «Spencer Faragasso, dell'Institute for Science and International Security di Washington, e Wim Zwijnenburg, dell'organizzazione pacifista olandese PAX»",
+   "Stile: «la lettera cita soltanto i propri poteri di comandante in capo» → «la lettera cita soltanto i poteri del presidente come comandante in capo»",
+   "Stile: «si contano a unità» → «si contano sulle dita di una mano»"
+  ],
+  "non_verificabili": [
+   "[1] PBS/AP sulla lettera a Grassley del 29 dicembre (formula, Comando Sud): non trovata dalla ricerca; la formula è confermata per la notifica di luglio sull'Iran [2]",
+   "[11] Politico su Meeks e il voto del 5 gennaio: non trovata dalla ricerca; coerente con le notizie del 30/12"
+  ],
+  "titoli": [
+   "Ogni raid su Cuba riparte da zero davanti al Congresso",
+   "Spezzata in notti, la campagna su Cuba sfugge ai sessanta giorni",
+   "Il bilancio di marzo pesa più del voto sui raid"
+  ],
+  "note": "Titolo pubblicato mantenuto: l'orologio azzerato è un'immagine esatta (ogni notifica riapre i sessanta giorni) e condensa la tesi; le alternative sono più didascaliche o affermano più del testo («campagna»). Fonti: [4][6] su giugno dicono che la risoluzione era non vincolante e la Casa Bianca non l'ha seguita, il testo scrive «l'ha giudicata non vincolante»: imprecisione minore, lasciata. Ricerche: 17 chiamate web, extended 0."
  }
 ]

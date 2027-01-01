@@ -234,6 +234,82 @@
  },
  {
   "data": "2027-01-01",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "ONU: dal 1° gennaio Catherine Pollard guida le Nazioni Unite come segretaria generale reggente, la prima volta dal 1961, mentre i permanenti restano divisi sul successore di Guterres",
+    "sintesi": "Con la fine del secondo mandato di António Guterres il 31 dicembre, il 1° gennaio è entrata in carica per due mesi, fino al 28 febbraio, la guyanese Catherine Pollard, sottosegretaria generale per la gestione, nominata all'unanimità dall'Assemblea generale il 23 dicembre su raccomandazione della risoluzione 2846 del Consiglio di sicurezza: è la prima donna al vertice dell'ONU e la prima guida ad interim dal 1961, con pieni poteri ma senza possibilità di essere scelta come titolare. Il Consiglio, che da oggi ha cinque nuovi membri non permanenti, non ha trovato un accordo dopo undici votazioni indicative; secondo Crisis Group molti diplomatici temono che la reggenza vada prorogata. L'Assemblea ha intanto approvato un bilancio 2027 ridotto a 3,39 miliardi di dollari.",
+    "natura": "fatto",
+    "quando": "2027-01-01",
+    "fonti": [
+     {
+      "nome": "UN News",
+      "titolo": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+      "url": "https://news.un.org/en/story/2026/12/1169065"
+     },
+     {
+      "nome": "AP",
+      "titolo": "UN enters 2027 in uncharted waters with a caretaker chief",
+      "url": "http://apnews.com/article/un-secretarygeneral-caretaker-us-russia-powers-council-beb1a6df4eab2ab4e82f7cd784f725e7"
+     },
+     {
+      "nome": "International Crisis Group",
+      "titolo": "Taking Care of the UN",
+      "url": "https://crisisgroup.org/qna/global/taking-care-un"
+     },
+     {
+      "nome": "UN News",
+      "titolo": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+      "url": "https://news.un.org/en/story/2026/12/1169093"
+     }
+    ]
+   },
+   {
+    "titolo": "OSCE: via libera all'unanimità alle presidenze fino al 2030, Norvegia nel 2027 poi Azerbaigian, Austria e Armenia; evitata la paralisi dell'organizzazione",
+    "sintesi": "Il 31 dicembre, allo scadere della procedura del silenzio-assenso di cinque giorni, il Consiglio ministeriale dell'OSCE ha adottato per consenso dei 57 Stati la decisione sulle presidenze: Norvegia nel 2027, Azerbaigian nel 2028, Austria nel 2029 e Armenia nel 2030, come ha annunciato il presidente uscente, il ministro degli Esteri svizzero Ignazio Cassis. Senza un accordo l'organizzazione sarebbe rimasta senza guida politica dal 1° gennaio, proprio mentre si discute del suo possibile ruolo nel monitoraggio di un futuro cessate il fuoco in Ucraina; anche Georgia e Cipro avevano chiesto la presidenza. Da oggi la guida passa al ministro degli Esteri norvegese Espen Barth Eide.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "OSCE (comunicato)",
+      "titolo": "OSCE Chairman-in-Office Cassis announces Chairpersonships for 2027–2030",
+      "url": "https://www.osce.org/chairpersonship/671185"
+     },
+     {
+      "nome": "Consiglio federale svizzero (comunicato)",
+      "titolo": "OSCE: participating states secure chairpersonship through to 2030",
+      "url": "https://www.admin.ch/en/newnsb/5tliHMhfQ2Zz"
+     },
+     {
+      "nome": "AP",
+      "titolo": "OSCE council agrees on Norway, Azerbaijan, Austria and Armenia as next chairs-in-office",
+      "url": "http://apnews.com/article/osce-security-georgia-chairmanship-blockade-vacuum-75d385b707df81de4d461bf59956687d"
+     }
+    ]
+   },
+   {
+    "titolo": "Migrazioni: per l'UNHCR nel 2026 almeno 4.400 morti o dispersi in mare, nel Mediterraneo orientale il bilancio più alto da quando esistono i dati malgrado il calo degli arrivi",
+    "sintesi": "Secondo i dati diffusi dall'Alto commissariato ONU per i rifugiati il 30 dicembre, nel 2026 almeno 4.400 persone sono morte o scomparse lungo sei grandi rotte marittime, quasi novanta a settimana, stima minima. Tra gennaio e settembre gli arrivi dalle rotte mediterranee e atlantica verso l'Europa sono calati del 32%, al livello più basso dal 2020, ma tra gennaio e novembre le vittime nel Mediterraneo sono salite del 15% a 2.233: 1.133 nel Mediterraneo centrale, ancora la rotta più letale, 625 in quello orientale (+87%, record dal 2014) e 475 in quello occidentale; sulla rotta atlantica dell'Africa occidentale novembre è stato il mese peggiore dell'anno e in Asia meridionale e sud-orientale i morti sono stati 820, in gran parte rohingya.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "UNHCR (comunicato)",
+      "titolo": "UNHCR urges action; even with declining maritime arrivals, deaths are rising in places",
+      "url": "http://www.unhcr.org/news/press-releases/unhcr-urges-action-even-declining-maritime-arrivals-deaths-are-rising-places"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "At Least 4 400 Refugees Migrants Dead Or Missing Along Major Maritime Routes In 2026 Un",
+      "url": "https://aa.com.tr/en/world/at-least-4-400-refugees-migrants-dead-or-missing-along-major-maritime-routes-in-2026-un/4176849"
+     }
+    ]
+   }
+  ],
+  "id": "2027-01-01_globale"
+ },
+ {
+  "data": "2027-01-01",
   "area": "europa",
   "voci": [
    {

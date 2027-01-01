@@ -6,7 +6,8 @@ Per ogni file in conflitto sotto dati/:
 - indice.json: viene rigenerato alla fine dai file mensili;
 - file di documenti (array con "id"): parte dalla versione remota e riapplica documento per documento ciò che
   questo commit ha aggiunto, modificato o cancellato rispetto al suo genitore.
-Esce con 1 se trova un conflitto che non sa risolvere (file fuori da dati/).
+feed.xml prende la versione remota: tools/pubblica.sh lo rigenera dopo l'allineamento.
+Esce con 1 se trova un conflitto che non sa risolvere (file fuori da dati/ diversi da feed.xml).
 """
 import json, subprocess, sys, os
 
@@ -28,6 +29,10 @@ def main():
         return 0
     rigenera_indice = False
     for path in conflitti:
+        if path == 'feed.xml':  # si rigenera dopo l'allineamento (tools/pubblica.sh): basta la versione remota
+            subprocess.run(['git', 'checkout', '--ours', '--', path], check=True)
+            subprocess.run(['git', 'add', path], check=True)
+            continue
         if not path.startswith('dati/') or not path.endswith('.json'):
             print(f'Conflitto non risolvibile automaticamente: {path}')
             return 1

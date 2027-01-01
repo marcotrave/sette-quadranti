@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sette quadranti</title>
+<link rel="alternate" type="application/rss+xml" title="Sette quadranti · editoriali" href="feed.xml">
 <meta name="description" content="La politica internazionale, un quadrante al giorno: notizie quotidiane per sette aree e un editoriale a rotazione. Testi redatti con intelligenza artificiale.">
 <meta property="og:title" content="Sette quadranti">
 <meta property="og:description" content="La politica internazionale, un quadrante al giorno.">
@@ -224,7 +225,7 @@ details.ld>summary{cursor:pointer;font:600 14px "Libre Franklin",sans-serif;padd
 <main id="view" class="band"><div class="wrap"><p class="note">Caricamento dell'archivio…</p></div></main>
 <footer class="band"><div class="wrap">
 <p>Conservazione: editoriali e letture permanenti; notizie complete per 90 giorni, poi condensate in un sommario settimanale per area; le crisi "in evidenza" mantengono la cronologia intera. Le fonti statali sono marcate come "voce ufficiale" e non valgono come cronaca. <strong>Avvertenza.</strong> Notizie ed editoriali sono selezionati e redatti da un sistema di intelligenza artificiale (Claude, di Anthropic) e pubblicati senza revisione umana preventiva. Ogni affermazione rimanda alla sua fonte: in caso di dubbio fa fede la fonte. <a href="#metodo">Il metodo di lavoro</a>.</p>
-<p id="contatti"><strong>Segnalazioni e rettifiche.</strong> Per segnalare un errore o chiedere una rettifica scrivi a <a href="mailto:settequadrantiadmin@gmail.com">settequadrantiadmin@gmail.com</a>, indicando la data e il titolo del testo. Le segnalazioni sono lette da una persona; gli errori accertati vengono corretti e registrati nella pagina <a href="#rettifiche">Rettifiche</a>. <a href="privacy.html">Informativa privacy</a>.</p>
+<p id="contatti"><strong>Segnalazioni e rettifiche.</strong> Per segnalare un errore o chiedere una rettifica scrivi a <a href="mailto:settequadrantiadmin@gmail.com">settequadrantiadmin@gmail.com</a>, indicando la data e il titolo del testo. Le segnalazioni sono lette da una persona; gli errori accertati vengono corretti e registrati nella pagina <a href="#rettifiche">Rettifiche</a>. <a href="feed.xml">Feed RSS degli editoriali</a>. <a href="privacy.html">Informativa privacy</a>.</p>
 </div></footer>
 <script src="risorse/js/d3-7.8.5.min.js"></script>
 <script src="risorse/js/topojson-3.0.2.min.js"></script>
@@ -472,7 +473,7 @@ function vMetodo(){return `<div class="wrap met"><h2 class="sez">Come lavora Set
 <h3>I limiti</h3>
 <p>Un sistema di intelligenza artificiale può sbagliare: ricostruire in modo incompleto, attribuire male una dichiarazione, presentare come fatto un'interpretazione. Le regole e i controlli riducono questi errori, non li eliminano. Per questo ogni testo rimanda alle sue fonti: in caso di dubbio fa fede la fonte.</p>
 <h3>Conservazione</h3>
-<p>Editoriali, letture e cronologie delle crisi restano in archivio per sempre; le notizie complete restano 90 giorni, poi sono condensate in un sommario settimanale per area. L'intero archivio si può cercare dalla pagina <a href="#cerca">Cerca</a> e scaricare dalla pagina <a href="#archivio">Archivio</a>.</p><h3>Segnalazioni e rettifiche</h3><p>Per segnalare un errore o chiedere una rettifica scrivi a <a href="mailto:settequadrantiadmin@gmail.com">settequadrantiadmin@gmail.com</a>, indicando la data e il titolo del testo. Le segnalazioni sono lette da una persona; gli errori accertati vengono corretti e registrati nella pagina <a href="#rettifiche">Rettifiche</a>.</p></div>`}
+<p>Editoriali, letture e cronologie delle crisi restano in archivio per sempre; le notizie complete restano 90 giorni, poi sono condensate in un sommario settimanale per area. L'intero archivio si può cercare dalla pagina <a href="#cerca">Cerca</a> e scaricare dalla pagina <a href="#archivio">Archivio</a>.</p><h3>Feed RSS</h3><p>Gli editoriali si possono seguire con un lettore di feed all'indirizzo <a href="feed.xml">settequadranti.it/feed.xml</a>. Il feed riporta titolo, sommario ed eventuali rettifiche e rimanda al sito per il testo e le fonti; l'editoriale del giorno vi entra dopo la revisione delle 7:15.</p><h3>Segnalazioni e rettifiche</h3><p>Per segnalare un errore o chiedere una rettifica scrivi a <a href="mailto:settequadrantiadmin@gmail.com">settequadrantiadmin@gmail.com</a>, indicando la data e il titolo del testo. Le segnalazioni sono lette da una persona; gli errori accertati vengono corretti e registrati nella pagina <a href="#rettifiche">Rettifiche</a>.</p></div>`}
 
 function vArchivio(){const t=oggi().slice(0,7);const r=S.arch;
  return `<div class="wrap"><h2 class="sez">Archivio per mese</h2>

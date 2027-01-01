@@ -31,7 +31,8 @@ for tentativo in 1 2 3; do
       if ! python3 tools/risolvi.py; then
         git rebase --abort; echo "ERRORE: conflitto non risolvibile, rebase annullato"; exit 5
       fi
-      GIT_EDITOR=true "${G[@]}" rebase --continue >/dev/null 2>&1 || true
+      # un commit che dopo la risoluzione resta vuoto (es. solo feed.xml) si salta
+      GIT_EDITOR=true "${G[@]}" rebase --continue >/dev/null 2>&1 || { git diff --cached --quiet && git rebase --skip >/dev/null 2>&1; } || true
     done
     if [ -d "$(git rev-parse --git-path rebase-merge)" ] || [ -d "$(git rev-parse --git-path rebase-apply)" ]; then
       git rebase --abort; echo "ERRORE: rebase non concluso"; exit 5
@@ -41,6 +42,14 @@ for tentativo in 1 2 3; do
   python3 -c "import sys; sys.path.insert(0,'tools'); from salva import aggiorna_indice; aggiorna_indice()"
   if ! git diff --quiet -- dati/indice.json; then
     git add dati/indice.json && "${G[@]}" commit -q -m "Indice dei mesi aggiornato"
+  fi
+  # anche il feed RSS degli editoriali si rigenera solo qui, dopo l'allineamento (decisione di Marco, 01/01/2027)
+  if python3 tools/feed_rss.py; then
+    if [ -n "$(git status --porcelain -- feed.xml)" ]; then
+      git add feed.xml && "${G[@]}" commit -q -m "Feed RSS aggiornato"
+    fi
+  else
+    echo "AVVISO: feed RSS non rigenerato"; git checkout -q -- feed.xml 2>/dev/null || true
   fi
   if ! python3 tools/salva.py --controlla >/dev/null; then
     echo "ERRORE: dopo l'allineamento i file non passano il controllo"; python3 tools/salva.py --controlla | sed -n '/^ERRORI/,$p'; exit 3

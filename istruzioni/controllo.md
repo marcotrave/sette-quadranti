@@ -53,7 +53,9 @@ automatica né i testi a pagamento. Le ricerche restano con WebSearch.
 8. Accuse a persone, aziende e organizzazioni (regola in comuni.md, dal 16/12): cercale nei testi della settimana e
    verificane fonti, attribuzione e stato del procedimento. Se una non rispetta la regola, correggila o toglila e
    segnalala a Marco per prima nel resoconto.
-9. Sito: gh api "repos/marcotrave/sette-quadranti/actions/runs?per_page=10" deve mostrare un "pages build and
+9. Feed RSS (decisione di Marco, 01/01/2027): python3 tools/feed_rss.py --stampa | head -20 deve mostrare l'editoriale
+   di ieri; se feed.xml nel repository è fermo o non si legge come XML, dillo a Marco.
+   Sito: gh api "repos/marcotrave/sette-quadranti/actions/runs?per_page=10" deve mostrare un "pages build and
    deployment" riuscito oggi (WebFetch sull'indirizzo del sito viene rifiutato).
 
 ## Correzioni

@@ -24,7 +24,8 @@
       "titolo": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
       "url": "http://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
      }
-    ]
+    ],
+    "importanza": 18
    },
    {
     "titolo": "Stati Uniti-Canada: Trump porta al 35% i dazi su auto e componenti canadesi, meno del 50% minacciato; Carney: violazione dell'accordo nordamericano",
@@ -47,7 +48,8 @@
       "titolo": "Trump boosts tariff on autos from Canada to 35% from 25%",
       "url": "https://apnews.com/article/trump-autos-canada-tariffs-19cc3ebc5afa68049d39ff267957380b"
      }
-    ]
+    ],
+    "importanza": 11
    },
    {
     "titolo": "Stati Uniti-Cuba: il Pentagono ordina al Comando Sud di aggiornare i piani contro una rappresaglia cubana su Guantánamo; Trump conferma un'allerta israeliana sui droni che la CIA non avalla",
@@ -70,7 +72,8 @@
       "titolo": "Trump says he was briefed on Israeli intel that Cuban drones could target Mar-a-Lago",
       "url": "https://www.timesofisrael.com/liveblog_entry/trump-says-he-was-briefed-on-israeli-intel-that-cuban-drones-could-target-mar-a-lago"
      }
-    ]
+    ],
+    "importanza": 13
    }
   ],
   "id": "2027-01-01_nordamerica"
@@ -100,7 +103,8 @@
       "titolo": "Iran plans to host regional security summit in Tehran next week",
       "url": "https://www.iranintl.com/en/202612314329"
      }
-    ]
+    ],
+    "importanza": 8
    },
    {
     "titolo": "Libano: una granata ferisce sedici soldati che riaprivano le strade bloccate dai sostenitori di Hezbollah, sessanta deputati chiedono di applicare il monopolio statale delle armi",
@@ -128,7 +132,8 @@
       "titolo": "Hezbollah's Position is Eroding",
       "url": "http://carnegieendowment.org/middle-east/diwan/2026/12/hezbollahs-position-is-increasingly-untenable"
      }
-    ]
+    ],
+    "importanza": 9
    },
    {
     "titolo": "Israele-Cisgiordania: la Corte suprema definisce «terroristi ebrei» gli autori delle violenze contro i palestinesi e chiede di usare la legge antiterrorismo",
@@ -151,7 +156,8 @@
       "titolo": "Supreme Court president urges enforcing law against West Bank violence",
       "url": "https://www.jpost.com/israel-news/article-919877"
      }
-    ]
+    ],
+    "importanza": 19
    }
   ],
   "id": "2027-01-01_mena"
@@ -181,7 +187,8 @@
       "titolo": "La agresión contra Cuba",
       "url": "https://latinoamerica21.com/es/la-agresion-contra-cuba"
      }
-    ]
+    ],
+    "importanza": 12
    },
    {
     "titolo": "Ecuador: El Niño arriva a 112 morti e quasi 400.000 persone colpite, il Comitato d'emergenza rende obbligatoria l'evacuazione di 157.000 abitanti",
@@ -204,7 +211,8 @@
       "titolo": "Alerta en Ecuador por El Niño: las autoridades preparan la evacuación de más de 157.000 habitantes",
       "url": "http://www.infobae.com/america/america-latina/2026/12/31/alerta-en-ecuador-por-el-nino-las-autoridades-preparan-la-evacuacion-de-mas-de-157000-habitantes"
      }
-    ]
+    ],
+    "importanza": 3
    },
    {
     "titolo": "Haiti: arrivano a Port-au-Prince i primi 300 soldati ivoriani della Gang Suppression Force, operativi tra due settimane",
@@ -222,7 +230,8 @@
       "titolo": "Haïti: les 300 premiers militaires ivoiriens déployés contre les gangs sont arrivés",
       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-ha%C3%AFti-les-300-premiers-militaires-ivoiriens-d%C3%A9ploy%C3%A9s-contre-les-gangs-sont-arriv%C3%A9s"
      }
-    ]
+    ],
+    "importanza": 16
    }
   ],
   "id": "2027-01-01_latam"
@@ -252,7 +261,8 @@
       "titolo": "Xi Jinping urges Taiwan to join reunification cause in New Year message",
       "url": "https://apnews.com/article/china-xi-new-year-address-acba983f8ed38049053ad720c378c5ed"
      }
-    ]
+    ],
+    "importanza": 10
    },
    {
     "titolo": "Pakistan: diciotto soldati uccisi in un attacco con droni armati a un posto di frontiera a Noshki, in Belucistan; il 2026 chiude con gli attacchi in aumento del 54%",
@@ -280,7 +290,8 @@
       "titolo": "Reko Diq: why Pakistan's security guarantees aren't enough",
       "url": "https://www.lowyinstitute.org/the-interpreter/reko-diq-why-pakistan-s-security-guarantees-aren-t-enough"
      }
-    ]
+    ],
+    "importanza": 5
    },
    {
     "titolo": "Malaysia: scaduto l'ultimatum, i ministri dell'UMNO restano nel governo Anwar ma Zahid ne è fuori; il partito decide il 9 gennaio",
@@ -303,7 +314,8 @@
       "titolo": "A Resurgent UMNO: Daring Anwar, But Not Walking Out Just Yet",
       "url": "https://fulcrum.sg/article/commentaries/a-resurgent-umno-daring-anwar-but-not-walking-out-just-yet"
      }
-    ]
+    ],
+    "importanza": 21
    }
   ],
   "id": "2027-01-01_indopacifico"
@@ -338,7 +350,8 @@
       "titolo": "General Assembly adopts trimmed $3.39 billion budget for 2027",
       "url": "https://news.un.org/en/story/2026/12/1169093"
      }
-    ]
+    ],
+    "importanza": 14
    },
    {
     "titolo": "OSCE: via libera all'unanimità alle presidenze fino al 2030, Norvegia nel 2027 poi Azerbaigian, Austria e Armenia; evitata la paralisi dell'organizzazione",
@@ -361,7 +374,8 @@
       "titolo": "OSCE council agrees on Norway, Azerbaijan, Austria and Armenia as next chairs-in-office",
       "url": "http://apnews.com/article/osce-security-georgia-chairmanship-blockade-vacuum-75d385b707df81de4d461bf59956687d"
      }
-    ]
+    ],
+    "importanza": 15
    },
    {
     "titolo": "Migrazioni: per l'UNHCR nel 2026 almeno 4.400 morti o dispersi in mare, nel Mediterraneo orientale il bilancio più alto da quando esistono i dati malgrado il calo degli arrivi",
@@ -379,7 +393,8 @@
       "titolo": "At Least 4 400 Refugees Migrants Dead Or Missing Along Major Maritime Routes In 2026 Un",
       "url": "https://aa.com.tr/en/world/at-least-4-400-refugees-migrants-dead-or-missing-along-major-maritime-routes-in-2026-un/4176849"
      }
-    ]
+    ],
+    "importanza": 4
    }
   ],
   "id": "2027-01-01_globale"
@@ -414,7 +429,8 @@
       "titolo": "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire",
       "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "Ucraina: Zelensky firma la rimozione di Zaluzhnyi da ambasciatore a Londra, possibile rivale alle future presidenziali",
@@ -437,7 +453,8 @@
       "titolo": "Zelensky dismisses head of State Investigation Bureau",
       "url": "https://kyivindependent.com/zelensky-dismisses-head-of-state-investigation-bureau"
      }
-    ]
+    ],
+    "importanza": 20
    },
    {
     "titolo": "Russia-NATO: secondo un generale dell'Alleanza Mosca porterà fino a 4.000 soldati in più a Kaliningrad, l'Estonia denuncia il ripristino di vecchi aeroporti vicino al confine",
@@ -460,7 +477,8 @@
       "titolo": "Russia moves to restore World War II-era airfields near Estonian border, minister says",
       "url": "https://kyivindependent.com/russia-moves-to-restore-world-war-ii-era-airfields-near-estonian-border-minister-says"
      }
-    ]
+    ],
+    "importanza": 17
    }
   ],
   "id": "2027-01-01_europa"
@@ -490,7 +508,8 @@
       "titolo": "Joint statement by the Representatives of the Government of the DR Congo and of the Front for the Refoundation of the Nation on a humanitarian pause",
       "url": "https://thepeninsulaqatar.com/article/31/12/2026/joint-statement-by-the-representatives-of-the-government-of-the-dr-congo-and-of-the-front-for-the-refoundation-of-the-nation-on-a-humanitarian-pause"
      }
-    ]
+    ],
+    "importanza": 1
    },
    {
     "titolo": "Sudan-Etiopia: Addis Abeba accusa l'esercito sudanese di aver ucciso decine di civili bombardando Metema, Khartoum respinge e chiede una missione d'inchiesta ONU",
@@ -513,7 +532,8 @@
       "titolo": "The impact of regional fragmentation on peacemaking in Sudan",
       "url": "https://amaniafrica-et.org/the-impact-of-regional-fragmentation-on-peacemaking-in-sudan"
      }
-    ]
+    ],
+    "importanza": 7
    },
    {
     "titolo": "Somalia-Stati Uniti: Trump firma l'ordine che vieta ogni rimessa verso la Somalia, nessuna eccezione per le famiglie; Mogadiscio chiede consultazioni urgenti",
@@ -536,7 +556,8 @@
       "titolo": "Somalia urges US to reconsider ban on money transfers",
       "url": "https://horseedmedia.net/en/somalia-urges-us-reconsider-remittance-ban/429862"
      }
-    ]
+    ],
+    "importanza": 6
    }
   ],
   "id": "2027-01-01_africa"

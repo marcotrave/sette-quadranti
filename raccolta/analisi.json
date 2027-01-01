@@ -1,5 +1,5 @@
 {
- "generato": "2027-01-01T09:56:06.890623+00:00",
+ "generato": "2027-01-01T10:19:07.988929+00:00",
  "giorni": 10,
  "giorni_per_area": {
   "latam": 14
@@ -344,13 +344,6 @@
   {
    "area": "europa",
    "testata": "Le Grand Continent",
-   "titolo": "La nouvelle figure montante de la génération MAGA",
-   "link": "https://legrandcontinent.eu/fr/2026/12/29/la-nouvelle-figure-montante-de-la-generation-maga/",
-   "data": "2026-12-29T18:34:23+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "Le Grand Continent",
    "titolo": "Les 20 livres qui sortent en janvier 2027 à ne pas manquer",
    "link": "https://legrandcontinent.eu/fr/2026/12/30/les-20-livres-qui-sortent-en-janvier-a-ne-pas-manquer/",
    "data": "2026-12-30T05:00:00+00:00"
@@ -424,6 +417,13 @@
    "titolo": "L’ère de la singularité logicielle est arrivée",
    "link": "https://legrandcontinent.eu/fr/2026/12/31/lere-de-la-singularite-logicielle-est-arrivee/",
    "data": "2026-12-31T17:20:39+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "Le Grand Continent",
+   "titolo": "Les neuf grandes énigmes pour la science en 2027",
+   "link": "https://legrandcontinent.eu/fr/2027/01/01/les-neuf-grandes-enigmes-pour-la-science-en-2027/",
+   "data": "2027-01-01T10:00:00+00:00"
   },
   {
    "area": "globale",
@@ -609,6 +609,13 @@
   },
   {
    "area": "globale",
+   "testata": "Stimson Center",
+   "titolo": "Prioritizing Protection of Civilians Across the Future Peace Operations Spectrum",
+   "link": "https://www.stimson.org/2026/prioritizing-protection-of-civilians-across-the-future-peace-operations-spectrum/",
+   "data": "2026-12-24T16:03:34+00:00"
+  },
+  {
+   "area": "globale",
    "testata": "Crisis Group",
    "titolo": "The U.S. and Iran Are at a Stalemate. Here’s a Solution.",
    "link": "https://www.crisisgroup.org/opd/middle-east-north-africa/iran/us-and-iran-are-stalemate-heres-solution",
@@ -627,6 +634,13 @@
    "titolo": "Mon bilan personnel de 2026",
    "link": "https://www.iris-france.org/mon-bilan-personnel-de-2026/",
    "data": "2026-12-28T14:59:42+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Stimson Center",
+   "titolo": "Experts React: What the US Military Strikes on Cuba Mean for Regional and Global Security",
+   "link": "https://www.stimson.org/2026/experts-react-what-the-us-military-strikes-on-cuba-mean-for-regional-and-global-security/",
+   "data": "2026-12-28T17:31:35+00:00"
   },
   {
    "area": "globale",

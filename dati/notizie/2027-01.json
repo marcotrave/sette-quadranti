@@ -153,6 +153,87 @@
  },
  {
   "data": "2027-01-01",
+  "area": "indopacifico",
+  "voci": [
+   {
+    "titolo": "Taiwan-Stati Uniti: Trump firma il PORCUPINE Act che dà a Taipei le procedure rapide degli alleati NATO per le armi, Xi ammorbidisce il richiamo alla «riunificazione»",
+    "sintesi": "Il 30 dicembre la Casa Bianca ha reso noto che il presidente statunitense Donald Trump ha firmato, insieme ad altre 102 leggi, il PORCUPINE Act: Taiwan ottiene lo stesso trattamento di NATO, Giappone, Corea del Sud, Australia, Nuova Zelanda e Israele, con revisione del Congresso ridotta da 30 a 15 giorni, soglie di notifica alzate e trasferimenti da Paesi terzi semplificati; la legge dura sette anni, non modifica la politica fissata dal Taiwan Relations Act e non obbliga ad approvare alcuna vendita, mentre resta sospeso il pacchetto da 14 miliardi di dollari. Il ministro degli Esteri taiwanese Lin Chia-lung l'ha accolta con favore e il presidente Lai Ching-te, nel discorso di Capodanno, ha ribadito che Repubblica di Cina e Repubblica popolare «non sono subordinate» l'una all'altra. Nel messaggio del 31 dicembre il presidente cinese Xi Jinping ha invitato i taiwanesi a promuovere lo «sviluppo pacifico» e la «riunificazione», senza ripetere che questa è «inarrestabile».",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Lianhe Zaobao (Singapore, gruppo SPH Media)",
+      "titolo": "Trump signs PORCUPINE Act to streamline arms sales to Taiwan",
+      "url": "https://www.zaobao.com.sg/en/news/china/trump-signs-porcupine-act-streamline-arms-sales-taiwan"
+     },
+     {
+      "nome": "Liberty Times (Taipei, gruppo del Taipei Times, vicino al Partito democratico progressista)",
+      "titolo": "川普簽署「豪豬法案」 外交部：有助提升對台軍售效率",
+      "url": "https://news.ltn.com.tw/news/politics/paper/1784479"
+     },
+     {
+      "nome": "AP",
+      "titolo": "Xi Jinping urges Taiwan to join reunification cause in New Year message",
+      "url": "https://apnews.com/article/china-xi-new-year-address-acba983f8ed38049053ad720c378c5ed"
+     }
+    ]
+   },
+   {
+    "titolo": "Pakistan: diciotto soldati uccisi in un attacco con droni armati a un posto di frontiera a Noshki, in Belucistan; il 2026 chiude con gli attacchi in aumento del 54%",
+    "sintesi": "Secondo il servizio stampa delle forze armate (ISPR), il 31 dicembre militanti dei gruppi separatisti beluci, che Islamabad chiama «Fitna al-Hindustan», hanno attaccato con quadricotteri armati e fuoco d'arma un posto di guardia nell'area di Ani, a nord di Noshki, vicino al confine afghano, dopo operazioni che avevano ucciso dieci combattenti: diciotto militari sono morti e i rinforzi hanno ucciso altri tredici assalitori; nello stesso giorno l'ISPR ha annunciato cinque soldati e 22 militanti del TTP uccisi in Khyber Pakhtunkhwa. I bilanci vengono solo dall'esercito. Secondo un centro studi di Islamabad citato dall'AP, nel 2026 gli attacchi dei militanti sono saliti del 54% a 1.643; per Hussain Nadim sul Lowy Interpreter le garanzie di sicurezza dei militari non bastano senza consenso politico nella provincia.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "Geo News (Karachi, gruppo privato Jang)",
+      "titolo": "23 security personnel martyred, 45 terrorists killed in KP, Balochistan operations: ISPR",
+      "url": "https://www.geo.tv/latest/697217-18-soldiers-martyred-23-terrorists-killed-in-balochistans-noshki-ispr"
+     },
+     {
+      "nome": "Arab News Pakistan (proprietà saudita, testo AFP)",
+      "titolo": "Pakistan military says 18 soldiers killed in clashes with militants in southwest",
+      "url": "https://www.arabnews.pk/pakistan/pakistan-military-says-18-soldiers-killed-in-clashes-with-militants-in-southwest-3011617"
+     },
+     {
+      "nome": "AP",
+      "titolo": "Pakistan militant attacks surge 54% in 2026, drone use a major challenge",
+      "url": "https://apnews.com/article/pakistan-think-tank-records-militants-taliban-dd6a408a061131e8ff6b0088d8519c56"
+     },
+     {
+      "nome": "Lowy Institute – The Interpreter",
+      "titolo": "Reko Diq: why Pakistan's security guarantees aren't enough",
+      "url": "https://www.lowyinstitute.org/the-interpreter/reko-diq-why-pakistan-s-security-guarantees-aren-t-enough"
+     }
+    ]
+   },
+   {
+    "titolo": "Malaysia: scaduto l'ultimatum, i ministri dell'UMNO restano nel governo Anwar ma Zahid ne è fuori; il partito decide il 9 gennaio",
+    "sintesi": "Allo scadere del termine del 31 dicembre il premier malese Anwar Ibrahim ha annunciato che tutti i ministri dell'UMNO, il partito malese dell'ex coalizione dominante Barisan Nasional, confermati nel rimpasto riprenderanno servizio, mentre il presidente del partito Ahmad Zahid Hamidi, già tolto dalla vicepresidenza del governo, «non è più ministro»; quattro di loro, tra cui il ministro della Difesa Khaled Nordin, hanno confermato la presenza al primo Consiglio dei ministri del 6 gennaio. Il consiglio supremo dell'UMNO aveva rinviato ogni decisione all'assemblea straordinaria del 9 gennaio, segno di divisioni al vertice; secondo il collaboratore di Anwar Kamil Munim il premier non è tenuto ad aspettarla per nominare i ministri. Già in ottobre Ooi Kok Hin su Fulcrum osservava che l'UMNO sfida Anwar ma preferisce non essere il partito che lascia la coalizione.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "Free Malaysia Today (Kuala Lumpur)",
+      "titolo": "All Umno ministers to return, except Zahid, says Anwar",
+      "url": "http://www.freemalaysiatoday.com/category/nation/2026/12/31/all-umno-ministers-to-return-except-zahid-says-anwar"
+     },
+     {
+      "nome": "CNA Singapore",
+      "titolo": "Malaysia's UMNO defers decision on Cabinet positions offered by PM Anwar to Jan 9",
+      "url": "https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451"
+     },
+     {
+      "nome": "ISEAS Fulcrum (Singapore, istituto legato al governo)",
+      "titolo": "A Resurgent UMNO: Daring Anwar, But Not Walking Out Just Yet",
+      "url": "https://fulcrum.sg/article/commentaries/a-resurgent-umno-daring-anwar-but-not-walking-out-just-yet"
+     }
+    ]
+   }
+  ],
+  "id": "2027-01-01_indopacifico"
+ },
+ {
+  "data": "2027-01-01",
   "area": "africa",
   "voci": [
    {

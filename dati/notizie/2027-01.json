@@ -1,0 +1,73 @@
+[
+ {
+  "data": "2027-01-01",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Cuba-Stati Uniti: secondo CNN e CBS la CIA ha concluso che i droni cubani non potevano raggiungere il territorio americano, la giustificazione dei raid sull'Avana vacilla",
+    "sintesi": "Secondo CNN (30 dicembre) e CBS, che citano funzionari e fonti a conoscenza dei rapporti, una valutazione della CIA elaborata negli ultimi due mesi ha concluso che i droni di fabbricazione cubana non avevano la portata per colpire gli Stati Uniti continentali e che il programma era pensato soprattutto per difendere l'isola; è l'argomento su cui la Casa Bianca aveva fondato il raid del 28 dicembre contro il cantiere navale del porto dell'Avana. Già il 28 dicembre esperti di armamenti sentiti dall'AP mettevano in dubbio l'esistenza stessa di un simile programma. Per il politologo Carlos Ugo Santander su Latinoamérica21 un intervento militare non garantirebbe una transizione democratica e potrebbe anzi rafforzare il governo cubano facendo della sovranità un terreno di convergenza.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "El País América",
+      "titolo": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+      "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html"
+     },
+     {
+      "nome": "AP",
+      "titolo": "Expertos cuestionan afirmaciones de EEUU sobre drones cubanos",
+      "url": "http://apnews.com/article/eeuu-cuba-drones-analisis-fb55371a221087179b3c4a71f5a24963"
+     },
+     {
+      "nome": "Latinoamérica21 (rete di politologi latinoamericani)",
+      "titolo": "La agresión contra Cuba",
+      "url": "https://latinoamerica21.com/es/la-agresion-contra-cuba"
+     }
+    ]
+   },
+   {
+    "titolo": "Ecuador: El Niño arriva a 112 morti e quasi 400.000 persone colpite, il Comitato d'emergenza rende obbligatoria l'evacuazione di 157.000 abitanti",
+    "sintesi": "Secondo la Segreteria nazionale per la gestione dei rischi, dal 29 agosto le piogge legate a El Niño hanno causato in Ecuador 112 morti, tre dispersi e 395.728 persone colpite, di cui 203.053 senza casa, in tutte le 24 province; Manabí, dove il 31 dicembre è stata dichiarata l'emergenza provinciale, conta 34 vittime. Il 29 dicembre il Comitato di operazioni d'emergenza nazionale, riunito a Guayaquil dal presidente Daniel Noboa, ha reso obbligatoria l'evacuazione preventiva delle zone a rischio: la segretaria Carolina Lozano stima in 157.172 le persone da spostare in 65 settori di tredici province, con i comuni incaricati dei trasferimenti.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "El Comercio (Quito)",
+      "titolo": "El Niño deja 112 fallecidos y más de 395 000 afectados por las lluvias en Ecuador",
+      "url": "https://www.elcomercio.com/actualidad/ecuador/el-nino-deja-112-fallecidos-y-mas-de-395-000-afectados-por-las-lluvias-en-ecuador"
+     },
+     {
+      "nome": "Primicias (Quito, quotidiano digitale privato)",
+      "titolo": "El Niño en Ecuador: 157.172 personas deberán ser evacuadas de zonas de riesgo",
+      "url": "https://www.primicias.ec/sociedad/lluvias-ecuador-fenomeno-elnino-evacuacion-municipios-deslaves-riesgos-140555"
+     },
+     {
+      "nome": "Infobae",
+      "titolo": "Alerta en Ecuador por El Niño: las autoridades preparan la evacuación de más de 157.000 habitantes",
+      "url": "http://www.infobae.com/america/america-latina/2026/12/31/alerta-en-ecuador-por-el-nino-las-autoridades-preparan-la-evacuacion-de-mas-de-157000-habitantes"
+     }
+    ]
+   },
+   {
+    "titolo": "Haiti: arrivano a Port-au-Prince i primi 300 soldati ivoriani della Gang Suppression Force, operativi tra due settimane",
+    "sintesi": "Il 31 dicembre è atterrato a Port-au-Prince un primo gruppo di oltre 300 militari della Costa d'Avorio destinati alla Gang Suppression Force, la forza multinazionale autorizzata dal Consiglio di sicurezza; lo ha annunciato l'Ufficio di supporto dell'ONU in Haiti (UNSOH), che ne cura trasporto e logistica. Il contingente, il primo ivoriano schierato fuori dall'Africa, dovrebbe superare in tutto i 700 uomini; secondo RFI i soldati riceveranno prima una formazione sulle regole d'ingaggio e saranno impiegati tra circa due settimane.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "Le Nouvelliste (Port-au-Prince)",
+      "titolo": "Haïti: arrivée d'un premier contingent ivoirien pour rejoindre la force contre les gangs",
+      "url": "https://lenouvelliste.com/article/275422/haiti-arrivee-dun-premier-contingent-ivoirien-pour-rejoindre-la-force-contre-les-gangs"
+     },
+     {
+      "nome": "RFI",
+      "titolo": "Haïti: les 300 premiers militaires ivoiriens déployés contre les gangs sont arrivés",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-ha%C3%AFti-les-300-premiers-militaires-ivoiriens-d%C3%A9ploy%C3%A9s-contre-les-gangs-sont-arriv%C3%A9s"
+     }
+    ]
+   }
+  ],
+  "id": "2027-01-01_latam"
+ }
+]

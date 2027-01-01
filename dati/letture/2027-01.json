@@ -1,6 +1,24 @@
 [
  {
   "data": "2027-01-01",
+  "area": "nordamerica",
+  "titolo": "Canada, North Star gestisce l'insicurezza verso Washington invece di superarla",
+  "fonte": {
+   "nome": "Macdonald-Laurier Institute",
+   "titolo": "Canada’s new foreign policy is a hedge against America: Matthew Bondy in The Hill Times",
+   "prospettiva": "Ottawa, think tank canadese di orientamento conservatore; commento uscito su The Hill Times e ripubblicato dall'istituto",
+   "lingua": "inglese",
+   "autore": "Matthew Bondy",
+   "qualifica": "presidente di Bondy & Associates, senior fellow del Macdonald-Laurier Institute e del Centre for North American Prosperity and Security",
+   "data": "2026-12-28",
+   "url": "https://macdonaldlaurier.ca/canadas-new-foreign-policy-is-a-hedge-against-america-matthew-bondy-in-the-hill-times/"
+  },
+  "testo": "La nuova politica estera canadese, North Star, convince Matthew Bondy per metodo: è la prima dal 2005, discende dalla Strategia di sicurezza nazionale e lega l'internazionalismo liberale a strategie per l'export e l'industria della difesa. Il problema, sostiene, è che finché il premier canadese Mark Carney non chiude l'accordo economico e di sicurezza con Washington, il documento resta un piano per convivere con l'insicurezza e rischia di confermare i dubbi americani su Ottawa. Lo indicano il linguaggio più morbido sulla Cina rispetto alla strategia indo-pacifica del 2022, la difesa come leva di sovranità e le intese con Pechino su auto elettriche e sicurezza. Bondy prevede un nuovo equilibrio che renderà North Star un residuo; intanto il Pentagono esclude già il Canada da esercitazioni e iniziative dell'alleanza d'intelligence Five Eyes.",
+  "perche": "Coglie la contraddizione reale tra dipendenza dagli Stati Uniti e copertura verso la Cina; ma scrive da istituti che promuovono un grande accordo con Washington, e imputa a Ottawa una spirale che lui stesso riconosce innescata dalle pressioni americane.",
+  "id": "2027-01-01_nordamerica"
+ },
+ {
+  "data": "2027-01-01",
   "area": "mena",
   "titolo": "Kurdistan iracheno, Teheran non difenderà l'autonomia di Erbil contro Baghdad",
   "fonte": {

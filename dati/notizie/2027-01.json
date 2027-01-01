@@ -69,5 +69,81 @@
    }
   ],
   "id": "2027-01-01_latam"
+ },
+ {
+  "data": "2027-01-01",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "RD Congo: Kinshasa e il FRN concordano una pausa umanitaria di un mese nell'est, in vigore dalla sera del 31 dicembre",
+    "sintesi": "Con una dichiarazione congiunta diffusa il 31 dicembre il governo congolese e il Fronte per la rifondazione della nazione (FRN, ex AFC/M23, guidato dall'ex presidente Joseph Kabila) hanno accettato una pausa umanitaria di un mese, rinnovabile per accordo delle parti, entrata in vigore alle 22 ora dell'est: le parti e i loro alleati si impegnano a cessare le ostilità su tutti i fronti attivi e a consentire l'accesso umanitario e la libera circolazione, con priorità a Minembwe, agli altipiani, a Kabunambo e alla piana della Ruzizi, poi agli assi Masisi-Walikale, Hombo Sud-Itebero e Shabunda. L'intesa, discussa nel meccanismo di verifica del cessate il fuoco dal 24 novembre nell'ambito del processo di Doha, fermo dall'ultimo round di agosto, è stata diffusa anche da Qatar, Stati Uniti, Togo come mediatore dell'Unione africana, Svizzera, MONUSCO e Conferenza internazionale sulla regione dei Grandi Laghi.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "Radio Okapi (emittente della missione ONU MONUSCO con la Fondation Hirondelle)",
+      "titolo": "Guerre dans l'Est de la RDC : le Gouvernement et le FRN conviennent d'une pause humanitaire d'un mois",
+      "url": "https://www.radiookapi.net/2026/12/31/actualite/securite/guerre-dans-lest-de-la-rdc-le-gouvernement-et-le-frn-conviennent-dune"
+     },
+     {
+      "nome": "Actualite.cd",
+      "titolo": "Est de la RDC: le Qatar, la Belgique, le Rwanda et le Royaume-Uni saluent l'accord sur la pause humanitaire et appellent à la relance du processus de Doha",
+      "url": "https://actualite.cd/2026/12/31/est-de-la-rdc-le-qatar-la-belgique-le-rwanda-et-le-royaume-uni-saluent-laccord-sur-la"
+     },
+     {
+      "nome": "The Peninsula (Doha, testo della dichiarazione congiunta)",
+      "titolo": "Joint statement by the Representatives of the Government of the DR Congo and of the Front for the Refoundation of the Nation on a humanitarian pause",
+      "url": "https://thepeninsulaqatar.com/article/31/12/2026/joint-statement-by-the-representatives-of-the-government-of-the-dr-congo-and-of-the-front-for-the-refoundation-of-the-nation-on-a-humanitarian-pause"
+     }
+    ]
+   },
+   {
+    "titolo": "Sudan-Etiopia: Addis Abeba accusa l'esercito sudanese di aver ucciso decine di civili bombardando Metema, Khartoum respinge e chiede una missione d'inchiesta ONU",
+    "sintesi": "In una nota della sera del 30 dicembre il ministero degli Esteri etiope accusa le Forze armate sudanesi di aver ucciso «decine» di civili e danneggiato infrastrutture con artiglieria e droni il 27 dicembre a Metema, città di confine della regione Amhara, senza un bilancio preciso; il 31 il ministro Gedion Timothewos ha parlato di oltre venti etiopi uccisi lungo il confine dall'inizio degli scontri. L'accusa non è verificata in modo indipendente: Amgad Fareid, consigliere del Consiglio di sovranità sudanese, l'ha definita infondata e ha riferito che Khartoum ha chiesto al Consiglio di sicurezza una missione d'accertamento e proposto una fascia smilitarizzata; il Sudan accusa a sua volta l'Etiopia di lasciare che le RSF attacchino dal suo territorio, cosa che Addis Abeba nega. Per Amani Africa il rischio è che la guerra sudanese si saldi ai conflitti del nord dell'Etiopia e alla tensione con l'Eritrea in una guerra regionale.",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Garowe Online (Garowe, vicina al Puntland)",
+      "titolo": "Ethiopia Says Sudanese Shelling Killed Scores of Civilians in Metema",
+      "url": "https://www.garoweonline.com/en/world/africa/ethiopia-says-sudanese-shelling-killed-scores-of-civilians-in-metema"
+     },
+     {
+      "nome": "Anadolu (agenzia di Stato turca)",
+      "titolo": "Ethiopia Accuses Sudanese Army Of Killing Scores Of Civilians In Border Town",
+      "url": "http://www.aa.com.tr/en/africa/ethiopia-accuses-sudanese-army-of-killing-scores-of-civilians-in-border-town/4176981"
+     },
+     {
+      "nome": "Amani Africa (Addis Abeba)",
+      "titolo": "The impact of regional fragmentation on peacemaking in Sudan",
+      "url": "https://amaniafrica-et.org/the-impact-of-regional-fragmentation-on-peacemaking-in-sudan"
+     }
+    ]
+   },
+   {
+    "titolo": "Somalia-Stati Uniti: Trump firma l'ordine che vieta ogni rimessa verso la Somalia, nessuna eccezione per le famiglie; Mogadiscio chiede consultazioni urgenti",
+    "sintesi": "Il 30 dicembre il presidente statunitense Donald Trump ha firmato l'ordine esecutivo che vieta qualsiasi pagamento o trasferimento di fondi verso la Somalia dagli o attraverso gli Stati Uniti, o da parte di cittadini, residenti e società americane ovunque si trovino; restano escluse solo le attività del governo americano e gli aiuti o le transazioni commerciali autorizzati dal Tesoro, che con una licenza generale consente le operazioni avviate entro il 30 dicembre e quelle commerciali fino al 3 marzo 2027. La Casa Bianca motiva il divieto con il rischio che il denaro finisca ad al-Shabaab. Il 31 dicembre il ministero degli Esteri somalo ha espresso «grave preoccupazione», chiesto di proteggere le rimesse familiari attraverso canali autorizzati e l'apertura immediata di consultazioni; secondo la Banca centrale le rimesse da tutto il mondo valevano nel 2025 il 24% del PIL.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Casa Bianca (ordine esecutivo)",
+      "titolo": "Addressing Threats to the United States Posed by the Situation in Somalia",
+      "url": "https://whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
+     },
+     {
+      "nome": "Garowe Online (Garowe, vicina al Puntland)",
+      "titolo": "Somalia: Trump Signs Order Banning US Money Transfers to Somalia",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-trump-signs-order-banning-us-money-transfers-to-somalia"
+     },
+     {
+      "nome": "Horseed Media (Somalia, testata privata)",
+      "titolo": "Somalia urges US to reconsider ban on money transfers",
+      "url": "https://horseedmedia.net/en/somalia-urges-us-reconsider-remittance-ban/429862"
+     }
+    ]
+   }
+  ],
+  "id": "2027-01-01_africa"
  }
 ]

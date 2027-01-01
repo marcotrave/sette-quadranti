@@ -1,31 +1,10 @@
 {
- "generato": "2026-12-31T09:53:31.991713+00:00",
+ "generato": "2027-01-01T03:49:25.246419+00:00",
  "giorni": 10,
  "giorni_per_area": {
   "latam": 14
  },
  "voci": [
-  {
-   "area": "africa",
-   "testata": "Ethiopia Insight",
-   "titolo": "Ethiopia’s Grand Strategy Asks Too Much of a Fragile State",
-   "link": "https://www.ethiopia-insight.com/2026/12/21/ethiopias-grand-strategy-asks-too-much-of-a-fragile-state/",
-   "data": "2026-12-21T11:46:06+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "The Conversation Africa",
-   "titolo": "Nigerian citizen status isn’t simple: why people are deported within their own country",
-   "link": "https://theconversation.com/nigerian-citizen-status-isnt-simple-why-people-are-deported-within-their-own-country-297886",
-   "data": "2026-12-21T13:58:22+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "The Conversation Africa",
-   "titolo": "Ambazonia’s independence dreams may be fading, but Cameroon’s Anglophone conflict is far from over",
-   "link": "https://theconversation.com/ambazonias-independence-dreams-may-be-fading-but-cameroons-anglophone-conflict-is-far-from-over-297708",
-   "data": "2026-12-21T13:58:31+00:00"
-  },
   {
    "area": "africa",
    "testata": "Ethiopia Insight",
@@ -197,13 +176,6 @@
   {
    "area": "africa",
    "testata": "Horn Review",
-   "titolo": "Reading China’s Position on Ethiopia’s Maritime Access Amid Regional Faultlines",
-   "link": "https://hornreview.org/2026/12/29/reading-chinas-position-on-ethiopias-maritime-access-amid-regional-faultlines/",
-   "data": "2026-12-29T12:37:26+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Horn Review",
    "titolo": "The Unnamed Enemy in Somalia’s Security press Statement",
    "link": "https://hornreview.org/2026/12/29/the-unnamed-enemy-in-somalias-security-press-statement/",
    "data": "2026-12-29T12:41:33+00:00"
@@ -286,32 +258,25 @@
    "data": "2026-12-31T06:27:44+00:00"
   },
   {
-   "area": "europa",
-   "testata": "ECFR",
-   "titolo": "Systems over strongmen: Why Europe must fill Libya’s diplomatic vacuum",
-   "link": "https://ecfr.eu/article/systems-over-strongmen-why-europe-must-fill-libyas-diplomatic-vacuum/",
-   "data": "2026-12-21T10:08:06+00:00"
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "The Sahel, Nile and Red Sea Terror Corridor and the urgency of Sudanese Peace",
+   "link": "https://hornreview.org/2026/12/31/the-sahel-nile-and-red-sea-terror-corridor-and-the-urgency-of-sudanese-peace-2/",
+   "data": "2026-12-31T13:02:26+00:00"
   },
   {
-   "area": "europa",
-   "testata": "SWP Berlin",
-   "titolo": "Ausbauen, verhandeln oder anwenden? Europas Strategiedebatte zur Künstlichen Intelligenz",
-   "link": "https://www.swp-berlin.org/en/publication/ausbauen-verhandeln-oder-anwenden-europas-strategiedebatte-zur-kuenstlichen-intelligenz",
-   "data": "2026-12-21T13:23:55+00:00"
+   "area": "africa",
+   "testata": "Ethiopia Insight",
+   "titolo": "Ethiopia Risks Dragging Sudan’s War onto Its Own Soil",
+   "link": "https://www.ethiopia-insight.com/2026/12/31/ethiopia-risks-dragging-sudans-war-onto-its-own-soil/",
+   "data": "2026-12-31T14:29:47+00:00"
   },
   {
-   "area": "europa",
-   "testata": "ECFR",
-   "titolo": "Staying on track: How the EU can make the Lobito Corridor outlast Angola’s succession",
-   "link": "https://ecfr.eu/article/staying-on-track-how-the-eu-can-make-the-lobito-corridor-outlast-angolas-succession/",
-   "data": "2026-12-21T14:23:28+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "ECFR",
-   "titolo": "Factory setting: How the EU can make its India deal work",
-   "link": "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/",
-   "data": "2026-12-21T14:49:42+00:00"
+   "area": "africa",
+   "testata": "African Arguments",
+   "titolo": "Madagascar: the new crossroads",
+   "link": "https://africanarguments.org/2026/12/madagascar-the-new-crossroads/?utm_source=rss&utm_medium=rss&utm_campaign=madagascar-the-new-crossroads",
+   "data": "2026-12-31T17:16:36+00:00"
   },
   {
    "area": "europa",
@@ -365,20 +330,6 @@
   {
    "area": "europa",
    "testata": "Le Grand Continent",
-   "titolo": "Cuba : cartographie exclusive des réactions internationales aux frappes de Trump",
-   "link": "https://legrandcontinent.eu/fr/2026/12/29/cuba-cartographie-exclusive-des-reactions-internationales-aux-frappes-de-trump/",
-   "data": "2026-12-29T11:46:36+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "Le Grand Continent",
-   "titolo": "Une majorité d’Américains s’oppose aux frappes de Trump contre Cuba",
-   "link": "https://legrandcontinent.eu/fr/2026/12/29/une-majorite-damericains-soppose-aux-frappes-de-trump-contre-cuba/",
-   "data": "2026-12-29T14:47:34+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "Le Grand Continent",
    "titolo": "La nouvelle figure montante de la génération MAGA",
    "link": "https://legrandcontinent.eu/fr/2026/12/29/la-nouvelle-figure-montante-de-la-generation-maga/",
    "data": "2026-12-29T18:34:23+00:00"
@@ -396,6 +347,20 @@
    "titolo": "De Maduro à Cuba en passant par l’Iran et le Pape, les pics de l’année géopolitique 2026 en un graphique inédit",
    "link": "https://legrandcontinent.eu/fr/2026/12/30/2026-retrospective-dune-annee-geopolitique/",
    "data": "2026-12-30T05:30:00+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "OSW",
+   "titolo": "Christmas ceasefire. Day 1771 of the war",
+   "link": "https://www.osw.waw.pl/en/publikacje/analyses/2026-12-30/christmas-ceasefire-day-1771-war",
+   "data": "2026-12-30T12:00:00+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "OSW",
+   "titolo": "Serbia’s presidential election: Student List candidate wins by a landslide",
+   "link": "https://www.osw.waw.pl/en/publikacje/analyses/2026-12-30/serbias-presidential-election-student-list-candidate-wins-a",
+   "data": "2026-12-30T12:00:00+00:00"
   },
   {
    "area": "europa",
@@ -421,7 +386,7 @@
   {
    "area": "europa",
    "testata": "Le Grand Continent",
-   "titolo": "Les trois mots de l’année 2026 selon le Grand Continent",
+   "titolo": "Les trois mots de l’année 2026",
    "link": "https://legrandcontinent.eu/fr/2026/12/31/les-trois-mots-de-lannee-2026-selon-le-grand-continent/",
    "data": "2026-12-31T05:00:00+00:00"
   },
@@ -433,88 +398,18 @@
    "data": "2026-12-31T05:30:00+00:00"
   },
   {
-   "area": "globale",
-   "testata": "Atlantic Council",
-   "titolo": "The DRC is losing its musical soft power, but the country can regain it",
-   "link": "https://www.atlanticcouncil.org/blogs/africasource/the-drc-is-losing-its-musical-soft-power-but-the-country-can-regain-it/",
-   "data": "2026-12-21T15:13:29+00:00"
+   "area": "europa",
+   "testata": "Le Grand Continent",
+   "titolo": "L’IA a déjà commencé à percer les secrets cryptographiques d’Internet",
+   "link": "https://legrandcontinent.eu/fr/2026/12/31/lia-a-deja-commence-a-percer-les-secrets-cryptographiques-dinternet/",
+   "data": "2026-12-31T15:29:19+00:00"
   },
   {
-   "area": "globale",
-   "testata": "Security Council Report",
-   "titolo": "Secretary-General Selection Process: Consultations and Adoption of a Draft Resolution Recommending a Caretaker Secretary-General*",
-   "link": "https://www.securitycouncilreport.org/whatsinblue/2026/12/secretary-general-selection-process-consultations-and-vote-on-a-draft-resolution-recommending-a-caretaker-secretary-general.php",
-   "data": "2026-12-21T16:05:04+00:00"
-  },
-  {
-   "area": "globale",
-   "testata": "IRIS",
-   "titolo": "Quitus diplomatique pour Eisenkot",
-   "link": "https://www.iris-france.org/quitus-diplomatique-pour-eisenkot/",
-   "data": "2026-12-21T16:10:22+00:00"
-  },
-  {
-   "area": "globale",
-   "testata": "Security Council Report",
-   "titolo": "The International Residual Mechanism for Criminal Tribunals: Vote on Draft Resolutions*",
-   "link": "https://www.securitycouncilreport.org/whatsinblue/2026/12/the-international-residual-mechanism-for-criminal-tribunals-vote-on-draft-resolutions.php",
-   "data": "2026-12-21T18:28:59+00:00"
-  },
-  {
-   "area": "globale",
-   "testata": "Atlantic Council",
-   "titolo": "The road back to democracy in Hungary",
-   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-road-back-to-democracy-in-hungary/",
-   "data": "2026-12-21T19:07:30+00:00"
-  },
-  {
-   "area": "globale",
-   "testata": "Stimson Center",
-   "titolo": "South Asia Infrastructure Tracker Main Dashboard",
-   "link": "https://www.stimson.org/2026/south-asia-infrastructure-tracker-main-dashboard/",
-   "data": "2026-12-21T20:20:31+00:00"
-  },
-  {
-   "area": "globale",
-   "testata": "Stimson Center",
-   "titolo": "Tutorial: How to use the South Asia Infrastructure Tracker Main Dashboard",
-   "link": "https://www.stimson.org/2026/tutorial-how-to-use-the-south-asia-infrastructure-tracker-main-dashboard/",
-   "data": "2026-12-21T20:21:39+00:00"
-  },
-  {
-   "area": "globale",
-   "testata": "Stimson Center",
-   "titolo": "SAIT Frequently Asked Questions",
-   "link": "https://www.stimson.org/2026/sait-frequently-asked-questions/",
-   "data": "2026-12-21T20:21:49+00:00"
-  },
-  {
-   "area": "globale",
-   "testata": "Stimson Center",
-   "titolo": "Methodology for the South Asia Infrastructure Tracker",
-   "link": "https://www.stimson.org/2026/methodology-for-the-south-asia-infrastructure-tracker/",
-   "data": "2026-12-21T20:21:52+00:00"
-  },
-  {
-   "area": "globale",
-   "testata": "Stimson Center",
-   "titolo": "South Asia Infrastructure Tracker Project Impact Screener",
-   "link": "https://www.stimson.org/2026/south-asia-infrastructure-tracker-project-impact-screener/",
-   "data": "2026-12-21T20:30:10+00:00"
-  },
-  {
-   "area": "globale",
-   "testata": "Stimson Center",
-   "titolo": "Tutorial: How to Use the South Asia Infrastructure Tracker Project Impact Screener",
-   "link": "https://www.stimson.org/2026/tutorial-how-to-use-the-south-asia-infrastructure-tracker-project-impact-screener/",
-   "data": "2026-12-21T20:32:08+00:00"
-  },
-  {
-   "area": "globale",
-   "testata": "Atlantic Council",
-   "titolo": "Europe’s phase-out of Russian gas enters its final and toughest phase",
-   "link": "https://www.atlanticcouncil.org/dispatches/europes-phase-out-of-russian-gas-enters-its-final-and-toughest-phase/",
-   "data": "2026-12-21T21:34:32+00:00"
+   "area": "europa",
+   "testata": "Le Grand Continent",
+   "titolo": "L’ère de la singularité logicielle est arrivée",
+   "link": "https://legrandcontinent.eu/fr/2026/12/31/lere-de-la-singularite-logicielle-est-arrivee/",
+   "data": "2026-12-31T17:20:39+00:00"
   },
   {
    "area": "globale",
@@ -631,6 +526,13 @@
   {
    "area": "globale",
    "testata": "Atlantic Council",
+   "titolo": "Politics and geopolitics of the Iran War",
+   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/politics-and-geopolitics-of-the-iran-war/",
+   "data": "2026-12-23T15:00:00+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Atlantic Council",
    "titolo": "The Iran War and an emerging regional order",
    "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-iran-war-and-an-emerging-regional-order/",
    "data": "2026-12-23T15:00:00+00:00"
@@ -640,13 +542,6 @@
    "testata": "Atlantic Council",
    "titolo": "The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran",
    "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-defense-industrial-reset-of-tomorrows-battlefield-lessons-learned-from-the-war-with-iran/",
-   "data": "2026-12-23T15:00:00+00:00"
-  },
-  {
-   "area": "globale",
-   "testata": "Atlantic Council",
-   "titolo": "Politics and geopolitics of the Iran War",
-   "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/politics-and-geopolitics-of-the-iran-war/",
    "data": "2026-12-23T15:00:00+00:00"
   },
   {
@@ -707,13 +602,6 @@
   },
   {
    "area": "globale",
-   "testata": "Stimson Center",
-   "titolo": "Prioritizing Protection of Civilians Across the Future Peace Operations Spectrum",
-   "link": "https://www.stimson.org/2026/prioritizing-protection-of-civilians-across-the-future-peace-operations-spectrum/",
-   "data": "2026-12-24T16:03:34+00:00"
-  },
-  {
-   "area": "globale",
    "testata": "Crisis Group",
    "titolo": "The U.S. and Iran Are at a Stalemate. Here’s a Solution.",
    "link": "https://www.crisisgroup.org/opd/middle-east-north-africa/iran/us-and-iran-are-stalemate-heres-solution",
@@ -732,13 +620,6 @@
    "titolo": "Mon bilan personnel de 2026",
    "link": "https://www.iris-france.org/mon-bilan-personnel-de-2026/",
    "data": "2026-12-28T14:59:42+00:00"
-  },
-  {
-   "area": "globale",
-   "testata": "Stimson Center",
-   "titolo": "Experts React: What the US Military Strikes on Cuba Mean for Regional and Global Security",
-   "link": "https://www.stimson.org/2026/experts-react-what-the-us-military-strikes-on-cuba-mean-for-regional-and-global-security/",
-   "data": "2026-12-28T17:31:35+00:00"
   },
   {
    "area": "globale",
@@ -811,46 +692,11 @@
    "data": "2026-12-30T23:19:58+00:00"
   },
   {
-   "area": "indopacifico",
-   "testata": "The Diplomat",
-   "titolo": "Trump Ties US Troops in Korea to Trade Gap as Lee Visits Mar-a-Lago",
-   "link": "https://thediplomat.com/2026/12/trump-ties-us-troops-in-korea-to-trade-gap-as-lee-visits-mar-a-lago/",
-   "data": "2026-12-21T12:40:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "The Diplomat",
-   "titolo": "The True Costs of Japan’s $65 Billion Energy Push in Bangladesh",
-   "link": "https://thediplomat.com/2026/12/the-true-costs-of-japans-65-billion-energy-push-in-bangladesh/",
-   "data": "2026-12-21T15:09:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "The Diplomat",
-   "titolo": "How Post-Soviet Security Cooperation Enables Transnational Repression",
-   "link": "https://thediplomat.com/2026/12/how-post-soviet-security-cooperation-enables-transnational-repression/",
-   "data": "2026-12-21T16:23:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "The Diplomat",
-   "titolo": "The Anti-corruption Weapon Behind Sara Duterte’s Downfall",
-   "link": "https://thediplomat.com/2026/12/the-anti-corruption-weapon-behind-sara-dutertes-downfall/",
-   "data": "2026-12-21T17:23:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "The Diplomat",
-   "titolo": "Separating Real Security Risks from Hype in China’s Overseas Ports",
-   "link": "https://thediplomat.com/2026/12/separating-real-security-risks-from-hype-in-chinas-overseas-ports/",
-   "data": "2026-12-21T18:35:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "The Diplomat",
-   "titolo": "South Korea’s New Interior Minister Batters the Government’s Approval Ratings",
-   "link": "https://thediplomat.com/2026/12/south-koreas-new-interior-minister-batters-the-governments-approval-ratings/",
-   "data": "2026-12-21T19:43:00+00:00"
+   "area": "globale",
+   "testata": "Atlantic Council",
+   "titolo": "Kremlin-linked tech is Putin’s secret weapon in Russia’s shadow war",
+   "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war/",
+   "data": "2026-12-31T13:28:46+00:00"
   },
   {
    "area": "indopacifico",
@@ -1365,10 +1211,45 @@
   },
   {
    "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "In Malaysia, Anwar and Zahid’s Uneasy Political Marriage Dissolves",
+   "link": "https://thediplomat.com/2026/12/in-malaysia-anwar-and-zahids-uneasy-political-marriage-dissolves/",
+   "data": "2026-12-30T23:55:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "Myanmar Concludes Regional Peace Conferences, Major Armed Groups Stay Away",
+   "link": "https://thediplomat.com/2026/12/myanmar-concludes-regional-peace-conferences-major-armed-groups-stay-away/",
+   "data": "2026-12-31T00:04:00+00:00"
+  },
+  {
+   "area": "indopacifico",
    "testata": "ISEAS Fulcrum",
    "titolo": "Malaysia’s Negeri Sembilan: An Effective Regulatory Model for Sufi Movements and Tarekat Teachings",
    "link": "https://fulcrum.sg/article/commentaries/2026-top-10-malaysias-negeri-sembilan-an-effective-regulatory-model-for-sufi-movements-and-tarekat-teachings-2/",
    "data": "2026-12-31T02:00:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "Indonesian Minister Denies Allowing the Re-export of Frontier Nvidia AI Chips",
+   "link": "https://thediplomat.com/2026/12/indonesian-minister-denies-allowing-the-re-export-of-frontier-nvidia-ai-chips/",
+   "data": "2026-12-31T04:10:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "Can Indonesia Learn From Its Nickel Experience as It Enters the AI Era?",
+   "link": "https://thediplomat.com/2026/12/can-indonesia-learn-from-its-nickel-experience-as-it-enters-the-ai-era/",
+   "data": "2026-12-31T05:17:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "Imprisoned for a Book in Vietnam",
+   "link": "https://thediplomat.com/2027/01/imprisoned-for-a-book-in-vietnam/",
+   "data": "2026-12-31T05:28:00+00:00"
   },
   {
    "area": "indopacifico",
@@ -1378,18 +1259,95 @@
    "data": "2026-12-31T06:00:00+00:00"
   },
   {
-   "area": "latam",
-   "testata": "InSight Crime",
-   "titolo": "Terror Label Fails to Silence Honduras’s Devil’s Cartel",
-   "link": "https://insightcrime.org/news/terror-label-fails-to-silence-hondurass-devils-cartel/",
-   "data": "2026-12-17T17:35:45+00:00"
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "Sheikh Hasina and the Theater of the Absurd",
+   "link": "https://thediplomat.com/2026/12/sheikh-hasina-and-the-theater-of-the-absurd/",
+   "data": "2026-12-31T06:37:00+00:00"
   },
   {
-   "area": "latam",
-   "testata": "Nexos (Messico)",
-   "titolo": "¿Hay de verdad una ola de derecha?",
-   "link": "https://www.nexos.com.mx/hay-de-verdad-una-ola-de-derecha/",
-   "data": "2026-12-17T21:50:25+00:00"
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "Will 2027 Be the Year of Arms Control in Space?",
+   "link": "https://thediplomat.com/2026/12/will-2027-be-the-year-of-arms-control-in-space/",
+   "data": "2026-12-31T13:11:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "Australia Wakes to Middle Power Potential",
+   "link": "https://thediplomat.com/2026/12/australia-wakes-to-middle-power-potential/",
+   "data": "2026-12-31T13:40:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "Is the China-US Trade War About to Restart?",
+   "link": "https://thediplomat.com/2026/12/is-the-china-us-trade-war-about-to-restart/",
+   "data": "2026-12-31T13:51:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "The Middle Corridor to Further Strengthen Sino-Kazakh Relations",
+   "link": "https://thediplomat.com/2026/12/the-middle-corridor-to-further-strengthen-sino-kazakh-relations/",
+   "data": "2026-12-31T14:28:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "Trump’s China-Friendly Remarks May Be Less Than Meets the Eye",
+   "link": "https://thediplomat.com/2026/12/trumps-china-friendly-remarks-may-be-less-than-meets-the-eye/",
+   "data": "2026-12-31T14:29:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "Why Pakistan Established the Defense Industrial Production and Regulatory Authority",
+   "link": "https://thediplomat.com/2027/01/why-pakistan-established-the-defense-industrial-production-and-regulatory-authority/",
+   "data": "2026-12-31T15:04:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "What the US Strike on Cuba Means for Taiwan",
+   "link": "https://thediplomat.com/2027/01/what-the-us-strike-on-cuba-means-for-taiwan/",
+   "data": "2026-12-31T15:20:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "China’s Expanding Hollywood Censorship, From ‘Kundun’ to ‘Dune’",
+   "link": "https://thediplomat.com/2027/01/chinas-expanding-hollywood-censorship-from-kundun-to-dune/",
+   "data": "2026-12-31T15:28:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "China-US Relations in 2026: Surprises and the Status Quo",
+   "link": "https://thediplomat.com/2027/01/china-us-relations-in-2026-surprises-and-the-status-quo/",
+   "data": "2026-12-31T16:18:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "Deadly Avalanche Swallows an Entire Village in Indian Kashmir",
+   "link": "https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir/",
+   "data": "2026-12-31T17:38:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "Don’t Be Fooled by Political Gridlock – Taiwanese Will Fight for Taiwan",
+   "link": "https://thediplomat.com/2027/01/dont-be-fooled-by-political-gridlock-taiwanese-will-fight-for-taiwan/",
+   "data": "2026-12-31T17:45:00+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "The Diplomat",
+   "titolo": "A Page in the History Book Kazakhstan Would Have Us Forget",
+   "link": "https://thediplomat.com/2027/01/a-page-in-the-history-book-kazakhstan-would-have-us-forget/",
+   "data": "2027-01-01T18:32:00+00:00"
   },
   {
    "area": "latam",
@@ -1492,13 +1450,6 @@
   {
    "area": "latam",
    "testata": "Latinoamérica21",
-   "titolo": "Las elecciones españolas vistas desde América Latina: cuatro lecciones para el ciclo de 2027",
-   "link": "https://latinoamerica21.com/es/las-elecciones-espanolas-vistas-desde-america-latina-cuatro-lecciones-para-el-ciclo-de-2027/",
-   "data": "2026-12-22T12:00:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Latinoamérica21",
    "titolo": "Negociar juntos o por separado: el dilema de las uniones aduaneras",
    "link": "https://latinoamerica21.com/es/negociar-juntos-o-por-separado-el-dilema-de-las-uniones-aduaneras/",
    "data": "2026-12-22T18:00:00+00:00"
@@ -1595,18 +1546,11 @@
    "data": "2026-12-30T20:00:00+00:00"
   },
   {
-   "area": "mena",
-   "testata": "New Lines Magazine",
-   "titolo": "Myanmar’s Scam Factories Are Running on Trafficked Workers",
-   "link": "https://newlinesmag.com/reportage/myanmars-scam-factories-are-running-on-trafficked-workers/",
-   "data": "2026-12-21T11:13:49+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "New Lines Magazine",
-   "titolo": "Anything To Declare? The 2026 Christmas Episode",
-   "link": "https://newlinesmag.com/podcast/anything-to-declare-the-2026-christmas-episode/",
-   "data": "2026-12-21T11:14:26+00:00"
+   "area": "latam",
+   "testata": "Latinoamérica21",
+   "titolo": "Latinoamérica y la política del dedo acusador",
+   "link": "https://latinoamerica21.com/es/latinoamerica-y-la-politica-del-dedo-acusador/",
+   "data": "2026-12-31T12:00:00+00:00"
   },
   {
    "area": "mena",
@@ -1772,20 +1716,6 @@
   {
    "area": "mena",
    "testata": "Al Majalla (Londra, proprietà saudita)",
-   "titolo": "Iran faces a year of big questions and big choices",
-   "link": "https://en.majalla.com/node/335080/politics/iran-faces-year-big-questions-and-big-choices",
-   "data": "2026-12-30T06:00:15+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Majalla (Londra, proprietà saudita)",
-   "titolo": "Old lessons apply to today’s battle to overcome factionalism",
-   "link": "https://en.majalla.com/node/335081/opinion/old-lessons-apply-today%E2%80%99s-battle-overcome-factionalism",
-   "data": "2026-12-30T06:00:19+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Majalla (Londra, proprietà saudita)",
    "titolo": "Starlink in Syria and Lebanon: satellite salvation, data dilemma",
    "link": "https://en.majalla.com/node/335082/business-economy/starlink-syria-and-lebanon-satellite-salvation-data-dilemma",
    "data": "2026-12-30T06:00:28+00:00"
@@ -1807,30 +1737,9 @@
   {
    "area": "mena",
    "testata": "Amwaj.media",
-   "titolo": "What lies ahead for Yemen’s southern Transitional council?",
-   "link": "https://amwaj.media/en/article/what-lies-ahead-for-yemens-southern-transitional-council",
-   "data": "2026-12-30T13:17:50+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Amwaj.media",
    "titolo": "Baghdad moves against another ally of Iran as Zaidi meets Kata'ib Hezbollah chief",
    "link": "https://amwaj.media/en/media-monitor/baghdad-moves-against-another-ally-of-iran-as-zaidi-meets-kataib-hezbollah-chief",
    "data": "2026-12-30T17:42:21+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Amwaj.media",
-   "titolo": "Controversy over ‘secret meeting’ reflects Iranian division over US engagement",
-   "link": "https://amwaj.media/en/media-monitor/controversy-over-secret-meeting-reflects-iranian-division-over-us-engagement",
-   "data": "2026-12-31T01:29:02+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Amwaj.media",
-   "titolo": "Can Tehran help Iraqi Kurdish leaders counter Baghdad?",
-   "link": "https://amwaj.media/en/article/can-tehran-help-iraqi-kurdish-leaders-counter-baghdad",
-   "data": "2026-12-31T01:58:49+00:00"
   },
   {
    "area": "mena",
@@ -1875,74 +1784,67 @@
    "data": "2026-12-31T06:01:20+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Council on Foreign Relations",
-   "titolo": "What the Next Congress Can Do About Trump’s Tariffs",
-   "link": "https://www.cfr.org/articles/what-the-next-congress-can-do-about-trumps-tariffs",
-   "data": "2026-12-21T12:00:00+00:00"
+   "area": "mena",
+   "testata": "Amwaj.media",
+   "titolo": "Can Tehran help Iraqi Kurdish leaders counter Baghdad?",
+   "link": "https://amwaj.media/en/article/can-tehran-help-iraqi-kurdish-leaders-counter-baghdad",
+   "data": "2026-12-31T10:34:24+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Council on Foreign Relations",
-   "titolo": "What Trump Should Do With His Final Two Years in Office",
-   "link": "https://www.cfr.org/articles/what-trump-should-do-with-his-final-two-years-in-office",
-   "data": "2026-12-21T12:41:23+00:00"
+   "area": "mena",
+   "testata": "New Lines Magazine",
+   "titolo": "Netflix’s ‘Ethos’ Returns to a More Fearful Turkey",
+   "link": "https://newlinesmag.com/review/netflixs-ethos-returns-to-a-more-fearful-turkey/",
+   "data": "2026-12-31T10:52:03+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Council on Foreign Relations",
-   "titolo": "How I Got My Career in Foreign Policy: Elliot Ackerman",
-   "link": "https://www.cfr.org/articles/how-i-got-my-career-in-foreign-policy-elliot-ackerman",
-   "data": "2026-12-21T15:39:33+00:00"
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "2027… A Year To Test The Gulf’s Economic Recovery",
+   "link": "https://en.majalla.com/Video/2027%E2%80%A6-year-test-gulf%E2%80%99s-economic-recovery",
+   "data": "2026-12-31T14:11:04+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "War on the Rocks",
-   "titolo": "A Conversation with Cameron Stanley on AI and the Next Generation of War",
-   "link": "https://warontherocks.com/a-conversation-with-cameron-stanley-on-ai-and-the-next-generation-of-war/",
-   "data": "2026-12-21T18:23:33+00:00"
+   "area": "mena",
+   "testata": "Amwaj.media",
+   "titolo": "Controversy over ‘secret meeting’ reflects Iranian division over US engagement",
+   "link": "https://amwaj.media/en/media-monitor/controversy-over-secret-meeting-reflects-iranian-division-over-us-engagement",
+   "data": "2026-12-31T18:57:04+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "War on the Rocks",
-   "titolo": "At Year’s End, How Much Ukrainian Endurance Is Left?",
-   "link": "https://warontherocks.com/at-years-end-how-much-ukrainian-endurance-is-left/",
-   "data": "2026-12-21T19:15:18+00:00"
+   "area": "mena",
+   "testata": "Amwaj.media",
+   "titolo": "Can Baghdad's air defense umbrella bring Big Oil back to Iraqi Kurdistan?",
+   "link": "https://amwaj.media/en/article/can-baghdads-air-defense-umbrella-bring-us-oil-back-to-iraqi-kurdistan",
+   "data": "2026-12-31T19:18:53+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Responsible Statecraft (Quincy)",
-   "titolo": "After killing defense bill, Dems have a historic opportunity",
-   "link": "https://responsiblestatecraft.org/ndaa-defense-bill-senate-vote/",
-   "data": "2026-12-21T20:43:32+00:00"
+   "area": "mena",
+   "testata": "Amwaj.media",
+   "titolo": "Old News: Iraq expels thousands of ‘Iranians’ as rift with Iran deepens",
+   "link": "https://amwaj.media/en/article/old-news-iraq-expels-thousands-of-iranians-as-rift-with-iran-deepens",
+   "data": "2026-12-31T21:22:16+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Council on Foreign Relations",
-   "titolo": "Ten Most Significant World Events in 2026",
-   "link": "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026",
-   "data": "2026-12-21T22:07:49+00:00"
+   "area": "mena",
+   "testata": "Amwaj.media",
+   "titolo": "Baghdad’s apparent U-turn on Iraqi Kurdistan’s gateways leaves control uncertain",
+   "link": "https://amwaj.media/en/media-monitor/baghdads-apparent-u-turn-on-iraqi-kurdistans-gateways-leaves-control-uncertain",
+   "data": "2026-12-31T22:15:23+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Council on Foreign Relations",
-   "titolo": "AI Hackers, Hormuz, and a “Godzilla” El Niño: The Energy Outlook for 2027",
-   "link": "https://www.cfr.org/podcasts/spillover/ai-hackers-hormuz-and-a-godzilla-el-nino-the-energy-outlook-for-2027",
-   "data": "2026-12-22T00:00:00+00:00"
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "Ten poems to end 2026 and begin 2027",
+   "link": "https://en.majalla.com/node/335119/culture-social-affairs/ten-poems-end-2026-and-begin-2027",
+   "data": "2026-12-31T22:15:25+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Macdonald-Laurier Institute (Ottawa, conservatore)",
-   "titolo": "Supreme Court hunt for ‘racial profiling’ puts neutral laws across Canada on notice: Maxime St-Hilaire in the National Post",
-   "link": "https://macdonaldlaurier.ca/supreme-court-hunt-for-racial-profiling-puts-neutral-laws-across-canada-on-notice-maxime-st-hilaire-in-the-national-post/",
-   "data": "2026-12-22T00:46:10+00:00"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "Macdonald-Laurier Institute (Ottawa, conservatore)",
-   "titolo": "Ottawa can’t court Beijing and close a deal with Washington: Daniel Dorman and Jamie Tronnes in Real Clear World",
-   "link": "https://macdonaldlaurier.ca/ottawa-cant-court-beijing-and-close-a-deal-with-washington-daniel-dorman-and-jamie-tronnes-in-real-clear-world/",
-   "data": "2026-12-22T01:32:17+00:00"
+   "area": "mena",
+   "testata": "Amwaj.media",
+   "titolo": "What lies ahead for Yemen’s Southern Transitional Council?",
+   "link": "https://amwaj.media/en/article/what-lies-ahead-for-yemens-southern-transitional-council",
+   "data": "2027-01-01T00:15:07+00:00"
   },
   {
    "area": "nordamerica",
@@ -2332,13 +2234,6 @@
   {
    "area": "nordamerica",
    "testata": "Responsible Statecraft (Quincy)",
-   "titolo": "The 7 best foreign policy books of 2026",
-   "link": "https://responsiblestatecraft.org/best-foreign-policy-books-2026/",
-   "data": "2026-12-30T05:05:04+00:00"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "Responsible Statecraft (Quincy)",
    "titolo": "'Doomsday': a security dilemma wrapped in a holiday blockbuster",
    "link": "https://responsiblestatecraft.org/avengers-doomsday-war/",
    "data": "2026-12-30T05:05:04+00:00"
@@ -2352,6 +2247,13 @@
   },
   {
    "area": "nordamerica",
+   "testata": "Responsible Statecraft (Quincy)",
+   "titolo": "The 7 best foreign policy books of 2026",
+   "link": "https://responsiblestatecraft.org/best-foreign-policy-books-2026/",
+   "data": "2026-12-30T05:05:04+00:00"
+  },
+  {
+   "area": "nordamerica",
    "testata": "Council on Foreign Relations",
    "titolo": "How Renewed Civil War in Yemen Is Deepening the Humanitarian Crisis",
    "link": "https://www.cfr.org/articles/how-renewed-civil-war-in-yemen-is-deepening-the-humanitarian-crisis",
@@ -2360,23 +2262,9 @@
   {
    "area": "nordamerica",
    "testata": "Responsible Statecraft (Quincy)",
-   "titolo": "No, China is not taking Cuba strikes as a cue to attack Taiwan",
+   "titolo": "Is China taking Cuba strikes as a cue to attack Taiwan?",
    "link": "https://responsiblestatecraft.org/china-taiwan-cuba/",
    "data": "2026-12-30T18:33:25+00:00"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "Lawfare",
-   "titolo": "The Year That Was (2026)",
-   "link": "https://www.lawfaremedia.org/article/the-year-that-was-2026",
-   "data": "2026-12-30T19:40:00+00:00"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "Lawfare",
-   "titolo": "Trump Submits to Congress War Powers Report on Cuba Strikes",
-   "link": "https://www.lawfaremedia.org/article/trump-submits-to-congress-war-powers-report-on-cuba-strikes",
-   "data": "2026-12-30T20:34:10+00:00"
   },
   {
    "area": "nordamerica",
@@ -2384,6 +2272,34 @@
    "titolo": "Our Favorite Foreign Policy Charts and Maps of 2026",
    "link": "https://www.cfr.org/articles/our-favorite-foreign-policy-charts-and-maps-of-2026",
    "data": "2026-12-30T21:52:21+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Responsible Statecraft (Quincy)",
+   "titolo": "In 2026, Europe's strategic irrelevance was on full display",
+   "link": "https://responsiblestatecraft.org/european-foreign-policy-2026/",
+   "data": "2026-12-31T05:05:03+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Responsible Statecraft (Quincy)",
+   "titolo": "Israel gets its way as UN peacekeepers set to leave Lebanon",
+   "link": "https://responsiblestatecraft.org/us-israel-lebanon-agreement/",
+   "data": "2026-12-31T05:05:03+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Lawfare",
+   "titolo": "Rational Security: The “Hosts of Past, Present, and Future” Special End-of-Year Edition",
+   "link": "https://www.lawfaremedia.org/article/rational-security--the--hosts-of-past--present--and-future--special-end-of-year-edition",
+   "data": "2026-12-31T17:00:00+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "War on the Rocks",
+   "titolo": "Most Read War on the Rocks Articles of 2026",
+   "link": "https://warontherocks.com/most-read-war-on-the-rocks-articles-of-2026/",
+   "data": "2026-12-31T20:15:38+00:00"
   }
  ]
 }

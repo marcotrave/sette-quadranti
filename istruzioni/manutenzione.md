@@ -107,3 +107,10 @@ sessioni o ricerche "extended", stima il costo e chiedi.
   Canada: tolti i due feed della CBC (non risponde), aggiunti Global News, Policy Options e Macdonald-Laurier. Da
   controllare: se La República e La Nación sommergono la raccolta latam, passare ai loro feed di sezione. Restano da verificare il finanziamento di Ethiopia Insight e, prima di aggiungerli,
   proprietà di Somali Guardian e firme di Sudan War Monitor. Strumento: azione «Cerca feed» con tools/cerca_feed.json.
+
+## Quadro generale (decisione di Marco, 01/01/2027)
+Tre sessioni programmate in più (istruzioni/quadro.md): scrittura sabato 17:13 (trig_01RWakeM1zKrV6W2gRSQiZ5u),
+revisione sabato 18:47 (trig_01HXBQVL2P6Pvf7SoXWXD8NJ), seconda chiamata domenica 12:31 (trig_01HEeyVoGns2wHzQgDZUba3F);
+la pubblicazione delle 6:43 è la sessione dell'editoriale. Primo giro: sabato 9 e domenica 10 gennaio. Da verificare al
+primo giro: che le sessioni programmate possano scrivere nei documenti Claude senza chiedere approvazione e che l'avviso
+a Marco arrivi (notifiche push o email attive per la sessione di revisione).

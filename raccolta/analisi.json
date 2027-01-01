@@ -1,5 +1,5 @@
 {
- "generato": "2027-01-01T03:49:25.246419+00:00",
+ "generato": "2027-01-01T09:56:06.890623+00:00",
  "giorni": 10,
  "giorni_per_area": {
   "latam": 14
@@ -279,6 +279,20 @@
    "data": "2026-12-31T17:16:36+00:00"
   },
   {
+   "area": "africa",
+   "testata": "The Conversation Africa",
+   "titolo": "Lagos and Nairobi are emerging fashion cities. Where do designers find their inspiration?",
+   "link": "https://theconversation.com/lagos-and-nairobi-are-emerging-fashion-cities-where-do-designers-find-their-inspiration-297807",
+   "data": "2027-01-01T06:51:10+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "Ethiopia Insight",
+   "titolo": "Moyale Clashes Expose the Unresolved Politics of Garre Identity",
+   "link": "https://www.ethiopia-insight.com/2027/01/01/moyale-clashes-expose-the-unresolved-politics-of-garre-identity/",
+   "data": "2027-01-01T08:00:00+00:00"
+  },
+  {
    "area": "europa",
    "testata": "OSW",
    "titolo": "Further successful Ukrainian strikes on the Crimean Bridge. Day 1763 of the war",
@@ -410,13 +424,6 @@
    "titolo": "L’ère de la singularité logicielle est arrivée",
    "link": "https://legrandcontinent.eu/fr/2026/12/31/lere-de-la-singularite-logicielle-est-arrivee/",
    "data": "2026-12-31T17:20:39+00:00"
-  },
-  {
-   "area": "globale",
-   "testata": "Crisis Group",
-   "titolo": "Asia’s Military Modernisation: A Special Series",
-   "link": "https://www.crisisgroup.org/sco/asia-pacific/china-united-states/asias-military-modernisation-special-series",
-   "data": "2026-12-22T07:45:07+00:00"
   },
   {
    "area": "globale",
@@ -699,18 +706,11 @@
    "data": "2026-12-31T13:28:46+00:00"
   },
   {
-   "area": "indopacifico",
-   "testata": "The Diplomat",
-   "titolo": "Assessing US-Maldives Ties in 2026",
-   "link": "https://thediplomat.com/2026/12/assessing-us-maldives-ties-in-2026/",
-   "data": "2026-12-22T07:25:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "The Diplomat",
-   "titolo": "Is Pakistan Rethinking its Financial Dependence on China?",
-   "link": "https://thediplomat.com/2026/12/is-pakistan-rethinking-its-financial-dependence-on-china/",
-   "data": "2026-12-22T07:41:00+00:00"
+   "area": "globale",
+   "testata": "Carbon Brief",
+   "titolo": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+   "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+   "data": "2027-01-01T06:00:00+00:00"
   },
   {
    "area": "indopacifico",
@@ -1351,13 +1351,6 @@
   },
   {
    "area": "latam",
-   "testata": "Nexos (Messico)",
-   "titolo": "Caminos de Michoacán",
-   "link": "https://www.nexos.com.mx/caminos-de-michoacan/",
-   "data": "2026-12-18T06:01:48+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Razón Pública",
    "titolo": "De la Espriella: más fuerza pública, menos Estado e inversión social",
    "link": "https://razonpublica.com/de-la-espriella-mas-fuerza-publica-menos-estado-e-inversion-social/",
@@ -1418,13 +1411,6 @@
    "titolo": "Abelardo el gringo",
    "link": "https://razonpublica.com/abelardo-el-gringo/",
    "data": "2026-12-21T17:00:56+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Nexos (Messico)",
-   "titolo": "¿Cómo se podría violar en una casa tan bonita?",
-   "link": "https://www.nexos.com.mx/como-se-podria-violar-en-una-casa-tan-bonita/",
-   "data": "2026-12-21T17:56:20+00:00"
   },
   {
    "area": "latam",
@@ -1526,20 +1512,6 @@
   },
   {
    "area": "latam",
-   "testata": "Nexos (Messico)",
-   "titolo": "No hay un plan en La Habana",
-   "link": "https://www.nexos.com.mx/no-hay-un-plan-en-la-habana/",
-   "data": "2026-12-30T19:25:03+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Nexos (Messico)",
-   "titolo": "¿Cuba libre?",
-   "link": "https://www.nexos.com.mx/cuba-libre/",
-   "data": "2026-12-30T19:35:20+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Latinoamérica21",
    "titolo": "La agresión contra Cuba",
    "link": "https://latinoamerica21.com/es/la-agresion-contra-cuba/",
@@ -1553,11 +1525,74 @@
    "data": "2026-12-31T12:00:00+00:00"
   },
   {
-   "area": "mena",
-   "testata": "Amwaj.media",
-   "titolo": "UAE ex-commander draws ire in Iran amid signs of escalating shadow war",
-   "link": "https://amwaj.media/en/media-monitor/uae-ex-commander-draws-ire-in-iran-amid-signs-of-escalating-shadow-war",
-   "data": "2026-12-22T07:16:12+00:00"
+   "area": "latam",
+   "testata": "Nexos (Messico)",
+   "titolo": "Moneros en su tiempo",
+   "link": "https://www.nexos.com.mx/moneros-en-su-tiempo/",
+   "data": "2027-01-01T06:01:42+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Nexos (Messico)",
+   "titolo": "Solís",
+   "link": "https://www.nexos.com.mx/la-seduccion-populista/",
+   "data": "2027-01-01T06:01:45+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Nexos (Messico)",
+   "titolo": "Boligán",
+   "link": "https://www.nexos.com.mx/boligan-3/",
+   "data": "2027-01-01T06:01:46+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Nexos (Messico)",
+   "titolo": "Elena Ospina",
+   "link": "https://www.nexos.com.mx/elena-ospina-4/",
+   "data": "2027-01-01T06:01:50+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Nexos (Messico)",
+   "titolo": "Elena Ospina",
+   "link": "https://www.nexos.com.mx/elena-ospina/",
+   "data": "2027-01-01T06:01:51+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Nexos (Messico)",
+   "titolo": "Volcanes nevados",
+   "link": "https://www.nexos.com.mx/volcanes-nevados/",
+   "data": "2027-01-01T06:01:52+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Nexos (Messico)",
+   "titolo": "Magú",
+   "link": "https://www.nexos.com.mx/magu-2/",
+   "data": "2027-01-01T06:01:53+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Nexos (Messico)",
+   "titolo": "Popular entre la tropa: Salvador Novo como Adela",
+   "link": "https://www.nexos.com.mx/popular-entre-la-tropa-salvador-novo-como-adela/",
+   "data": "2027-01-01T06:01:55+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Nexos (Messico)",
+   "titolo": "La Odisea de Nolan",
+   "link": "https://www.nexos.com.mx/la-odisea-de-nolan/",
+   "data": "2027-01-01T06:01:57+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Nexos (Messico)",
+   "titolo": "Camdelafu",
+   "link": "https://www.nexos.com.mx/camdelafu/",
+   "data": "2027-01-01T07:01:05+00:00"
   },
   {
    "area": "mena",
@@ -1715,20 +1750,6 @@
   },
   {
    "area": "mena",
-   "testata": "Al Majalla (Londra, proprietà saudita)",
-   "titolo": "Starlink in Syria and Lebanon: satellite salvation, data dilemma",
-   "link": "https://en.majalla.com/node/335082/business-economy/starlink-syria-and-lebanon-satellite-salvation-data-dilemma",
-   "data": "2026-12-30T06:00:28+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Majalla (Londra, proprietà saudita)",
-   "titolo": "Do world leaders avoid leaving their DNA behind?",
-   "link": "https://en.majalla.com/node/335083/science-technology/do-world-leaders-avoid-leaving-their-dna-behind",
-   "data": "2026-12-30T06:00:34+00:00"
-  },
-  {
-   "area": "mena",
    "testata": "New Lines Magazine",
    "titolo": "The Curious History of Alexandria’s New Year’s Eve Ritual",
    "link": "https://newlinesmag.com/essays/the-curious-history-of-alexandrias-new-years-eve-ritual/",
@@ -1740,13 +1761,6 @@
    "titolo": "Baghdad moves against another ally of Iran as Zaidi meets Kata'ib Hezbollah chief",
    "link": "https://amwaj.media/en/media-monitor/baghdad-moves-against-another-ally-of-iran-as-zaidi-meets-kataib-hezbollah-chief",
    "data": "2026-12-30T17:42:21+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Majalla (Londra, proprietà saudita)",
-   "titolo": "Arabic poetry in 2026: verse in the face of turbulent times",
-   "link": "https://en.majalla.com/node/335098/culture-social-affairs/arabic-poetry-2026-verse-face-turbulent-times",
-   "data": "2026-12-31T06:00:21+00:00"
   },
   {
    "area": "mena",
@@ -1782,13 +1796,6 @@
    "titolo": "Gaza in 2027: awaiting a new start amid a post-war power battle",
    "link": "https://en.majalla.com/node/335103/politics/gaza-2027-awaiting-new-start-amid-post-war-power-battle",
    "data": "2026-12-31T06:01:20+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Amwaj.media",
-   "titolo": "Can Tehran help Iraqi Kurdish leaders counter Baghdad?",
-   "link": "https://amwaj.media/en/article/can-tehran-help-iraqi-kurdish-leaders-counter-baghdad",
-   "data": "2026-12-31T10:34:24+00:00"
   },
   {
    "area": "mena",
@@ -1847,25 +1854,32 @@
    "data": "2027-01-01T00:15:07+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Responsible Statecraft (Quincy)",
-   "titolo": "If Eisenkot wants to win over Trump, he should start with Syria",
-   "link": "https://responsiblestatecraft.org/eisenkot-trump/",
-   "data": "2026-12-22T05:05:03+00:00"
+   "area": "mena",
+   "testata": "Amwaj.media",
+   "titolo": "Can Tehran help Iraqi Kurdish leaders counter Baghdad?",
+   "link": "https://amwaj.media/en/article/can-tehran-help-iraqi-kurdish-leaders-counter-baghdad",
+   "data": "2027-01-01T05:44:04+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Responsible Statecraft (Quincy)",
-   "titolo": "Sudan truce is meaningless unless Rubio pressures friends fueling it",
-   "link": "https://responsiblestatecraft.org/sudan-ceasefire-uae/",
-   "data": "2026-12-22T05:05:03+00:00"
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "The Houthis are not the only ones now using drones in Yemen",
+   "link": "https://en.majalla.com/node/335120/politics/houthis-are-not-only-ones-now-using-drones-yemen",
+   "data": "2027-01-01T06:00:09+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Responsible Statecraft (Quincy)",
-   "titolo": "Trump may own the swamp but he doesn't quite control it",
-   "link": "https://responsiblestatecraft.org/us-foreign-policy-2026/",
-   "data": "2026-12-22T05:05:03+00:00"
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "A new Israeli leader means the chance of a reset with Türkiye",
+   "link": "https://en.majalla.com/node/335121/politics/new-israeli-leader-means-chance-reset-t%C3%BCrkiye",
+   "data": "2027-01-01T06:00:17+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "Egyptian foreign minister: we are open to security coordination with Syria",
+   "link": "https://en.majalla.com/node/335122/politics/egyptian-foreign-minister-we-are-open-security-coordination-syria",
+   "data": "2027-01-01T06:00:31+00:00"
   },
   {
    "area": "nordamerica",
@@ -2300,6 +2314,27 @@
    "titolo": "Most Read War on the Rocks Articles of 2026",
    "link": "https://warontherocks.com/most-read-war-on-the-rocks-articles-of-2026/",
    "data": "2026-12-31T20:15:38+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Responsible Statecraft (Quincy)",
+   "titolo": "Attacks on Cuba even less popular than first days of Iran war",
+   "link": "https://responsiblestatecraft.org/cuba-attacks-polling/",
+   "data": "2027-01-01T05:05:05+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "Responsible Statecraft (Quincy)",
+   "titolo": "Cuba marks new year, new phase of Vance-Rubio proxy war",
+   "link": "https://responsiblestatecraft.org/rubio-vance-2028-war/",
+   "data": "2027-01-01T05:05:05+00:00"
+  },
+  {
+   "area": "nordamerica",
+   "testata": "War on the Rocks",
+   "titolo": "Old Advice on Technology for a New Year",
+   "link": "https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/",
+   "data": "2027-01-01T09:00:09+00:00"
   }
  ]
 }

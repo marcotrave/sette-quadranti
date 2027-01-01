@@ -1,6 +1,82 @@
 [
  {
   "data": "2027-01-01",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti-Cuba: Trump ordina al dipartimento della Giustizia di applicare la legge anticomunista del 1954 a chi è «coinvolto» con il governo cubano, i giuristi la ritengono incostituzionale",
+    "sintesi": "Con un memorandum presidenziale del 31 dicembre indirizzato al procuratore generale Todd Blanche, al segretario di Stato, alla direttrice dell'intelligence nazionale, al consigliere per la sicurezza nazionale e al direttore della CIA, il presidente statunitense Donald Trump chiede di stabilire se il Communist Control Act del 1954 possa applicarsi a «persone e organizzazioni coinvolte con il regime comunista cubano» e di dare priorità alla sua applicazione, «nel rispetto di tutte le garanzie costituzionali». Il testo non nomina nessuno, non fissa scadenze e non definisce che cosa significhi «coinvolte». Esperti di libertà di espressione ricordano che nel 1973 un tribunale federale dell'Arizona ha dichiarato incostituzionali le norme che mettevano fuori legge il Partito comunista; l'organizzazione FIRE ha annunciato che contrasterà ogni uso della legge contro opinioni politiche.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "Casa Bianca (memorandum presidenziale)",
+      "titolo": "Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime"
+     },
+     {
+      "nome": "Politico",
+      "titolo": "White House looks at using Cold War-era law to punish allies of Cuban government",
+      "url": "http://www.politico.com/news/2026/12/31/white-house-looks-at-using-cold-war-era-law-to-punish-allies-of-cuban-government-01232115"
+     },
+     {
+      "nome": "The Guardian",
+      "titolo": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "url": "http://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-Canada: Trump porta al 35% i dazi su auto e componenti canadesi, meno del 50% minacciato; Carney: violazione dell'accordo nordamericano",
+    "sintesi": "Il 31 dicembre il presidente statunitense Donald Trump ha firmato un proclama che alza dal 25 al 35% i dazi della sezione 232 su autovetture e componenti principali canadesi; per i prodotti conformi all'accordo tra Stati Uniti, Messico e Canada il dazio si applica solo al contenuto non statunitense, ed entrerà in vigore entro una settimana dalla pubblicazione di un avviso del dipartimento del Commercio non ancora uscita. La Casa Bianca motiva la misura con la sicurezza nazionale e con i dazi canadesi sulle auto americane. Il premier canadese Mark Carney l'ha definita «del tutto ingiustificata» e contraria agli obblighi dell'accordo, ricordando che il settore impiega 125.000 lavoratori in Canada, 800.000 in Messico e un milione negli Stati Uniti, e ha annunciato contromisure se sarà applicata.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "CBC",
+      "titolo": "White House hikes tariffs on Canadian automobiles, parts to 35%",
+      "url": "https://www.cbc.ca/news/world/white-house-hikes-tariffs-on-canadian-automobiles-parts-to-35-9.7478575"
+     },
+     {
+      "nome": "Ufficio del primo ministro canadese (comunicato)",
+      "titolo": "Statement by Prime Minister Carney on proposed U.S. auto tariffs",
+      "url": "https://www.newswire.ca/news-releases/statement-by-prime-minister-carney-on-proposed-u-s-auto-tariffs-873836277.html"
+     },
+     {
+      "nome": "AP",
+      "titolo": "Trump boosts tariff on autos from Canada to 35% from 25%",
+      "url": "https://apnews.com/article/trump-autos-canada-tariffs-19cc3ebc5afa68049d39ff267957380b"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-Cuba: il Pentagono ordina al Comando Sud di aggiornare i piani contro una rappresaglia cubana su Guantánamo; Trump conferma un'allerta israeliana sui droni che la CIA non avalla",
+    "sintesi": "Secondo The Hill e NBC, il dipartimento della Difesa ha chiesto al Comando Sud (SOUTHCOM) di rivedere i piani di contingenza a breve termine per una possibile rappresaglia cubana contro la base di Guantánamo o altri mezzi americani nella regione e, secondo un funzionario citato da NBC, di preparare scenari di lungo periodo per un eventuale collasso del governo dell'Avana. Il 31 dicembre il presidente Donald Trump ha confermato a NBC di essere stato informato di un'intelligence israeliana secondo cui droni cubani avrebbero potuto colpire Mar-a-Lago, minimizzando il pericolo; secondo la Reuters quell'informazione, risalente al 2025, parlava di droni forniti dall'Iran e non è stata confermata dall'intelligence americana, che in una valutazione della CIA esclude che i droni cubani possano raggiungere gli Stati Uniti continentali.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "The Hill",
+      "titolo": "U.S. Southern Command prepares for potential Cuban retaliation",
+      "url": "http://thehill.com/policy/defense/6310173-pentagon-orders-southcom-contingency-plans"
+     },
+     {
+      "nome": "Al-Monitor (testo Reuters)",
+      "titolo": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
+      "url": "https://www.al-monitor.com/originals/2026/12/trump-says-he-was-briefed-israeli-intelligence-cuban-drones-could-target-florida"
+     },
+     {
+      "nome": "Times of Israel",
+      "titolo": "Trump says he was briefed on Israeli intel that Cuban drones could target Mar-a-Lago",
+      "url": "https://www.timesofisrael.com/liveblog_entry/trump-says-he-was-briefed-on-israeli-intel-that-cuban-drones-could-target-mar-a-lago"
+     }
+    ]
+   }
+  ],
+  "id": "2027-01-01_nordamerica"
+ },
+ {
+  "data": "2027-01-01",
   "area": "mena",
   "voci": [
    {

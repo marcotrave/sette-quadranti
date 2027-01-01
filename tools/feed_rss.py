@@ -24,6 +24,8 @@ SITO = 'https://settequadranti.it/'
 ROMA = ZoneInfo('Europe/Rome')
 AVVERTENZA = ('Editoriale redatto con un sistema di intelligenza artificiale e pubblicato senza revisione umana '
               'preventiva. Le fonti e le eventuali rettifiche sono sul sito.')
+AVVERTENZA_QUADRO = ('Il Quadro generale della domenica: redatto con un sistema di intelligenza artificiale, letto e '
+                     'approvato dal curatore prima della pubblicazione. Le fonti e le eventuali rettifiche sono sul sito.')
 
 
 def valutati():
@@ -47,7 +49,7 @@ def genera():
         parti = [e.get('sommario') or '']
         for r in sorted((r for r in rett if r.get('tipo') == 'editoriale' and r.get('doc') == d), key=lambda r: r['data']):
             parti.append(f"Rettifica del {r['data'][8:10]}/{r['data'][5:7]}: {r.get('cosa', '')}")
-        parti.append(AVVERTENZA)
+        parti.append(AVVERTENZA_QUADRO if e.get('genere') == 'quadro' else AVVERTENZA)
         voci.append(f'''  <item>
    <title>{escape(e.get('titolo', ''))}</title>
    <link>{SITO}#ed-{d}</link>

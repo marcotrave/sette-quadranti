@@ -144,7 +144,8 @@ compreso); indopacifico (Cina, Taiwan, Giappone, Coree, Asia meridionale e sud-o
 nordamerica (Stati Uniti e Canada, anche i temi del confine col Messico come questione USA); latam (America Latina e
 Caraibi, Messico e Cuba compresi); africa (Africa subsahariana); globale ("Ordine globale": istituzioni internazionali,
 ONU, G7/G20, energia, commercio, non proliferazione, clima come geopolitica).
-Rotazione dell'editoriale (fissa): domenica globale, lunedì europa, martedì mena, mercoledì indopacifico, giovedì
+Rotazione dell'editoriale (fissa): domenica globale (dal 10/01/2027 il Quadro generale, istruzioni/quadro.md),
+lunedì europa, martedì mena, mercoledì indopacifico, giovedì
 nordamerica, venerdì latam, sabato africa.
 
 ## Stato

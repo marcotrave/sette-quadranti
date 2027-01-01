@@ -12,6 +12,7 @@ Uso:
   python3 tools/salva.py notizie 2026-08-01_africa --cancella        # cancella il documento
   python3 tools/salva.py stato - --unisci < campi.json               # aggiorna lo stato (solo i campi dati)
   python3 tools/salva.py --controlla                                 # verifica tutti i file
+  python3 tools/salva.py --prova-quadro /tmp/quadro.json             # controlla una bozza del Quadro generale
   python3 tools/salva.py rettifiche 2027-01-02_2026-12-21 - < r.json # registra una rettifica (regola in comuni.md)
      r.json = {"data": "2027-01-02", "tipo": "editoriale|notizie|lettura|crisi", "doc": "<id del documento>",
                "cosa": "che cosa diceva di sbagliato e che cosa dice ora", "fonti": [{"nome", "url"}] (facoltativo)}
@@ -51,6 +52,8 @@ QUANDO_DAL = '2026-12-17'
 # Titolo originale e riga di commento nelle letture: decisione di Marco del 17/12 (art. 70 legge sul diritto d'autore).
 COMMENTO_DAL = '2026-12-18'
 GIORNI_LETTURE = {'latam': 14}  # altrimenti 10
+# Quadro generale al posto del commento domenicale (decisione di Marco, 01/01/2027): istruzioni/quadro.md
+QUADRO_DAL = '2027-01-10'
 DEITTICI = re.compile(r'\b(oggi|ieri|domani|stamattina|stamane|stasera|stanotte|l\'altro ieri|dopodomani)\b', re.I)
 ANTITESI = re.compile(r'\bnon\b[^.]{0,160}?(:\s|\bbensì\b|\bma\b|;\s*ne\b)|\bha smesso di essere\b|\bpiù che\b', re.I)
 INCIPIT_VIETATI = re.compile(r'^(nel medio periodo|nel lungo periodo|in prospettiva|in conclusione|(le|gli|i) (valutazioni|voci|analisi|analisti|fonti|commenti) (raccolt|citat|consultat)|(i fatti|la sequenza|il quadro|il nodo|i vincoli|il dispositivo|il contesto)\b[^.]{0,45}\.)', re.I)
@@ -169,10 +172,11 @@ def domenica(d):
 
 def regole_stile(i, d):
     err = []
-    if domenica(d) and d.get('genere') != 'commento':
-        err.append(f'{i}: la domenica l\'editoriale è un commento d\'autore: aggiungi "genere": "commento"')
-    if not domenica(d) and d.get('genere') == 'commento':
-        err.append(f'{i}: il commento d\'autore è solo domenicale')
+    dom_genere = 'quadro' if str(d.get('data', '')) >= QUADRO_DAL else 'commento'
+    if domenica(d) and d.get('genere') != dom_genere:
+        err.append(f'{i}: la domenica l\'editoriale ha "genere": "{dom_genere}"' + (' (Quadro generale, istruzioni/quadro.md)' if dom_genere == 'quadro' else ' (commento d\'autore)'))
+    if not domenica(d) and d.get('genere') in ('commento', 'quadro'):
+        err.append(f'{i}: il genere "{d.get("genere")}" è solo domenicale')
     tit, som, testo = str(d.get('titolo') or ''), str(d.get('sommario') or ''), str(d.get('testo') or '')
     n = len(tit.split())
     if not 6 <= n <= 10: err.append(f'{i}: titolo di {n} parole (da 6 a 10)')
@@ -313,6 +317,14 @@ def controlla_doc(c, d):
         nf = {int(f.get('n', k + 1)) for k, f in enumerate(d.get('fonti') or [])}
         for n in set(int(x) for x in re.findall(r'\[(\d{1,2})\]', d.get('testo', ''))):
             if n not in nf: err.append(f'{i}: rimando [{n}] senza fonte')
+        ri = d.get('richiama')
+        if ri is not None:
+            if not isinstance(ri, list) or not all(DATA.match(str(x)) and str(x) < str(d.get('data', '')) for x in ri):
+                err.append(f'{i}: "richiama" deve essere una lista di date AAAA-MM-GG di editoriali anteriori')
+            else:
+                esistenti = {x.get('data') for x in carica('editoriali')}
+                for x in ri:
+                    if x not in esistenti: err.append(f'{i}: "richiama" {x}: editoriale inesistente')
         pr = d.get('precedente')
         if pr is not None:
             if not DATA.match(str(pr)) or str(pr) >= str(d.get('data', '')):
@@ -395,6 +407,12 @@ def main(a):
         for c in MENSILI:
             scrivi(c, carica(c))
         print('Migrazione ai file mensili completata.'); return
+    if a[:1] == ['--prova-quadro'] and len(a) == 2:  # controlla una bozza del Quadro generale senza salvarla
+        doc = json.loads(open(a[1], encoding='utf-8').read())
+        doc['id'] = doc.get('data')
+        e = controlla_doc('editoriali', doc) + regole_doc('editoriali', doc)
+        if doc.get('genere') != 'quadro': e.append('manca "genere": "quadro"')
+        print('Non valido:\n' + '\n'.join(e) if e else 'Valido'); sys.exit(1 if e else 0)
     if a[:1] == ['--controlla']:
         e, av = controlla_tutto()
         if av:

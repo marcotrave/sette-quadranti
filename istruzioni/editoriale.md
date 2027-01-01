@@ -176,7 +176,10 @@ Editoriale del Grand Continent sul vertice di Shenzhen (non il registro polemico
 - frasi nominali brevi, come inquadrature, alternate ai periodi lunghi;
 - al massimo un'analogia storica, sempre argomentata: dove regge e dove no.
 
-## Domenica: commento d'autore
+## Domenica: Quadro generale (dal 10/01/2027, decisione di Marco del 01/01/2027)
+Dal 10 gennaio la domenica NON scrivi l'editoriale: leggi per intero istruzioni/quadro.md e fai solo la parte
+PUBBLICAZIONE (il Quadro è stato scritto e rivisto il sabato e Marco lo ha approvato). La sezione che segue vale solo
+fino al 3 gennaio e come riferimento per il registro.
 L'editoriale della domenica (globale) ha "genere": "commento" (lo script lo esige la domenica e lo rifiuta negli altri
 giorni). Ammessi: giudizio dell'autore non attribuito ma argomentato, tesi netta e polemica, ironia, una domanda
 retorica, apertura antitetica, più di un'analogia. Restano: rimandi [n] e almeno 6 fonti, regola sull'Ucraina, carta,

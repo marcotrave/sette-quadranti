@@ -39,7 +39,13 @@ def main(a):
         ok.append(msg)
 
     ed = [e for e in carica('editoriali') if e.get('data') == oggi]
-    if not ed:
+    if not ed and datetime.fromisoformat(oggi).weekday() == 6 and oggi >= '2027-01-10':
+        # Quadro generale (istruzioni/quadro.md): esce solo con l'approvazione di Marco, anche alle 12:31 o per niente
+        try: q = json.load(open(os.path.join(RADICE, 'controlli', 'quadro.json'), encoding='utf-8'))
+        except (OSError, ValueError): q = {}
+        stato = q.get('stato', 'assente') if q.get('domenica') == oggi else 'bozza assente'
+        (avvisi if stato in ('da leggere', 'scritta') else gravi).append(f'Quadro generale di oggi non pubblicato (stato: {stato})')
+    elif not ed:
         gravi.append(f'Editoriale di oggi assente (area di turno: {turno})')
     elif ed[0].get('area') != turno:
         avvisi.append(f'Editoriale di oggi sull\'area {ed[0].get("area")}, ma il turno era {turno}')

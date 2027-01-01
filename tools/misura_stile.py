@@ -25,19 +25,22 @@ IRREG = ('fu furono ebbe ebbero fece fecero disse dissero prese presero chiese c
          'aggiunse aggiunsero raggiunse raggiunsero').split()
 
 
-def testo(arg):
+def documento(arg):
     if arg and os.path.exists(arg):
         t = open(arg, encoding='utf-8').read()
         try:
-            return json.loads(t).get('testo', '')
+            return json.loads(t)
         except ValueError:
-            return t
+            return {'testo': t}
     from salva import carica
     d = arg or datetime.now(ZoneInfo('Europe/Rome')).date().isoformat()
-    return next((e.get('testo', '') for e in carica('editoriali') if e.get('data') == d), '')
+    return next((e for e in carica('editoriali') if e.get('data') == d), {})
 
 
-grezzo = testo(sys.argv[1] if len(sys.argv) > 1 else None)
+doc = documento(sys.argv[1] if len(sys.argv) > 1 else None)
+grezzo = doc.get('testo', '') or ''
+# Quadro generale della domenica (istruzioni/quadro.md): 1.100-1.400 parole, almeno 7 frasi brevi
+MIN, MAX, BREVI = (1100, 1400, 7) if doc.get('genere') == 'quadro' else (700, 850, 5)
 t = re.sub(r'\s*\[\d+\]', '', grezzo)
 if not t.strip():
     sys.exit('Editoriale non trovato.')
@@ -45,9 +48,9 @@ frasi = [x for x in re.split(r'(?<=[.!?])\s+', t) if x.strip()]
 n = [len(x.split()) for x in frasi]
 tot, media = len(t.split()), sum(n) / len(n)
 brevi, lunghe = sum(x <= 10 for x in n), [x for x in frasi if len(x.split()) > 40]
-print(f'Parole: {tot} (700-850){"" if 700 <= tot <= 850 else "  <<< FUORI MISURA"}')
+print(f'Parole: {tot} ({MIN}-{MAX}){"" if MIN <= tot <= MAX else "  <<< FUORI MISURA"}')
 print(f'Parole per frase, in media: {media:.1f} (18-23){"" if 18 <= media <= 23 else "  <<< FUORI MISURA"}')
-print(f'Frasi di 10 parole o meno: {brevi} su {len(n)} (almeno 5){"" if brevi >= 5 else "  <<< POCHE"}')
+print(f'Frasi di 10 parole o meno: {brevi} su {len(n)} (almeno {BREVI}){"" if brevi >= BREVI else "  <<< POCHE"}')
 print(f'Frasi oltre 40 parole: {len(lunghe)} (nessuna)')
 for x in lunghe:
     print('   <<<', len(x.split()), 'parole:', x[:110] + '…')

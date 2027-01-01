@@ -53,7 +53,10 @@ automatica né i testi a pagamento. Le ricerche restano con WebSearch.
 8. Accuse a persone, aziende e organizzazioni (regola in comuni.md, dal 16/12): cercale nei testi della settimana e
    verificane fonti, attribuzione e stato del procedimento. Se una non rispetta la regola, correggila o toglila e
    segnalala a Marco per prima nel resoconto.
-9. Feed RSS (decisione di Marco, 01/01/2027): python3 tools/feed_rss.py --stampa | head -20 deve mostrare l'editoriale
+9. Quadro generale (istruzioni/quadro.md, dal 10/01/2027): controlli/quadro.json e la nota di stato della domenica;
+   se il Quadro non è uscito, di' a Marco in quale passo si è fermato il giro (scrittura, revisione, approvazione,
+   pubblicazione). Confronta i voti della revisione del sabato con quelli degli editoriali feriali.
+10. Feed RSS (decisione di Marco, 01/01/2027): python3 tools/feed_rss.py --stampa | head -20 deve mostrare l'editoriale
    di ieri; se feed.xml nel repository è fermo o non si legge come XML, dillo a Marco.
    Sito: gh api "repos/marcotrave/sette-quadranti/actions/runs?per_page=10" deve mostrare un "pages build and
    deployment" riuscito oggi (WebFetch sull'indirizzo del sito viene rifiutato).

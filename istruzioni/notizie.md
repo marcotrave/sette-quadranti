@@ -14,6 +14,12 @@ Minimi: per africa, latam, mena e indopacifico ALMENO 12 ricerche, di cui 2 nell
 nome a un'analisi prodotta nella regione ("Amani Africa", "ISS Africa", "Nueva Sociedad", "Latinoamérica21", "Arab
 Reform Initiative", "ISEAS Fulcrum"… con l'argomento); per le altre aree almeno 8. "Non trovato in tempo" non è una
 giustificazione: un'area con una sola voce o senza analisi regionale va motivata nella nota con il numero di ricerche.
+Letture integrali (decisione di Marco, 01/01): in ogni area salvata apri e leggi per intero ALMENO UN articolo (7 letture
+in tutto, già comprese nel budget), scegliendo in quest'ordine: una voce che contiene un'accusa; una voce con fonte unica;
+la voce più importante dell'area. Gli estratti della ricerca non bastano per queste voci: date, cifre, ruoli delle persone
+e smentite si controllano sul testo intero. Leggi con Parallel web_fetch, WebFetch o TinyFish secondo le loro regole; se la
+pagina è bloccata o povera, leggi un'altra fonte della stessa voce (il tentativo fallito conta nel budget). Se in un'area
+non riesci, scrivi nella nota alla voce "Minimi non raggiunti" le letture fatte (es. "letture 6/7, manca mena").
 
 ## Raccolta dei feed
 All'avvio: bash tools/richiedi_raccolta.sh (titoli delle ultime 36 ore da circa 85 testate; attesa massima 5 minuti).

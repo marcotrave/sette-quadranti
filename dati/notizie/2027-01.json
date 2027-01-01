@@ -1,6 +1,87 @@
 [
  {
   "data": "2027-01-01",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Iran: Teheran convoca per il 3 gennaio i ministri degli Esteri di Arabia Saudita, Egitto, Qatar, Turchia e Pakistan, mentre Trump sostiene che non c'è «nulla di imminente»",
+    "sintesi": "Il 31 dicembre il portavoce del ministero degli Esteri iraniano Esmaeil Baghaei ha annunciato alla televisione di Stato che Teheran ospiterà nei prossimi giorni una riunione dei Paesi della regione per costruire un meccanismo di sicurezza «endogeno»; secondo Axios, citato dalla Reuters, e secondo una fonte del ministero al quotidiano kuwaitiano Al-Jarida, i ministri degli Esteri di Qatar, Turchia, Arabia Saudita, Egitto e Pakistan sono attesi domenica 3 gennaio, riproducendo il formato riunito al Forum di Doha del 5 dicembre. La sera stessa il presidente statunitense Donald Trump, dopo la riunione sulla sicurezza a Mar-a-Lago, ha affermato che non c'è «nulla di imminente» contro l'Iran pur accusando Teheran di «comportarsi male», mentre il ministro degli Esteri Abbas Araghchi avvertiva che l'Iran è «pronto alla guerra».",
+    "natura": "voce-ufficiale",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (testo Reuters)",
+      "titolo": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+      "url": "https://www.al-monitor.com/originals/2026/12/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks"
+     },
+     {
+      "nome": "Times of Israel",
+      "titolo": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees as Trump threatens to attack",
+      "url": "https://www.timesofisrael.com/liveblog_entry/iran-to-host-regional-summit-with-egypt-saudi-arabia-among-expected-attendees-as-trump-threatens-to-attack"
+     },
+     {
+      "nome": "Iran International (opposizione, finanziamenti contestati)",
+      "titolo": "Iran plans to host regional security summit in Tehran next week",
+      "url": "https://www.iranintl.com/en/202612314329"
+     }
+    ]
+   },
+   {
+    "titolo": "Libano: una granata ferisce sedici soldati che riaprivano le strade bloccate dai sostenitori di Hezbollah, sessanta deputati chiedono di applicare il monopolio statale delle armi",
+    "sintesi": "Il 31 dicembre, al trentunesimo giorno di proteste contro il rinvio al Consiglio giudiziario del caso degli esplosivi di Dahr al-Baidar e contro il disarmo, sostenitori di Hezbollah hanno bloccato la zona della Banca centrale, la strada dell'aeroporto e decine di incroci di Beirut e dei sobborghi; in serata, secondo l'agenzia ufficiale NNA, una granata lanciata in via Bliss contro i militari che riaprivano la strada ha ferito sedici soldati, due in modo grave. Il giorno prima circa sessanta deputati avevano dato copertura politica al governo del premier Nawaf Salam per far rispettare le decisioni sul monopolio statale delle armi, chiedendo a esercito e forze di sicurezza di intervenire con decisione. Per Michael Young del Carnegie Middle East Center le proteste, condotte senza il sostegno dell'altro partito sciita Amal, mostrano quanto si sia indebolita la posizione del partito.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "Naharnet (Beirut)",
+      "titolo": "Hezbollah supporters block roads in Beirut and suburbs on New Year's Eve",
+      "url": "http://www.naharnet.com/stories/en/324764-hezbollah-supporters-block-roads-in-beirut-and-suburbs-on-new-year-s-eve"
+     },
+     {
+      "nome": "The New Arab (proprietà qatariota)",
+      "titolo": "Hezbollah blocks Beirut roads, grenade injures 16 soldiers",
+      "url": "https://www.newarab.com/news/hezbollah-blocks-beirut-roads-grenade-injures-16-soldiers"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "titolo": "Broad Parliamentary Support for Lebanese Authorities to Enforce State Monopoly on Arms",
+      "url": "https://english.aawsat.com/arab-world/5359056-broad-parliamentary-support-lebanese-authorities-enforce-state-monopoly-arms"
+     },
+     {
+      "nome": "Carnegie Middle East Center (Beirut)",
+      "titolo": "Hezbollah's Position is Eroding",
+      "url": "http://carnegieendowment.org/middle-east/diwan/2026/12/hezbollahs-position-is-increasingly-untenable"
+     }
+    ]
+   },
+   {
+    "titolo": "Israele-Cisgiordania: la Corte suprema definisce «terroristi ebrei» gli autori delle violenze contro i palestinesi e chiede di usare la legge antiterrorismo",
+    "sintesi": "Il 30 dicembre l'Alta corte di giustizia israeliana, con due decisioni interlocutorie scritte dal presidente Isaac Amit su ricorsi degli abitanti dei villaggi palestinesi di Jalud e Burqa nei territori palestinesi occupati, ha scritto che buona parte degli attacchi dei rivoltosi contro palestinesi, soldati e polizia di frontiera può rientrare nella legge antiterrorismo e che è «ora» di usarne i poteri amministrativi, compresa la detenzione senza processo, pur precisando di non fare un accertamento definitivo e senza nominare alcun autore. Nel caso di Jalud la Corte ha ordinato all'esercito di coordinare entro 14 giorni il ritorno dei ricorrenti nelle loro case, rinunciando per ora a direttive operative per dare tempo al nuovo comando unificato contro il «terrorismo ebraico»; il 28 dicembre la Procura di Stato aveva già ammesso davanti alla Corte che alcuni episodi rientrano nella definizione di terrorismo.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Times of Israel",
+      "titolo": "Supreme Court chief: Violent settlers are 'Jewish terrorists,' state must treat them as such",
+      "url": "https://www.timesofisrael.com/supreme-court-chief-violent-settlers-are-jewish-terrorists-state-must-treat-them-as-such"
+     },
+     {
+      "nome": "Ynet",
+      "titolo": "Israel's top judge urges administrative detention over Jewish terror",
+      "url": "https://www.ynetnews.com/article/bjkxbcgfml"
+     },
+     {
+      "nome": "The Jerusalem Post",
+      "titolo": "Supreme Court president urges enforcing law against West Bank violence",
+      "url": "https://www.jpost.com/israel-news/article-919877"
+     }
+    ]
+   }
+  ],
+  "id": "2027-01-01_mena"
+ },
+ {
+  "data": "2027-01-01",
   "area": "latam",
   "voci": [
    {

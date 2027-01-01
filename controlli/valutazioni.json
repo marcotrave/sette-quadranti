@@ -740,5 +740,39 @@
    "Il bilancio di marzo pesa più del voto sui raid"
   ],
   "note": "Titolo pubblicato mantenuto: l'orologio azzerato è un'immagine esatta (ogni notifica riapre i sessanta giorni) e condensa la tesi; le alternative sono più didascaliche o affermano più del testo («campagna»). Fonti: [4][6] su giugno dicono che la risoluzione era non vincolante e la Casa Bianca non l'ha seguita, il testo scrive «l'ha giudicata non vincolante»: imprecisione minore, lasciata. Ricerche: 17 chiamate web, extended 0."
+ },
+ {
+  "data": "2027-01-01",
+  "voti": {
+   "fonti": 4,
+   "completezza": 3,
+   "prospettiva": 5,
+   "struttura": 3,
+   "regole": 3,
+   "stile": 3
+  },
+  "media": 3.5,
+  "giri": 2,
+  "correzioni": [
+   "Completezza: la didascalia della carta citava solo Guatemala e Giamaica fra i contributori della GSF (RFI: la Costa d'Avorio è l'ottavo Paese, c'è anche il Ciad): «Guatemala e Giamaica, che vi contribuiscono con proprie truppe» → «Guatemala e Giamaica, due degli otto Paesi che vi contribuiscono con proprie truppe»",
+   "Struttura: frase che annuncia il paragrafo: «Resta il conto, che San Salvador non rende noto.» → «San Salvador non rende noto il costo.»",
+   "Regole (termine improprio): un agguato non è un incidente: «L'esercito di Bukele è arrivato per un incidente.» → «L'esercito di Bukele è arrivato dopo un agguato.»; di conseguenza «sono scomparsi dopo un'imboscata» → «sono scomparsi durante l'attacco»",
+   "Regole (soggetto sbagliato: il bilancio «chiede»): «il bilancio solleva domande sul modo in cui si è combattuto, e chiede un'indagine indipendente» → «il bilancio solleva domande sul modo in cui si è combattuto; Türk chiede un'indagine indipendente»",
+   "Regole (astratto che agisce / doppio antecedente): «la proroga sarà il primo testo del Consiglio costretto a misurarsi con» → «nel testo della proroga il Consiglio dovrà misurarsi per la prima volta con»",
+   "Regole (qualifica alla prima menzione): «dall'assassinio di Jovenel Moïse» → «dall'assassinio del presidente Jovenel Moïse»; «dello «Scudo delle Americhe»» → «dello «Scudo delle Americhe», la coalizione anticrimine di Washington,» (Reuters: coalizione anticrimine guidata dagli USA)",
+   "Stile: «Nelle offensive di dicembre, però, hanno spinto soprattutto» → «Nelle offensive di dicembre, però, hanno combattuto soprattutto» (calco dal francese «pousser»)",
+   "Stile: «l'esercito di Nayib Bukele, il presidente salvadoregno» → «l'esercito del presidente salvadoregno Nayib Bukele»",
+   "Misura (per restare entro 850 parole): «primo contingente ivoriano schierato fuori dall'Africa» → «primo contingente ivoriano fuori dall'Africa»; «Chiede anzitutto un accordo» → «Chiede un accordo»; «150 feriti, in operazioni con tiri da elicottero» → «150 feriti, con tiri da elicottero»",
+   "Titolo: «A Carrefour combatte un esercito che nessun mandato dell'ONU copre» → «A Haiti combatte un esercito che nessun mandato dell'ONU copre»"
+  ],
+  "non_verificabili": [
+   "[16] El Faro, «La aventura haitiana» (90% dei costi, spesa estranea all'interesse pubblico): non aperta; il 90% è confermato da Reuters [9]"
+  ],
+  "titoli": [
+   "A Haiti combatte un esercito che nessun mandato dell'ONU copre",
+   "Dei morti di Carrefour nessuno risponde al Palazzo di Vetro",
+   "I soldati di Bukele combattono a Haiti fuori dal mandato dell'ONU"
+  ],
+  "note": "Titolo cambiato: Carrefour è un comune della periferia di Port-au-Prince che il lettore colto non riconosce (e che evoca la catena di supermercati), e né titolo né sommario nominavano Haiti; la prima alternativa conserva l'immagine e la tesi del pezzo e si capisce da sola; la seconda ripete l'oscurità del toponimo, la terza è didascalica. Il sommario regge. Fonti verificate: [1] RFI (300 ivoriani, primo contingente fuori dall'Africa, oltre 3.000 uomini: i 5.500 previsti non sono in RFI ma sono l'organico autorizzato, come scrive anche Le Nouvelliste [17]); [3] OHCHR (297 morti e 150 feriti dal 2 al 10 dicembre, elicotteri e droni, indagine indipendente); [13] Axios (messaggio di Howell del 4 novembre, nota del 5, accusa di disinformazione); [9] Reuters (18 ottobre, tetto di 2.500); [14] El Diario de Hoy (sei morti, 389 rientri); [10] Amnesty e nota di Dujarric del 2 novembre; [7] AyiboPost, [2] RFI (Le Cour Grandmaison, accordo del 17 novembre), [11] El Mundo, [12] AP (circa 200, Merlo), [17] Le Nouvelliste: tutte conformi. Difetto minore lasciato: [15] è EFE ripubblicata da Infobae (ripubblicazione di agenzia); l'originale su efe.com non è emerso dalla ricerca. Nessuna accusa di reato a persone. Ricerche: 11 chiamate web, extended 0."
  }
 ]

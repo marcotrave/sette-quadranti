@@ -234,6 +234,87 @@
  },
  {
   "data": "2027-01-01",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "Ucraina-Russia: la tregua di Capodanno regge nel complesso tra accuse reciproche di violazioni, un bambino ucciso a Kharkiv; a Lgov salgono a 23 i morti dell'attacco ucraino della vigilia",
+    "sintesi": "La seconda delle tre tregue di 48 ore mediate da Washington, in vigore dalla sera del 30 dicembre al 1° gennaio, è stata nel complesso rispettata, senza allarmi aerei a Kyiv, ma con violazioni denunciate da entrambe le parti: lo Stato maggiore ucraino ne conta 3.940 russe, soprattutto con droni, il ministero della Difesa russo 420 ucraine pur ammettendo un calo dell'intensità del fuoco; a Kharkiv il sindaco Ihor Terekhov riferisce di un bambino ucciso da un drone russo in un'auto. Secondo il governatore di Kursk Aleksandr Chinštejn e il Comitato investigativo russo, l'attacco ucraino del 30 dicembre su Lgov ha ucciso 23 persone, tra cui una bambina di quattro anni, il bilancio più alto in una città russa da tre anni; Kyiv non ha commentato. Il 31 dicembre si è chiuso lo scambio di 350 prigionieri per parte, un altro è annunciato per il 7 gennaio.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "Meduza (russa indipendente)",
+      "titolo": "Война. 1772-й день. Началось новогоднее перемирие. Накануне ВСУ ударили по Льгову",
+      "url": "https://meduza.io/feature/2026/12/31/voyna"
+     },
+     {
+      "nome": "NOS",
+      "titolo": "Nieuw bestand tussen Rusland en Oekraïne ingegaan, na dag vol wapengekletter",
+      "url": "https://nos.nl/artikel/2645921-nieuw-bestand-tussen-rusland-en-oekraine-ingegaan-na-dag-vol-wapengekletter"
+     },
+     {
+      "nome": "Quartz (testata economica statunitense, dati Reuters e CNN)",
+      "titolo": "Kharkiv mayor says Russian drone killed child during 48-hour ceasefire",
+      "url": "https://qz.com/kharkiv-mayor-russian-drone-killed-child-new-year-ceasefire-123126"
+     },
+     {
+      "nome": "Kyiv Independent (dal feed)",
+      "titolo": "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire",
+      "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina: Zelensky firma la rimozione di Zaluzhnyi da ambasciatore a Londra, l'ex comandante è libero da incarichi mentre i sondaggi lo danno avanti",
+    "sintesi": "Con il decreto 1292/2026 del 31 dicembre il presidente ucraino Volodymyr Zelensky ha sollevato Valerii Zaluzhnyi, comandante in capo fino al febbraio 2024, dagli incarichi di ambasciatore nel Regno Unito e rappresentante presso l'Organizzazione marittima internazionale, dopo le dimissioni presentate il 18 dicembre; per Londra è proposto l'ambasciatore in Danimarca Andrii Yanevskyi. La consigliera di Zaluzhnyi Oksana Torop sostiene che i rapporti con il presidente si erano guastati dopo il suo rifiuto di un progetto politico comune e che erano seguite pressioni; Zelensky aveva detto il 22 dicembre di non conoscerne le ragioni e di ritenere che i consiglieri lo spingano verso la politica. Con la legge marziale le elezioni restano sospese; lo stesso giorno è stato sollevato, a fine mandato, il direttore dell'Ufficio investigativo statale Oleksii Sukhachov.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Zelensky formally dismisses Zaluzhnyi from UK ambassador post",
+      "url": "https://kyivindependent.com/zelensky-formally-dismisses-zaluzhnyi-from-uk-ambassador-post"
+     },
+     {
+      "nome": "BBC News Україна",
+      "titolo": "Президент підписав указ про звільнення Залужного. Що далі",
+      "url": "https://www.bbc.com/ukrainian/articles/c6x22l13078xo"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Zelensky dismisses head of State Investigation Bureau",
+      "url": "https://kyivindependent.com/zelensky-dismisses-head-of-state-investigation-bureau"
+     }
+    ]
+   },
+   {
+    "titolo": "Russia-NATO: secondo un generale dell'Alleanza Mosca porterà fino a 4.000 soldati in più a Kaliningrad, l'Estonia denuncia il ripristino di vecchi aeroporti vicino al confine",
+    "sintesi": "Il 30 dicembre il generale lituano Remigijus Baltrėnas, direttore dello Stato maggiore militare internazionale della NATO, ha dichiarato al portale 15min che la Russia intende inviare a Kaliningrad 3.000-4.000 militari, riportando il contingente a circa 10.000 dopo il dimezzamento seguito all'invasione dell'Ucraina: a suo giudizio un rinforzo di «comunicazione strategica» che non cambia l'equilibrio regionale. Lo stesso giorno il ministro della Difesa estone Martin Herem ha riferito al polacco Wirtualna Polska che Mosca sta ripristinando piste della Seconda guerra mondiale a meno di 200 km dal confine estone, convertibili in meno di un mese in basi di lancio per droni d'attacco, e costruendo infrastrutture sulle isole del golfo di Finlandia.",
+    "natura": "valutazione",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "Kyiv Post",
+      "titolo": "Russia to Deploy Up to 4,000 More Troops to Kaliningrad, NATO Says",
+      "url": "https://www.kyivpost.com/post/94251"
+     },
+     {
+      "nome": "Meduza (russa indipendente)",
+      "titolo": "Estonia prepares its border defenses, saying Russia is restoring World War II-era airfields less than 200 kilometers away",
+      "url": "https://meduza.io/en/news/2026/12/30/estonia-prepares-its-border-defenses-saying-russia-is-restoring-world-war-ii-era-airfields-less-than-200-kilometers-away"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Russia moves to restore World War II-era airfields near Estonian border, minister says",
+      "url": "https://kyivindependent.com/russia-moves-to-restore-world-war-ii-era-airfields-near-estonian-border-minister-says"
+     }
+    ]
+   }
+  ],
+  "id": "2027-01-01_europa"
+ },
+ {
+  "data": "2027-01-01",
   "area": "africa",
   "voci": [
    {

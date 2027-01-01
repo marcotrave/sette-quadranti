@@ -54,7 +54,8 @@ Alla fine di ogni sessione di manutenzione aggiorna "Cose aperte" e pubblica.
    gh api "repos/marcotrave/sette-quadranti/actions/runs?per_page=3" che "pages build and deployment" sia riuscito.
 
 ## Rettifiche ai contenuti
-Correggi solo ciò che è sbagliato, con lo script (documento intero) e un commit "Rettifica: <documento>, <cosa>".
+Correggi solo ciò che è sbagliato, con lo script (documento intero), registra la rettifica pubblica (comuni.md: compare
+nella pagina #rettifiche e in calce al testo) e pubblica con un commit "Rettifica: <documento>, <cosa>".
 Le pagine citate si aprono con WebFetch solo se vengono da una ricerca; altrimenti con Parallel (web_fetch).
 
 ## Piano d'uso

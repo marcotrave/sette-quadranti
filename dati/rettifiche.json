@@ -1,0 +1,35 @@
+[
+ {
+  "data": "2026-12-31",
+  "tipo": "editoriale",
+  "doc": "2026-12-31",
+  "cosa": "Il testo indicava come destinatario della lettera di Trump sugli attacchi a Cuba il solo presidente pro tempore del Senato, Chuck Grassley: la notifica è andata ai presidenti delle due Camere. Sono state riviste anche la presentazione di un esperto citato e una fonte, sostituita con il testo della notifica pubblicato da Lawfare.",
+  "fonti": [
+   {
+    "nome": "Lawfare (Washington)",
+    "url": "https://www.lawfaremedia.org/article/trump-submits-to-congress-war-powers-report-on-cuba-strikes"
+   }
+  ],
+  "id": "2026-12-31_2026-12-31"
+ },
+ {
+  "data": "2026-12-23",
+  "tipo": "lettura",
+  "doc": "2026-12-23_nordamerica",
+  "cosa": "Il riassunto rendeva in modo impreciso i limiti del metodo di localizzazione dei chip descritti dagli autori: la precisione è al meglio di circa 30 chilometri e di norma individua solo il Paese, e i chip già venduti sono coperti solo con aggiornamenti, non esclusi del tutto.",
+  "id": "2026-12-23_2026-12-23_nordamerica"
+ },
+ {
+  "data": "2026-12-23",
+  "tipo": "editoriale",
+  "doc": "2026-12-21",
+  "cosa": "Il testo riportava che a ottobre il presidente romeno Nicușor Dan ammetteva di non poter provare un attacco russo, e ometteva che il 19 dicembre, due giorni prima dell'editoriale, Dan aveva attribuito gli attacchi del 18 dicembre a droni russi partiti dalla Crimea occupata. Il passo è stato corretto e la fonte aggiunta.",
+  "fonti": [
+   {
+    "nome": "Informat.ro (Bucarest)",
+    "url": "https://informat.ro/en/politics/nicusuor-dan-the-drones-that-struck-ships-in-the-black-sea-are-russian-152935"
+   }
+  ],
+  "id": "2026-12-23_2026-12-21"
+ }
+]

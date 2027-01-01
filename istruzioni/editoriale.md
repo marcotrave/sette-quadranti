@@ -101,6 +101,10 @@ scrivere e imitane il passo, non la costruzione né le formule.
   passato prossimo nello stesso episodio.
 - Controllo: python3 tools/misura_stile.py /tmp/ed.json PRIMA di salvare; correggi ciò che è segnato con <<< e giudica
   uno per uno i passati remoti indicati (sono candidati, non errori certi).
+- Affermazioni assolute (decisione di Marco, 01/01/2027): misura_stile.py elenca le frasi con "nessuno", "mai", "per la
+  prima volta", "senza precedenti", "unico", "inedito". Per ciascuna: se la fonte citata dice proprio quello, resta; se
+  la fonte dice meno, limita l'affermazione a ciò che dice ("la prima volta dal 2019", "nessuno dei tre governi", "non
+  è stato pubblicato"); se non c'è fonte, toglila o trovane una. "Nessuno" dedotto dal non aver trovato nulla non vale.
 
 ## Voce e lessico
 - Registro sobrio, analitico, autorevole, come le riviste di studi internazionali (ISPI, AffarInternazionali, Le Grand
@@ -185,7 +189,8 @@ sarcasmo né caricatura.
    (2-3 ricerche) e annotalo.
 2. Controlla se un editoriale precedente ha trattato lo stesso tema (campo "precedente"). Scegli UNA idea portante; approfondisci con 6-10 ricerche (almeno una nella lingua della regione) e 2-3 letture di
    analisi o reportage, almeno una della regione.
-3. Scrivi, con titolo, sommario e carta; poi misura_stile.py e correzioni (vedi "Ritmo e misura").
+3. Scrivi, con titolo, sommario e carta; poi misura_stile.py e correzioni (vedi "Ritmo e misura"), comprese le
+   affermazioni assolute.
    Prima di salvare, controllo delle accuse (decisione di Marco, 26/12): elenca ogni frase che attribuisce a una persona,
    un'azienda, un'organizzazione o uno Stato un reato o una condotta disonorevole (armare un gruppo armato, ospitarne le
    basi, violare sanzioni o embarghi, corruzione, crimini di guerra), anche al condizionale o come sfondo. Per ciascuna

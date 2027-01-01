@@ -15,6 +15,11 @@ git add -A
 if git diff --cached --quiet; then
   echo "Niente da pubblicare."
 else
+  # Rettifiche pubbliche (decisione di Marco, 01/01/2027): un commit "Rettifica…" deve registrarla in dati/rettifiche.json
+  case "$msg" in
+    Rettifica*) git diff --cached --name-only | grep -qx 'dati/rettifiche.json' || {
+      git reset -q; echo "ERRORE: una rettifica va registrata con python3 tools/salva.py rettifiche … (regola in istruzioni/comuni.md)"; exit 7; };;
+  esac
   "${G[@]}" commit -q -m "$msg" || { echo "ERRORE: commit fallito"; exit 4; }
 fi
 

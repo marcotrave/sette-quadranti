@@ -164,6 +164,7 @@ button.more.cont{margin:4px 0 0}
 }
 .coll{margin:12px 0 0;padding-top:8px;border-top:1px dashed var(--rule)}.coll .lab2{font:600 13px "Libre Franklin",sans-serif;color:var(--mute);margin:0 0 4px}
 .coll .row{padding:6px 0}.coll .row h3{font-size:16.5px}
+.rett{border-top:1px solid var(--rule);padding-top:8px}.rt{border-top:1px solid var(--rule);padding:12px 0}.rt h3{margin:2px 0 6px}.rt h3 a{color:var(--ink);cursor:pointer}
 .crc{font:13.5px/1.5 "Libre Franklin",sans-serif;color:var(--mute);margin:14px 0 0}.crc a{color:var(--ink);cursor:pointer}
 mark{background:color-mix(in srgb,var(--acc) 18%,transparent);color:inherit;padding:0 1px}
 .ris{padding:12px 0;border-top:1px solid var(--rule)}.ris h3{margin:2px 0 4px;font:700 18px/1.3 "Playfair Display",Georgia,serif}.ris p{margin:4px 0;font-size:16px}
@@ -223,7 +224,7 @@ details.ld>summary{cursor:pointer;font:600 14px "Libre Franklin",sans-serif;padd
 <main id="view" class="band"><div class="wrap"><p class="note">Caricamento dell'archivio…</p></div></main>
 <footer class="band"><div class="wrap">
 <p>Conservazione: editoriali e letture permanenti; notizie complete per 90 giorni, poi condensate in un sommario settimanale per area; le crisi "in evidenza" mantengono la cronologia intera. Le fonti statali sono marcate come "voce ufficiale" e non valgono come cronaca. <strong>Avvertenza.</strong> Notizie ed editoriali sono selezionati e redatti da un sistema di intelligenza artificiale (Claude, di Anthropic) e pubblicati senza revisione umana preventiva. Ogni affermazione rimanda alla sua fonte: in caso di dubbio fa fede la fonte. <a href="#metodo">Il metodo di lavoro</a>.</p>
-<p id="contatti"><strong>Segnalazioni e rettifiche.</strong> Per segnalare un errore o chiedere una rettifica scrivi a <a href="mailto:settequadrantiadmin@gmail.com">settequadrantiadmin@gmail.com</a>, indicando la data e il titolo del testo. Le segnalazioni sono lette da una persona; gli errori accertati vengono corretti e la correzione resta nella cronologia pubblica del progetto. <a href="privacy.html">Informativa privacy</a>.</p>
+<p id="contatti"><strong>Segnalazioni e rettifiche.</strong> Per segnalare un errore o chiedere una rettifica scrivi a <a href="mailto:settequadrantiadmin@gmail.com">settequadrantiadmin@gmail.com</a>, indicando la data e il titolo del testo. Le segnalazioni sono lette da una persona; gli errori accertati vengono corretti e registrati nella pagina <a href="#rettifiche">Rettifiche</a>. <a href="privacy.html">Informativa privacy</a>.</p>
 </div></footer>
 <script src="risorse/js/d3-7.8.5.min.js"></script>
 <script src="risorse/js/topojson-3.0.2.min.js"></script>
@@ -287,7 +288,7 @@ async function disegnaCarte(){const figs=[...document.querySelectorAll('figure.c
    for(let d=28;!messo&&d<130;d+=8)for(let k=0;!messo&&k<16;k++){const g=Math.PI/2+(k%2?1:-1)*Math.ceil(k/2)*Math.PI/8,cx=p[0]+d*Math.cos(g),cy=p[1]+d*Math.sin(g),x=cx-w/2,y=cy+4,b={x0:x,x1:x+w,y0:y-11,y1:y+4};if(b.x0<4||b.x1>W-4||b.y0<4||b.y1>H-4||posti.some(q=>tocca(b,q))||[0,.2,.4,.6,.8,1].some(k=>[-13,-4,6].some(h=>hi.concat(hi2).some(q=>d3.geoContains(q,proj.invert([x+w*k,y+h]))))))continue;posti.push(b);messo=true;s+=`<line x1="${p[0].toFixed(1)}" y1="${p[1].toFixed(1)}" x2="${cx.toFixed(1)}" y2="${(cy+(cy<p[1]?6:-8)).toFixed(1)}" stroke="#1d1b18" stroke-width=".8"/><text x="${cx.toFixed(1)}" y="${y.toFixed(1)}" class="lb">${esc(name)}</text>`}}
   box.innerHTML=s+'</svg>'}}
 let rzT;addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(()=>{disegnaCarte();disegnaCrisi()},250)});
-const S={ed:[],nw:[],ev:[],so:[],le:[],meta:null,got:{},lost:false,open:null,fa:'',q:'',arch:null};
+const S={ed:[],nw:[],ev:[],so:[],le:[],re:[],meta:null,got:{},lost:false,open:null,fa:'',q:'',arch:null};
 let db=null,dl=null;
 // Editoriali, notizie e letture stanno in un file per mese (dati/<collezione>/AAAA-MM.json) elencati in dati/indice.json.
 // All'apertura si caricano gli ultimi due mesi; il resto quando serve (archivio, ricerca, esportazione).
@@ -315,13 +316,13 @@ const editoriale=(e,full,anteprima)=>{const a=A[e.area]||A.globale,id='e'+e.data
  return `<article class="ed" id="${id}" style="--ac:${a.c}">
 <p class="kick"><span class="dot"></span>${esc(a.nome)} · ${fmt(e.data)}${e.genere==='commento'?' · Commento d\'autore':''}</p>
 <h2>${esc(e.titolo)}</h2>${e.sommario?`<p class="lead">${esc(e.sommario)}</p>`:''}
-${full&&e.carta?figCarta(e):''}${full?`<div class="body">${testo(e.testo,id)}</div>${(()=>{const pr=e.precedente&&S.ed.find(x=>x.data===e.precedente);return e.precedente?`<p class="crc">Riprende l'editoriale di ${esc(fmt(e.precedente))}: <a href="#ed-${esc(e.precedente)}">${pr?'«'+esc(pr.titolo)+'»':'leggilo nell\'archivio'}</a></p>`:''})()}${(e.fonti||[]).length?`<ol class="fonti">${e.fonti.map((f,i)=>{const n=f.n||i+1;return `<li id="${id}-f${n}" value="${n}">${fonte(f)}</li>`}).join('')}</ol>`:''}${(()=>{const cc=crisiDi(e);return cc.length?`<p class="crc">Crisi in evidenza collegate: ${cc.map(c=>`<a data-crisi="${esc(c.id)}" tabindex="0">${esc(c.titolo)}</a>`).join(' · ')}</p>`:''})()}<p class="ia">Editoriale redatto con un sistema di intelligenza artificiale e pubblicato senza revisione umana preventiva.</p>`:`<button class="more" data-open="${esc(e.data)}">Leggi l'editoriale</button>`}
+${full&&e.carta?figCarta(e):''}${full?`<div class="body">${testo(e.testo,id)}</div>${(()=>{const pr=e.precedente&&S.ed.find(x=>x.data===e.precedente);return e.precedente?`<p class="crc">Riprende l'editoriale di ${esc(fmt(e.precedente))}: <a href="#ed-${esc(e.precedente)}">${pr?'«'+esc(pr.titolo)+'»':'leggilo nell\'archivio'}</a></p>`:''})()}${notaRett('editoriale',e.data)}${(e.fonti||[]).length?`<ol class="fonti">${e.fonti.map((f,i)=>{const n=f.n||i+1;return `<li id="${id}-f${n}" value="${n}">${fonte(f)}</li>`}).join('')}</ol>`:''}${(()=>{const cc=crisiDi(e);return cc.length?`<p class="crc">Crisi in evidenza collegate: ${cc.map(c=>`<a data-crisi="${esc(c.id)}" tabindex="0">${esc(c.titolo)}</a>`).join(' · ')}</p>`:''})()}<p class="ia">Editoriale redatto con un sistema di intelligenza artificiale e pubblicato senza revisione umana preventiva.</p>`:`<button class="more" data-open="${esc(e.data)}">Leggi l'editoriale</button>`}
 </article>`};
 const voce=v=>`<li class="v"><p class="vt"><span class="nat n-${esc(NAT[v.natura]?v.natura:'fatto')}">${esc(NAT[v.natura]||'Fatto')}</span>${esc(v.titolo)}</p>${v.sintesi?`<p class="vs">${esc(v.sintesi)}</p>`:''}${(v.fonti||[]).length?`<p class="vf">${v.fonti.map(fonte).join(' · ')}</p>`:''}</li>`;
-const blocco=(d,conData)=>{const a=A[d.area]||A.globale;return `<section class="blk" style="--ac:${a.c}"><h3><span class="dot"></span>${conData?esc(fmtB(d.data)):esc(a.breve)}</h3><ul>${(d.voci||[]).map(voce).join('')}</ul></section>`};
+const blocco=(d,conData)=>{const a=A[d.area]||A.globale;return `<section class="blk" style="--ac:${a.c}"><h3><span class="dot"></span>${conData?esc(fmtB(d.data)):esc(a.breve)}</h3><ul>${(d.voci||[]).map(voce).join('')}</ul>${notaRett('notizie',d.id)}</section>`};
 const vuoto=t=>`<div class="empty">${t}</div>`;
 const lettura=(l,conArea)=>{const a=A[l.area]||A.globale,f=l.fonte||{},u=safeUrl(f.url);const m=[f.nome,f.prospettiva,f.lingua?'originale in '+f.lingua:'',[f.autore,f.qualifica].filter(Boolean).join(', '),f.data?fmtB(f.data):''].filter(Boolean).map(esc).join(' · ');
- return `<article class="let" style="--ac:${a.c}"><p class="kick"><span class="dot"></span>${conArea?esc(a.breve)+' · ':''}${esc(fmtB(l.data))}</p><h3>${esc(l.titolo)}</h3><p class="lm">${m}</p><p>${esc(l.testo)}</p>${l.perche?`<p class="lc"><strong>Perché leggerla.</strong> ${esc(l.perche)}</p>`:''}${u?`<p class="vf">Leggi l'originale: <a href="${esc(u)}" target="_blank" rel="noopener"><bdi>${esc(f.titolo||f.nome)}</bdi></a></p>`:''}</article>`};
+ return `<article class="let" style="--ac:${a.c}"><p class="kick"><span class="dot"></span>${conArea?esc(a.breve)+' · ':''}${esc(fmtB(l.data))}</p><h3>${esc(l.titolo)}</h3><p class="lm">${m}</p><p>${esc(l.testo)}</p>${l.perche?`<p class="lc"><strong>Perché leggerla.</strong> ${esc(l.perche)}</p>`:''}${u?`<p class="vf">Leggi l'originale: <a href="${esc(u)}" target="_blank" rel="noopener"><bdi>${esc(f.titolo||f.nome)}</bdi></a></p>`:''}${notaRett('lettura',l.id)}</article>`};
 const caricando=k=>!S.got[k]?(S.lost?vuoto('Dati non raggiungibili per ora. Riprova più tardi.'):'<p class="note">Caricamento…</p>'):null;
 
 // Un giorno della striscia apre la pagina del suo quadrante con le letture di quel giorno: #area-latam/2026-12-25
@@ -348,7 +349,7 @@ const crisiDi=e=>S.ev.filter(c=>c.attiva!==false&&attinente(c,e));
 function evdBox(c,full,breve){const a=A[c.area]||A.globale,tl=[...(c.cronologia||[])].sort((x,y)=>y.data<x.data?-1:1);
  const ce=full?edCollegati(c):[];
  return `<div class="evd" id="crisi-${esc(c.id||'')}" style="--ac:${a.c}"><p class="kick"><span class="dot"></span>${esc(a.breve)} · ${c.attiva===false?'chiusa':'aperta'} dal ${esc(fmtB(c.aperta||tl.at(-1)?.data||oggi()))}</p><h3>${esc(c.titolo)}</h3>
- ${full?`<ul class="tl">${tl.map(x=>`<li><time>${esc(fmtB(x.data))}</time><div>${esc(x.testo)}${(x.fonti||[]).length?`<p class="vf">${x.fonti.map(fonte).join(' · ')}</p>`:''}</div></li>`).join('')}</ul>${ce.length?`<div class="coll"><p class="lab2">Editoriali collegati</p>${ce.map(e=>`<div class="row" data-open="${esc(e.data)}" data-go="editoriali"><h3>${esc(e.titolo)}</h3><time>${esc(fmtB(e.data))}</time></div>`).join('')}</div>`:''}`:(tl[0]?`<p class="ult"><strong>${esc(fmtB(tl[0].data))}:</strong> ${esc(breve?accorcia(tl[0].testo):tl[0].testo)}</p>`:'')}</div>`}
+ ${full?`${notaRett('crisi',c.id)}<ul class="tl">${tl.map(x=>`<li><time>${esc(fmtB(x.data))}</time><div>${esc(x.testo)}${(x.fonti||[]).length?`<p class="vf">${x.fonti.map(fonte).join(' · ')}</p>`:''}</div></li>`).join('')}</ul>${ce.length?`<div class="coll"><p class="lab2">Editoriali collegati</p>${ce.map(e=>`<div class="row" data-open="${esc(e.data)}" data-go="editoriali"><h3>${esc(e.titolo)}</h3><time>${esc(fmtB(e.data))}</time></div>`).join('')}</div>`:''}`:(tl[0]?`<p class="ult"><strong>${esc(fmtB(tl[0].data))}:</strong> ${esc(breve?accorcia(tl[0].testo):tl[0].testo)}</p>`:'')}</div>`}
 const evdTitolo=c=>{const a=A[c.area]||A.globale,tl=[...(c.cronologia||[])].sort((x,y)=>y.data<x.data?-1:1);return `<a class="evd mini" href="#evidenza" style="--ac:${a.c}"><span class="kick"><span class="dot"></span>${esc(a.breve)}${tl[0]?' · '+esc(fmtB(tl[0].data)):''}</span><span class="t">${esc(c.titolo)}</span></a>`};
 const accorcia=t=>{t=String(t||'');if(t.length<=170)return t;const f=t.slice(0,170),i=Math.max(f.lastIndexOf('. '),f.lastIndexOf('; '));return (i>90?f.slice(0,i+1):f.slice(0,f.lastIndexOf(' '))+'…')};
 
@@ -436,8 +437,19 @@ async function cerca(){const q=(S.cq||'').trim(),box=$('#qres');if(!box)return;c
   +grp('Sommari settimanali',so,s=>`<div class="ris">${kick(s.area,s.dal)}<p>${evid(s.testo,terms)}</p></div>`)
   :vuoto('Nessun testo contiene tutte queste parole.')}
 
+// Rettifiche pubbliche (decisione di Marco, 01/01/2027): nota in calce al documento corretto e pagina #rettifiche
+const TRE={editoriale:'Editoriale',notizie:'Notizie',lettura:'Lettura',crisi:'Crisi in evidenza'};
+const notaRett=(tipo,id)=>{const r=S.re.filter(x=>x.tipo===tipo&&x.doc===id);return r.length?`<p class="crc rett"><strong>Rettifica${r.length>1?'he':''}.</strong> ${r.map(x=>`${esc(fmtB(x.data))}: ${esc(x.cosa)}`).join(' ')} <a href="#rettifiche">Tutte le rettifiche</a></p>`:''};
+const vaiDoc=r=>{const d=String(r.doc||''),g=d.slice(0,10),ar=d.slice(11);if(r.tipo==='editoriale')return `href="#ed-${esc(d)}"`;if(r.tipo==='crisi')return `data-crisi="${esc(d)}" tabindex="0"`;return A[ar]?`href="#area-${esc(ar)}/${esc(g)}"`:''};
+const nomeDoc=r=>{const d=String(r.doc||''),g=d.slice(0,10),ar=d.slice(11);if(r.tipo==='editoriale'){const e=S.ed.find(x=>x.data===d);return `Editoriale del ${esc(fmtB(g))}${e?': «'+esc(e.titolo)+'»':''}`}
+ if(r.tipo==='crisi'){const c=S.ev.find(x=>x.id===d);return 'Crisi in evidenza'+(c?': '+esc(c.titolo):'')}
+ return `${TRE[r.tipo]||esc(r.tipo)} · ${esc((A[ar]||A.globale).breve)} · ${esc(fmtB(g))}`};
+function vRettifiche(){const r=[...S.re].sort((x,y)=>x.data<y.data?1:x.data>y.data?-1:0);
+ return `<div class="wrap met" style="max-width:900px"><h2 class="sez">Rettifiche <small>${r.length} in totale</small></h2>
+<p class="note">Qui sono registrati gli errori di fatto corretti in testi già pubblicati: un numero, una data, un nome, una carica, un'attribuzione, un esito o una fonte sbagliati, o un fatto noto omesso che cambiava il senso del passo. Non sono registrate le modifiche di stile, di lunghezza o di titolo. La stessa nota compare in calce al testo corretto. Fino al 1° gennaio 2027 sono riportate solo le rettifiche della revisione settimanale; da quella data anche quelle della revisione quotidiana dell'editoriale e di ogni sessione successiva alla pubblicazione. Per segnalare un errore scrivi a <a href="mailto:settequadrantiadmin@gmail.com">settequadrantiadmin@gmail.com</a>.</p>
+${r.length?r.map(x=>{const v=vaiDoc(x);return `<div class="rt"><p class="kick">Rettifica del ${esc(fmt(x.data))}</p><h3>${v?`<a ${v}>${nomeDoc(x)}</a>`:nomeDoc(x)}</h3><p>${esc(x.cosa)}</p>${(x.fonti||[]).length?`<p class="vf">${x.fonti.map(fonte).join(' · ')}</p>`:''}</div>`}).join(''):vuoto('Nessuna rettifica finora.')}</div>`}
 function vMetodo(){return `<div class="wrap met"><h2 class="sez">Come lavora Sette quadranti</h2>
-<p>Sette quadranti è un osservatorio quotidiano di politica internazionale. I testi sono selezionati e scritti da un sistema di intelligenza artificiale (Claude, di Anthropic) che lavora ogni mattina senza intervento umano, seguendo regole scritte e controlli automatici. Il curatore del progetto decide le regole, sceglie fonti e modelli di stile e controlla il lavoro due volte a settimana; un'ulteriore revisione automatica settimanale verifica a campione fatti e fonti e pubblica le rettifiche. Non c'è revisione umana prima della pubblicazione: in caso di dubbio fa fede la fonte citata.</p>
+<p>Sette quadranti è un osservatorio quotidiano di politica internazionale. I testi sono selezionati e scritti da un sistema di intelligenza artificiale (Claude, di Anthropic) che lavora ogni mattina senza intervento umano, seguendo regole scritte e controlli automatici. Il curatore del progetto decide le regole, sceglie fonti e modelli di stile e controlla il lavoro due volte a settimana; un'ulteriore revisione automatica settimanale verifica a campione fatti e fonti e pubblica le rettifiche, elencate nella pagina <a href="#rettifiche">Rettifiche</a>. Non c'è revisione umana prima della pubblicazione: in caso di dubbio fa fede la fonte citata.</p>
 <h3>La giornata</h3>
 <ul><li><strong>Notizie</strong> (dalle 4:47): per ciascuna delle sette aree, due o tre fatti delle ultime 24-36 ore che cambiano uno stato di cose, spostano rapporti di forza, creano un precedente o segnano un'escalation. La dichiarazione senza conseguenze e la cronaca di costume restano fuori.</li>
 <li><strong>Editoriale</strong> (6:43): un'analisi di 700-850 parole sull'area di turno, con almeno sei fonti, un testo primario quando esiste e un'analisi prodotta nella regione.</li>
@@ -460,7 +472,7 @@ function vMetodo(){return `<div class="wrap met"><h2 class="sez">Come lavora Set
 <h3>I limiti</h3>
 <p>Un sistema di intelligenza artificiale può sbagliare: ricostruire in modo incompleto, attribuire male una dichiarazione, presentare come fatto un'interpretazione. Le regole e i controlli riducono questi errori, non li eliminano. Per questo ogni testo rimanda alle sue fonti: in caso di dubbio fa fede la fonte.</p>
 <h3>Conservazione</h3>
-<p>Editoriali, letture e cronologie delle crisi restano in archivio per sempre; le notizie complete restano 90 giorni, poi sono condensate in un sommario settimanale per area. L'intero archivio si può cercare dalla pagina <a href="#cerca">Cerca</a> e scaricare dalla pagina <a href="#archivio">Archivio</a>.</p><h3>Segnalazioni e rettifiche</h3><p>Per segnalare un errore o chiedere una rettifica scrivi a <a href="mailto:settequadrantiadmin@gmail.com">settequadrantiadmin@gmail.com</a>, indicando la data e il titolo del testo. Le segnalazioni sono lette da una persona; gli errori accertati vengono corretti e la correzione resta nella cronologia pubblica del progetto.</p></div>`}
+<p>Editoriali, letture e cronologie delle crisi restano in archivio per sempre; le notizie complete restano 90 giorni, poi sono condensate in un sommario settimanale per area. L'intero archivio si può cercare dalla pagina <a href="#cerca">Cerca</a> e scaricare dalla pagina <a href="#archivio">Archivio</a>.</p><h3>Segnalazioni e rettifiche</h3><p>Per segnalare un errore o chiedere una rettifica scrivi a <a href="mailto:settequadrantiadmin@gmail.com">settequadrantiadmin@gmail.com</a>, indicando la data e il titolo del testo. Le segnalazioni sono lette da una persona; gli errori accertati vengono corretti e registrati nella pagina <a href="#rettifiche">Rettifiche</a>.</p></div>`}
 
 function vArchivio(){const t=oggi().slice(0,7);const r=S.arch;
  return `<div class="wrap"><h2 class="sez">Archivio per mese</h2>
@@ -479,9 +491,9 @@ function archivioRes(r){if(r.loading)return '<p class="note">Caricamento…</p>'
  ${r.so.length?`<h3 style="margin-top:28px">Sommari settimanali</h3>${r.so.map(s=>`<div class="som"><p class="kick" style="--ac:${(A[s.area]||A.globale).c}"><span class="dot"></span>${esc((A[s.area]||A.globale).breve)} · ${esc(fmtB(s.dal))} – ${esc(fmtB(s.al))}</p><p>${esc(s.testo)}</p></div>`).join('')}`:''}
  ${!ed.length&&!r.nw.length&&!r.so.length?vuoto('Niente in archivio per questo mese.'):''}`}
 
-function render(){let h=(location.hash||'#oggi').slice(1);const de=/^ed-(\d{4}-\d{2}-\d{2})$/.exec(h);if(de){S.open=de[1];S.scrollEd=de[1];S.fa='';S.q='';h='editoriali'}const gs=giornoSel();h=h.replace(/^(area-[a-z]+)\/.*$/,'$1');const v=/^(oggi|editoriali|letture|evidenza|cerca|metodo|archivio|area-[a-z]+)$/.test(h)?h:'oggi';
+function render(){let h=(location.hash||'#oggi').slice(1);const de=/^ed-(\d{4}-\d{2}-\d{2})$/.exec(h);if(de){S.open=de[1];S.scrollEd=de[1];S.fa='';S.q='';h='editoriali'}const gs=giornoSel();h=h.replace(/^(area-[a-z]+)\/.*$/,'$1');const v=/^(oggi|editoriali|letture|evidenza|cerca|metodo|archivio|rettifiche|area-[a-z]+)$/.test(h)?h:'oggi';
  menu(v);striscia();
- $('#view').innerHTML=v==='oggi'?vOggi():v==='editoriali'?vEditoriali():v==='letture'?vLetture():v==='evidenza'?vEvidenza():v==='archivio'?vArchivio():v==='cerca'?vCerca():v==='metodo'?vMetodo():vArea(v.slice(5),gs);
+ $('#view').innerHTML=v==='oggi'?vOggi():v==='editoriali'?vEditoriali():v==='letture'?vLetture():v==='evidenza'?vEvidenza():v==='archivio'?vArchivio():v==='cerca'?vCerca():v==='metodo'?vMetodo():v==='rettifiche'?vRettifiche():vArea(v.slice(5),gs);
  if(S.persi.size)$('#view').insertAdjacentHTML('afterbegin',`<div class="wrap"><p class="note" role="status">Alcuni mesi non si sono caricati (${[...S.persi].sort().map(esc).join(', ')}): l'elenco qui sotto può essere incompleto. Ricarica la pagina per riprovare.</p></div>`);disegnaCarte();disegnaCrisi();{const o=$('#strip .strip'),q=o&&o.querySelector('.sel');if(q)o.scrollLeft=q.offsetLeft-o.offsetLeft-o.clientWidth/3}
  // l'archivio completo degli editoriali serve alla lista, alla ricerca e alle pagine d'area: si carica solo lì
  if(db&&(v==='editoriali'||v==='evidenza'||v.startsWith('area-'))&&!completo('ed'))tutto('ed').then(c=>{if(c)render()});
@@ -542,7 +554,7 @@ render();
  const recenti=async k=>{try{if(S.ind)await caricaMesi(k,mesiDi(k).slice(0,2));else{S[k]=(await get(CO[k])).filter(Boolean).sort(byData)}}catch(e){S[k]=[];S.lost=true}S.got[k]=1};
  try{S.ind=await get('indice')}catch(e){S.ind=null}
  await Promise.all([recenti('ed'),recenti('nw'),carica('so','sommari',(x,y)=>x.dal<y.dal?1:-1),carica('ev','evidenza',(x,y)=>(x.ordine||99)-(y.ordine||99)),recenti('le'),
-  get('stato').then(m=>{S.meta=m}).catch(()=>{S.meta=null})]);
+  get('stato').then(m=>{S.meta=m}).catch(()=>{S.meta=null}),get('rettifiche').then(r=>{S.re=(r||[]).filter(Boolean)}).catch(()=>{S.re=[]})]);
  clearTimeout(timer);db=true;render();
 })();
 }

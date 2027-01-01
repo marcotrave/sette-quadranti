@@ -4,6 +4,8 @@
 Uso: python3 tools/misura_stile.py /tmp/ed.json      un documento o un file di testo non ancora salvato
      python3 tools/misura_stile.py [AAAA-MM-GG]      un editoriale già salvato (predefinito: oggi, ora di Roma)
 Segnala, non corregge: i passati remoti sono candidati da giudicare uno per uno. Non modifica nulla.
+Segnala anche le affermazioni assolute ("nessuno", "mai", "per la prima volta"…; decisione di Marco, 01/01/2027):
+ciascuna va provata da una fonte che dice proprio quello, oppure limitata o tolta (regola in editoriale.md).
 """
 import json, os, re, sys
 from datetime import datetime
@@ -35,7 +37,8 @@ def testo(arg):
     return next((e.get('testo', '') for e in carica('editoriali') if e.get('data') == d), '')
 
 
-t = re.sub(r'\s*\[\d+\]', '', testo(sys.argv[1] if len(sys.argv) > 1 else None))
+grezzo = testo(sys.argv[1] if len(sys.argv) > 1 else None)
+t = re.sub(r'\s*\[\d+\]', '', grezzo)
 if not t.strip():
     sys.exit('Editoriale non trovato.')
 frasi = [x for x in re.split(r'(?<=[.!?])\s+', t) if x.strip()]
@@ -52,3 +55,9 @@ fuori = re.sub(r'«[^»]*»', '', t)  # le citazioni testuali non contano
 cand = [w for w in re.findall(r"[a-zàèéìòù]+", fuori) if w in IRREG or
         (w not in NO and re.search(r'(ò|arono|irono|erono|ettero)$', w)) or (w not in NO and len(w) > 3 and w.endswith('ì'))]
 print('Possibili passati remoti:', ', '.join(cand) if cand else 'nessuno')
+ASSOLUTI = re.compile(r"\b(nessun[oa]?|mai|per la prima volta|senza precedenti|unic[oaie]|inedit[oaie])\b", re.I)
+ass = [x for x in re.split(r'(?<=[.!?])\s+', re.sub(r'«[^»]*»', '', grezzo)) if ASSOLUTI.search(x)]
+print(f'Affermazioni assolute da provare con la fonte o da limitare: {len(ass)}')
+for x in ass:
+    rif = ', '.join(re.findall(r'\[\d+\]', x)) or 'nessun rimando'
+    print(f'   <<< «{ASSOLUTI.search(x).group(0)}» ({rif}):', x[:150] + ('…' if len(x) > 150 else ''))

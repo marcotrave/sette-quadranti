@@ -44,6 +44,9 @@ Domenica (commento d'autore, vedi editoriale.md): un giudizio non attribuito ma 
 sono difetti; lo sono la caricatura di persone, lo scherno, un'analogia non argomentata, un fatto senza rimando.
 
 ## Correzioni
+- Affermazioni assolute (decisione di Marco, 01/01/2027): per ogni frase che misura_stile.py segna come assoluta,
+  riapri la fonte citata. Se la fonte dice meno del testo, è un errore di fatto (criterio 1): limita la frase.
+- Se correggi un errore di fatto (non di stile), registra la rettifica pubblica secondo comuni.md prima di pubblicare.
 - Le correzioni del criterio 6 si fanno sempre, qualunque sia il voto, e dopo tutte le altre. Per i criteri 1-5: se tutti
   i voti sono almeno 4, passa. Altrimenti correggi con il minimo intervento solo ciò che ha portato il voto sotto
   4; salva il documento intero con python3 tools/salva.py editoriali AAAA-MM-GG /tmp/ed.json e pubblica.

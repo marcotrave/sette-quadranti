@@ -2,7 +2,7 @@
 """Salva, aggiorna o cancella documenti nei file di dati di Sette quadranti.
 
 Collezioni: editoriali, notizie, letture (un file per mese: dati/<collezione>/AAAA-MM.json, più l'indice
-dati/indice.json), sommari ed evidenza (un file unico dati/<collezione>.json). Lo stato sta in dati/stato.json.
+dati/indice.json), sommari, evidenza e rettifiche (un file unico dati/<collezione>.json). Lo stato sta in dati/stato.json.
 Ogni file è un array di documenti con un campo "id". Per LEGGERE i dati da Python, usa sempre lo script:
   import sys; sys.path.insert(0, 'tools'); from salva import carica; notizie = carica('notizie')
 
@@ -12,6 +12,9 @@ Uso:
   python3 tools/salva.py notizie 2026-08-01_africa --cancella        # cancella il documento
   python3 tools/salva.py stato - --unisci < campi.json               # aggiorna lo stato (solo i campi dati)
   python3 tools/salva.py --controlla                                 # verifica tutti i file
+  python3 tools/salva.py rettifiche 2027-01-02_2026-12-21 - < r.json # registra una rettifica (regola in comuni.md)
+     r.json = {"data": "2027-01-02", "tipo": "editoriale|notizie|lettura|crisi", "doc": "<id del documento>",
+               "cosa": "che cosa diceva di sbagliato e che cosa dice ora", "fonti": [{"nome", "url"}] (facoltativo)}
 Oltre allo schema, lo script applica le regole meccaniche: niente fonti a pagamento, siti bloccati o aggregatori
 (AllAfrica solo come "Testata (via AllAfrica)" nelle notizie e nelle crisi), niente formule vietate sull'Ucraina,
 negli editoriali niente formule metadiscorsive, "!" o "?", nelle letture analisi di al massimo 10 giorni prima
@@ -22,7 +25,9 @@ Il file del documento può essere "-" per leggere da stdin.
 import json, re, sys, os
 
 BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'dati')
-COLL = ('editoriali', 'notizie', 'sommari', 'evidenza', 'letture')
+COLL = ('editoriali', 'notizie', 'sommari', 'evidenza', 'letture', 'rettifiche')
+# Rettifiche pubbliche (decisione di Marco, 01/01/2027): tipo del documento corretto -> collezione
+TIPI_RETTIFICA = {'editoriale': 'editoriali', 'notizie': 'notizie', 'lettura': 'letture', 'crisi': 'evidenza'}
 MENSILI = ('editoriali', 'notizie', 'letture')
 AREE = {'europa', 'mena', 'indopacifico', 'nordamerica', 'latam', 'africa', 'globale'}
 NATURE = {'fatto', 'valutazione', 'voce-ufficiale'}
@@ -81,7 +86,7 @@ def testi_di(c, d):
         for v in d.get('cronologia') or []:
             yield v.get('testo', '')
     else:
-        for k in ('titolo', 'sommario', 'testo'):
+        for k in ('titolo', 'sommario', 'testo', 'cosa'):
             yield d.get(k, '') or ''
 
 
@@ -143,6 +148,8 @@ def regole_doc(c, d):
             mx = GIORNI_LETTURE.get(d.get('area'), 10)
             if gg > mx: err.append(f'{i}: analisi di {gg} giorni prima (massimo {mx})')
             if gg < 0: err.append(f'{i}: data della fonte successiva alla data della lettura')
+    elif c == 'rettifiche':
+        regole_fonti(d.get('fonti'), i, err, allafrica_ok=True)
     return err
 
 
@@ -338,6 +345,18 @@ def controlla_doc(c, d):
     elif c == 'evidenza':
         if not d.get('titolo'): err.append(f'{i}: titolo mancante')
         if d.get('area') not in AREE: err.append(f'{i}: area non valida')
+    elif c == 'rettifiche':
+        dt = str(d.get('data', ''))
+        if not DATA.match(dt): err.append(f'{i}: data mancante o errata (giorno della rettifica, AAAA-MM-GG)')
+        if not str(i).startswith(dt + '_'): err.append(f'{i}: id deve cominciare con la data della rettifica e "_"')
+        if d.get('tipo') not in TIPI_RETTIFICA: err.append(f'{i}: tipo deve essere uno di {", ".join(TIPI_RETTIFICA)}')
+        if not d.get('doc'): err.append(f'{i}: doc mancante (id del documento corretto)')
+        nc = len(str(d.get('cosa') or '').split())
+        if not 8 <= nc <= 80: err.append(f'{i}: "cosa" di {nc} parole (8-80: che cosa diceva di sbagliato e che cosa dice ora)')
+        dd = str(d.get('doc', ''))[:10]
+        if d.get('tipo') != 'crisi' and DATA.match(dd) and DATA.match(dt) and dd > dt:
+            err.append(f'{i}: la rettifica è anteriore al documento che corregge')
+        fonti_ok(d.get('fonti', []), i, err)
     return err
 
 
@@ -414,6 +433,9 @@ def main(a):
         stesse = [d for d in dati if d.get('data') == doc.get('data') and d.get('id') != ident]
         if len(stesse) >= 4:
             e.append(f'{ident}: ci sono già {len(stesse)} letture del {doc.get("data")} (massimo 4 al giorno)')
+    if c == 'rettifiche' and doc.get('tipo') in TIPI_RETTIFICA:  # il documento corretto deve esistere (solo al salvataggio:
+        if not any(x.get('id') == doc.get('doc') for x in carica(TIPI_RETTIFICA[doc['tipo']])):  # le notizie scadono)
+            e.append(f'{ident}: {doc["tipo"]} "{doc.get("doc")}" non esiste')
     if e:
         sys.exit('Documento NON salvato:\n' + '\n'.join(e))
     dati = [d for d in dati if d.get('id') != ident] + [doc]

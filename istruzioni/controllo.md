@@ -57,8 +57,11 @@ automatica né i testi a pagamento. Le ricerche restano con WebSearch.
    deployment" riuscito oggi (WebFetch sull'indirizzo del sito viene rifiutato).
 
 ## Correzioni
-Errori di fatto: correggili con lo script e pubblica con bash tools/pubblica.sh "Rettifica: <cosa>". Correggi solo ciò
-che è sbagliato, senza riscrivere testi né cambiare tesi o stile. Non toccare index.html, mappa.json, tools/ né
+Errori di fatto: correggili con lo script, registra la rettifica pubblica (comuni.md) e pubblica con bash
+tools/pubblica.sh "Rettifica: <cosa>". Correggi solo ciò che è sbagliato, senza riscrivere testi né cambiare tesi o
+stile. Controlla anche che le rettifiche della settimana siano registrate: confronta i commit di correzione degli ultimi 8
+giorni (git log --since="8 days ago") fatti da una sessione diversa da quella che aveva scritto il testo (valutazione, letture, notizie su giorni precedenti) con dati/rettifiche.json; se ne manca una che
+cambia un fatto, registrala e dillo a Marco. Non toccare index.html, mappa.json, tools/ né
 istruzioni/: i cambi di regole si propongono a Marco.
 
 ## Cruscotto

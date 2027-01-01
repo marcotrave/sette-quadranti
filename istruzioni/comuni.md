@@ -33,6 +33,19 @@ Dopo ogni unità di lavoro (un'area, una lettura, l'editoriale, le crisi, la not
 Passa all'unità successiva solo dopo aver letto PUBBLICATO. Se stampa ERRORE, correggi e rilancia; se fallisce ancora,
 prosegui, riprova al passo successivo e annotalo.
 
+## Rettifiche pubbliche (decisione di Marco, 01/01/2027)
+Un testo conta come pubblicato quando è finita la sessione che l'ha scritto. Se correggi un errore di fatto in un testo
+di un'altra sessione o di un giorno precedente, registralo: numero, data, nome, carica, attribuzione, luogo, esito, una
+fonte che non dice ciò che le si fa dire, un fatto già noto omesso che cambia il senso del passo. Nel dubbio, registra.
+Non si registrano stile, lunghezza, titolo, ordine, né la fonte aggiunta a un'affermazione giusta; non si registrano le
+correzioni della verifica fatta dalla stessa sessione che ha scritto il testo.
+    python3 tools/salva.py rettifiche <oggi>_<id del documento> /tmp/r.json
+    r.json = {"data": "<oggi>", "tipo": "editoriale|notizie|lettura|crisi", "doc": "<id>", "cosa": "…", "fonti": [{"nome", "url"}]}
+"cosa" (8-80 parole) è scritto per il lettore, in prosa: che cosa diceva il testo, che cosa dice ora e, se serve, su
+quale fonte; niente gergo interno (sessione, valutatore, script). Compare nella pagina Rettifiche e in calce al testo.
+Pubblica con bash tools/pubblica.sh "Rettifica: <documento>, <cosa>": lo script rifiuta un commit "Rettifica" che non
+registra la rettifica.
+
 ## Ricerca
 - Tetto di 95 chiamate web per sessione (decisione di Marco, 23/12), contando ricerche, pagine aperte e tentativi falliti;
   il file della sessione può dare un budget più basso: tieni il conto. Meglio poche

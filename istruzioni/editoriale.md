@@ -68,6 +68,22 @@ Niente AllAfrica. Le analisi di contesto possono essere vecchie di mesi, purché
   o dal sostantivo dell'immagine («Dando…», «Bloccando…» no; 26/12). La spiegazione di chi fa che cosa e con quale
   conseguenza passa al sommario. Sommario: 1-2 frasi sulla conseguenza o
   la posta in gioco, senza ripetere il primo paragrafo (lo script rifiuta il 50% di parole in comune).
+- Varietà dei titoli (decisione di Marco, 02/01/2027): i titoli di dicembre sono quasi tutti costruiti sullo stesso
+  schema, un attore di potere + un verbo che assegna, toglie o custodisce il controllo + un oggetto («affida», «toglie
+  la carta», «ne diventa garante», «le chiavi restano a», «tocca a… decidere»), spesso con un'immagine di possesso
+  (chiavi, penna, carta, orologio). Questo schema è ammesso al massimo una volta negli ultimi 7 giorni. Prima di
+  scegliere il titolo elenca quelli degli ultimi 7 editoriali:
+    python3 -c "import sys; sys.path.insert(0,'tools'); from salva import carica; [print(e['data'], e['titolo']) for e in sorted(carica('editoriali'), key=lambda x: x['data'])[-7:]]"
+  e scegli una forma diversa da quella del giorno prima. Forme possibili: un'espressione nominale; un luogo o un
+  dettaglio concreto; una cifra; una breve frase citata, detta da un protagonista e riportata nel testo; un contrasto
+  tra due immagini; una scadenza. Valgono sempre le altre regole del titolo (esattezza, niente gerundio in apertura,
+  niente due punti). Esempio approvato: «Un Paese del tutto diverso», salvo quando si spedisce denaro (02/01), non
+  «Tocca al Tesoro americano decidere dove finisce la Somalia».
+- Varietà della tesi (decisione di Marco, 02/01/2027): molte tesi recenti si riducono a «chi ha davvero il potere di
+  decidere», e il titolo le condensa sempre allo stesso modo. Se negli ultimi 7 editoriali questa tesi compare già due
+  volte, cercane un'altra quando il tema lo consente: un costo e chi lo paga, un effetto non voluto, una
+  contraddizione tra scopo dichiarato e mezzi, un precedente che regge o non regge. Se il tema non offre altro,
+  tienila e annotalo nella nota.
 
 ## Contesto e continuità (decisione di Marco, 23/12)
 - Contesto essenziale: quando entrano in gioco più di due attori (partiti, istituzioni, fazioni, coalizioni) di un Paese
@@ -139,6 +155,9 @@ scrivere e imitane il passo, non la costruzione né le formule.
 Esempi tratti dalle correzioni approvate da Marco: mostrano l'orecchio da avere, non sono formule da riusare. Per i
 titoli, dal 29/12 vale la regola del titolo evocativo: gli esempi precedenti restano validi solo per il gerundio, il «ma»
 e i nomi delle cose.
+- «Tocca al Tesoro americano decidere dove finisce la Somalia» → «“Un Paese del tutto diverso”, salvo quando si
+  spedisce denaro» (titolo: lo schema «chi decide» era il decimo in due settimane; una frase citata messa a contrasto
+  con ciò che accade al denaro dice la tesi senza ripetere la forma; decisione di Marco, 02/01/2027)
 - «L'Iraq colpisce la milizia filoiraniana e fa di Teheran l'arbitro» → «Le chiavi delle celle di Baghdad restano a
   Teheran» (titolo: un'immagine esatta che condensa la tesi al posto della didascalia; decisione di Marco, 29/12)
 - «Lo scontro sull'Iran indebolisce il freno ai ritiri dagli alleati» → «Per fermare Trump in Iran il Congresso espone gli
@@ -190,7 +209,7 @@ sarcasmo né caricatura.
 ## Passi
 1. Avvio; python3 tools/contesto.py <area> --incipit. Se mancano le notizie di oggi dell'area, ricognizione rapida
    (2-3 ricerche) e annotalo.
-2. Controlla se un editoriale precedente ha trattato lo stesso tema (campo "precedente"). Scegli UNA idea portante; approfondisci con 6-10 ricerche (almeno una nella lingua della regione) e 2-3 letture di
+2. Controlla se un editoriale precedente ha trattato lo stesso tema (campo "precedente"). Scegli UNA idea portante, verificando la "Varietà della tesi"; approfondisci con 6-10 ricerche (almeno una nella lingua della regione) e 2-3 letture di
    analisi o reportage, almeno una della regione.
 3. Scrivi, con titolo, sommario e carta; poi misura_stile.py e correzioni (vedi "Ritmo e misura"), comprese le
    affermazioni assolute.

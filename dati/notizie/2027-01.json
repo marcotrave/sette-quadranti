@@ -1,5 +1,96 @@
 [
  {
+  "data": "2027-01-02",
+  "area": "africa",
+  "voci": [
+   {
+    "titolo": "RD Congo: la pausa umanitaria regge a Uvira ma il FRN accusa l'esercito di attacchi a Bunyakiri; Kabila intima al Burundi di scegliere tra mediatore e belligerante",
+    "sintesi": "Il 1° gennaio, a poche ore dall'entrata in vigore della pausa di un mese, il portavoce del Fronte per la rifondazione della nazione (FRN, ex AFC/M23) Lawrence Kanyuka ha accusato le forze alleate di Kinshasa di aver colpito civili con artiglieria e droni a Bitare, nel Sud Kivu, mentre la Riserva armata di difesa, filogovernativa, accusa il FRN e i suoi alleati di attacchi sugli altipiani di Uvira; secondo Africanews fonti locali a Uvira segnalano una tregua di fatto, nessuna accusa è stata verificata in modo indipendente e il governo congolese non aveva ancora risposto. Nel messaggio di Capodanno del 31 dicembre l'ex presidente Joseph Kabila, ora alla guida del FRN, sostiene che il Burundi, oggi alla presidenza dell'Unione africana, ha truppe in tutti i combattimenti e lascia partire dal suo territorio aerei e droni, e gli chiede di scegliere tra facilitatore e belligerante; Gitega ha replicato che «nessuno può impedire alla gente di sognare».",
+    "natura": "fatto",
+    "quando": "2027-01-01",
+    "fonti": [
+     {
+      "nome": "Actualite.cd",
+      "titolo": "Est de la RDC: Kabila appelle le Burundi à choisir entre le rôle de facilitateur et celui de belligérant",
+      "url": "https://actualite.cd/2027/01/01/est-de-la-rdc-kabila-appelle-le-burundi-choisir-entre-le-role-de-facilitateur-et-celui"
+     },
+     {
+      "nome": "Africanews",
+      "titolo": "New humanitarian pause in DR Congo already undermined by accusations",
+      "url": "https://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations"
+     },
+     {
+      "nome": "Actualite.cd (dal feed)",
+      "titolo": "Est de la RDC : le Burundi répond à Kabila sur son appel à choisir entre belligérance et facilitation «Personne ne peut empêcher les gens de rêver »",
+      "url": "https://actualite.cd/2027/01/01/est-de-la-rdc-le-burundi-repond-kabila-sur-son-appel-choisir-entre-belligerance-et"
+     }
+    ]
+   },
+   {
+    "titolo": "Sudafrica e Ruanda escono dall'AGOA: dal 1° gennaio perdono l'accesso senza dazi al mercato statunitense",
+    "sintesi": "Con un proclama firmato il 30 dicembre il presidente statunitense Donald Trump ha revocato dal 1° gennaio 2027 lo status di beneficiari dell'African Growth and Opportunity Act (AGOA), il programma del 2000 che esenta dai dazi migliaia di prodotti africani, a Sudafrica e Ruanda, prorogandolo fino al 2028 per gli altri Paesi; Washington aveva motivato la scelta a novembre con barriere al commercio e minacce agli interessi di sicurezza statunitensi, senza esempi concreti. Il governo sudafricano lamenta che nessuna delle concessioni offerte, compresa una proposta tariffaria dell'Unione doganale dell'Africa australe, è stata accettata; secondo il ministro del Commercio Parks Tau l'AGOA valeva nel 2025 circa il 10% dell'export verso gli Stati Uniti e Pretoria punta su mercati alternativi, mentre Kigali non aveva ancora reagito.",
+    "natura": "fatto",
+    "quando": "2027-01-01",
+    "fonti": [
+     {
+      "nome": "Casa Bianca (proclama presidenziale)",
+      "titolo": "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes"
+     },
+     {
+      "nome": "Ambasciata del Sudafrica a Washington (comunicato del governo)",
+      "titolo": "South Africa Notes US Decision to Terminate AGOA Beneficiary Status",
+      "url": "https://www.saembassy.org/wp-content/uploads/2026/12/Media-Release-AGOA-Termination.pdf"
+     },
+     {
+      "nome": "Daily Maverick",
+      "titolo": "SA loses its Agoa benefits in 2027, but the trade door is still open",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-31-sa-loses-its-agoa-benefits-in-2027-but-the-trade-door-is-still-open"
+     },
+     {
+      "nome": "RFI",
+      "titolo": "US ends preferential trade access for South Africa and Rwanda from January",
+      "url": "https://rfi.fr/en/africa/20261231-us-ends-preferential-trade-access-for-south-africa-and-rwanda-from-january"
+     }
+    ]
+   },
+   {
+    "titolo": "Sudan-Etiopia: Burhan, promosso feldmaresciallo, sostiene di avere le prove degli attacchi partiti dall'Etiopia ma rinuncia per ora a rispondere; Abiy accusa l'Egitto",
+    "sintesi": "Il 31 dicembre il Consiglio sovrano ha promosso feldmaresciallo il suo presidente e capo dell'esercito Abdel Fattah al-Burhan, quarto militare sudanese con quel grado; nel discorso per l'anniversario dell'indipendenza Burhan sostiene che gli attacchi a Kurmuk, Geissan e Gallabat sono partiti dal territorio etiope e che Khartoum ne ha le prove, ma che il Sudan ha scelto di non rispondere, e avverte che una guerra tra i due Paesi non servirebbe a nessuno. Il 1° gennaio il primo ministro etiope Abiy Ahmed ha respinto di nuovo ogni coinvolgimento e accusato il Sudan di lasciare che «parti esterne» sfruttino la guerra contro l'Etiopia e l'Egitto di usare le istituzioni regionali, dopo che Addis Abeba aveva definito infondata la risoluzione della Lega araba del 29 dicembre; per Amani Africa (Addis Abeba) il rischio è che la guerra sudanese si saldi ai conflitti del nord dell'Etiopia.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "Sudan Tribune",
+      "titolo": "Sudan's Burhan promoted to field marshal and awarded Order of Honour",
+      "url": "https://sudantribune.com/article/322992"
+     },
+     {
+      "nome": "Radio Dabanga",
+      "titolo": "البرهان : نملك ادلة تثبت انطلاق الهجمات على القضارف والنيل الأزرق من اثيوبيا",
+      "url": "https://www.dabangasudan.org/ar/all-news/article/%D8%A7%D9%84%D8%A8%D8%B1%D9%87%D8%A7%D9%86-%D9%86%D9%85%D9%84%D9%83-%D8%A7%D8%AF%D9%84%D8%A9-%D8%AA%D8%AB%D8%A8%D8%AA-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Ethiopia's PM accuses unnamed 'external parties' of exploiting Sudan war",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war"
+     },
+     {
+      "nome": "Addis Standard",
+      "titolo": "Ethiopia rejects Arab League's resolution of 'Ethiopian attacks' on Sudan as 'unsupported by facts'",
+      "url": "https://addisstandard.com/ethiopia-rejects-arab-leagues-resolution-of-ethiopian-attacks-on-sudan-as-unsupported-by-facts"
+     },
+     {
+      "nome": "Amani Africa (Addis Abeba)",
+      "titolo": "The impact of regional fragmentation on peacemaking in Sudan",
+      "url": "https://amaniafrica-et.org/the-impact-of-regional-fragmentation-on-peacemaking-in-sudan"
+     }
+    ]
+   }
+  ],
+  "id": "2027-01-02_africa"
+ },
+ {
   "data": "2027-01-01",
   "area": "nordamerica",
   "voci": [

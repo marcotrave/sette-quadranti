@@ -1345,5 +1345,39 @@
   "ricerche_editoriale": null,
   "ricerche_letture": null,
   "ed_voto": 3.5
+ },
+ {
+  "data": "2027-01-02",
+  "aree": 7,
+  "voci": 21,
+  "voci_per_area": {
+   "europa": 3,
+   "mena": 3,
+   "indopacifico": 3,
+   "nordamerica": 3,
+   "latam": 3,
+   "africa": 3,
+   "globale": 3
+  },
+  "aree_una_voce": 0,
+  "voci_2_fonti_pct": 100,
+  "fonti_feed_pct": 3,
+  "voci_solo_feed_pct": 0,
+  "fonti": 76,
+  "fonti_primaria_pct": 16,
+  "fonti_trasversale_pct": 17,
+  "fonti_regionale_pct": 67,
+  "fragili_regionali_pct": 73,
+  "fonti_fuori_elenco_pct": 12,
+  "editoriale": true,
+  "ed_parole": 866,
+  "ed_fonti": 15,
+  "letture": 4,
+  "letture_non_inglese": 0,
+  "letture_fuori_elenco": 2,
+  "ricerche_notizie": 72,
+  "ricerche_editoriale": 13,
+  "ricerche_letture": 8,
+  "ed_voto": 4.2
  }
 ]

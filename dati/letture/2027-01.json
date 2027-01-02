@@ -1,5 +1,23 @@
 [
  {
+  "data": "2027-01-02",
+  "area": "africa",
+  "titolo": "Madagascar, la giunta assegna ruoli alle potenze ed esclude la piazza",
+  "fonte": {
+   "nome": "African Arguments",
+   "titolo": "Madagascar: the new crossroads",
+   "prospettiva": "Londra, rivista panafricana della Royal African Society con autori in gran parte africani; l'autore lavora a Dakar",
+   "lingua": "inglese",
+   "autore": "Sergey Eledinov",
+   "qualifica": "fondatore di Convoy Africa, piattaforma indipendente di analisi e consulenza sulla sicurezza in Africa, con base a Dakar",
+   "data": "2026-12-31",
+   "url": "https://africanarguments.org/2026/12/madagascar-the-new-crossroads/"
+  },
+  "testo": "Dalla caduta del presidente Andry Rajoelina, nell'ottobre 2025, il Madagascar ospita Russia, Stati Uniti, Francia, Cina e istituzioni finanziarie; per Sergey Eledinov la chiave è la politica interna, non la rivalità tra potenze. Le autorità di transizione del colonnello Michaël Randrianirina temono i propri ufficiali, la piazza e il vecchio clan, e distribuiscono i compiti: a Mosca la guardia presidenziale, a Washington logistica, commercio e denaro, a Parigi esercito, porto di Antsiranana e formazione. Nessuno riceve un monopolio, che ne farebbe un centro di potere autonomo; la destituzione del presidente dell'Assemblea, vicino a Mosca, ha chiuso l'ultimo canale parallelo. Con il referendum rinviato almeno a novembre 2027, l'autore prevede che più cresce il sostegno esterno meno serva il consenso interno: una pace armata pagata dalla Gen Z, rimasta fuori.",
+  "perche": "Rovescia la lettura corrente della nuova corsa all'Africa mostrando un governo che assegna ruoli invece di subirli; ma documenta molto la presenza straniera e poco la tenuta interna della giunta, e il peso di Emirati e Cina resta appena accennato.",
+  "id": "2027-01-02_africa"
+ },
+ {
   "data": "2027-01-01",
   "area": "nordamerica",
   "titolo": "Canada, North Star gestisce l'insicurezza verso Washington invece di superarla",

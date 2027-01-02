@@ -1,6 +1,102 @@
 [
  {
   "data": "2027-01-02",
+  "area": "mena",
+  "voci": [
+   {
+    "titolo": "Iran: Stati Uniti e Israele riprendono la guerra con attacchi in tutto il Paese e colpiscono anche la guida suprema Mojtaba Khamenei, della cui sorte non si sa nulla; ucciso Saeed Jalili",
+    "sintesi": "Nella notte tra il 1° e il 2 gennaio il presidente statunitense Donald Trump ha annunciato un attacco «missilistico, aereo e con droni» all'Iran e il Comando centrale ha avviato «operazioni di combattimento maggiori» contro i Pasdaran, mentre le forze armate israeliane hanno aperto l'operazione congiunta «Vera alleanza» contro comandanti, rampe di missili e difese aeree; secondo tre fonti citate da Reuters tra i bersagli c'era la guida suprema Mojtaba Khamenei, la cui sorte resta ignota, e i media iraniani danno per ucciso con moglie e figlio Saeed Jalili, rappresentante della guida nel Consiglio supremo di sicurezza nazionale. Il Comando centrale ha sganciato una bomba GBU-43 da circa dieci tonnellate su un'isola usata dai Pasdaran per minacciare la navigazione a Hormuz; secondo il presidente del Consiglio medico iraniano è morto un bambino di due anni e l'agenzia Fars segnala morti e decine di feriti a Mashhad. Trump giustifica l'attacco sostenendo che Teheran preparava attentati contro di lui e i suoi ministri e sviluppava armi chimiche, il primo ministro israeliano Gadi Eisenkot che l'Iran ha accelerato i programmi nucleari e che lo sforzo «potrebbe essere prolungato»; l'Iran nega di voler costruire l'arma atomica.",
+    "natura": "fatto",
+    "quando": "2027-01-02",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (testo Reuters)",
+      "titolo": "US, Israel launch airstrikes against Iran in major escalation of conflict",
+      "url": "https://www.al-monitor.com/originals/2027/01/us-israel-launch-airstrikes-against-iran-major-escalation-conflict"
+     },
+     {
+      "nome": "Times of Israel",
+      "titolo": "US and Israel launch major airstrikes at Iranian leaders, weapons sites; Iran fires ballistic missile salvos at Israel",
+      "url": "https://www.timesofisrael.com/us-and-israel-launch-major-airstrikes-at-iranian-leaders-weapons-sites-iran-fires-ballistic-missile-salvos-at-israel"
+     },
+     {
+      "nome": "DW (servizio in persiano)",
+      "titolo": "دور جدید حملات آمریکا و اسرائیل به ایران؛ خبر کشته شدن سعید جلیلی",
+      "url": "https://www.dw.com/fa-ir/%D8%AF%D9%88%D8%B1-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D8%A8%D8%B1-%DA%A9%D8%B4%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%D8%B3%D8%B9%DB%8C%D8%AF-%D8%AC%D9%84%DB%8C%D9%84%DB%8C/live-80333188"
+     },
+     {
+      "nome": "Forze armate israeliane (comunicato)",
+      "titolo": "IDF & U.S. Military Launch Joint Operation Against the Iranian Terror Regime",
+      "url": "https://www.idf.il/en/mini-sites/iran-israel-war-2027/idf-us-military-launch-joint-operation-against-the-iranian-terror-regime"
+     }
+    ]
+   },
+   {
+    "titolo": "Iran: i Pasdaran rispondono con oltre trenta missili balistici su Israele e colpi verso le basi americane nel Golfo; l'Arabia Saudita intercetta cinque missili diretti ad al-Kharj",
+    "sintesi": "Con l'operazione «Fath al-Mobin» i Pasdaran hanno lanciato nella notte del 2 gennaio più di trenta missili balistici contro Israele: secondo il Magen David Adom non ci sono feriti diretti ma decine di persone sono state soccorse per cadute durante la corsa ai rifugi, e il Comando del fronte interno ha sospeso scuole, raduni e lavoro non essenziale fino alla sera del 3 gennaio. Il ministero della Difesa saudita ha intercettato cinque missili balistici partiti dall'Iran verso il governatorato di al-Kharj, sede di una base che ospita truppe statunitensi, e li considera una violazione flagrante del diritto internazionale; allarmi e intercettazioni anche in Kuwait, Emirati e Giordania, mentre i Pasdaran sostengono di aver colpito basi americane negli Emirati, in Qatar, in Kuwait e in Arabia Saudita, senza conferme indipendenti. Per il Middle East Council on Global Affairs di Doha il 2026 ha già indebolito le garanzie di sicurezza americane spingendo i Paesi del Golfo a trattare ciascuno per sé con Teheran.",
+    "natura": "fatto",
+    "quando": "2027-01-02",
+    "fonti": [
+     {
+      "nome": "SPA (agenzia di Stato saudita, voce ufficiale)",
+      "titolo": "Ministry of Defense: Five Ballistic Missiles Launched from Iran Toward Al-Kharj Governorate Intercepted and Destroyed",
+      "url": "https://www.spa.gov.sa/en/N2770196"
+     },
+     {
+      "nome": "Times of Israel",
+      "titolo": "Home Front Command issues all-clear after Iranian missile volleys; dozens treated for minor injuries amid attacks",
+      "url": "https://www.timesofisrael.com/liveblog_entry/home-front-command-issues-all-clear-after-iranian-missile-volleys-dozens-treated-for-minor-injuries-amid-attacks"
+     },
+     {
+      "nome": "Iran International (emittente d'opposizione, finanziamenti contestati)",
+      "titolo": "سپاه: به اسرائیل و پایگاه‌های آمریکا در امارات متحده عربی، قطر، کویت و عربستان حمله کردیم",
+      "url": "https://www.iranintl.news/202701022874"
+     },
+     {
+      "nome": "Al Jazeera (Qatar)",
+      "titolo": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
+     },
+     {
+      "nome": "Middle East Council on Global Affairs (Doha, centro studi; Qatar parte in causa)",
+      "titolo": "How 2026 Reshaped Gulf Security and What Lies Ahead in 2027",
+      "url": "https://mecouncil.org/blog_posts/how-2026-reshaped-gulf-security-and-what-lies-ahead-in-2027"
+     }
+    ]
+   },
+   {
+    "titolo": "Iraq: raid non rivendicati su sedi delle Forze di mobilitazione popolare a Baghdad, nell'Anbar, a Karbala e a Wasit; il premier al-Zaidi ordina un'inchiesta",
+    "sintesi": "All'alba del 2 gennaio, in coincidenza con la ripresa della guerra all'Iran, attacchi aerei hanno colpito il quartier generale dello stato maggiore delle Forze di mobilitazione popolare (le milizie integrate negli apparati di sicurezza, in gran parte filoiraniane) nella Zona verde di Baghdad, le sedi delle brigate 13, 17 e 19 nell'Anbar, una husayniyya a Karbala, una base logistica a Tuz Khurmatu e siti a Wasit; secondo il comando delle forze armate almeno tre combattenti sono morti in due degli attacchi nell'Anbar e l'organizzazione parla di morti e feriti nella Zona verde. Nessuno ha rivendicato i raid, che media legati alle milizie attribuiscono agli Stati Uniti e a Israele; il primo ministro Ali al-Zaidi ha ordinato di identificare i responsabili avvertendo che non tollererà attacchi al territorio iracheno da nessuna parte, e il governo ha chiuso lo spazio aereo.",
+    "natura": "fatto",
+    "quando": "2027-01-02",
+    "fonti": [
+     {
+      "nome": "Shafaq News (Baghdad, testata privata)",
+      "titolo": "Iraq's al-Zaidi orders probe into strikes on PMF sites",
+      "url": "https://shafaq.com/en/Iraq/Iraq-s-al-Zaidi-orders-probe-into-strikes-on-PMF-sites"
+     },
+     {
+      "nome": "Shafaq News (Baghdad, in arabo)",
+      "titolo": "بغداد تعلن حصيلة قصف مواقع الحشد في واسط والأنبار",
+      "url": "https://shafaq.com/ar/%D8%A3%D9%85%D9%80%D9%86/%D8%A7%D9%84-%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D9%84-%D9%85%D9%86%D9%8A-%D8%B6%D8%AD%D9%8A%D8%AA%D8%A7%D9%86-%D9%886-%D8%AC%D8%B1%D8%AD%D9%89-%D8%A8%D8%B6%D8%B1%D8%A8%D8%AA%D9%8A%D9%86-%D8%AC%D9%88%D9%8A%D8%AA%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D9%85%D9%82%D8%B1-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84-%D9%86%D8%A8%D8%A7%D8%B1"
+     },
+     {
+      "nome": "Al-Monitor (testo Reuters)",
+      "titolo": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says",
+      "url": "https://www.al-monitor.com/originals/2027/01/people-have-been-killed-attacks-iraq-popular-mobilisation-forces-it-says"
+     },
+     {
+      "nome": "Asharq Al-Awsat (saudita, allineato)",
+      "titolo": "قتلى وجرحى في ضربات استهدفت مقاراً متفرقة لـ«الحشد الشعبي» في العراق",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5359360-%D9%82%D8%AA%D9%84%D9%89-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D9%81%D9%8A-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D9%85%D9%82%D8%A7%D8%B1%D8%A7%D9%8B-%D9%85%D8%AA%D9%81%D8%B1%D9%82%D8%A9-%D9%84%D9%80%D8%A7%D9%84%D8%AD%D8%B4%D8%AF-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D9%81%D9%8A"
+     }
+    ]
+   }
+  ],
+  "id": "2027-01-02_mena"
+ },
+ {
+  "data": "2027-01-02",
   "area": "latam",
   "voci": [
    {

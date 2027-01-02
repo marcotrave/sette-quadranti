@@ -274,6 +274,82 @@
  },
  {
   "data": "2027-01-02",
+  "area": "globale",
+  "voci": [
+   {
+    "titolo": "ONU: l'Assemblea generale approva un bilancio 2027 ridotto a 3,39 miliardi di dollari, con stipendi congelati per due anni e indennità tagliate",
+    "sintesi": "Nella notte tra il 30 e il 31 dicembre l'Assemblea generale ha adottato per consenso il bilancio ordinario 2027 dell'ONU, 3,39 miliardi di dollari contro i 3,45 del 2026, insieme a una riforma del trattamento del personale che congela per due anni gli stipendi internazionali, elimina l'indennità per genitori e fratelli a carico e abbassa da 21 a 18 anni il limite per quella sui figli; gli Stati Uniti, che secondo l'ONU devono oltre 1,3 miliardi al bilancio ordinario e 2,9 miliardi alle missioni di pace, rivendicano la «crescita nominale zero» come risultato delle loro pressioni. Il bilancio accompagna la riforma UN80 voluta da António Guterres, con funzioni accorpate e posti trasferiti in sedi meno costose, mentre da gennaio l'organizzazione è guidata dalla reggente Catherine Pollard.",
+    "natura": "fatto",
+    "quando": "2026-12-30",
+    "fonti": [
+     {
+      "nome": "UN News",
+      "titolo": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+      "url": "https://news.un.org/en/story/2026/12/1169093"
+     },
+     {
+      "nome": "ONU, comunicato della Quinta commissione",
+      "titolo": "Pressured to Continue UN Reform amid Ongoing Financial Constraints, Fifth Committee Approves $3.39 Billion Budget for 2027",
+      "url": "https://press.un.org/en/2026/gaab4530.doc.htm"
+     },
+     {
+      "nome": "UE, Servizio europeo per l'azione esterna (dichiarazione alla Quinta commissione)",
+      "titolo": "EU Statement -- UN General Assembly, Fifth Committee Main Session, Closing Formal Meeting",
+      "url": "https://www.eeas.europa.eu/delegations/un-new-york/eu-statement-un-general-assembly-fifth-committee-main-session-closing-formal-meeting_en"
+     }
+    ]
+   },
+   {
+    "titolo": "UNESCO: gli Stati Uniti escono per la terza volta dall'organizzazione lasciando 757 milioni di dollari di arretrati; esce anche il Nicaragua",
+    "sintesi": "Il 31 dicembre è diventato effettivo il ritiro degli Stati Uniti dall'UNESCO annunciato dal dipartimento di Stato nel luglio 2025, che contestava le «cause sociali e culturali divisive» dell'agenzia e l'ammissione della Palestina come Stato membro: è la terza uscita statunitense dopo quelle del 1984 e del 2018, tre anni dopo il rientro deciso dall'amministrazione Biden. Secondo l'UNESCO Washington lascia un debito di 757,1 milioni di dollari, che il ritiro non cancella; alla stessa data è uscito il Nicaragua, in protesta per il premio per la libertà di stampa assegnato nel 2025 al quotidiano d'opposizione La Prensa, e l'agenzia sostiene di aver già adeguato la spesa.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Inside the US exit from UNESCO and the $757m left unpaid",
+      "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid"
+     },
+     {
+      "nome": "Dipartimento di Stato USA (comunicato del 2025)",
+      "titolo": "The United States Withdraws from the United Nations Educational, Scientific and Cultural Organization (UNESCO)",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2025/07/the-united-states-withdraws-from-the-united-nations-educational-scientific-and-cultural-organization-unesco"
+     },
+     {
+      "nome": "Bernama (agenzia di Stato malese, da dpa)",
+      "titolo": "US Withdrawal From UNESCO To Take Effect",
+      "url": "https://www.bernama.com/en//news.php?id=2653631"
+     }
+    ]
+   },
+   {
+    "titolo": "Iran-ONU: Teheran chiede al Consiglio di sicurezza di condannare gli attacchi come violazione dell'articolo 2(4) della Carta; l'AIEA non ha accesso ai siti nucleari da oltre un anno",
+    "sintesi": "Il 2 gennaio il ministero degli Esteri e la missione iraniana all'ONU hanno definito gli attacchi statunitensi e israeliani una violazione del divieto dell'uso della forza dell'articolo 2(4) della Carta e hanno chiesto al Consiglio di sicurezza di condannarli e di chiamare i responsabili a risponderne, invitando i Paesi vicini a negare a Washington e Israele territorio e basi. Il Consiglio si era già diviso a dicembre sul dossier: secondo il rapporto dell'Agenzia internazionale per l'energia atomica di novembre, gli ispettori non hanno accesso ai siti più sensibili come Fordow, Natanz e Isfahan e non possono verificare i 440 chilogrammi di uranio altamente arricchito, mentre Cina e Russia imputano l'assenza di controlli proprio agli attacchi contro impianti sotto salvaguardia.",
+    "natura": "voce-ufficiale",
+    "quando": "2027-01-02",
+    "fonti": [
+     {
+      "nome": "Press TV (emittente di Stato iraniana, voce ufficiale)",
+      "titolo": "Iran urges regional countries to deny US, Israel assistance and territory",
+      "url": "https://www.presstv.co.uk/Detail/2027/01/02/784620/iran-urges-regional-countries-to-deny-us-israel-assistance-and-territory"
+     },
+     {
+      "nome": "ONU, resoconto del Consiglio di sicurezza (7 dicembre 2026)",
+      "titolo": "Security Council Remains Divided on Iranian Nuclear Issue",
+      "url": "https://press.un.org/en/2026/sc16527.doc.htm"
+     },
+     {
+      "nome": "ONU, verbale della 10284ª seduta del Consiglio di sicurezza",
+      "titolo": "Non-proliferation - Security Council, 10284th meeting",
+      "url": "https://transcripts.un.org/en/sc/10284/2"
+     }
+    ]
+   }
+  ],
+  "id": "2027-01-02_globale"
+ },
+ {
+  "data": "2027-01-02",
   "area": "europa",
   "voci": [
    {

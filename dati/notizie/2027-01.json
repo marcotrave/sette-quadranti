@@ -29,7 +29,8 @@
       "titolo": "US, Israel launch airstrikes against Iran in major escalation of conflict",
       "url": "https://www.al-monitor.com/originals/2027/01/us-israel-launch-airstrikes-against-iran-major-escalation-conflict"
      }
-    ]
+    ],
+    "importanza": 11
    },
    {
     "titolo": "Stati Uniti-Cuba: la lettera dei servizi al Congresso descrive un programma di droni cubano in rapida crescita ma non indica una minaccia imminente né una portata sufficiente a colpire gli Stati Uniti",
@@ -52,7 +53,8 @@
       "titolo": "Intelligence officials tell Congress of Cuba's 'rapid drone development capabilities'",
       "url": "https://www.ms.now/news/cuba-drones-intelligence-letter-congress"
      }
-    ]
+    ],
+    "importanza": 14
    },
    {
     "titolo": "Stati Uniti-ONU: Trump nomina ambasciatore facente funzione il capo dell'Agenzia per l'ambiente Lee Zeldin, mentre Mike Waltz diventa portavoce della Casa Bianca",
@@ -75,7 +77,8 @@
       "titolo": "US deputy ambassador to UN departs, leaving looming leadership gap",
       "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap"
      }
-    ]
+    ],
+    "importanza": 21
    }
   ],
   "id": "2027-01-02_nordamerica"
@@ -110,7 +113,8 @@
       "titolo": "IDF & U.S. Military Launch Joint Operation Against the Iranian Terror Regime",
       "url": "https://www.idf.il/en/mini-sites/iran-israel-war-2027/idf-us-military-launch-joint-operation-against-the-iranian-terror-regime"
      }
-    ]
+    ],
+    "importanza": 1
    },
    {
     "titolo": "Iran: i Pasdaran rispondono con oltre trenta missili balistici su Israele e colpi verso le basi americane nel Golfo; l'Arabia Saudita intercetta cinque missili diretti ad al-Kharj",
@@ -143,7 +147,8 @@
       "titolo": "How 2026 Reshaped Gulf Security and What Lies Ahead in 2027",
       "url": "https://mecouncil.org/blog_posts/how-2026-reshaped-gulf-security-and-what-lies-ahead-in-2027"
      }
-    ]
+    ],
+    "importanza": 2
    },
    {
     "titolo": "Iraq: raid non rivendicati su sedi delle Forze di mobilitazione popolare a Baghdad, nell'Anbar, a Karbala e a Wasit; il premier al-Zaidi ordina un'inchiesta",
@@ -171,7 +176,8 @@
       "titolo": "قتلى وجرحى في ضربات استهدفت مقاراً متفرقة لـ«الحشد الشعبي» في العراق",
       "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5359360-%D9%82%D8%AA%D9%84%D9%89-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D9%81%D9%8A-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D9%85%D9%82%D8%A7%D8%B1%D8%A7%D9%8B-%D9%85%D8%AA%D9%81%D8%B1%D9%82%D8%A9-%D9%84%D9%80%D8%A7%D9%84%D8%AD%D8%B4%D8%AF-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D9%81%D9%8A"
      }
-    ]
+    ],
+    "importanza": 3
    }
   ],
   "id": "2027-01-02_mena"
@@ -206,7 +212,8 @@
       "titolo": "La agresión contra Cuba",
       "url": "https://latinoamerica21.com/es/la-agresion-contra-cuba"
      }
-    ]
+    ],
+    "importanza": 13
    },
    {
     "titolo": "Colombia: il bombardeamento più letale del governo De la Espriella uccide circa 29 membri di un gruppo armato nella Guajira, mentre un'autobomba contro una caserma a Pamplona uccide due civili",
@@ -234,7 +241,8 @@
       "titolo": "La guerra de De la Espriella no garantiza más seguridad",
       "url": "https://www.lasillavacia.com/red-de-expertos/la-guerra-de-de-la-espriella-no-garantiza-mas-seguridad/"
      }
-    ]
+    ],
+    "importanza": 4
    },
    {
     "titolo": "Haiti: per l'ONU 47.000 sfollati da Carrefour, il più grande esodo dal marzo 2025; il premier Fils-Aimé promette 15.000 soldati in tre anni",
@@ -262,7 +270,8 @@
       "titolo": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
       "url": "https://news.un.org/en/story/2026/12/1169018"
      }
-    ]
+    ],
+    "importanza": 5
    }
   ],
   "id": "2027-01-02_latam"
@@ -297,7 +306,8 @@
       "titolo": "What's at Stake for Southeast Asia in Mar-a-Lago?",
       "url": "https://fulcrum.sg/article/commentaries/whats-at-stake-for-southeast-asia-in-mar-a-lago"
      }
-    ]
+    ],
+    "importanza": 16
    },
    {
     "titolo": "Pakistan-Afghanistan: dopo i 18 soldati uccisi a Noshki l'esercito pachistano minaccia «rappresaglie» ai talebani e di fermare commerci e accoglienza dei profughi afghani",
@@ -325,7 +335,8 @@
       "titolo": "The Taliban Takeover: Consolidation, Repression and the New Regional Equation",
       "url": "https://www.orfonline.org/english/research/the-taliban-takeover-consolidation-repression-and-the-new-regional-equation"
      }
-    ]
+    ],
+    "importanza": 15
    },
    {
     "titolo": "Kashmir amministrato dall'India: 72 morti e 10 dispersi nelle valanghe di Gurez e Tulail, vicino alla Linea di controllo",
@@ -348,7 +359,8 @@
       "titolo": "Gurez avalanche toll rises to 72, CM says inquiry ordered into delay in mitigation works",
       "url": "https://kashmirreader.com/2027/01/02/gurez-avalanche-toll-rises-to-72-cm-says-inquiry-ordered-into-delay-in-mitigation-works"
      }
-    ]
+    ],
+    "importanza": 6
    }
   ],
   "id": "2027-01-02_indopacifico"
@@ -378,7 +390,8 @@
       "titolo": "EU Statement -- UN General Assembly, Fifth Committee Main Session, Closing Formal Meeting",
       "url": "https://www.eeas.europa.eu/delegations/un-new-york/eu-statement-un-general-assembly-fifth-committee-main-session-closing-formal-meeting_en"
      }
-    ]
+    ],
+    "importanza": 18
    },
    {
     "titolo": "UNESCO: gli Stati Uniti escono per la terza volta dall'organizzazione lasciando 757 milioni di dollari di arretrati; esce anche il Nicaragua",
@@ -401,7 +414,8 @@
       "titolo": "US Withdrawal From UNESCO To Take Effect",
       "url": "https://www.bernama.com/en//news.php?id=2653631"
      }
-    ]
+    ],
+    "importanza": 19
    },
    {
     "titolo": "Iran-ONU: Teheran chiede al Consiglio di sicurezza di condannare gli attacchi come violazione dell'articolo 2(4) della Carta; l'AIEA non ha accesso ai siti nucleari",
@@ -424,7 +438,8 @@
       "titolo": "Non-proliferation - Security Council, 10284th meeting",
       "url": "https://transcripts.un.org/en/sc/10284/2"
      }
-    ]
+    ],
+    "importanza": 12
    }
   ],
   "id": "2027-01-02_globale"
@@ -454,7 +469,8 @@
       "titolo": "Новак: РФ перенаправит СПГ на другие рынки после запрета ЕС на импорт",
       "url": "https://ru.themoscowtimes.com/2026/12/28/novak-rf-perenapravit-spg-na-drugie-rynki-posle-zapreta-es-na-import-a815083"
      }
-    ]
+    ],
+    "importanza": 10
    },
    {
     "titolo": "Ucraina-Russia: finisce la tregua di Capodanno, allarmi missilistici su Kyiv pochi minuti dopo e bombe plananti su Sumy; la terza tregua è attesa per il Natale ortodosso",
@@ -477,7 +493,8 @@
       "titolo": "New Year ceasefire ends",
       "url": "https://tass.com/defense/2244141"
      }
-    ]
+    ],
+    "importanza": 9
    },
    {
     "titolo": "UE: la Lituania assume la presidenza del Consiglio con sicurezza, adesione dell'Ucraina e nuovo bilancio pluriennale come priorità",
@@ -500,7 +517,8 @@
       "titolo": "Lithuania will push for Ukraine's EU accession during Council presidency, president says",
       "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070376/"
      }
-    ]
+    ],
+    "importanza": 20
    }
   ],
   "id": "2027-01-02_europa"
@@ -530,7 +548,8 @@
       "titolo": "Est de la RDC : le Burundi répond à Kabila sur son appel à choisir entre belligérance et facilitation «Personne ne peut empêcher les gens de rêver »",
       "url": "https://actualite.cd/2027/01/01/est-de-la-rdc-le-burundi-repond-kabila-sur-son-appel-choisir-entre-belligerance-et"
      }
-    ]
+    ],
+    "importanza": 7
    },
    {
     "titolo": "Sudafrica e Ruanda escono dall'AGOA: dal 1° gennaio perdono l'accesso senza dazi al mercato statunitense",
@@ -558,7 +577,8 @@
       "titolo": "US ends preferential trade access for South Africa and Rwanda from January",
       "url": "https://rfi.fr/en/africa/20261231-us-ends-preferential-trade-access-for-south-africa-and-rwanda-from-january"
      }
-    ]
+    ],
+    "importanza": 17
    },
    {
     "titolo": "Sudan-Etiopia: Burhan, promosso feldmaresciallo, sostiene di avere le prove degli attacchi partiti dall'Etiopia ma rinuncia per ora a rispondere; Abiy accusa l'Egitto",
@@ -591,7 +611,8 @@
       "titolo": "The impact of regional fragmentation on peacemaking in Sudan",
       "url": "https://amaniafrica-et.org/the-impact-of-regional-fragmentation-on-peacemaking-in-sudan"
      }
-    ]
+    ],
+    "importanza": 8
    }
   ],
   "id": "2027-01-02_africa"

@@ -1,6 +1,24 @@
 [
  {
   "data": "2027-01-02",
+  "area": "globale",
+  "titolo": "G20, più cresce la rivalità tra potenze più serve come sede politica",
+  "fonte": {
+   "nome": "Sejong Institute – Sejong Focus",
+   "titolo": "The G20 in Crisis and Korea’s Strategy for Its 2028 G20 Presidency",
+   "prospettiva": "Seongnam (Corea del Sud), centro studi privato senza scopo di lucro su politica estera e sicurezza; prospettiva di una media potenza asiatica",
+   "lingua": "inglese (traduzione non ufficiale dell'istituto dall'originale coreano)",
+   "autore": "Jun Bong-geun",
+   "qualifica": "ricercatore ospite (visiting research fellow) del Sejong Institute",
+   "data": "2026-12-28",
+   "url": "https://www.sejong.org/web/boad/22/egoread.php?bd=22&seq=13351"
+  },
+  "testo": "Il vertice G20 di Miami, senza il Sudafrica, con il Brasile fuori dalla dichiarazione e senza una riga sulla guerra dei dazi, mostra per Jun Bong-geun che il forum non ha difese contro una presidenza che abusa del ruolo. L'autore non si aspetta un ritorno alla normalità dopo il presidente statunitense Donald Trump: l'ascesa cinese e il ritorno russo hanno dissolto le basi politiche della cooperazione economica. Per questo il G20 gli pare più necessario, perché l'economia è ormai multipolare e nessun concerto di grandi potenze può governarla. Propone di aprirlo a consultazioni politiche e di sicurezza, come impone la crisi di Hormuz, e per la presidenza sudcoreana del 2028 un programma triennale con Regno Unito e Messico, una sessione riservata dei leader e coalizioni di medie potenze.",
+  "perche": "Legge la crisi del G20 dal punto di vista di una media potenza esposta, non delle grandi; ma non spiega perché una sede politica sfuggirebbe ai veti che paralizzano il Consiglio di sicurezza, e la proposta coincide con l'interesse di Seul a valorizzare la propria presidenza.",
+  "id": "2027-01-02_globale"
+ },
+ {
+  "data": "2027-01-02",
   "area": "africa",
   "titolo": "Madagascar, la giunta assegna ruoli alle potenze ed esclude la piazza",
   "fonte": {

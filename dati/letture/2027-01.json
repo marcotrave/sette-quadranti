@@ -1,6 +1,24 @@
 [
  {
   "data": "2027-01-02",
+  "area": "indopacifico",
+  "titolo": "Bangladesh, Nuova Delhi rende conveniente l'antindianismo e apre spazio alla Cina",
+  "fonte": {
+   "nome": "The Daily Star (Dacca) – Views",
+   "titolo": "The geopolitical consequences of India’s Bangladesh policy",
+   "prospettiva": "Dacca, principale quotidiano indipendente in inglese del Bangladesh; autore bangladese che studia negli Stati Uniti",
+   "lingua": "inglese",
+   "autore": "Asif Bin Ali",
+   "qualifica": "dottorando (doctoral fellow) alla Georgia State University, Stati Uniti",
+   "data": "2027-01-01",
+   "url": "http://www.thedailystar.net/opinion/views/news/the-geopolitical-consequences-indias-bangladesh-policy-4374816"
+  },
+  "testo": "Dopo che il 28 dicembre l'ex premier bangladese Sheikh Hasina si è presentata al valico di Petrapole sotto protezione indiana, Asif Bin Ali si chiede quanto spazio resti a Dacca per normalizzare i rapporti con l'India, e quanto Nuova Delhi abbia contribuito a restringerlo. Il malcontento ha radici lunghe (acque dei fiumi, uccisioni al confine, squilibrio commerciale) e secondo il Pew Research Center le opinioni favorevoli sull'India sono calate di 15 punti dal 2024. Con il «gioco a due livelli» del politologo Robert Putnam l'autore sostiene che, se l'ostilità all'India paga alle urne, nessun partito rischierà accordi con Delhi, neppure vantaggiosi come il transito verso il Nord-est indiano. Maldive e Nepal indicano gli esiti possibili: cooperazione per necessità o sponde a Pechino, che l'India rischia di favorire da sola.",
+  "perche": "Sposta l'attenzione dalla retorica dei partiti bangladesi alle scelte indiane, con un quadro teorico chiaro; ma i sondaggi citati precedono Petrapole, come ammette l'autore, e tace sulla messa al bando della Lega Awami, che per Delhi giustifica la protezione di Hasina.",
+  "id": "2027-01-02_indopacifico"
+ },
+ {
+  "data": "2027-01-02",
   "area": "globale",
   "titolo": "G20, più cresce la rivalità tra potenze più serve come sede politica",
   "fonte": {

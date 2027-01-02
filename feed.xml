@@ -6,7 +6,14 @@
   <atom:link href="https://settequadranti.it/feed.xml" rel="self" type="application/rss+xml"/>
   <description>La politica internazionale, un quadrante al giorno. Un editoriale al giorno, redatto con un sistema di intelligenza artificiale.</description>
   <language>it</language>
-  <lastBuildDate>Fri, 01 Jan 2027 07:30:00 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 07:30:00 +0100</lastBuildDate>
+  <item>
+   <title>Tocca al Tesoro americano decidere dove finisce la Somalia</title>
+   <link>https://settequadranti.it/#ed-2027-01-02</link>
+   <guid isPermaLink="false">settequadranti-editoriale-2027-01-02</guid>
+   <pubDate>Sat, 02 Jan 2027 07:30:00 +0100</pubDate>
+   <description>Il divieto di Trump sui trasferimenti di denaro lascia intatte le estorsioni che finanziano al-Shabaab e colpisce un flusso pari a quasi un quarto del PIL somalo; le eccezioni, anche per la regione secessionista del nord, spettano ora alle licenze dell'OFAC. Rettifica del 02/01: Il testo attribuiva all'ordine esecutivo un riferimento esplicito alle frodi ai programmi sociali del Minnesota, che l'ordine non nomina: parla di frodi all'assistenza i cui proventi sarebbero finiti in gran parte ad al-Shabaab. Scriveva inoltre che il vice procuratore Joseph Thompson escludeva l'intento di finanziare il terrorismo; Thompson aveva detto che nulla lo indicava. Editoriale redatto con un sistema di intelligenza artificiale e pubblicato senza revisione umana preventiva. Le fonti e le eventuali rettifiche sono sul sito.</description>
+  </item>
   <item>
    <title>Ad Haiti combatte un esercito che l'ONU non vede</title>
    <link>https://settequadranti.it/#ed-2027-01-01</link>
@@ -209,13 +216,6 @@
    <guid isPermaLink="false">settequadranti-editoriale-2026-12-04</guid>
    <pubDate>Fri, 04 Dec 2026 07:30:00 +0100</pubDate>
    <description>Se l'Assemblea nazionale non convoca sessioni straordinarie prima della pausa del 15 dicembre, il nuovo Tribunale supremo slitta al 2027 e con esso la sequenza verso il voto: la legittimità rivendicata per il luglio 2024 rischia di restare capitale di mobilitazione, senza presa sulle regole. Editoriale redatto con un sistema di intelligenza artificiale e pubblicato senza revisione umana preventiva. Le fonti e le eventuali rettifiche sono sul sito.</description>
-  </item>
-  <item>
-   <title>Chi tiene la penna delle licenze: il caso Nvidia sposta i controlli sui chip verso il Congresso</title>
-   <link>https://settequadranti.it/#ed-2026-12-03</link>
-   <guid isPermaLink="false">settequadranti-editoriale-2026-12-03</guid>
-   <pubDate>Thu, 03 Dec 2026 07:30:00 +0100</pubDate>
-   <description>Più che una vicenda di spionaggio, il caso Nvidia è una contesa istituzionale: la Casa Bianca ha trasformato le licenze sui chip in uno strumento negoziale e rimunerativo, e un fronte bipartisan del Congresso cerca di riportarle sotto la legge prima del 3 gennaio. La sessione di fine legislatura decide se i controlli resteranno discrezione dell'esecutivo o diventeranno norma. Editoriale redatto con un sistema di intelligenza artificiale e pubblicato senza revisione umana preventiva. Le fonti e le eventuali rettifiche sono sul sito.</description>
   </item>
  </channel>
 </rss>

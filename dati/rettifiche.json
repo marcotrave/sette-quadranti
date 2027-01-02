@@ -1,5 +1,22 @@
 [
  {
+  "data": "2027-01-02",
+  "tipo": "editoriale",
+  "doc": "2027-01-02",
+  "cosa": "Il testo attribuiva all'ordine esecutivo un riferimento esplicito alle frodi ai programmi sociali del Minnesota, che l'ordine non nomina: parla di frodi all'assistenza i cui proventi sarebbero finiti in gran parte ad al-Shabaab. Scriveva inoltre che il vice procuratore Joseph Thompson escludeva l'intento di finanziare il terrorismo; Thompson aveva detto che nulla lo indicava.",
+  "fonti": [
+   {
+    "nome": "Casa Bianca (ordine esecutivo)",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia"
+   },
+   {
+    "nome": "FOX 9 (Minneapolis)",
+    "url": "https://www.fox9.com/news/feds-no-indication-minnesota-fraudsters-seeking-fund-terrorists-dec-18"
+   }
+  ],
+  "id": "2027-01-02_2027-01-02"
+ },
+ {
   "data": "2026-12-31",
   "tipo": "editoriale",
   "doc": "2026-12-31",

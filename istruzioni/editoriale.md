@@ -206,6 +206,19 @@ chiusura con al massimo due segnali, date assolute, titolo e sommario, prima per
 persone, insulto o scherno: l'ironia colpisce scelte e contraddizioni. Nei giorni feriali niente domande retoriche,
 sarcasmo né caricatura.
 
+## Disposizioni per una sola data
+- Domenica 03/01/2027 (decisione di Marco del 02/01/2027): al posto del tema globale, l'editoriale è dedicato alla
+  guerra tra Stati Uniti, Israele e Iran ripresa il 2 gennaio, con gli attacchi americani e israeliani in tutto l'Iran e
+  la risposta dei Pasdaran su Israele e sulle basi americane nel Golfo. Campo "area": "mena"; restano le regole della
+  domenica ("genere": "commento", registro e limiti della sezione sulla domenica). Parti dalle notizie mena del 2 e del
+  3 gennaio e dalle crisi attive; i fatti nuovi della notte hanno la precedenza su quelli già usciti. Nel campo
+  "precedente" metti l'editoriale più vicino sul tema (31/12 sui raid e il Congresso, 17/12, 01/12). Tieni distinti
+  ciò che le parti rivendicano e ciò che è verificato, a partire dalla sorte della guida suprema. Carta: Iran in colore pieno (il Paese
+  colpito), Israele in tinta chiara; gli Stati Uniti non si colorano (la carta non deve allargarsi fino al
+  Nord America) e la didascalia nomina le loro basi colpite nel Golfo. Riquadro sul Medio Oriente.
+  Martedì 05/01 l'editoriale mena sceglie un altro tema, salvo un fatto nuovo che cambi la questione; in quel caso la
+  riprende con "precedente" "2027-01-03".
+
 ## Passi
 1. Avvio; python3 tools/contesto.py <area> --incipit. Se mancano le notizie di oggi dell'area, ricognizione rapida
    (2-3 ricerche) e annotalo.

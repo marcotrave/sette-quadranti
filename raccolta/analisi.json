@@ -1,24 +1,10 @@
 {
- "generato": "2027-01-02T03:49:09.958332+00:00",
+ "generato": "2027-01-02T09:21:23.324484+00:00",
  "giorni": 10,
  "giorni_per_area": {
   "latam": 14
  },
  "voci": [
-  {
-   "area": "africa",
-   "testata": "The Conversation Africa",
-   "titolo": "Amapiano: the struggle hasn’t ended – but neither has the music",
-   "link": "https://theconversation.com/amapiano-the-struggle-hasnt-ended-but-neither-has-the-music-296524",
-   "data": "2026-12-23T05:22:54+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Ethiopia Insight",
-   "titolo": "Tigray Should Not Be a Strategic Instrument in Eritrea’s Quarrel With Ethiopia",
-   "link": "https://www.ethiopia-insight.com/2026/12/23/tigray-should-not-be-a-strategic-instrument-in-eritreas-quarrel-with-ethiopia/",
-   "data": "2026-12-23T09:00:00+00:00"
-  },
   {
    "area": "africa",
    "testata": "Policy Center for the New South (Rabat)",
@@ -175,13 +161,6 @@
   },
   {
    "area": "africa",
-   "testata": "Horn Review",
-   "titolo": "Porous Borders and Sudan’s Failed Accusations Against Ethiopia",
-   "link": "https://hornreview.org/2026/12/30/porous-borders-and-sudans-failed-accusations-against-ethiopia/",
-   "data": "2026-12-30T08:51:59+00:00"
-  },
-  {
-   "area": "africa",
    "testata": "Amani Africa",
    "titolo": "Monthly Digest on The African Union Peace And Security Council – November 2026",
    "link": "https://amaniafrica-et.org/monthly-digest-on-the-african-union-peace-and-security-council-november-2026/",
@@ -293,6 +272,13 @@
    "data": "2027-01-01T15:49:44+00:00"
   },
   {
+   "area": "africa",
+   "testata": "Horn Review",
+   "titolo": "Sudan: The Misuse of Arab League by the Few",
+   "link": "https://hornreview.org/2027/01/02/sudan-the-misuse-of-arab-league-by-the-few/",
+   "data": "2027-01-02T07:16:48+00:00"
+  },
+  {
    "area": "europa",
    "testata": "ECFR",
    "titolo": "The year in review: ECFR readers’ top choices of 2026",
@@ -319,20 +305,6 @@
    "titolo": "Serbia’s presidential election: Student List candidate wins by a landslide",
    "link": "https://www.osw.waw.pl/en/publikacje/analyses/2026-12-30/serbias-presidential-election-student-list-candidate-wins-a",
    "data": "2026-12-30T12:00:00+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "Le Grand Continent",
-   "titolo": "Une intelligence extraterrestre est en train d’arriver. Nous ne sommes pas prêts",
-   "link": "https://legrandcontinent.eu/fr/2026/12/30/une-intelligence-extraterrestre-est-en-train-darriver-nous-ne-sommes-pas-prets/",
-   "data": "2026-12-30T15:41:23+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "Le Grand Continent",
-   "titolo": "Seul un Européen sur dix pense que notre civilisation est à l’abri d’un effondrement",
-   "link": "https://legrandcontinent.eu/fr/2026/12/30/seul-un-europeen-sur-dix-pense-que-notre-civilisation-est-a-labri-dun-effondrement/",
-   "data": "2026-12-30T15:59:46+00:00"
   },
   {
    "area": "europa",
@@ -389,6 +361,20 @@
    "titolo": "En 2027, plus d’un électeur européen sur deux est appelé aux urnes",
    "link": "https://legrandcontinent.eu/fr/2027/01/01/en-2027-plus-dun-electeur-europeen-sur-deux-est-appele-aux-urnes/",
    "data": "2027-01-01T14:00:00+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "Le Grand Continent",
+   "titolo": "Comment l’Europe change de dépendance énergétique",
+   "link": "https://legrandcontinent.eu/fr/2027/01/02/comment-leurope-change-de-dependance-energetique/",
+   "data": "2027-01-02T05:30:00+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "Le Grand Continent",
+   "titolo": "Les États-Unis et Israël relancent la guerre à grande échelle contre l’Iran",
+   "link": "https://legrandcontinent.eu/fr/2027/01/02/les-etats-unis-et-israel-relancent-la-guerre-a-grande-echelle-contre-liran/",
+   "data": "2027-01-02T09:20:06+00:00"
   },
   {
    "area": "globale",
@@ -497,13 +483,6 @@
   },
   {
    "area": "globale",
-   "testata": "Stimson Center",
-   "titolo": "Prioritizing Protection of Civilians Across the Future Peace Operations Spectrum",
-   "link": "https://www.stimson.org/2026/prioritizing-protection-of-civilians-across-the-future-peace-operations-spectrum/",
-   "data": "2026-12-24T16:03:34+00:00"
-  },
-  {
-   "area": "globale",
    "testata": "Crisis Group",
    "titolo": "The U.S. and Iran Are at a Stalemate. Here’s a Solution.",
    "link": "https://www.crisisgroup.org/opd/middle-east-north-africa/iran/us-and-iran-are-stalemate-heres-solution",
@@ -522,13 +501,6 @@
    "titolo": "Mon bilan personnel de 2026",
    "link": "https://www.iris-france.org/mon-bilan-personnel-de-2026/",
    "data": "2026-12-28T14:59:42+00:00"
-  },
-  {
-   "area": "globale",
-   "testata": "Stimson Center",
-   "titolo": "Experts React: What the US Military Strikes on Cuba Mean for Regional and Global Security",
-   "link": "https://www.stimson.org/2026/experts-react-what-the-us-military-strikes-on-cuba-mean-for-regional-and-global-security/",
-   "data": "2026-12-28T17:31:35+00:00"
   },
   {
    "area": "globale",
@@ -1576,34 +1548,6 @@
   {
    "area": "mena",
    "testata": "Al Majalla (Londra, proprietà saudita)",
-   "titolo": "From Hormuz to Huang: the global economy in 2026",
-   "link": "https://en.majalla.com/node/335099/business-economy/hormuz-huang-global-economy-2026",
-   "data": "2026-12-31T06:00:36+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Majalla (Londra, proprietà saudita)",
-   "titolo": "Seeing the revolution go up in smoke",
-   "link": "https://en.majalla.com/node/335100/cartoons/seeing-revolution-go-smoke",
-   "data": "2026-12-31T06:00:39+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Majalla (Londra, proprietà saudita)",
-   "titolo": "Poland is Syria's alternative to military dependence on Russia",
-   "link": "https://en.majalla.com/node/335101/opinion/poland-syrias-alternative-military-dependence-russia",
-   "data": "2026-12-31T06:00:41+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Majalla (Londra, proprietà saudita)",
-   "titolo": "Will the chorus of criticism put a leash on the US president?",
-   "link": "https://en.majalla.com/node/335102/politics/will-chorus-criticism-put-leash-us-president",
-   "data": "2026-12-31T06:00:50+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al Majalla (Londra, proprietà saudita)",
    "titolo": "Gaza in 2027: awaiting a new start amid a post-war power battle",
    "link": "https://en.majalla.com/node/335103/politics/gaza-2027-awaiting-new-start-amid-post-war-power-battle",
    "data": "2026-12-31T06:01:20+00:00"
@@ -1704,49 +1648,42 @@
    "testata": "Amwaj.media",
    "titolo": "Old News: Iraq expels thousands of ‘Iranians’ as rift with Iran deepens",
    "link": "https://amwaj.media/en/article/old-news-iraq-expels-thousands-of-iranians-as-rift-with-iran-deepens",
-   "data": "2027-01-02T02:42:41+00:00"
+   "data": "2027-01-02T02:52:16+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Just Security",
-   "titolo": "Timeline of Boat Strikes and Related Actions",
-   "link": "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions",
-   "data": "2026-12-23T05:01:50+00:00"
+   "area": "mena",
+   "testata": "Amwaj.media",
+   "titolo": "Israel, US resume war on Iran, targeting top leadership",
+   "link": "https://amwaj.media/en/media-monitor/israel-us-resume-war-on-iran-targeting-top-leadership",
+   "data": "2027-01-02T04:35:53+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Responsible Statecraft (Quincy)",
-   "titolo": "Will domestic corruption bring Zelensky down?",
-   "link": "https://responsiblestatecraft.org/zelensky-corruption-investigations/",
-   "data": "2026-12-23T05:05:02+00:00"
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "AI consciousness: is the debate missing the danger?",
+   "link": "https://en.majalla.com/node/335129/science-technology/ai-consciousness-debate-missing-danger",
+   "data": "2027-01-02T06:00:08+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "Responsible Statecraft (Quincy)",
-   "titolo": "War, oil, and a dire strait: Trump's insane year abroad in 10 memes",
-   "link": "https://responsiblestatecraft.org/trump-venezuela-iran-2026/",
-   "data": "2026-12-23T05:05:02+00:00"
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "Kuwait’s mounting financial challenges in 2027",
+   "link": "https://en.majalla.com/node/335130/business-economy/kuwait%E2%80%99s-mounting-financial-challenges-2027",
+   "data": "2027-01-02T06:00:19+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "War on the Rocks",
-   "titolo": "The First U.S. Army Christmas: Washington and the Hessians",
-   "link": "https://warontherocks.com/the-first-u-s-army-christmas-washington-and-the-hessians-4/",
-   "data": "2026-12-23T08:00:06+00:00"
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "The Cuban resource wealth enticing Donald Trump",
+   "link": "https://en.majalla.com/node/335131/infographics/cuban-resource-wealth-enticing-donald-trump",
+   "data": "2027-01-02T06:00:23+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "War on the Rocks",
-   "titolo": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
-   "link": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
-   "data": "2026-12-23T08:30:41+00:00"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "War on the Rocks",
-   "titolo": "Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming",
-   "link": "https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/",
-   "data": "2026-12-23T09:00:31+00:00"
+   "area": "mena",
+   "testata": "Al Majalla (Londra, proprietà saudita)",
+   "titolo": "Is 2027 the year Israel pivots from survival to strategy?",
+   "link": "https://en.majalla.com/node/335132/politics/2027-year-israel-pivots-survival-strategy",
+   "data": "2027-01-02T06:00:37+00:00"
   },
   {
    "area": "nordamerica",

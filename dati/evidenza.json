@@ -73,6 +73,20 @@
       "url": "http://thehill.com/policy/defense/6310173-pentagon-orders-southcom-contingency-plans"
      }
     ]
+   },
+   {
+    "data": "2027-01-01",
+    "testo": "L'Avana apre alla stampa estera il sito bombardato e ammette che vi si costruivano 20-30 droni aerei e una cinquantina navali, sostenendo che erano solo difensivi; la lettera dei servizi statunitensi al Congresso descrive un programma in crescita dipendente da componenti cinesi ma non indica una minaccia imminente. Washington proroga al 3 gennaio il divieto di volo sull'est dell'isola e alla Camera si prepara il voto su una risoluzione per ritirare le forze.",
+    "fonti": [
+     {
+      "nome": "14ymedio",
+      "url": "https://www.14ymedio.com/cuba/cuba-admite-fabricacion-drones-instalacion-bombardeada-ee-uu_1_1135204.html"
+     },
+     {
+      "nome": "PBS NewsHour (testo AP)",
+      "url": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike"
+     }
+    ]
    }
   ],
   "id": "usa-cuba"
@@ -535,6 +549,20 @@
      {
       "nome": "AP",
       "url": "http://apnews.com/article/afghanistan-retaliatory-strikes-northwestern-pakistan-ff195714d5c2c966518d5d9cdf9238db"
+     }
+    ]
+   },
+   {
+    "data": "2027-01-01",
+    "testo": "Dopo l'attacco che secondo l'esercito ha ucciso 18 soldati a Noshki, il portavoce militare pachistano Ahmed Sharif Chaudhry minaccia ai talebani una «rappresaglia» se continueranno a ospitare gruppi armati, rivendica i raid di dicembre a Nimroz e prospetta lo stop a commerci e accoglienza dei profughi; Kabul nega di sostenere i gruppi armati.",
+    "fonti": [
+     {
+      "nome": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2648418/dg-ispr-warns-afghanistan-of-retribution-for-harbouring-terrorists"
+     },
+     {
+      "nome": "Dawn",
+      "url": "https://www.dawn.com/news/2055210"
      }
     ]
    }
@@ -1317,6 +1345,20 @@
       "url": "https://actualite.cd/2026/12/31/est-de-la-rdc-le-qatar-la-belgique-le-rwanda-et-le-royaume-uni-saluent-laccord-sur-la"
      }
     ]
+   },
+   {
+    "data": "2027-01-01",
+    "testo": "A poche ore dall'inizio della pausa umanitaria il FRN accusa le forze alleate di Kinshasa di aver colpito civili a Bitare, nel Sud Kivu, mentre una milizia filogovernativa accusa il FRN di attacchi sugli altipiani di Uvira; nessuna accusa è verificata e a Uvira fonti locali segnalano una tregua di fatto. Joseph Kabila, alla guida del FRN, chiede al Burundi di scegliere tra il ruolo di facilitatore e quello di belligerante.",
+    "fonti": [
+     {
+      "nome": "Africanews",
+      "url": "https://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations"
+     },
+     {
+      "nome": "Actualite.cd",
+      "url": "https://actualite.cd/2027/01/01/est-de-la-rdc-kabila-appelle-le-burundi-choisir-entre-le-role-de-facilitateur-et-celui"
+     }
+    ]
    }
   ],
   "id": "rdc-est"
@@ -1537,6 +1579,16 @@
      {
       "nome": "RFI",
       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-ha%C3%AFti-les-300-premiers-militaires-ivoiriens-d%C3%A9ploy%C3%A9s-contre-les-gangs-sont-arriv%C3%A9s"
+     }
+    ]
+   },
+   {
+    "data": "2027-01-01",
+    "testo": "Secondo l'OCHA l'offensiva di polizia e soldati salvadoregni contro le bande a Carrefour ha costretto alla fuga oltre 47.000 persone, il più grande esodo dal marzo 2025; il primo ministro Fils-Aimé promette di liberare il comune e di portare le forze armate a 15.000 militari in tre anni.",
+    "fonti": [
+     {
+      "nome": "Le Nouvelliste",
+      "url": "https://lenouvelliste.com/article/275438/haiti-47000-personnes-deplacees-pres-de-la-capitale-depuis-le-debut-des-affrontements-avec-les-gangs"
      }
     ]
    }
@@ -1919,6 +1971,20 @@
      {
       "nome": "Radio Tamazuj",
       "url": "https://www.radiotamazuj.org/en/news/article/sudans-burhan-promoted-to-field-marshal"
+     }
+    ]
+   },
+   {
+    "data": "2026-12-31",
+    "testo": "Abdel Fattah al-Burhan, promosso feldmaresciallo dal Consiglio sovrano, sostiene nel discorso per l'indipendenza che gli attacchi a Kurmuk, Geissan e Gallabat sono partiti dall'Etiopia ma che il Sudan ha scelto di non rispondere; il 1° gennaio il primo ministro etiope Abiy Ahmed respinge di nuovo ogni coinvolgimento e accusa l'Egitto di usare le istituzioni regionali contro Addis Abeba.",
+    "fonti": [
+     {
+      "nome": "Radio Dabanga",
+      "url": "https://www.dabangasudan.org/ar/all-news/article/%D8%A7%D9%84%D8%A8%D8%B1%D9%87%D8%A7%D9%86-%D9%86%D9%85%D9%84%D9%83-%D8%A7%D8%AF%D9%84%D8%A9-%D8%AA%D8%AB%D8%A8%D8%AA-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA"
+     },
+     {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war"
      }
     ]
    }
@@ -2830,6 +2896,20 @@
       "url": "https://nos.nl/artikel/2645921-nieuw-bestand-tussen-rusland-en-oekraine-ingegaan-na-dag-vol-wapengekletter"
      }
     ]
+   },
+   {
+    "data": "2027-01-01",
+    "testo": "La tregua di Capodanno scade alle 23.01 ora di Kyiv e pochi minuti dopo scattano allarmi missilistici sulla capitale, con bombe plananti russe su Sumy; Kyiv conta 5.726 violazioni russe e sei civili uccisi, Mosca 4.007 violazioni ucraine, mentre il Comando europeo statunitense non registra grandi attacchi a lungo raggio. La terza tregua è attesa attorno al Natale ortodosso.",
+    "fonti": [
+     {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
+     },
+     {
+      "nome": "NOS",
+      "url": "https://nos.nl/artikel/2646129-oekraine-en-rusland-beschuldigen-elkaar-van-schenden-nieuwjaarsbestand"
+     }
+    ]
    }
   ],
   "titolo": "Guerra in Ucraina",
@@ -3514,6 +3594,24 @@
      {
       "nome": "Times of Israel",
       "url": "https://www.timesofisrael.com/liveblog_entry/iran-to-host-regional-summit-with-egypt-saudi-arabia-among-expected-attendees-as-trump-threatens-to-attack"
+     }
+    ]
+   },
+   {
+    "data": "2027-01-02",
+    "testo": "Stati Uniti e Israele riprendono la guerra con attacchi in tutto l'Iran: il Comando centrale annuncia «operazioni di combattimento maggiori» contro i Pasdaran e sgancia una bomba GBU-43 su un'isola usata per minacciare la navigazione a Hormuz; secondo Reuters fra i bersagli c'era la guida suprema Mojtaba Khamenei, la cui sorte è ignota, e i media iraniani danno per ucciso Saeed Jalili. I Pasdaran lanciano oltre trenta missili balistici su Israele e colpi verso le basi americane; l'Arabia Saudita intercetta cinque missili diretti ad al-Kharj.",
+    "fonti": [
+     {
+      "nome": "Al-Monitor (testo Reuters)",
+      "url": "https://www.al-monitor.com/originals/2027/01/us-israel-launch-airstrikes-against-iran-major-escalation-conflict"
+     },
+     {
+      "nome": "SPA (agenzia di Stato saudita, voce ufficiale)",
+      "url": "https://www.spa.gov.sa/en/N2770196"
+     },
+     {
+      "nome": "Times of Israel",
+      "url": "https://www.timesofisrael.com/us-and-israel-launch-major-airstrikes-at-iranian-leaders-weapons-sites-iran-fires-ballistic-missile-salvos-at-israel"
      }
     ]
    }

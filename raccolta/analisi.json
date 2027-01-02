@@ -1,5 +1,5 @@
 {
- "generato": "2027-01-02T09:21:23.324484+00:00",
+ "generato": "2027-01-02T09:38:32.452173+00:00",
  "giorni": 10,
  "giorni_per_area": {
   "latam": 14
@@ -309,13 +309,6 @@
   {
    "area": "europa",
    "testata": "Le Grand Continent",
-   "titolo": "En Ukraine, les cessez-le-feu de fin d’année favorisent la Russie",
-   "link": "https://legrandcontinent.eu/fr/2026/12/30/en-ukraine-les-cessez-le-feu-de-fin-dannee-favorisent-la-russie/",
-   "data": "2026-12-30T17:00:00+00:00"
-  },
-  {
-   "area": "europa",
-   "testata": "Le Grand Continent",
    "titolo": "Les trois mots de l’année 2026",
    "link": "https://legrandcontinent.eu/fr/2026/12/31/les-trois-mots-de-lannee-2026-selon-le-grand-continent/",
    "data": "2026-12-31T05:00:00+00:00"
@@ -375,6 +368,13 @@
    "titolo": "Les États-Unis et Israël relancent la guerre à grande échelle contre l’Iran",
    "link": "https://legrandcontinent.eu/fr/2027/01/02/les-etats-unis-et-israel-relancent-la-guerre-a-grande-echelle-contre-liran/",
    "data": "2027-01-02T09:20:06+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "Le Grand Continent",
+   "titolo": "La décapitation du régime iranien suffira-t-elle cette fois à le faire tomber ?",
+   "link": "https://legrandcontinent.eu/fr/2027/01/02/la-decapitation-du-regime-iranien-suffira-t-elle-cette-fois-a-le-faire-tomber/",
+   "data": "2027-01-02T09:24:36+00:00"
   },
   {
    "area": "globale",
@@ -483,6 +483,13 @@
   },
   {
    "area": "globale",
+   "testata": "Stimson Center",
+   "titolo": "Prioritizing Protection of Civilians Across the Future Peace Operations Spectrum",
+   "link": "https://www.stimson.org/2026/prioritizing-protection-of-civilians-across-the-future-peace-operations-spectrum/",
+   "data": "2026-12-24T16:03:34+00:00"
+  },
+  {
+   "area": "globale",
    "testata": "Crisis Group",
    "titolo": "The U.S. and Iran Are at a Stalemate. Here’s a Solution.",
    "link": "https://www.crisisgroup.org/opd/middle-east-north-africa/iran/us-and-iran-are-stalemate-heres-solution",
@@ -501,6 +508,13 @@
    "titolo": "Mon bilan personnel de 2026",
    "link": "https://www.iris-france.org/mon-bilan-personnel-de-2026/",
    "data": "2026-12-28T14:59:42+00:00"
+  },
+  {
+   "area": "globale",
+   "testata": "Stimson Center",
+   "titolo": "Experts React: What the US Military Strikes on Cuba Mean for Regional and Global Security",
+   "link": "https://www.stimson.org/2026/experts-react-what-the-us-military-strikes-on-cuba-mean-for-regional-and-global-security/",
+   "data": "2026-12-28T17:31:35+00:00"
   },
   {
    "area": "globale",
@@ -679,20 +693,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "ISEAS Fulcrum",
-   "titolo": "Banker in the Hot Seat – Who is Vietnam’s New Prime Minister?",
-   "link": "https://fulcrum.sg/article/commentaries/2026-top-10-banker-in-the-hot-seat-who-is-vietnams-new-prime-minister-2/",
-   "data": "2026-12-25T02:00:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "ISEAS Fulcrum",
-   "titolo": "To Lam’s Consolidation of Power: Implications for Vietnam’s Political and Economic Prospects",
-   "link": "https://fulcrum.sg/article/commentaries/2026-top-10-to-lams-consolidation-of-power-implications-for-vietnams-political-and-economic-prospects-2/",
-   "data": "2026-12-25T06:00:00+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "The Diplomat",
    "titolo": "Kazakhstan’s Critical Raw Materials: Kazakh-owned, Chinese-built, but Where is the EU?",
    "link": "https://thediplomat.com/2026/12/kazakhstans-critical-raw-materials-kazakh-owned-chinese-built-but-where-is-the-eu/",
@@ -711,20 +711,6 @@
    "titolo": "Bangladesh Wanted Hasina Back. Why Is It Now Resisting Her Return?",
    "link": "https://thediplomat.com/2026/12/bangladesh-wanted-hasina-back-why-is-it-now-resisting-her-return/",
    "data": "2026-12-27T15:26:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "ISEAS Fulcrum",
-   "titolo": "Thai-Cambodian Dispute: Differing Configurations of Nationalism and Legitimacy",
-   "link": "https://fulcrum.sg/article/commentaries/2026-top-10-thai-cambodian-dispute-differing-configurations-of-nationalism-and-legitimacy-2/",
-   "data": "2026-12-28T02:00:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "ISEAS Fulcrum",
-   "titolo": "The 2026 Johor Election: Advantage Barisan Nasional?",
-   "link": "https://fulcrum.sg/article/commentaries/2026-top-10-the-2026-johor-election-advantage-barisan-nasional-2/",
-   "data": "2026-12-28T06:00:00+00:00"
   },
   {
    "area": "indopacifico",
@@ -826,13 +812,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "ISEAS Fulcrum",
-   "titolo": "Overseas Filipino Remittances and the Philippine Economy: Time for a Rethink",
-   "link": "https://fulcrum.sg/article/commentaries/2026-top-10-overseas-filipino-remittances-and-the-philippine-economy-time-for-a-rethink-2/",
-   "data": "2026-12-29T02:00:00+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "The Diplomat",
    "titolo": "Vietnam Reaffirms Support for Cuba, Condemns US Air Assaults",
    "link": "https://thediplomat.com/2026/12/vietnam-reaffirms-support-for-cuba-condemns-us-air-assaults/",
@@ -851,13 +830,6 @@
    "titolo": "Trump Is Taking the ‘Indo’ Out of the Indo-Pacific",
    "link": "https://thediplomat.com/2026/12/trump-is-taking-the-indo-out-of-the-indo-pacific/",
    "data": "2026-12-29T05:52:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "ISEAS Fulcrum",
-   "titolo": "From Promise to Peril? The Hidden Risks in Malaysia’s Mine-to-Magnet Rare Earth Push",
-   "link": "https://fulcrum.sg/article/commentaries/2026-top-10-from-promise-to-peril-the-hidden-risks-in-malaysias-mine-to-magnet-rare-earth-push-2/",
-   "data": "2026-12-29T06:00:00+00:00"
   },
   {
    "area": "indopacifico",
@@ -952,20 +924,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "ISEAS Fulcrum",
-   "titolo": "Melaka State Government: What DAP’s Departure Portends for Federal Government",
-   "link": "https://fulcrum.sg/article/commentaries/2026-top-10-melaka-state-government-what-daps-departure-portends-for-federal-government-2/",
-   "data": "2026-12-30T02:00:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "ISEAS Fulcrum",
-   "titolo": "Negeri Sembilan State Polls Will Shape National Politics",
-   "link": "https://fulcrum.sg/article/commentaries/2026-top-10-negeri-sembilan-state-polls-will-shape-national-politics-2/",
-   "data": "2026-12-30T06:00:00+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "The Diplomat",
    "titolo": "India and the World: How India Bounced Back in 2026",
    "link": "https://thediplomat.com/2026/12/india-and-the-world-how-india-bounced-back-in-2026/",
@@ -1057,13 +1015,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "ISEAS Fulcrum",
-   "titolo": "Malaysia’s Negeri Sembilan: An Effective Regulatory Model for Sufi Movements and Tarekat Teachings",
-   "link": "https://fulcrum.sg/article/commentaries/2026-top-10-malaysias-negeri-sembilan-an-effective-regulatory-model-for-sufi-movements-and-tarekat-teachings-2/",
-   "data": "2026-12-31T02:00:00+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "The Diplomat",
    "titolo": "Indonesian Minister Denies Allowing the Re-export of Frontier Nvidia AI Chips",
    "link": "https://thediplomat.com/2026/12/indonesian-minister-denies-allowing-the-re-export-of-frontier-nvidia-ai-chips/",
@@ -1082,13 +1033,6 @@
    "titolo": "Imprisoned for a Book in Vietnam",
    "link": "https://thediplomat.com/2027/01/imprisoned-for-a-book-in-vietnam/",
    "data": "2026-12-31T05:28:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "ISEAS Fulcrum",
-   "titolo": "When the Indonesian Middle Class Takes to the Streets",
-   "link": "https://fulcrum.sg/article/commentaries/2026-top-10-when-the-indonesian-middle-class-takes-to-the-streets-2/",
-   "data": "2026-12-31T06:00:00+00:00"
   },
   {
    "area": "indopacifico",
@@ -1183,80 +1127,10 @@
   },
   {
    "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "De la Espriella: más fuerza pública, menos Estado e inversión social",
-   "link": "https://razonpublica.com/de-la-espriella-mas-fuerza-publica-menos-estado-e-inversion-social/",
-   "data": "2026-12-21T04:17:52+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "Abelardo de la Espriella: los nunca se parecen mucho a los de siempre",
-   "link": "https://razonpublica.com/abelardo-de-la-espriella-los-nunca-se-parecen-mucho-a-los-de-siempre/",
-   "data": "2026-12-21T04:24:36+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "Seguridad en 2027: siete señales para anticipar lo que viene",
-   "link": "https://razonpublica.com/seguridad-en-2027-siete-senales-para-anticipar-lo-que-viene/",
-   "data": "2026-12-21T04:33:10+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "La Ley de Rescate Económico: ¿sobre quiénes recae el ajuste?",
-   "link": "https://razonpublica.com/la-ley-de-rescate-economico-sobre-quienes-recae-el-ajuste/",
-   "data": "2026-12-21T04:40:16+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "InSight Crime",
    "titolo": "GameChangers 2026: Radical Change in Crimefighting in the Americas",
    "link": "https://insightcrime.org/news/gamechangers-2026-year-review/",
    "data": "2026-12-21T09:00:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "¿Vamos a permitirlo?",
-   "link": "https://razonpublica.com/vamos-a-permitirlo/",
-   "data": "2026-12-21T13:00:49+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "El “arrocito en bajo” del TLC",
-   "link": "https://razonpublica.com/el-arrocito-en-bajo-del-tlc/",
-   "data": "2026-12-21T15:00:56+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "Caricatura Abelardo rescate económico",
-   "link": "https://razonpublica.com/caricatura-abelardo-rescate-economico/",
-   "data": "2026-12-21T16:27:43+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "Abelardo el gringo",
-   "link": "https://razonpublica.com/abelardo-el-gringo/",
-   "data": "2026-12-21T17:00:56+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "Propuesta sin estudio. Reintegro de 100.000 militares y policías jubilados.",
-   "link": "https://razonpublica.com/propuesta-sin-estudio-reintegro-de-100-000-militares-y-policias-jubilados/",
-   "data": "2026-12-21T19:00:24+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Razón Pública",
-   "titolo": "EDICIÓN DEL 21 DE DICIEMBRE AL 10 DE ENERO DEL 2027",
-   "link": "https://razonpublica.com/edicion-del-21-de-diciembre-al-10-de-enero-del-2027/",
-   "data": "2026-12-21T21:47:49+00:00"
   },
   {
    "area": "latam",

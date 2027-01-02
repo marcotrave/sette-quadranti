@@ -1,5 +1,5 @@
 {
- "generato": "2027-01-02T09:21:23.324484+00:00",
+ "generato": "2027-01-02T09:38:32.452173+00:00",
  "ore": 36,
  "voci": [
   {
@@ -761,13 +761,6 @@
   {
    "area": "africa",
    "testata": "Daily Trust",
-   "titolo": "I remain PDP gov’ship candidate despite court ruling – Nami",
-   "link": "https://dailytrust.com/i-remain-pdp-govship-candidate-despite-court-ruling-nami/",
-   "data": "2027-01-02T06:03:35+00:00"
-  },
-  {
-   "area": "africa",
-   "testata": "Daily Trust",
    "titolo": "Kogi Imams pray for violence-free elections, end to insecurity",
    "link": "https://dailytrust.com/kogi-imams-pray-for-violence-free-elections-end-to-insecurity/",
    "data": "2027-01-02T06:04:16+00:00"
@@ -991,6 +984,13 @@
   },
   {
    "area": "africa",
+   "testata": "Daily Trust",
+   "titolo": "Lookman Left Out of Atlético Squad Despite Rejoining Group Training",
+   "link": "https://dailytrust.com/lookman-left-out-of-atletico-squad-despite-rejoining-group-training/",
+   "data": "2027-01-02T08:26:29+00:00"
+  },
+  {
+   "area": "africa",
    "testata": "Radio Dabanga",
    "titolo": "Field Marshal El Burhan says Sudan has evidence attacks on El Gedaref and Blue Nile came from Ethiopia",
    "link": "https://www.dabangasudan.org/en/all-news/article/field-marshal-el-burhan-says-sudan-has-evidence-attacks-on-el-gedaref-and-blue-nile-came-from-ethiopia",
@@ -1002,6 +1002,13 @@
    "titolo": "Somalia: Nearly 90% of Remittances Used for Basic Needs, Study Finds",
    "link": "https://www.garoweonline.com/en/business/economy/somalia-nearly-90-percent-of-remittances-used-for-basic-needs-study-finds",
    "data": "2027-01-02T08:40:59+00:00"
+  },
+  {
+   "area": "africa",
+   "testata": "RFI Afrique",
+   "titolo": "CAN, dette sénégalaise, Constitution en RDC: cinq grandes questions qui pourraient marquer l'année 2027 en Afrique",
+   "link": "https://www.rfi.fr/fr/afrique/20270102-can-dette-s%C3%A9n%C3%A9galaise-constitution-en-rdc-cinq-grandes-questions-qui-pourraient-marquer-l-ann%C3%A9e-2027-en-afrique",
+   "data": "2027-01-02T09:30:23+00:00"
   },
   {
    "area": "europa",
@@ -1557,6 +1564,20 @@
    "data": "2027-01-02T09:20:06+00:00"
   },
   {
+   "area": "europa",
+   "testata": "Le Grand Continent",
+   "titolo": "La décapitation du régime iranien suffira-t-elle cette fois à le faire tomber ?",
+   "link": "https://legrandcontinent.eu/fr/2027/01/02/la-decapitation-du-regime-iranien-suffira-t-elle-cette-fois-a-le-faire-tomber/",
+   "data": "2027-01-02T09:24:36+00:00"
+  },
+  {
+   "area": "europa",
+   "testata": "Novaya Gazeta Europe",
+   "titolo": "В Ногинске противники смены названия города провели акцию у разрушающихся зданий",
+   "link": "https://novayagazeta.eu/articles/2027/01/02/v-noginske-protivniki-smeny-nazvaniia-goroda-proveli-aktsiiu-u-razrushaiushchikhsia-zdanii-news",
+   "data": "2027-01-02T09:37:55+00:00"
+  },
+  {
    "area": "globale",
    "testata": "Carbon Brief",
    "titolo": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
@@ -1873,13 +1894,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Free Malaysia Today",
-   "titolo": "JPJ cracks down on luxury vehicle owners exploiting cheaper road tax",
-   "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/jpj-cracks-down-on-luxury-vehicle-owners-exploiting-cheaper-road-tax",
-   "data": "2027-01-01T03:38:00+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Yonhap",
    "titolo": "N. Korean leader makes most public appearances in 12 years in 2026",
    "link": "https://en.yna.co.kr/view/AEN20270101002400315",
@@ -2104,13 +2118,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "South China Morning Post",
-   "titolo": "How royal authority became central to Malaysia’s Anwar-Umno rift",
-   "link": "https://www.scmp.com/week-asia/politics/article/3380040/how-royal-authority-became-central-malaysias-anwar-umno-rift",
-   "data": "2027-01-01T09:00:18+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Free Malaysia Today",
    "titolo": "Stranded Malaysians in Kashmir begin returning home",
    "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/stranded-malaysians-in-kashmir-begin-returning-home",
@@ -2272,24 +2279,10 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Dar directs timely fulfilment of commitments to sustain GSP+ framework",
-   "link": "https://www.dawn.com/news/2055222/dar-directs-timely-fulfilment-of-commitments-to-sustain-gsp-framework",
-   "data": "2027-01-01T11:36:18+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "Germany mulls ban after fireworks kill 2 over New Year",
    "link": "https://www.scmp.com/news/world/europe/article/3380083/germany-mulls-ban-after-fireworks-kill-two-over-new-year",
    "data": "2027-01-01T11:49:36+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups",
-   "link": "https://www.dawn.com/news/2055210/there-will-be-retribution-dg-ispr-warns-afghan-taliban-against-harbouring-terrorist-groups",
-   "data": "2027-01-01T11:52:19+00:00"
   },
   {
    "area": "indopacifico",
@@ -2328,20 +2321,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Govt extends petrol pricing arrangement to Jan 7, refineries' burden cut to Rs10.95",
-   "link": "https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095",
-   "data": "2027-01-01T12:40:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Deep snow, bad weather hamper rescue efforts at avalanche site in occupied Kashmir",
-   "link": "https://www.dawn.com/news/2055228/deep-snow-bad-weather-hamper-rescue-efforts-at-avalanche-site-in-occupied-kashmir",
-   "data": "2027-01-01T12:52:30+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Scroll",
    "titolo": "Side quest: Eating a 100g of protein while dreaming of carbs",
    "link": "https://scroll.in/article/1098046/side-quest-eating-a-100g-of-protein-while-dreaming-of-carbs?utm_source=rss&utm_medium=public",
@@ -2377,13 +2356,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Inflation rises to 10pc in December on costly food, energy",
-   "link": "https://www.dawn.com/news/2055233/inflation-rises-to-10pc-in-december-on-costly-food-energy",
-   "data": "2027-01-01T13:49:04+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Scroll",
    "titolo": "J&K avalanche: Toll reaches 42 in Gund Gul Sheikh, rescue operations halted due to bad weather",
    "link": "https://scroll.in/latest/1098130/j-k-avalanche-rescue-operations-continue-in-gurez-amid-adverse-weather-107-brought-to-safety?utm_source=rss&utm_medium=public",
@@ -2412,24 +2384,10 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "ECP issues final warning after 437 lawmakers, including ministers, miss deadline to file asset statements",
-   "link": "https://www.dawn.com/news/2055232/ecp-issues-final-warning-after-437-lawmakers-including-ministers-miss-deadline-to-file-asset-statements",
-   "data": "2027-01-01T14:02:26+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Free Malaysia Today",
    "titolo": "Continuous heavy rain expected in Pahang, Johor and Sarawak",
    "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/continuous-heavy-rain-expected-in-pahang-johor-and-sarawak",
    "data": "2027-01-01T14:08:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted'",
-   "link": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
-   "data": "2027-01-01T14:52:15+00:00"
   },
   {
    "area": "indopacifico",
@@ -2465,13 +2423,6 @@
    "titolo": "Side quest: Chasing out an unwanted flatmate",
    "link": "https://scroll.in/article/1098044/side-quest-chasing-out-an-unwanted-flatmate?utm_source=rss&utm_medium=public",
    "data": "2027-01-01T16:00:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Cuba says drones built at military site bombed by US were strictly for defence",
-   "link": "https://www.dawn.com/news/2055239/cuba-says-drones-built-at-military-site-bombed-by-us-were-strictly-for-defence",
-   "data": "2027-01-01T16:29:12+00:00"
   },
   {
    "area": "indopacifico",
@@ -3203,24 +3154,10 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Ex-LHC judge seeks public input on judges’ evaluation rules",
-   "link": "https://www.dawn.com/news/2055336/ex-lhc-judge-seeks-public-input-on-judges-evaluation-rules",
-   "data": "2027-01-02T02:59:27+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Scroll",
    "titolo": "Hello 2027: Six new nonfiction titles to reaffirm faith in the diversity of the Indian republic",
    "link": "https://scroll.in/article/1097885/hello-2027-six-new-nonfiction-titles-to-reaffirm-faith-in-the-diversity-of-the-indian-republic?utm_source=rss&utm_medium=public",
    "data": "2027-01-02T03:00:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Nepra okays 11-paisa hike in base tariff",
-   "link": "https://www.dawn.com/news/2055333/nepra-okays-11-paisa-hike-in-base-tariff",
-   "data": "2027-01-02T03:03:07+00:00"
   },
   {
    "area": "indopacifico",
@@ -3249,13 +3186,6 @@
    "titolo": "New Selangor MB should remove Umno from state govt, says PH man",
    "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/new-selangor-mb-should-remove-umno-from-state-govt-says-ph-man",
    "data": "2027-01-02T03:15:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Tourists stuck, KKH blocked again as more snow forecast for GB, AJK",
-   "link": "https://www.dawn.com/news/2055358/tourists-stuck-kkh-blocked-again-as-more-snow-forecast-for-gb-ajk",
-   "data": "2027-01-02T03:17:25+00:00"
   },
   {
    "area": "indopacifico",
@@ -3315,13 +3245,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Minister says new canals ‘remain in consideration’",
-   "link": "https://www.dawn.com/news/2055353/minister-says-new-canals-remain-in-consideration",
-   "data": "2027-01-02T03:38:47+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "Cuba rejects US threat claims over bombed Havana shipyard drones",
    "link": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones",
@@ -3350,31 +3273,10 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Regional foreign ministers to meet Iranian leaders tomorrow",
-   "link": "https://www.dawn.com/news/2055357/regional-foreign-ministers-to-meet-iranian-leaders-tomorrow",
-   "data": "2027-01-02T04:00:55+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Focus Taiwan (agenzia statale)",
    "titolo": "KMT names candidates in six of eight legislative by-elections",
    "link": "https://focustaiwan.tw/politics/202701020004",
    "data": "2027-01-02T04:03:12+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Situationer: Why cybersecurity is critical for you",
-   "link": "https://www.dawn.com/news/2055355/situationer-why-cybersecurity-is-critical-for-you",
-   "data": "2027-01-02T04:06:04+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Hamza Shehbaz's courtesy call on Chaudhry Shujaat spurs speculations",
-   "link": "https://www.dawn.com/news/2055319/hamza-shehbazs-courtesy-call-on-chaudhry-shujaat-spurs-speculations",
-   "data": "2027-01-02T04:13:36+00:00"
   },
   {
    "area": "indopacifico",
@@ -3413,24 +3315,10 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Power shutdown at Hub station to affect Karachi's water supply tomorrow",
-   "link": "https://www.dawn.com/news/2055271/power-shutdown-at-hub-station-to-affect-karachis-water-supply-tomorrow",
-   "data": "2027-01-02T04:34:00+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "Hong Kong catering sector makes HK$400 million on New Year’s Eve, up 15% year on year",
    "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380107/hong-kong-catering-sector-makes-hk400-million-new-years-eve-15-year-year",
    "data": "2027-01-02T04:39:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Rampant terrorism",
-   "link": "https://www.dawn.com/news/2055374/rampant-terrorism",
-   "data": "2027-01-02T04:46:04+00:00"
   },
   {
    "area": "indopacifico",
@@ -3448,31 +3336,10 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Paradox of writ",
-   "link": "https://www.dawn.com/news/2055379/paradox-of-writ",
-   "data": "2027-01-02T05:00:01+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "China’s Li Shufu becomes second automotive magnate to own a satellite constellation",
    "link": "https://www.scmp.com/business/china-evs/article/3380063/chinas-li-shufu-becomes-second-automotive-magnate-own-satellite-constellation",
    "data": "2027-01-02T05:00:12+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Who needs an educated Pakistan?",
-   "link": "https://www.dawn.com/news/2055378/who-needs-an-educated-pakistan",
-   "data": "2027-01-02T05:02:26+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Rat attack not ruled out as probe into newborn’s death in Khairpur continues",
-   "link": "https://www.dawn.com/news/2055269/rat-attack-not-ruled-out-as-probe-into-newborns-death-in-khairpur-continues",
-   "data": "2027-01-02T05:04:58+00:00"
   },
   {
    "area": "indopacifico",
@@ -3631,7 +3498,7 @@
   {
    "area": "indopacifico",
    "testata": "Free Malaysia Today",
-   "titolo": "6-year-old intake could reverse progress on single-session schools, says academic",
+   "titolo": "Intake of 6-year-olds could reverse progress on single-session schools, says academic",
    "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/6-year-old-intake-could-reverse-progress-on-single-session-schools-says-academic",
    "data": "2027-01-02T06:37:00+00:00"
   },
@@ -3641,13 +3508,6 @@
    "titolo": "U.S. and Israel reignite Iran conflict with wave of attacks",
    "link": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
    "data": "2027-01-02T06:38:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Travis Head calls Multan Sultans’ offer ‘hugely exciting’ but prioritises family, Test cricket",
-   "link": "https://www.dawn.com/news/2055475/travis-head-calls-multan-sultans-offer-hugely-exciting-but-prioritises-family-test-cricket",
-   "data": "2027-01-02T06:45:25+00:00"
   },
   {
    "area": "indopacifico",
@@ -3690,13 +3550,6 @@
    "titolo": "JCS chief inspects frontline readiness, vows firm response to provocations",
    "link": "https://en.yna.co.kr/view/AEN20270102002000315",
    "data": "2027-01-02T07:06:58+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "With strikes on Cuba and Iran, Trump looks past risks to his legacy",
-   "link": "https://www.dawn.com/news/2055477/with-strikes-on-cuba-and-iran-trump-looks-past-risks-to-his-legacy",
-   "data": "2027-01-02T07:07:42+00:00"
   },
   {
    "area": "indopacifico",
@@ -3840,13 +3693,6 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "30 terrorists killed in operations in Khyber Pakhtunkhwa: ISPR",
-   "link": "https://www.dawn.com/news/2055489/30-terrorists-killed-in-operations-in-khyber-pakhtunkhwa-ispr",
-   "data": "2027-01-02T08:04:30+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "Free Malaysia Today",
    "titolo": "Tawau businessman latest to be remanded in RMAF drug smuggling probe",
    "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/tawau-businessman-latest-to-be-remanded-in-rmaf-drug-smuggling-probe",
@@ -3858,13 +3704,6 @@
    "titolo": "Iran targets at least 7 countries in retaliation for renewed US-Israeli strikes",
    "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes",
    "data": "2027-01-02T08:20:00+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Scroll",
-   "titolo": "Updates: Indian killed in Dubai by missile debris as Iran retaliates against US-Israel attack",
-   "link": "https://scroll.in/latest/1098134/updates-us-israel-resume-strikes-on-iran?utm_source=rss&utm_medium=public",
-   "data": "2027-01-02T08:22:20+00:00"
   },
   {
    "area": "indopacifico",
@@ -3882,24 +3721,17 @@
   },
   {
    "area": "indopacifico",
+   "testata": "Scroll",
+   "titolo": "Updates: Indian killed in Dubai by missile debris as Iran retaliates against US-Israel attack",
+   "link": "https://scroll.in/latest/1098134/updates-us-israel-resume-strikes-on-iran?utm_source=rss&utm_medium=public",
+   "data": "2027-01-02T08:28:43+00:00"
+  },
+  {
+   "area": "indopacifico",
    "testata": "South China Morning Post",
    "titolo": "Food delivery riders deserve proper work protection, not just sympathy",
    "link": "https://www.scmp.com/opinion/china-opinion/article/3379953/food-delivery-riders-deserve-proper-work-protection-not-just-sympathy",
    "data": "2027-01-02T08:30:08+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "US, Israel launch new strikes on Iran, restarting conflict after months-long lull",
-   "link": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
-   "data": "2027-01-02T08:30:12+00:00"
-  },
-  {
-   "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "Pakistan ready to 'thwart any misadventure' threatening the country, says naval chief",
-   "link": "https://www.dawn.com/news/2055496/pakistan-ready-to-thwart-any-misadventure-threatening-the-country-says-naval-chief",
-   "data": "2027-01-02T08:35:15+00:00"
   },
   {
    "area": "indopacifico",
@@ -3910,17 +3742,24 @@
   },
   {
    "area": "indopacifico",
-   "testata": "Dawn",
-   "titolo": "6 dead in Bangladesh clashes in ex-PM Sheikh Hasina's home district",
-   "link": "https://www.dawn.com/news/2055501/6-dead-in-bangladesh-clashes-in-ex-pm-sheikh-hasinas-home-district",
-   "data": "2027-01-02T08:44:34+00:00"
-  },
-  {
-   "area": "indopacifico",
    "testata": "CNA Singapore",
    "titolo": "Behind the scenes in Singapore’s deepest and longest MRT tunnel on the Cross Island Line",
    "link": "https://www.channelnewsasia.com/singapore/cross-island-line-deepest-longest-tunnel-environment-nature-reserve-6744711",
    "data": "2027-01-02T09:02:10+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Scroll",
+   "titolo": "West Asia war: PM Modi urges restraint, says fresh strikes put global energy security at risk",
+   "link": "https://scroll.in/latest/1098139/west-asia-war-pm-modi-urges-restraint-says-fresh-strikes-put-global-energy-security-at-risk?utm_source=rss&utm_medium=public",
+   "data": "2027-01-02T09:03:59+00:00"
+  },
+  {
+   "area": "indopacifico",
+   "testata": "Free Malaysia Today",
+   "titolo": "Umno still firmly behind Zahid, says ulama council leader",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/umno-leaders-still-firmly-behind-zahid-says-ulama-council-leader",
+   "data": "2027-01-02T09:15:00+00:00"
   },
   {
    "area": "indopacifico",
@@ -3930,25 +3769,18 @@
    "data": "2027-01-02T09:15:34+00:00"
   },
   {
-   "area": "latam",
-   "testata": "La República (Perù)",
-   "titolo": "Hace 12.300 años, cazadores-recolectores de la Edad de Hielo llevaron productos del mar al interior del desierto peruano",
-   "link": "https://larepublica.pe/ciencia/2026/12/31/hace-12300-anos-cazadoresrecolectores-de-la-edad-de-hielo-llevaron-productos-del-mar-al-interior-del-desierto-peruano-738699",
-   "data": "2026-12-31T21:25:03+00:00"
+   "area": "indopacifico",
+   "testata": "Asia Pacific Report",
+   "titolo": "Trump and Israel bomb Iran again on New Year’s Day – and face Democrat control of Congress this weekend",
+   "link": "https://asiapacificreport.nz/2027/01/02/trump-and-israel-bomb-iran-again-on-new-years-day-and-face-democrat-control-of-congress-this-weekend/",
+   "data": "2027-01-02T09:34:57+00:00"
   },
   {
-   "area": "latam",
-   "testata": "La República (Perù)",
-   "titolo": "Congreso presentó 58 proyectos sobre inseguridad ciudadana y el fenómeno El Niño, pero solo uno terminó convertido en ley",
-   "link": "https://larepublica.pe/politica/2026/12/31/congreso-presento-58-proyectos-sobre-inseguridad-ciudadana-y-el-fenomeno-el-nino-pero-solo-uno-termino-convertido-en-ley-hnews-2107225",
-   "data": "2026-12-31T21:28:13+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "La República (Perù)",
-   "titolo": "Influencer Yuya se casa con el cantante Siddhartha y muestra emotivas fotos de su boda",
-   "link": "https://larepublica.pe/espectaculos/2026/12/31/influencer-yuya-se-casa-con-el-cantante-siddhartha-y-muestra-emotivas-fotos-de-su-boda-2920448",
-   "data": "2026-12-31T21:30:55+00:00"
+   "area": "indopacifico",
+   "testata": "South China Morning Post",
+   "titolo": "Police investigate fatal accident of cyclist, 58, on Hong Kong Island",
+   "link": "https://www.scmp.com/news/hong-kong/article/3380123/police-investigate-fatal-accident-cyclist-58-hong-kong-island",
+   "data": "2027-01-02T09:37:57+00:00"
   },
   {
    "area": "latam",
@@ -4211,13 +4043,6 @@
   },
   {
    "area": "latam",
-   "testata": "El País América",
-   "titolo": "El fundador de Gotham denuncia amenazas y pide al juez de Nueva York ocultar sus datos personales en el juicio con Grifols",
-   "link": "https://cincodias.elpais.com/companias/2027-01-01/el-fundador-de-gotham-denuncia-amenazas-y-pide-al-juez-de-nueva-york-ocultar-sus-datos-personales-en-el-juicio-con-grifols.html",
-   "data": "2027-01-01T04:15:00+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Infobae América",
    "titolo": "Cubalex elevó a 112 la cifra de eventos represivos tras el operativo de Estados Unidos en La Habana",
    "link": "https://www.infobae.com/cuba/2027/01/01/cubalex-elevo-a-112-la-cifra-de-eventos-represivos-tras-el-operativo-de-estados-unidos-en-la-habana/",
@@ -4229,20 +4054,6 @@
    "titolo": "Europa afrontará un año electoral clave que podría alterar el equilibrio político y paralizar las decisiones de la UE",
    "link": "https://www.infobae.com/america/mundo/2027/01/01/europa-afrontara-un-ano-electoral-clave-que-podria-alterar-el-equilibrio-politico-y-paralizar-las-decisiones-de-la-ue/",
    "data": "2027-01-01T04:28:17+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Lukas Dhont, director de cine: “Cobarde’ es el término que el patriarcado usa para enviar a los hombres a morir”",
-   "link": "https://elpais.com/icon/2027-01-01/lukas-dhont-director-de-cine-cobarde-es-el-termino-que-el-patriarcado-usa-para-enviar-a-los-hombres-a-morir.html",
-   "data": "2027-01-01T04:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Mujeres desplazadas en Camerún convierten los residuos agrícolas en combustible para escapar del alcance de Boko Haram",
-   "link": "https://elpais.com/planeta-futuro/2027-01-01/mujeres-desplazadas-en-camerun-convierten-los-residuos-agricolas-en-combustible-para-escapar-del-alcance-de-boko-haram.html",
-   "data": "2027-01-01T04:30:00+00:00"
   },
   {
    "area": "latam",
@@ -4261,34 +4072,6 @@
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "Gemma D’Auria, experta en lujo: “Por primera vez hay gente que ha sustituido el comprar un bolso por una pieza de joyería”",
-   "link": "https://elpais.com/smoda/moda/2027-01-01/gemma-dauria-experta-en-lujo-por-primera-vez-hay-gente-que-ha-sustituido-el-comprar-un-bolso-por-una-pieza-de-joyeria.html",
-   "data": "2027-01-01T04:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "¿Por qué vuelve a estar de moda el maquillaje azul?",
-   "link": "https://elpais.com/smoda/belleza/2027-01-01/por-que-vuelve-a-estar-de-moda-el-maquillaje-azul.html",
-   "data": "2027-01-01T04:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Crianza, vínculos familiares y educación: los ocho artículos de ‘Mamas & Papas’ más leídos en 2026",
-   "link": "https://elpais.com/mamas-papas/2027-01-01/crianza-vinculos-familiares-y-educacion-los-ocho-articulos-de-mamas-papas-mas-leidos-en-2026.html",
-   "data": "2027-01-01T04:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "El restaurante sin teléfono que salvó mi año gastronómico (y lo que le pido a 2027)",
-   "link": "https://elpais.com/gastronomia/2027-01-01/el-restaurante-sin-telefono-que-salvo-mi-ano-gastronomico-y-lo-que-le-pido-a-2027.html",
-   "data": "2027-01-01T04:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
    "titolo": "Weimar, a escena",
    "link": "https://elpais.com/babelia/2027-01-01/weimar-a-escena.html",
    "data": "2027-01-01T04:30:00+00:00"
@@ -4296,22 +4079,15 @@
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "La increíble historia de las botas de fútbol inventadas por Dinko Dekanic en 1977 y que misteriosamente replicó Adidas en 47 días",
-   "link": "https://elpais.com/deportes/futbol/2027-01-01/la-increible-historia-de-las-botas-de-futbol-inventadas-por-dinko-dekanic-en-1977-y-que-misteriosamente-replico-adidas-en-47-dias.html",
-   "data": "2027-01-01T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "‘Primetime’: Robert Pattinson busca el Oscar, y se lo merece con este oscuro cazador televisivo de pederastas",
-   "link": "https://elpais.com/cultura/cine/2027-01-01/prime-robert-pattinson-busca-el-oscar-y-se-lo-merece-con-este-oscuro-cazador-televisivo-de-pederastas.html",
-   "data": "2027-01-01T04:30:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
    "titolo": "El centenario de la Generación del 27: más de 600 actividades para “saldar una deuda histórica”",
    "link": "https://elpais.com/cultura/2027-01-01/el-centenario-de-la-generacion-del-27-mas-de-600-actividades-para-saldar-una-deuda-historica.html",
+   "data": "2027-01-01T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Demencia y creatividad: ¿Qué ocurre en el cerebro cuando emerge un talento artístico inesperado?",
+   "link": "https://elpais.com/salud-y-bienestar/2027-01-01/demencia-y-creatividad-que-ocurre-en-el-cerebro-cuando-emerge-un-talento-artistico-inesperado.html",
    "data": "2027-01-01T04:30:01+00:00"
   },
   {
@@ -4324,8 +4100,8 @@
   {
    "area": "latam",
    "testata": "El País América",
-   "titolo": "Demencia y creatividad: ¿Qué ocurre en el cerebro cuando emerge un talento artístico inesperado?",
-   "link": "https://elpais.com/salud-y-bienestar/2027-01-01/demencia-y-creatividad-que-ocurre-en-el-cerebro-cuando-emerge-un-talento-artistico-inesperado.html",
+   "titolo": "La increíble historia de las botas de fútbol inventadas por Dinko Dekanic en 1977 y que misteriosamente replicó Adidas en 47 días",
+   "link": "https://elpais.com/deportes/futbol/2027-01-01/la-increible-historia-de-las-botas-de-futbol-inventadas-por-dinko-dekanic-en-1977-y-que-misteriosamente-replico-adidas-en-47-dias.html",
    "data": "2027-01-01T04:30:01+00:00"
   },
   {
@@ -4341,13 +4117,6 @@
    "titolo": "Zohran Mamdani, el alcalde que revolucionó Nueva York, arrasó en las redes y sorprendió por su buena relación con Trump",
    "link": "https://elpais.com/us/2027-01-01/ubicuo-en-las-redes-y-una-sorprendente-sintonia-con-trump-el-ano-en-el-que-zohran-mamdani-revoluciono-nueva-york.html",
    "data": "2027-01-01T04:45:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
-   "link": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
-   "data": "2027-01-01T04:45:01+00:00"
   },
   {
    "area": "latam",
@@ -4555,13 +4324,6 @@
   {
    "area": "latam",
    "testata": "Infobae América",
-   "titolo": "5,4 billones de partículas: simularon la Vía Láctea estrella por estrella con IA y tres supercomputadoras",
-   "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/54-billones-de-particulas-simularon-la-via-lactea-estrella-por-estrella-con-ia-y-tres-supercomputadoras/",
-   "data": "2027-01-01T09:00:01+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
    "titolo": "Astrónomos proponen que un planeta similar a la Tierra podría esconderse más allá de Neptuno",
    "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/astronomos-proponen-que-un-planeta-similar-a-la-tierra-podria-esconderse-mas-alla-de-neptuno/",
    "data": "2027-01-01T09:00:01+00:00"
@@ -4576,30 +4338,16 @@
   {
    "area": "latam",
    "testata": "Infobae América",
-   "titolo": "Un fósil de dos millones de años comparte con los hombres modernos un rasgo que hoy desconcierta a la ciencia",
-   "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/un-fosil-de-dos-millones-de-anos-comparte-con-los-hombres-modernos-un-rasgo-que-hoy-desconcierta-a-la-ciencia/",
+   "titolo": "5,4 billones de partículas: simularon la Vía Láctea estrella por estrella con IA y tres supercomputadoras",
+   "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/54-billones-de-particulas-simularon-la-via-lactea-estrella-por-estrella-con-ia-y-tres-supercomputadoras/",
    "data": "2027-01-01T09:00:01+00:00"
   },
   {
    "area": "latam",
-   "testata": "El País América",
-   "titolo": "2026: el año “perro” que vivimos en Venezuela",
-   "link": "https://elpais.com/america/2027-01-01/2026-el-ano-perro-que-vivimos-en-venezuela.html",
-   "data": "2027-01-01T09:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "El duro camino a casa de un inmigrante que eligió autodeportarse antes que ser enviado a un tercer país",
-   "link": "https://elpais.com/us/migracion/2027-01-01/el-duro-camino-a-casa-de-un-inmigrante-que-eligio-autodeportarse-antes-que-ser-enviado-a-un-tercer-pais.html",
-   "data": "2027-01-01T09:30:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Elecciones 2027, el “six-seven” en el que Morena y Sheinbaum se juegan el futuro",
-   "link": "https://elpais.com/mexico/2027-01-01/elecciones-2027-el-six-seven-en-el-que-morena-y-sheinbaum-se-juegan-el-futuro.html",
-   "data": "2027-01-01T09:30:00+00:00"
+   "testata": "Infobae América",
+   "titolo": "Un fósil de dos millones de años comparte con los hombres modernos un rasgo que hoy desconcierta a la ciencia",
+   "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/un-fosil-de-dos-millones-de-anos-comparte-con-los-hombres-modernos-un-rasgo-que-hoy-desconcierta-a-la-ciencia/",
+   "data": "2027-01-01T09:00:01+00:00"
   },
   {
    "area": "latam",
@@ -5065,13 +4813,6 @@
   },
   {
    "area": "latam",
-   "testata": "El País América",
-   "titolo": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
-   "link": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html",
-   "data": "2027-01-01T17:32:52+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "La República (Perù)",
    "titolo": "Una universidad de Inglaterra construyó una casa con 19.800 cepillos de dientes, 4.000 casetes VHS y toneladas de ropa descartada",
    "link": "https://larepublica.pe/mundo/2027/01/01/una-universidad-de-inglaterra-construyo-una-casa-con-19800-cepillos-de-dientes-4000-casetes-vhs-y-toneladas-de-ropa-descartada-99469",
@@ -5083,6 +4824,13 @@
    "titolo": "Jogador brasileiro morre na África do Sul após acidente em treino",
    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/jogador-brasileiro-morre-na-africa-do-sul-apos-acidente-em-treino",
    "data": "2027-01-01T17:37:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+   "link": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
+   "data": "2027-01-01T17:44:51+00:00"
   },
   {
    "area": "latam",
@@ -5422,13 +5170,6 @@
   },
   {
    "area": "latam",
-   "testata": "El País América",
-   "titolo": "Un nuevo naufragio en el Mediterráneo deja al menos 25 migrantes desaparecidos",
-   "link": "https://elpais.com/internacional/2027-01-01/un-nuevo-naufragio-en-el-mediterraneo-deja-decenas-de-migrantes-desaparecidos.html",
-   "data": "2027-01-01T19:46:17+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "La República (Perù)",
    "titolo": "Crecida del río destruye 70 metros de la Carretera Central y obliga a restringir el tránsito en Huarochirí",
    "link": "https://larepublica.pe/sociedad/2027/01/01/crecida-del-rio-destruye-70-metros-de-la-carretera-central-y-obliga-a-restringir-el-transito-en-huarochiri-81882",
@@ -5517,13 +5258,6 @@
    "titolo": "Detectaron un código malicioso que puede robar sesiones en iPhone y iPad: ¿qué actualización instalar?",
    "link": "https://eldiario.com/2027/01/01/codigo-malicioso-iphone-ipad/",
    "data": "2027-01-01T20:49:29+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Trump intensifica la presión comercial en vísperas de perder el control del Congreso",
-   "link": "https://elpais.com/us/2027-01-01/trump-intensifica-la-presion-comercial-en-visperas-de-perder-el-control-del-congreso.html",
-   "data": "2027-01-01T20:52:31+00:00"
   },
   {
    "area": "latam",
@@ -5804,13 +5538,6 @@
    "titolo": "Corte de luz del lunes 4 al martes 5 de enero: Estos distritos estarán hasta 9 horas sin electricidad",
    "link": "https://larepublica.pe/sociedad/2027/01/01/cortes-de-luz-en-lima-y-callao-el-4-y-5-de-enero-zonas-y-horarios-programados-25957",
    "data": "2027-01-01T23:18:31+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Cuba amplió su programa de drones tras la captura de Maduro, dicen jefes de inteligencia sin dar pruebas de un ataque inminente",
-   "link": "https://elpais.com/us/2027-01-01/cuba-amplio-su-programa-de-drones-tras-la-captura-de-maduro-dicen-jefes-de-inteligencia-sin-dar-pruebas-de-un-ataque-inminente.html",
-   "data": "2027-01-01T23:28:31+00:00"
   },
   {
    "area": "latam",
@@ -6325,24 +6052,10 @@
   },
   {
    "area": "latam",
-   "testata": "Perfil (Buenos Aires)",
-   "titolo": "Instructivo",
-   "link": "https://www.perfil.com/columnistas/instructivo-aVrpJ3Q7o0mm",
-   "data": "2027-01-02T02:55:00+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Infobae América",
    "titolo": "Panamá proyecta aplicar este año cuatro leyes para reforzar la protección de los consumidores",
    "link": "https://www.infobae.com/panama/2027/01/02/panama-proyecta-aplicar-este-ano-cuatro-leyes-para-reforzar-la-proteccion-de-los-consumidores/",
    "data": "2027-01-02T02:55:52+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "Video: Varios heridos después de que un avión aterrice con el morro tocando la pista en Fort Lauderdale, en Florida",
-   "link": "https://elpais.com/us/2027-01-02/varios-heridos-despues-de-que-un-avion-aterrice-con-la-nariz-tocando-la-pista-en-fort-lauderdale-en-florida.html",
-   "data": "2027-01-02T02:56:31+00:00"
   },
   {
    "area": "latam",
@@ -6640,13 +6353,6 @@
   },
   {
    "area": "latam",
-   "testata": "El País América",
-   "titolo": "Una mujer de 80 años y una joven de 22 mueren en el primer atentado de 2027 en Colombia",
-   "link": "https://elpais.com/america-colombia/2027-01-01/una-nina-y-una-anciana-mueren-en-el-primer-atentado-de-2027-en-colombia.html",
-   "data": "2027-01-02T03:42:59+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Perfil (Buenos Aires)",
    "titolo": "Las deudas de los endeudados",
    "link": "https://www.perfil.com/columnistas/las-deudas-de-los-endeudados-aEtTI1G17Roq",
@@ -6728,13 +6434,6 @@
    "titolo": "Elecciones 2027: el calendario completo, el mapa de los gobernadores y cómo juega Milei en cada provincia",
    "link": "https://www.lanacion.com.ar/politica/elecciones-2027-el-calendario-completo-el-mapa-de-los-gobernadores-y-como-juega-milei-en-cada-nid02012027/",
    "data": "2027-01-02T03:53:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "El País América",
-   "titolo": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja al menos “31 narcoterroristas muertos” en La Guajira",
-   "link": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html",
-   "data": "2027-01-02T03:53:55+00:00"
   },
   {
    "area": "latam",
@@ -6858,8 +6557,218 @@
   {
    "area": "latam",
    "testata": "El País América",
+   "titolo": "La revolución del 27: La galaxia cultural que reconectó a España con la modernidad",
+   "link": "https://elpais.com/babelia/2027-01-02/la-revolucion-del-27-la-galaxia-cultural-que-reconecto-a-espana-con-la-modernidad.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Jane Austen no necesita que la expliquen",
+   "link": "https://elpais.com/babelia/2027-01-02/jane-austen-no-necesita-que-la-expliquen.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Cristian Mungiu: “Vemos demasiadas historias que solo están ahí para confirmarte que estás del lado correcto”",
+   "link": "https://elpais.com/eps/2027-01-02/cristian-mungiu-vemos-demasiadas-historias-que-solo-estan-ahi-para-confirmarte-que-estas-del-lado-correcto.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "‘Me gusta ser una zorra’: las tácticas de siempre para desestabilizar orquestadas por la derecha",
+   "link": "https://elpais.com/babelia/2027-01-02/me-gusta-ser-una-zorra-las-tacticas-de-siempre-para-desestabilizar-orquestadas-por-la-derecha.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "2027: el gran salto adelante del deporte de mujeres",
+   "link": "https://elpais.com/deportes/2027-01-02/2027-el-gran-salto-adelante-del-deporte-de-mujeres.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Ignacio Sánchez-Cuenca, politólogo: “La gente hoy está mucho más insatisfecha que en los años ochenta, y no está peor”",
+   "link": "https://elpais.com/ideas/2027-01-02/ignacio-sanchez-cuenca-politologo-la-gente-hoy-esta-mucho-mas-insatisfecha-que-en-los-anos-ochenta-y-no-esta-peor.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "El bum de los trasteros o la cara b de la crisis de la vivienda: pagar hasta 100 euros mensuales por cuatro metros cuadrados",
+   "link": "https://elpais.com/economia/negocios/2027-01-02/el-bum-de-los-trasteros-o-la-cara-b-de-la-crisis-de-la-vivienda-pagar-hasta-100-euros-mensuales-por-cuatro-metros-cuadrados.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "‘Adashi’, el sistema de ahorro colectivo al que recurren las mujeres en Nigeria para hacer frente a la inflación",
+   "link": "https://elpais.com/planeta-futuro/2027-01-02/adashi-el-sistema-de-ahorro-colectivo-al-que-recurren-las-mujeres-en-nigeria-para-hacer-frente-a-la-inflacion.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "El año del desencanto: bitcoin se enfrenta a su mayor crisis de confianza",
+   "link": "https://cincodias.elpais.com/criptoactivos/2027-01-02/el-ano-del-desencanto-bitcoin-se-enfrenta-a-su-mayor-crisis-de-confianza.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Marruecos se abre al mar con sus megapuertos",
+   "link": "https://elpais.com/economia/negocios/carta-del-corresponsal/2027-01-02/marruecos-se-echa-al-mar.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Lo que el Diablo espera de nosotros",
+   "link": "https://elpais.com/eps/2027-01-02/lo-que-el-diablo-espera-de-nosotros.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Objetivo 2027: leer mejor que la IA que alimentas",
+   "link": "https://elpais.com/ideas/2027-01-02/objetivo-2027-leer-mejor-que-la-ia-que-alimentas.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Lorca y la Generación del 27: el teatro del futuro lo soñaron los poetas",
+   "link": "https://elpais.com/babelia/2027-01-02/lorca-y-la-generacion-del-27-el-teatro-del-futuro-lo-sonaron-los-poetas.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Quince libros para lectores de 4 a 16 años para incluir en la carta a los Reyes Magos",
+   "link": "https://elpais.com/mamas-papas/familia/2027-01-02/quince-libros-para-lectores-de-4-a-16-anos-para-incluir-en-la-carta-a-los-reyes-magos.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Los seis libros de la semana: la eterna batalla entre Esparta y Atenas y la explosión cultural (y festiva) en la Alemania de entreguerras",
+   "link": "https://elpais.com/babelia/2027-01-02/los-seis-libros-de-la-semana-la-eterna-batalla-entre-esparta-y-atenas-y-la-explosion-cultural-y-festiva-en-la-alemania-de-entreguerras.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "El retorno de lo salvaje (en Canarias)",
+   "link": "https://elpais.com/babelia/2027-01-02/el-retorno-de-lo-salvaje-en-canarias.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "‘Sinfonía Goya’, un mapa sinfónico de notas y silencios",
+   "link": "https://elpais.com/babelia/2027-01-02/sinfonia-goya-un-mapa-sinfonico-de-notas-y-silencios.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Baile Entero, folk de otra dimensión",
+   "link": "https://elpais.com/babelia/2027-01-02/baile-entero-folk-de-otra-dimension.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Cómo Zendaya se convirtió en la reina de los zapatos altísimos e imposibles: de los tacones con pelotas de tenis de Loewe a las botas Armadillo de McQueen",
+   "link": "https://elpais.com/smoda/moda/2027-01-02/como-zendaya-se-convirtio-en-la-reina-de-los-zapatos-altisimos-e-imposibles-de-los-tacones-con-pelotas-de-tenis-de-loewe-a-las-botas-armadillo-de-mcqueen.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "“No echo de menos el sexo”: las mujeres que tras dejar de tener relaciones sexuales no las echan en falta",
+   "link": "https://elpais.com/smoda/placeres/2027-01-02/no-echo-de-menos-el-sexo-las-mujeres-que-tras-dejar-de-tener-relaciones-sexuales-no-las-echan-en-falta.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Sin competición, límite de edad ni estación: las palas cántabras que quieren conectar con los jóvenes",
+   "link": "https://elpais.com/estilo-de-vida/2027-01-02/no-competitivas-sin-limite-de-edad-y-durante-todo-el-ano-las-palas-cantabras-que-quieren-conectar-con-los-jovenes.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Diez sopas calientes para estómagos cansados de tanta fiesta",
+   "link": "https://elpais.com/gastronomia/el-comidista/2027-01-02/diez-sopas-calientes-para-estomagos-cansados-de-tanta-fiesta.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "La cerveza negra que Guinness pagó para hacer desaparecer",
+   "link": "https://elpais.com/gastronomia/2026-12-27/la-cerveza-negra-que-guinness-pago-para-hacer-desaparecer.html",
+   "data": "2027-01-02T04:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
    "titolo": "Taiwán teme un efecto dominó tras los ataques de Trump a Cuba e Irán",
    "link": "https://elpais.com/us/2027-01-02/taiwan-teme-un-efecto-domino-tras-el-ataque-de-trump-a-cuba.html",
+   "data": "2027-01-02T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Lo más leído en Tecnología en 2026 y qué desastres podría traer el 2027",
+   "link": "https://elpais.com/tecnologia/2027-01-02/lo-mas-leido-en-tecnologia-en-2026-y-que-desastres-podria-traer-el-2027.html",
+   "data": "2027-01-02T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "La intensa agenda judicial marca el arranque de la nueva legislatura con el PSOE en el disparadero",
+   "link": "https://elpais.com/espana/2027-01-02/la-intensa-agenda-judicial-marca-el-arranque-de-la-nueva-legislatura-con-el-psoe-en-el-disparadero.html",
+   "data": "2027-01-02T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Unas cuantas manzanas podridas: desvelado en Tel Aviv",
+   "link": "https://elpais.com/opinion/2027-01-02/unas-cuantas-manzanas-podridas-desvelado-en-tel-aviv.html",
+   "data": "2027-01-02T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Reconstruir",
+   "link": "https://elpais.com/opinion/2027-01-02/reconstruir.html",
+   "data": "2027-01-02T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Dos que se querían",
+   "link": "https://elpais.com/opinion/2027-01-02/dos-que-se-querian.html",
+   "data": "2027-01-02T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Javier Fesser, cineasta: “Cuanto más sufren los personajes, mejor lo pasa el espectador”",
+   "link": "https://elpais.com/cultura/cine/2027-01-02/javier-fesser-cineasta-cuanto-mas-sufren-los-personajes-mejor-lo-pasa-el-espectador.html",
+   "data": "2027-01-02T04:30:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Las infinitas vidas de del Sr. Scrooge en ‘Cuento de Navidad’",
+   "link": "https://elpais.com/cultura/cine/2027-01-02/las-infinitas-vidas-de-del-sr-scrooge-en-cuento-de-navidad.html",
    "data": "2027-01-02T04:30:01+00:00"
   },
   {
@@ -6892,6 +6801,20 @@
   },
   {
    "area": "latam",
+   "testata": "El País América",
+   "titolo": "Las claves: quizá podamos ser Noruega",
+   "link": "https://cincodias.elpais.com/opinion/2027-01-02/las-claves-quiza-podamos-ser-noruega.html",
+   "data": "2027-01-02T04:40:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "María Jesús Lamas, de las páginas de la Espasa a lo más alto de la sanidad europea",
+   "link": "https://cincodias.elpais.com/opinion/2027-01-02/maria-jesus-lamas-de-las-paginas-de-la-espasa-a-lo-mas-alto-de-la-sanidad-europea.html",
+   "data": "2027-01-02T04:40:00+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "Perfil (Buenos Aires)",
    "titolo": "Las “guerras de Trump” que sacudieron el mundo y provocaron caos e incertidumbre",
    "link": "https://www.perfil.com/edicion-impresa/las-guerras-de-trump-que-sacudieron-el-mundo-y-provocaron-caos-e-incertidumbre-aiIuK0H6NS4L",
@@ -6903,6 +6826,27 @@
    "titolo": "Irán lanzó ataques contra instalaciones militares israelíes y bases de EEUU en Kuwait, Arabia Saudita, Qatar y Emiratos Árabes",
    "link": "https://www.infobae.com/america/mundo/2027/01/02/iran-lanzo-ataques-contra-instalaciones-militares-israelies-y-bases-de-eeuu-en-kuwait-arabia-saudita-qatar-y-emiratos-arabes/",
    "data": "2027-01-02T04:44:49+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Las 100 mayores empresas del mundo: la caída de Nvidia devuelve a Apple a lo más alto",
+   "link": "https://elpais.com/economia/2027-01-02/las-100-mayores-empresas-del-mundo-la-caida-de-nvidia-devuelve-a-apple-a-lo-mas-alto.html",
+   "data": "2027-01-02T04:45:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "El Roto: un año más",
+   "link": "https://elpais.com/opinion/2027-01-02/el-roto-un-ano-mas.html",
+   "data": "2027-01-02T04:45:01+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Riki Blanco: ¡chin-chín!",
+   "link": "https://elpais.com/opinion/2027-01-02/riki-blanco-chin-chin.html",
+   "data": "2027-01-02T04:45:01+00:00"
   },
   {
    "area": "latam",
@@ -7438,13 +7382,6 @@
   },
   {
    "area": "latam",
-   "testata": "Poder360 (Brasile)",
-   "titolo": "Especialista explica por que Cuba não representa ameaça aos EUA",
-   "link": "https://www.poder360.com.br/poder-internacional/especialista-explica-por-que-cuba-nao-representa-ameaca-aos-eua/",
-   "data": "2027-01-02T08:20:22+00:00"
-  },
-  {
-   "area": "latam",
    "testata": "Perfil (Buenos Aires)",
    "titolo": "Guerra en Medio Oriente: Cancillería les recomendó a los argentinos no viajar a esta región y, si se encuentran allí, informó los números para recibir ayuda",
    "link": "https://www.perfil.com/internacional/guerra-en-medio-oriente-cancilleria-les-recomendo-a-los-argentinos-evitar-viajar-a-esta-region-y-si-se-encuentran-alli-informo-los-numeros-para-recibir-ayuda-a00ez7F1b2vb",
@@ -7526,13 +7463,6 @@
    "titolo": "Corea del Sur abre su mercado de 51 millones de consumidores a Ecuador: casi 10.000 productos podrán ingresar sin aranceles",
    "link": "https://larepublica.pe/mundo/2026/12/28/corea-del-sur-abre-su-mercado-de-51-millones-de-consumidores-a-ecuador-casi-10000-productos-podran-ingresar-sin-aranceles-2773736",
    "data": "2027-01-02T08:41:00+00:00"
-  },
-  {
-   "area": "latam",
-   "testata": "Infobae América",
-   "titolo": "EN VIVO: Irán amenazó con atacar cualquier buque petrolero que atraque en terminales del Golfo Pérsico",
-   "link": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/",
-   "data": "2027-01-02T08:43:34+00:00"
   },
   {
    "area": "latam",
@@ -7627,24 +7557,66 @@
   },
   {
    "area": "latam",
+   "testata": "Perfil (Buenos Aires)",
+   "titolo": "Cómo es MOAB, “la madre de todas las bombas”, que EE.UU. usó este viernes contra Irán",
+   "link": "https://www.perfil.com/actualidad/como-es-moab-la-madre-de-todas-las-bombas-que-ee.uu.-uso-este-viernes-contra-iran-aS7AF4h686Lm",
+   "data": "2027-01-02T09:19:24+00:00"
+  },
+  {
+   "area": "latam",
    "testata": "Poder360 (Brasile)",
    "titolo": "Câmara realiza leilão de móveis e eletrônicos em 28 de janeiro",
    "link": "https://www.poder360.com.br/poder-congresso/camara-realiza-leilao-de-moveis-e-eletronicos-em-28-de-janeiro/",
    "data": "2027-01-02T09:20:06+00:00"
   },
   {
-   "area": "mena",
-   "testata": "The New Arab",
-   "titolo": "Cuba places opposition activist under house arrest after strike",
-   "link": "https://www.newarab.com/news/cuba-places-opposition-activist-under-house-arrest-after-strike",
-   "data": "2026-12-31T21:26:26+00:00"
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "El presidente de Irán advierte de que la respuesta a los ataques de EE UU e Israel será “aplastante”",
+   "link": "https://elpais.com/internacional/2027-01-02/el-presidente-de-iran-advierte-de-que-la-respuesta-a-los-ataques-de-ee-uu-e-israel-sera-aplastante.html",
+   "data": "2027-01-02T09:29:06+00:00"
   },
   {
-   "area": "mena",
-   "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Fantasy football: Tesla's Optimus Gen 3 robots have kickabout at headquarters",
-   "link": "https://www.thenationalnews.com/future/technology/2027/01/01/tesla-optimus-robot-football-soccer/",
-   "data": "2026-12-31T21:35:30+00:00"
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "De vender droga a robar tenis Nike: el Cartel de Sinaloa irrumpe en el saqueo de trenes de carga en EE UU",
+   "link": "https://elpais.com/us/2027-01-02/de-vender-droga-a-robar-tenis-nike-el-cartel-de-sinaloa-irrumpe-en-el-saqueo-de-trenes-de-carga-en-ee-uu.html",
+   "data": "2027-01-02T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "De un rincón de la Patagonia al mundo: los científicos que custodian al dinosaurio más grande jamás conocido",
+   "link": "https://elpais.com/argentina/2027-01-02/de-un-rincon-de-la-patagonia-al-mundo-los-cientificos-que-custodian-al-dinosaurio-mas-grande-jamas-conocido.html",
+   "data": "2027-01-02T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Con Talarico y Pulido a la cabeza, la ola demócrata de Texas llega al Congreso a hacer frente a Trump",
+   "link": "https://elpais.com/us/2027-01-02/con-talarico-y-pulido-a-la-cabeza-la-ola-democrata-de-texas-llega-al-congreso-a-hacer-frente-a-trump.html",
+   "data": "2027-01-02T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "El País América",
+   "titolo": "Los pueblos indígenas de Bolivia se llenan de metales pesados por el nuevo auge minero",
+   "link": "https://elpais.com/america-futura/2027-01-02/los-pueblos-indigenas-de-bolivia-se-llenan-de-metales-pesados-por-el-nuevo-auge-minero.html",
+   "data": "2027-01-02T09:30:00+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Poder360 (Brasile)",
+   "titolo": "Mineradoras da China pedem mais proteção a projetos no exterior",
+   "link": "https://www.poder360.com.br/poder-china/mineradoras-da-china-pedem-mais-protecao-a-projetos-no-exterior/",
+   "data": "2027-01-02T09:30:12+00:00"
+  },
+  {
+   "area": "latam",
+   "testata": "Infobae América",
+   "titolo": "Guerra en Medio Oriente EN VIVO | Irán amenazó con atacar cualquier buque petrolero que atraque en terminales del Golfo Pérsico",
+   "link": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/",
+   "data": "2027-01-02T09:35:30+00:00"
   },
   {
    "area": "mena",
@@ -7865,6 +7837,13 @@
   },
   {
    "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "IRGC spokesperson warns against attempts to justify attacks on civilian aircraft",
+   "link": "https://en.irna.ir/news/86364980/IRGC-spokesperson-warns-against-attempts-to-justify-attacks-on",
+   "data": "2027-01-01T05:59:52+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Europe fears cold winter of Iranian cyber attacks on energy networks",
    "link": "https://www.thenationalnews.com/news/europe/2027/01/01/europe-faces-cold-winter-of-iranian-cyber-attacks/",
@@ -7897,6 +7876,13 @@
    "titolo": "2026 Rain Brings Strategic Gains for Kurdistan Agriculture, KRG Says",
    "link": "https://www.kurdistan24.net/en/story/964269/2026-rain-brings-strategic-gains-for-kurdistan-agriculture-krg-says",
    "data": "2027-01-01T06:04:21+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Envoy to Vatican urges religious leaders to unite to end wars, achieve lasting peace",
+   "link": "https://en.irna.ir/news/86364985/Envoy-to-Vatican-urges-religious-leaders-to-unite-to-end-wars",
+   "data": "2027-01-01T06:21:31+00:00"
   },
   {
    "area": "mena",
@@ -8037,6 +8023,13 @@
    "titolo": "Shelton Seeks to Take 2026 Momentum Forward",
    "link": "https://english.aawsat.com/node/5359124",
    "data": "2027-01-01T07:46:34+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Tehran to host ministerial meeting of six regional states: FM spokesperson",
+   "link": "https://en.irna.ir/news/86365059/Tehran-to-host-ministerial-meeting-of-six-regional-states-FM",
+   "data": "2027-01-01T07:47:26+00:00"
   },
   {
    "area": "mena",
@@ -8229,10 +8222,24 @@
   },
   {
    "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Washington’s strategic contradictions over Iran’s peaceful nuclear program",
+   "link": "https://en.irna.ir/news/86365087/Washington-s-strategic-contradictions-over-Iran-s-peaceful-nuclear",
+   "data": "2027-01-01T10:26:49+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Asharq Al-Awsat (saudita, allineato)",
    "titolo": "Tens of Thousands Join Gaza Rally in Istanbul",
    "link": "https://english.aawsat.com/node/5359165",
    "data": "2027-01-01T10:35:34+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Pezeshkian: True strength lies in responsible use of power, not destruction",
+   "link": "https://en.irna.ir/news/86365204/Pezeshkian-True-strength-lies-in-responsible-use-of-power-not",
+   "data": "2027-01-01T10:39:42+00:00"
   },
   {
    "area": "mena",
@@ -8362,6 +8369,13 @@
   },
   {
    "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Two supertankers explode east of the Hormuz Strait, north of Ghanam Island",
+   "link": "https://en.irna.ir/news/86365279/Two-supertankers-explode-east-of-the-Hormuz-Strait-north-of",
+   "data": "2027-01-01T12:29:52+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Libya Herald",
    "titolo": "Libya’s Civil Aviation Authority announces reopening of Zintan Airport for domestic flights",
    "link": "https://libyaherald.com/2027/01/libyas-civil-aviation-authority-announces-reopening-of-zintan-airport-for-domestic-flights/",
@@ -8432,6 +8446,13 @@
   },
   {
    "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Egyptian FM to visit Tehran to discuss bilateral ties, regional issues",
+   "link": "https://en.irna.ir/news/86365314/Egyptian-FM-to-visit-Tehran-to-discuss-bilateral-ties-regional",
+   "data": "2027-01-01T13:52:07+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Libya Herald",
    "titolo": "Attorney General and HoR Speaker discuss Libya’s growing fuel-smuggling trade and measures against organized crime",
    "link": "https://libyaherald.com/2027/01/attorney-general-and-hor-speaker-discuss-libyas-growing-fuel-smuggling-trade-and-measures-against-organized-crime/",
@@ -8446,10 +8467,24 @@
   },
   {
    "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Central Bank chief rejects US claim on Iran’s financial situation",
+   "link": "https://en.irna.ir/news/86365326/Central-Bank-chief-rejects-US-claim-on-Iran-s-financial-situation",
+   "data": "2027-01-01T14:15:24+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Lebanese troops injured by 'grenades and gunfire' in New Year's Eve clashes in Beirut",
    "link": "https://www.thenationalnews.com/news/mena/2027/01/01/lebanese-troops-injured-by-grenades-and-gunfire-in-new-years-eve-clashes-in-beirut/",
    "data": "2027-01-01T14:15:39+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "IRGC chief: Enemy counting on undermining social, economic resilience",
+   "link": "https://en.irna.ir/news/86365336/IRGC-chief-Enemy-counting-on-undermining-social-economic-resilience",
+   "data": "2027-01-01T14:27:27+00:00"
   },
   {
    "area": "mena",
@@ -8534,6 +8569,13 @@
    "titolo": "Abu Dhabi supermarkets face new restrictions on unhealthy food displays",
    "link": "https://www.thenationalnews.com/news/uae/2027/01/01/abu-dhabi-supermarkets-face-new-restrictions-on-unhealthy-food-displays/",
    "data": "2027-01-01T16:14:18+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Israel kills 18 Palestinians on New Year’s Day",
+   "link": "https://en.irna.ir/news/86365375/Israel-kills-18-Palestinians-on-New-Year-s-Day",
+   "data": "2027-01-01T16:17:04+00:00"
   },
   {
    "area": "mena",
@@ -8761,13 +8803,6 @@
   },
   {
    "area": "mena",
-   "testata": "Al-Quds (Gerusalemme Est)",
-   "titolo": "Handala leaks reveal a new branch for drone manufacturing inside occupation bases",
-   "link": "https://alquds.com/en/posts/535338-handala-leaks-reveal-a-new-branch-for-drone-manufacturing-inside-occupation",
-   "data": "2027-01-01T18:00:01+00:00"
-  },
-  {
-   "area": "mena",
    "testata": "The New Arab",
    "titolo": "Israel kills at least 20 Palestinians in Gaza on New Year’s Day",
    "link": "https://www.newarab.com/news/israel-kills-least-20-palestinians-gaza-new-years-day",
@@ -8828,13 +8863,6 @@
    "titolo": "Trump, Eisenkot Discuss Iran As US Weighs Renewed Strikes",
    "link": "https://www.kurdistan24.net/en/story/964372/trump-eisenkot-discuss-iran-as-us-weighs-renewed-strikes",
    "data": "2027-01-01T19:04:20+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Al-Quds (Gerusalemme Est)",
-   "titolo": "Hussein Al-Sheikh: Withheld clearance funds reach 20 billion shekels, and we hope for a breakthrough before Ramadan",
-   "link": "https://alquds.com/en/posts/535350-hussein-al-sheikh-withheld-clearance-funds-reach-20-billion-shekels-and-we-hope",
-   "data": "2027-01-01T19:04:44+00:00"
   },
   {
    "area": "mena",
@@ -9045,13 +9073,6 @@
    "titolo": "Tehran threatens Washington and Tel Aviv with dire consequences and announces the start of its response",
    "link": "https://alquds.com/en/posts/535457-tehran-threatens-washington-and-tel-aviv-with-dire-consequences-and-announces",
    "data": "2027-01-02T01:13:45+00:00"
-  },
-  {
-   "area": "mena",
-   "testata": "Shafaq News (Iraq)",
-   "titolo": "CENTCOM: Major combat operations against Iran's IRGC are under way",
-   "link": "https://shafaq.com/en/World/CENTCOM-Major-combat-operations-against-Iran-s-IRGC-are-under-way",
-   "data": "2027-01-02T01:20:42+00:00"
   },
   {
    "area": "mena",
@@ -9363,6 +9384,13 @@
   },
   {
    "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Iran slams US-Israeli regime brutal crimes as flagrant violation of UN Charter, int’l law",
+   "link": "https://en.irna.ir/news/86365696/Iran-slams-US-Zionist-regime-brutal-crimes-as-flagrant-violation",
+   "data": "2027-01-02T04:53:30+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
    "titolo": "Oil prices expected to surge further after latest strikes on Iran",
    "link": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
@@ -9398,6 +9426,20 @@
   },
   {
    "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "IRGC pounds US, Israeli bases launching attacks on Iran",
+   "link": "https://en.irna.ir/news/86365732/IRGC-pounds-US-Zionist-bases-launching-attacks-on-Iran",
+   "data": "2027-01-02T05:17:21+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Iran calls for emergency UNSC meeting over US-Israeli attacks",
+   "link": "https://en.irna.ir/news/86365734/Iran-calls-for-emergency-UNSC-meeting-over-US-Israeli-attacks",
+   "data": "2027-01-02T05:20:04+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Asharq Al-Awsat (saudita, allineato)",
    "titolo": "US, Israel Relaunch Campaign Against Iran and Target Key Leaders",
    "link": "https://english.aawsat.com/node/5359376",
@@ -9416,6 +9458,20 @@
    "titolo": "Iran Answers US and Israeli Strikes with Missiles and Drones",
    "link": "https://www.kurdistan24.net/en/story/964418/iran-answers-us-and-israeli-strikes-with-missiles-and-drones",
    "data": "2027-01-02T05:24:49+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Iran vows revenge for blood of its martyred compatriots: Parliament Speaker Ghalibaf",
+   "link": "https://en.irna.ir/news/86365741/Iran-vows-revenge-for-blood-of-its-martyred-compatriots-Parliament",
+   "data": "2027-01-02T05:29:45+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Iran will defend itself against US attacks with full force: Araghchi",
+   "link": "https://en.irna.ir/news/86365752/Iran-will-defend-itself-against-US-attacks-with-full-force-Araghchi",
+   "data": "2027-01-02T05:33:58+00:00"
   },
   {
    "area": "mena",
@@ -9510,6 +9566,13 @@
   },
   {
    "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Iranian embassies in Azerbaijan, Uruguay affirm Iran’s right to self-defense",
+   "link": "https://en.irna.ir/news/86365791/Iranian-embassies-in-Azerbaijan-Uruguay-affirm-Iran-s-right",
+   "data": "2027-01-02T05:54:05+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Asharq Al-Awsat (saudita, allineato)",
    "titolo": "Missile Interception Debris Kills One in Dubai",
    "link": "https://english.aawsat.com/node/5359385",
@@ -9601,10 +9664,24 @@
   },
   {
    "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Iran’s Fordow nuclear site targeted in US-Israeli attack",
+   "link": "https://en.irna.ir/news/86365825/Iran-s-Fordow-nuclear-site-targeted-in-US-Israeli-attack",
+   "data": "2027-01-02T06:17:40+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Shafaq News (Iraq)",
    "titolo": "Explosions heard near Erbil International Airport",
    "link": "https://shafaq.com/en/Kurdistan/Explosions-heard-near-Erbil-International-Airport-5",
    "data": "2027-01-02T06:17:55+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Top security body vows to impose war beyond Iran’s borders",
+   "link": "https://en.irna.ir/news/86365746/Top-security-body-vows-to-impose-war-beyond-Iran-s-borders",
+   "data": "2027-01-02T06:18:42+00:00"
   },
   {
    "area": "mena",
@@ -9762,6 +9839,13 @@
   },
   {
    "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "IRGC bans oil tanker docking in Persian Gulf, Sea of Oman",
+   "link": "https://en.irna.ir/news/86365852/Iran-bans-oil-tanker-docking-in-Persian-Gulf-Sea-of-Oman-after",
+   "data": "2027-01-02T07:01:10+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Asharq Al-Awsat (saudita, allineato)",
    "titolo": "Syria Foils Terror Plot in Tartus, Arrests ISIS Leader in the South",
    "link": "https://english.aawsat.com/node/5359393",
@@ -9797,6 +9881,13 @@
   },
   {
    "area": "mena",
+   "testata": "Al-Quds (Gerusalemme Est)",
+   "titolo": "The 'Mother of All Bombs'.. The most powerful non-nuclear weapon in the US arsenal",
+   "link": "https://alquds.com/en/posts/535506-the-mother-of-all-bombs-the-most-powerful-non-nuclear-weapon-in-the-us-arsenal",
+   "data": "2027-01-02T07:22:05+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Shafaq News (Iraq)",
    "titolo": "Iraq closes airspace for 24 hours",
    "link": "https://shafaq.com/en/society/Iraq-closes-airspace-for-24-hours",
@@ -9822,6 +9913,13 @@
    "titolo": "Hamas condemns the American-Zionist aggression against Iran and declares its solidarity with Tehran",
    "link": "https://alquds.com/en/posts/535477-hamas-condemns-the-american-zionist-aggression-against-iran-and-declares-its",
    "data": "2027-01-02T07:32:51+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Iran’s Army: Drone strike hits Al Minhad Airbase in UAE",
+   "link": "https://en.irna.ir/news/86365953/Iran-s-Army-Drone-strike-hits-Al-Minhad-Airbase-in-UAE",
+   "data": "2027-01-02T07:35:55+00:00"
   },
   {
    "area": "mena",
@@ -9857,6 +9955,20 @@
    "titolo": "US dollar rises against Iraqi dinar in Baghdad, Erbil",
    "link": "https://shafaq.com/en/Economy/US-dollar-rises-against-Iraqi-dinar-in-Baghdad-Erbil-8",
    "data": "2027-01-02T07:49:50+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Pezeshkian: Iran’s response to aggressors will be crushing",
+   "link": "https://en.irna.ir/news/86365981/Pezeshkian-Iran-s-response-to-aggressors-will-be-crushing",
+   "data": "2027-01-02T07:50:28+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "IRGC announces fourth wave of Operation Fat'h-ol-Mobin",
+   "link": "https://en.irna.ir/news/86365949/IRGC-announces-fourth-wave-of-Operation-Fath-al-Mubin",
+   "data": "2027-01-02T07:54:45+00:00"
   },
   {
    "area": "mena",
@@ -9965,6 +10077,13 @@
   },
   {
    "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "IRGC confirms attacks on numerous US military facilities in region",
+   "link": "https://en.irna.ir/news/86366008/IRGC-confirms-attacks-on-numerous-US-military-facilities-in-region",
+   "data": "2027-01-02T08:13:35+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Shafaq News (Iraq)",
    "titolo": "Iraq confirms attacks on US Embassy, Erbil airport",
    "link": "https://shafaq.com/en/Security/Iraq-confirms-attacks-on-US-Embassy-Erbil-airport",
@@ -9986,6 +10105,13 @@
   },
   {
    "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Iran Army destroys Israeli Hermes 450 drone",
+   "link": "https://en.irna.ir/news/86366026/Iran-Army-destroys-Israeli-Hermes-450-drone",
+   "data": "2027-01-02T08:20:47+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "IranWire (in esilio)",
    "titolo": "IRGC Says Iranian Political and Scientific Figures Were Targeted for Assassination",
    "link": "https://iranwire.com/en/news/162307-irgc-says-iranian-political-and-scientific-figures-were-targeted-for-assassination/",
@@ -9997,6 +10123,13 @@
    "titolo": "Strikes in Mashhad Reportedly Targeted Several Senior Islamic Republic Officials",
    "link": "https://iranwire.com/en/news/162308-strikes-in-mashhad-reportedly-targeted-several-senior-islamic-republic-officials/",
    "data": "2027-01-02T08:23:01+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "IRGC Navy warns of strikes against loading facilities of violating vessels",
+   "link": "https://en.irna.ir/news/86365999/IRGC-Navy-warns-of-strikes-against-loading-facilities-of-violating",
+   "data": "2027-01-02T08:25:58+00:00"
   },
   {
    "area": "mena",
@@ -10098,10 +10231,24 @@
   },
   {
    "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Iranian Armed Forces’ response to enemy began swiftly: Military spokesperson",
+   "link": "https://en.irna.ir/news/86366068/Iranian-Armed-Forces-response-to-enemy-began-swiftly-Military",
+   "data": "2027-01-02T08:52:13+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Shafaq News (Iraq)",
    "titolo": "Strike on al-Rutba telecom tower kills civilian worker",
    "link": "https://shafaq.com/en/Security/Strike-on-al-Rutba-telecom-tower-kills-civilian-worker",
    "data": "2027-01-02T08:56:17+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "IRGC Aerospace commander warns Trump of humiliating defeat",
+   "link": "https://en.irna.ir/news/86366082/IRGC-Aerospace-commander-warns-Trump-of-humiliating-defeat",
+   "data": "2027-01-02T08:56:21+00:00"
   },
   {
    "area": "mena",
@@ -10169,7 +10316,7 @@
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Iraq hit by wave of deadly attacks as Iran war resumes",
+   "titolo": "Iraq hit by wave of deadly attacks",
    "link": "https://www.thenationalnews.com/news/mena/2027/01/02/iraq-hit-by-wave-of-deadly-attacks-as-iran-war-resumes/",
    "data": "2027-01-02T09:07:10+00:00"
   },
@@ -10190,7 +10337,7 @@
   {
    "area": "mena",
    "testata": "The National (Abu Dhabi, filogovernativo)",
-   "titolo": "Panicked residents clog roads out of southern Lebanon and Beirut after fresh US-Israeli attacks on Iran",
+   "titolo": "Panicked residents clog roads out of southern Lebanon and Beirut after renewed US-Israeli attacks on Iran",
    "link": "https://www.thenationalnews.com/news/mena/2027/01/02/panicked-residents-clog-roads-out-of-southern-lebanon-and-beirut-after-fresh-us-israeli-attacks-on-iran/",
    "data": "2027-01-02T09:09:27+00:00"
   },
@@ -10200,6 +10347,13 @@
    "titolo": "Iran bans oil tankers from Gulf ports, threatens strikes",
    "link": "https://www.newarab.com/news/iran-bans-oil-tankers-gulf-ports-threatens-strikes",
    "data": "2027-01-02T09:12:05+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "Three university centers targeted in US-Israeli attacks: Iranian official",
+   "link": "https://en.irna.ir/news/86366124/Three-university-centers-targeted-in-US-Israeli-attacks-Iranian",
+   "data": "2027-01-02T09:13:13+00:00"
   },
   {
    "area": "mena",
@@ -10224,45 +10378,52 @@
   },
   {
    "area": "mena",
+   "testata": "The New Arab",
+   "titolo": "Qatar calls for de-escalation, offers to resume Iran mediation",
+   "link": "https://www.newarab.com/news/qatar-calls-de-escalation-offers-resume-iran-mediation",
+   "data": "2027-01-02T09:19:23+00:00"
+  },
+  {
+   "area": "mena",
+   "testata": "IRNA (Iran, voce ufficiale)",
+   "titolo": "IRGC inflicts heavy damage on enemies’ targets in response to US-Israeli attacks",
+   "link": "https://en.irna.ir/news/86366094/IRGC-inflicts-heavy-damage-on-enemies-targets-in-response-to",
+   "data": "2027-01-02T09:19:50+00:00"
+  },
+  {
+   "area": "mena",
    "testata": "Asharq Al-Awsat (saudita, allineato)",
    "titolo": "Raducanu Happy with Winning Return at United Cup after Injury Layoff",
    "link": "https://english.aawsat.com/node/5359428",
    "data": "2027-01-02T09:20:29+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "Trump names Zeldin acting UN ambassador in addition to EPA role",
-   "link": "https://thehill.com/homenews/administration/6310829-lee-zeldin-acting-un-ambassador-epa/",
-   "data": "2026-12-31T21:21:33+00:00"
+   "area": "mena",
+   "testata": "Shafaq News (Iraq)",
+   "titolo": "Airstrike targets Kirkuk facility, drone crashes in Diyala",
+   "link": "https://shafaq.com/en/Security/Airstrike-targets-Kirkuk-facility-drone-crashes-in-Diyala",
+   "data": "2027-01-02T09:23:58+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "Live updates: Trump names Zeldin interim UN ambassador; DC project plans face debate",
-   "link": "https://thehill.com/homenews/administration/6309250-live-updates-trump-dc-projects-cuba/",
-   "data": "2026-12-31T21:27:34+00:00"
+   "area": "mena",
+   "testata": "Kurdistan24 (Erbil, vicina al KDP)",
+   "titolo": "F-16 Airstrike Kills Two ISIS Militants In Kirkuk Valley",
+   "link": "https://www.kurdistan24.net/en/story/964487/f-16-airstrike-kills-two-isis-militants-in-kirkuk-valley",
+   "data": "2027-01-02T09:24:18+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "State Department sacks employee who joined McEntee at events",
-   "link": "https://thehill.com/homenews/administration/6310777-state-department-fires-ali-motamedi/",
-   "data": "2026-12-31T21:28:37+00:00"
+   "area": "mena",
+   "testata": "Al-Quds (Gerusalemme Est)",
+   "titolo": "Israel Bug-Sprays Israeli Citizens*",
+   "link": "https://alquds.com/en/community/5799",
+   "data": "2027-01-02T09:31:26+00:00"
   },
   {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "Scaramucci says wife ‘begged’ him not to work for Trump",
-   "link": "https://thehill.com/homenews/administration/6310804-scaramucci-wife-donald-trump-communications-director/",
-   "data": "2026-12-31T21:29:29+00:00"
-  },
-  {
-   "area": "nordamerica",
-   "testata": "The Hill",
-   "titolo": "Stephen Miller says Trump’s domestic terrorism directive will be a priority in 2027",
-   "link": "https://thehill.com/homenews/administration/6310770-trump-directive-political-violence-2027-crackdown/",
-   "data": "2026-12-31T21:33:14+00:00"
+   "area": "mena",
+   "testata": "Kurdistan24 (Erbil, vicina al KDP)",
+   "titolo": "KRG Ministries Reassure Citizens on LPG Supply Despite Dana Gas Halt",
+   "link": "https://www.kurdistan24.net/en/story/964488/krg-ministries-reassure-citizens-on-lpg-supply-despite-dana-gas-halt",
+   "data": "2027-01-02T09:35:00+00:00"
   },
   {
    "area": "nordamerica",
@@ -11792,13 +11953,6 @@
   },
   {
    "area": "trasversale",
-   "testata": "BBC World",
-   "titolo": "What we know about US and Israel's latest strikes on Iran",
-   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-   "data": "2027-01-02T08:23:17+00:00"
-  },
-  {
-   "area": "trasversale",
    "testata": "France 24",
    "titolo": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
    "link": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
@@ -11837,7 +11991,14 @@
    "testata": "The Guardian World",
    "titolo": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
    "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "data": "2027-01-02T09:14:06+00:00"
+   "data": "2027-01-02T09:23:57+00:00"
+  },
+  {
+   "area": "trasversale",
+   "testata": "BBC World",
+   "titolo": "What we know about US and Israel's latest strikes on Iran",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "data": "2027-01-02T09:33:32+00:00"
   }
  ]
 }

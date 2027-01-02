@@ -37,6 +37,24 @@
  },
  {
   "data": "2027-01-02",
+  "area": "europa",
+  "titolo": "Moldova, l'Europa si avvicina mentre il consenso al governo si sgretola",
+  "fonte": {
+   "nome": "IPN (Info-Prim Neo) – Op-Ed",
+   "titolo": "The Republic of Moldova at the turn of the year. A political review of 2026 and the outlook for 2027. Op-Ed by Anatol Taranu",
+   "prospettiva": "Chișinău, agenzia di stampa privata; l'autore è vicino alle posizioni unioniste (favorevoli all'unione con la Romania), come mostra il testo stesso",
+   "lingua": "inglese (edizione inglese dell'agenzia)",
+   "autore": "Anatol Țăranu",
+   "qualifica": "politologo moldavo, commentatore di IPN",
+   "data": "2026-12-31",
+   "url": "https://ipn.md/en/the-republic-of-moldova-at-the-turn-of-the-year-a-political-review-of-2026-and-the-outlook-for-2027-op-ed-by-anatol-taranu/"
+  },
+  "testo": "Per il politologo Anatol Țăranu il 2026 ha aperto in Moldova una forbice tra successi diplomatici e umore della società. Chișinău ha aperto in sei mesi tutti i 33 capitoli del negoziato di adesione all'UE, ha denunciato gli atti fondativi della Comunità degli Stati indipendenti e rafforzato il legame elettrico con la Romania. Intanto il Partito azione e solidarietà (PAS), filoeuropeo e al governo, ha cambiato premier senza elezioni, la crescita è ferma all'1,4% e la riforma della giustizia incompiuta; nel sondaggio IMAS di novembre il Partito dei socialisti, vicino a Mosca, lo tallona. L'autore vede ormai separati sostegno all'Europa e voto al partito, troppo dipendente dalla presidente Maia Sandu. Da osservare: le elezioni locali con la nuova mappa dei comuni, un'alternativa unionista, un accordo sull'Ucraina che sacrifichi la Transnistria.",
+  "perche": "Bilancio severo del campo filoeuropeo scritto dall'interno, utile contro la lettura trionfale dell'adesione; ma l'autore promuove l'alternativa unionista che condivide senza misurarne il seguito elettorale, e attribuisce tutto al governo ignorando il peso della guerra sull'economia.",
+  "id": "2027-01-02_europa"
+ },
+ {
+  "data": "2027-01-02",
   "area": "africa",
   "titolo": "Madagascar, la giunta assegna ruoli alle potenze ed esclude la piazza",
   "fonte": {

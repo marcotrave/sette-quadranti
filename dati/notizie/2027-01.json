@@ -1,6 +1,87 @@
 [
  {
   "data": "2027-01-02",
+  "area": "nordamerica",
+  "voci": [
+   {
+    "titolo": "Stati Uniti: dopo i nuovi raid sull'Iran i democratici, da domenica maggioranza in entrambe le Camere, preparano il voto su due risoluzioni per ritirare le forze da Iran e Cuba; un deputato annuncia l'impeachment",
+    "sintesi": "Il pacchetto di regole che la Camera voterà dopo il giuramento dei nuovi eletti all'apertura del 120° Congresso, domenica 3 gennaio, prevede l'esame rapido di due risoluzioni che chiedono di ritirare le forze armate dalle ostilità non autorizzate dal Congresso contro Iran e Cuba; dopo l'annuncio dei raid il futuro speaker democratico Hakeem Jeffries ha promesso una legge «vincolante» per chiudere la guerra «all'inizio della prossima settimana» e il futuro capo della maggioranza al Senato Chuck Schumer di usare «ogni strumento costituzionale», ma servono voti repubblicani al Senato e resta il veto presidenziale. Il deputato democratico Ro Khanna ha annunciato che il 3 gennaio una deputata eletta della California presenterà articoli di impeachment contro il presidente Donald Trump per le guerre a Iran e Cuba; la Casa Bianca sostiene che le informazioni declassificate mostrano che Trump aveva il «dovere» di agire e diversi repubblicani difendono l'attacco; secondo un sondaggio Reuters/Ipsos di dicembre solo il 23% degli statunitensi approva la gestione della guerra.",
+    "natura": "fatto",
+    "quando": "2027-01-01",
+    "fonti": [
+     {
+      "nome": "Politico",
+      "titolo": "Democrats plan swift action to force Trump to end conflicts in Iran, Cuba",
+      "url": "https://www.politico.com/news/2027/01/01/democrats-war-powers-cuba-iran-01232388"
+     },
+     {
+      "nome": "The Hill",
+      "titolo": "Democrats plan to impeach Trump over Iran strikes",
+      "url": "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump"
+     },
+     {
+      "nome": "Guardian",
+      "titolo": "Democrats denounce latest US attack on Iran: 'a pathetic exercise in political distraction'",
+      "url": "http://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction"
+     },
+     {
+      "nome": "Al-Monitor (testo Reuters)",
+      "titolo": "US, Israel launch airstrikes against Iran in major escalation of conflict",
+      "url": "https://www.al-monitor.com/originals/2027/01/us-israel-launch-airstrikes-against-iran-major-escalation-conflict"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-Cuba: la lettera dei servizi al Congresso descrive un programma di droni cubano in rapida crescita ma non indica una minaccia imminente né una portata sufficiente a colpire gli Stati Uniti",
+    "sintesi": "Il 1° gennaio è stata resa pubblica la lettera del 31 dicembre con cui i capi dell'intelligence statunitense (direttore nazionale, CIA, NSA e agenzia d'intelligence della Difesa) hanno informato le commissioni del Congresso: Cuba sviluppa droni almeno dal 2023 e ha accelerato dopo la cattura di Maduro per difendersi da un attacco americano, dipende «fortemente» dalla Cina e forse dalla Russia per i componenti, e in caso di minaccia al governo potrebbe mettere a rischio persone e beni statunitensi; i servizi ammettono una capacità di valutazione «limitata» e il testo non afferma che i droni potessero raggiungere il territorio continentale né che l'Avana preparasse un attacco. Per il senatore democratico Mark Warner, prossimo presidente della commissione Intelligence, la lettera non fornisce una giustificazione credibile ai raid del 28 dicembre.",
+    "natura": "fatto",
+    "quando": "2027-01-01",
+    "fonti": [
+     {
+      "nome": "PBS NewsHour (testo AP)",
+      "titolo": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
+      "url": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike"
+     },
+     {
+      "nome": "Axios",
+      "titolo": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+      "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities"
+     },
+     {
+      "nome": "MS NOW",
+      "titolo": "Intelligence officials tell Congress of Cuba's 'rapid drone development capabilities'",
+      "url": "https://www.ms.now/news/cuba-drones-intelligence-letter-congress"
+     }
+    ]
+   },
+   {
+    "titolo": "Stati Uniti-ONU: Trump nomina ambasciatore facente funzione il capo dell'Agenzia per l'ambiente Lee Zeldin, mentre Mike Waltz diventa portavoce della Casa Bianca",
+    "sintesi": "Il 31 dicembre il presidente Donald Trump ha affidato la rappresentanza all'ONU, con effetto immediato, all'amministratore dell'Agenzia per la protezione dell'ambiente Lee Zeldin, che manterrà anche l'incarico attuale; lascia Mike Waltz, ambasciatore per un anno e mezzo e dal 1° gennaio portavoce della Casa Bianca. La missione era rimasta senza vertici dopo il licenziamento della vice Tammy Bruce a dicembre; Zeldin può servire ad interim perché già confermato dal Senato per l'altro incarico, mentre una nomina permanente dovrà passare dal Senato a maggioranza democratica.",
+    "natura": "fatto",
+    "quando": "2026-12-31",
+    "fonti": [
+     {
+      "nome": "EPA (comunicato)",
+      "titolo": "President Donald J. Trump Appoints EPA Administrator Lee Zeldin as Acting United States Ambassador to the United Nations",
+      "url": "https://www.epa.gov/newsreleases/president-donald-j-trump-appoints-epa-administrator-lee-zeldin-acting-united-states"
+     },
+     {
+      "nome": "AP",
+      "titolo": "Trump says EPA's Zeldin will serve as acting US ambassador to the UN",
+      "url": "https://apnews.com/article/trump-united-nations-ambassador-lee-zeldin-epa-e0c31c957591173a85a9a415cc708626"
+     },
+     {
+      "nome": "Al Jazeera",
+      "titolo": "US deputy ambassador to UN departs, leaving looming leadership gap",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap"
+     }
+    ]
+   }
+  ],
+  "id": "2027-01-02_nordamerica"
+ },
+ {
+  "data": "2027-01-02",
   "area": "mena",
   "voci": [
    {

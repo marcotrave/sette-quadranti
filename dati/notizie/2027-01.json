@@ -1,6 +1,97 @@
 [
  {
   "data": "2027-01-02",
+  "area": "latam",
+  "voci": [
+   {
+    "titolo": "Cuba-Stati Uniti: l'Avana ammette che nel sito bombardeato si costruivano droni aerei e navali ma li definisce solo difensivi; Washington proroga al 3 gennaio il divieto di volo sull'est dell'isola",
+    "sintesi": "Il 1° gennaio il governo cubano ha aperto per la prima volta alla stampa estera l'Impresa militare industriale Granma, nel porto dell'Avana, colpita il 28 dicembre: il direttore, il capitano di fregata Lázaro Hernández Gómez, ha riconosciuto che vi si lavorava a 20-30 droni aerei e a circa 50 navali, sostenendo che hanno un raggio di circa 10 chilometri e scopi solo difensivi; secondo 14ymedio nei giorni precedenti la versione ufficiale parlava di produzioni civili come pentole e porte. Lo stesso giorno l'Amministrazione federale dell'aviazione statunitense ha prorogato fino al 3 gennaio le restrizioni per i voli americani sull'oriente cubano, compreso l'aeroporto di Santiago, per i rischi dell'attività militare in corso; per il politologo Carlos Ugo Santander (Latinoamérica21) un intervento armato non garantirebbe una transizione democratica e potrebbe rafforzare il governo.",
+    "natura": "fatto",
+    "quando": "2027-01-01",
+    "fonti": [
+     {
+      "nome": "Ministero degli Esteri cubano (trascrizione ufficiale delle dichiarazioni, voce ufficiale)",
+      "titolo": "Capitán de flotilla Lázaro Hernández, director de la EMI Granma. Declaraciones a la prensa",
+      "url": "https://misiones.cubaminrex.cu/es/articulo/capitan-de-flotilla-lazaro-hernandez-director-de-la-emi-granma-declaraciones-la-prensa"
+     },
+     {
+      "nome": "14ymedio (L'Avana, digitale indipendente critico del governo)",
+      "titolo": "Cuba admite que fabricaba drones en la instalación bombardeada por EE UU",
+      "url": "https://www.14ymedio.com/cuba/cuba-admite-fabricacion-drones-instalacion-bombardeada-ee-uu_1_1135204.html"
+     },
+     {
+      "nome": "Infobae",
+      "titolo": "Estados Unidos extiende hasta el 3 de enero las restricciones aéreas sobre el oriente de Cuba",
+      "url": "https://www.infobae.com/cuba/2027/01/01/estados-unidos-extiende-hasta-el-3-de-enero-las-restricciones-aereas-sobre-el-oriente-de-cuba"
+     },
+     {
+      "nome": "Latinoamérica21",
+      "titolo": "La agresión contra Cuba",
+      "url": "https://latinoamerica21.com/es/la-agresion-contra-cuba"
+     }
+    ]
+   },
+   {
+    "titolo": "Colombia: il bombardeamento più letale del governo De la Espriella uccide circa 29 membri di un gruppo armato nella Guajira, mentre un'autobomba contro una caserma a Pamplona uccide due civili",
+    "sintesi": "Il 1° gennaio il presidente colombiano Abelardo de la Espriella ha annunciato un bombardamento da lui autorizzato nel dipartimento della Guajira contro le Autodefensas Conquistadoras de la Sierra Nevada, gruppo di origine paramilitare dedito a estorsioni e narcotraffico, con circa 29 morti secondo un bilancio preliminare non verificato in modo indipendente: è il più alto dei 16 bombardamenti ordinati dall'insediamento di agosto. Poche ore prima, alle 5.40, un veicolo carico di esplosivi aveva colpito il battaglione di fanteria n. 13 di Pamplona (Norte de Santander), uccidendo una donna di circa 80 anni e una bambina e ferendo quattro persone; la Seconda divisione dell'esercito attribuisce in via preliminare l'attacco all'Esercito di liberazione nazionale (ELN), che non risulta averlo rivendicato. Per il ricercatore Julián Andrés Muñoz Tamayo (La Silla Vacía) la «guerra» del governo non ha finora portato più sicurezza ai civili.",
+    "natura": "fatto",
+    "quando": "2027-01-01",
+    "fonti": [
+     {
+      "nome": "El País América",
+      "titolo": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja \"aproximadamente 29 bajas\"",
+      "url": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html"
+     },
+     {
+      "nome": "El Colombiano (Medellín)",
+      "titolo": "Trágico comienzo de año en Colombia: atentado con explosivos contra batallón militar en Pamplona dejó dos muertos",
+      "url": "http://www.elcolombiano.com/colombia/atentado-explosivos-batallon-militar-pamplona-norte-de-santander-dos-muertos-cuatro-heridos-NL45392096"
+     },
+     {
+      "nome": "Euronews",
+      "titolo": "Colombia: De la Espriella ordena un bombardeo contra un grupo paramilitar que deja al menos 29 muertos",
+      "url": "https://es.euronews.com/2027/01/01/colombia-de-la-espriella-ordena-un-bombardeo-contra-un-grupo-paramilitar"
+     },
+     {
+      "nome": "La Silla Vacía (Red de expertos)",
+      "titolo": "La guerra de De la Espriella no garantiza más seguridad",
+      "url": "https://www.lasillavacia.com/red-de-expertos/la-guerra-de-de-la-espriella-no-garantiza-mas-seguridad/"
+     }
+    ]
+   },
+   {
+    "titolo": "Haiti: per l'ONU 47.000 sfollati da Carrefour, il più grande esodo dal marzo 2025; il premier Fils-Aimé promette 15.000 soldati in tre anni",
+    "sintesi": "Il 1° gennaio l'Ufficio dell'ONU per gli affari umanitari (OCHA) ha comunicato che l'offensiva contro le bande a Carrefour, comune confinante con Port-au-Prince controllato dalle gang dal 2024 e attaccato da inizio dicembre da polizia haitiana e soldati salvadoregni estranei alla Gang Suppression Force, ha costretto alla fuga oltre 47.000 persone, il maggiore spostamento di massa dal marzo 2025 (erano 30.000 a metà dicembre). Nel discorso per l'indipendenza il primo ministro Alix Didier Fils-Aimé ha promesso di liberare Carrefour, di portare le forze armate a 15.000 militari in tre anni e ha indicato 73 miliardi di gourde per sicurezza e giustizia nel bilancio 2026-2027.",
+    "natura": "fatto",
+    "quando": "2027-01-01",
+    "fonti": [
+     {
+      "nome": "Le Nouvelliste (Port-au-Prince)",
+      "titolo": "Haïti : 47.000 personnes déplacées près de la capitale depuis le début des affrontements avec les gangs",
+      "url": "https://lenouvelliste.com/article/275438/haiti-47000-personnes-deplacees-pres-de-la-capitale-depuis-le-debut-des-affrontements-avec-les-gangs"
+     },
+     {
+      "nome": "Le Nouvelliste (Port-au-Prince)",
+      "titolo": "73 milliards de gourdes pour renforcer la sécurité en 2027",
+      "url": "https://lenouvelliste.com/article/275431/73-milliards-de-gourdes-pour-renforcer-la-securite-en-2027"
+     },
+     {
+      "nome": "Diario Libre (Santo Domingo, da AFP)",
+      "titolo": "Más de 47,000 personas han sido desplazadas cerca de la capital de Haití, según la ONU",
+      "url": "https://www.diariolibre.com/mundo/haiti/2027/01/01/desplazamiento-en-carrefour-por-violencia-en-haiti/3763986"
+     },
+     {
+      "nome": "UN News",
+      "titolo": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+      "url": "https://news.un.org/en/story/2026/12/1169018"
+     }
+    ]
+   }
+  ],
+  "id": "2027-01-02_latam"
+ },
+ {
+  "data": "2027-01-02",
   "area": "africa",
   "voci": [
    {

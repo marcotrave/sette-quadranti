@@ -274,6 +274,82 @@
  },
  {
   "data": "2027-01-02",
+  "area": "europa",
+  "voci": [
+   {
+    "titolo": "UE-Russia: dal 1° gennaio scatta il divieto totale di importare gas naturale liquefatto russo, la Russia perde il suo primo mercato",
+    "sintesi": "Il 1° gennaio è entrato in vigore, in base al regolamento REPowerEU approvato dal Consiglio nel gennaio 2026, il divieto di importare gas naturale liquefatto (GNL) russo nell'Unione, che nel 2026 riceveva ancora dalla Russia circa il 14% del GNL importato spendendo secondo il centro studi finlandese CREA oltre 9 miliardi di euro; il gas russo via gasdotto sarà vietato al più tardi dal 1° novembre, mentre Ungheria e Slovacchia, ancora dipendenti, hanno impugnato la norma. Il divieto può essere sospeso solo in caso di grave minaccia alla sicurezza energetica e, con scorte basse e prezzi alti per la crisi di Hormuz, accresce la dipendenza europea dagli Stati Uniti, che forniscono già due terzi del GNL importato; il vicepremier russo Aleksandr Novak sostiene che Mosca dirotterà i carichi verso altri mercati come Turchia, Vietnam e Cina.",
+    "natura": "fatto",
+    "quando": "2027-01-01",
+    "fonti": [
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Russia loses largest LNG market as EU ban takes effect",
+      "url": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/"
+     },
+     {
+      "nome": "NOS",
+      "titolo": "Russische oorlogskas loopt EU-miljarden mis na importverbod op vloeibaar gas",
+      "url": "https://nos.nl/artikel/2646011-russische-oorlogskas-loopt-eu-miljarden-mis-na-importverbod-op-vloeibaar-gas"
+     },
+     {
+      "nome": "The Moscow Times (in russo)",
+      "titolo": "Новак: РФ перенаправит СПГ на другие рынки после запрета ЕС на импорт",
+      "url": "https://ru.themoscowtimes.com/2026/12/28/novak-rf-perenapravit-spg-na-drugie-rynki-posle-zapreta-es-na-import-a815083"
+     }
+    ]
+   },
+   {
+    "titolo": "Ucraina-Russia: finisce la tregua di Capodanno, allarmi missilistici su Kyiv pochi minuti dopo e bombe plananti su Sumy; la terza tregua è attesa per il Natale ortodosso",
+    "sintesi": "La tregua di 48 ore mediata dagli Stati Uniti è scaduta alle 23.01 ora di Kyiv del 1° gennaio e pochi minuti dopo sono scattati allarmi missilistici sulla capitale e nel nord e nel centro del Paese, mentre l'aeronautica ucraina segnala bombe plananti russe su Sumy, Zaporižžja e Donetsk. Lo stato maggiore ucraino conta 5.726 violazioni russe, sei civili uccisi e 15 feriti, il ministero della Difesa russo 4.007 violazioni ucraine; secondo il Comando europeo statunitense, che sorvegliava la tregua, non ci sono stati grandi attacchi a lungo raggio. La terza e ultima tregua concordata è prevista attorno al Natale ortodosso del 7 gennaio, prima del nuovo round di colloqui ad Abu Dhabi annunciato dal Cremlino per gennaio.",
+    "natura": "fatto",
+    "quando": "2027-01-01",
+    "fonti": [
+     {
+      "nome": "Al Jazeera",
+      "titolo": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
+     },
+     {
+      "nome": "NOS",
+      "titolo": "Oekraïne en Rusland beschuldigen elkaar van schenden nieuwjaarsbestand",
+      "url": "https://nos.nl/artikel/2646129-oekraine-en-rusland-beschuldigen-elkaar-van-schenden-nieuwjaarsbestand"
+     },
+     {
+      "nome": "TASS (agenzia di Stato russa, voce ufficiale)",
+      "titolo": "New Year ceasefire ends",
+      "url": "https://tass.com/defense/2244141"
+     }
+    ]
+   },
+   {
+    "titolo": "UE: la Lituania assume la presidenza del Consiglio con sicurezza, adesione dell'Ucraina e nuovo bilancio pluriennale come priorità",
+    "sintesi": "Dal 1° gennaio la Lituania guida per sei mesi il Consiglio dell'Unione europea: tra le priorità presentate a dicembre ci sono la sicurezza europea e la difesa, l'avanzamento dell'adesione dell'Ucraina, il sostegno a Kyiv anche con i beni russi immobilizzati e il negoziato sul nuovo bilancio pluriennale dell'Unione; il presidente lituano Gitanas Nausėda ha promesso di spingere per l'adesione ucraina durante il semestre.",
+    "natura": "fatto",
+    "quando": "2027-01-01",
+    "fonti": [
+     {
+      "nome": "LRT (radiotelevisione pubblica lituana)",
+      "titolo": "EU security and Ukraine's accession to top Lithuania's 2027 presidency agenda",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+     },
+     {
+      "nome": "Kyiv Independent",
+      "titolo": "Defense collaboration, EU integration and Russian assets: Lithuania reveals plans to help Ukraine during its 2027 EU presidency",
+      "url": "https://kyivindependent.com/defense-collaboration-eu-integration-and-russian-assets-lithuania-reveals-plans-to-help-ukraine-during-its-2027-eu-presidency/"
+     },
+     {
+      "nome": "Ukrainska Pravda (dal feed)",
+      "titolo": "Lithuania will push for Ukraine's EU accession during Council presidency, president says",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070376/"
+     }
+    ]
+   }
+  ],
+  "id": "2027-01-02_europa"
+ },
+ {
+  "data": "2027-01-02",
   "area": "africa",
   "voci": [
    {
